@@ -1,0 +1,4018 @@
+{
+  "id": "7.3",
+  "slug": "7-3",
+  "domainId": "7",
+  "sourceFile": "[MODÜL-7.3] Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu.docx",
+  "fullTitle": "Ünite 7.3: Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 7.3: Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu"
+    }
+  ],
+  "title": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+  "shortTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 s. Kanun",
+  "coreQuestion": "\"Türk eğitim sisteminin yasal ve örgütsel omurgası nedir?\"",
+  "matrixTheorists": "1739 s. Kanun (3 Genel Amaç: YKM, 14 Temel İlke), 1982 Anayasası (md. 24, 42), 1 s. CBK (2018), 7528 s. Kanun",
+  "matrixCriticalConcepts": "Genellik ve eşitlik (md. 4, imtiyaz yok) vs. fırsat ve imkân eşitliği (md. 8, burs/yatılılık); okul öncesi isteğe bağlı, ilk/ortaöğretim zorunlu (72 ay, 4+4+4), yükseköğretim paralı.",
+  "summaryExcerpt": "Bu ünite, Türk millî eğitim sisteminin anayasal ve yasal omurgasını oluşturan 1739 Sayılı Millî Eğitim Temel Kanunu (1973) ile Millî Eğitim Bakanlığı (MEB) teşkilat yapısını (merkez, taşra ve yurt dışı örgütü) inceler. Eğitimin 3 genel amacını, 14 temel ilkesini, örgün ve yaygın…",
+  "wordCount": 1232,
+  "readingMinutes": 7,
+  "tableCount": 3,
+  "mathCount": 0,
+  "glossaryCount": 8,
+  "distinctionCount": 4,
+  "scenarioCount": 2,
+  "relatedUnitIds": [
+    "1.3",
+    "6.1",
+    "6.3",
+    "7.1"
+  ],
+  "sections": [
+    {
+      "id": "7-3-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, Türk millî eğitim sisteminin anayasal ve yasal omurgasını oluşturan "
+            },
+            {
+              "type": "text",
+              "text": "1739 Sayılı Millî Eğitim Temel Kanunu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (1973) ile "
+            },
+            {
+              "type": "text",
+              "text": "Millî Eğitim Bakanlığı (MEB)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " teşkilat yapısını (merkez, taşra ve yurt dışı örgütü) inceler. Eğitimin 3 genel amacını, 14 temel ilkesini, örgün ve yaygın eğitim kademelerini (okul öncesi, ilköğretim, ortaöğretim, yükseköğretim, yaygın eğitim) ve merkeziyetçi yönetim yapısının görev alanlarını sistematik biçimde ortaya koyarak Modül 7'yi tamamlar."
+            }
+          ],
+          "text": "Bu ünite, Türk millî eğitim sisteminin anayasal ve yasal omurgasını oluşturan 1739 Sayılı Millî Eğitim Temel Kanunu (1973) ile Millî Eğitim Bakanlığı (MEB) teşkilat yapısını (merkez, taşra ve yurt dışı örgütü) inceler. Eğitimin 3 genel amacını, 14 temel ilkesini, örgün ve yaygın eğitim kademelerini (okul öncesi, ilköğretim, ortaöğretim, yükseköğretim, yaygın eğitim) ve merkeziyetçi yönetim yapısının görev alanlarını sistematik biçimde ortaya koyarak Modül 7'yi tamamlar."
+        }
+      ]
+    },
+    {
+      "id": "7-3-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "1739 Sayılı Millî Eğitim Temel Kanunu (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Basic Law of National Education No. 1739",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 14 Haziran 1973'te kabul edilen, Türk eğitim sisteminin \"anayasası\" niteliğindeki temel yasadır; amaçları, temel ilkeleri, sistemin genel yapısını, öğretmenlik mesleğini, bina-tesis/araç-gereçleri ve devletin sorumluluğunu bir sistem bütünlüğü içinde düzenler. "
+            },
+            {
+              "type": "text",
+              "text": "(1983'te \"temel eğitim\" terimi \"ilköğretim\" olarak değiştirilmiştir.)",
+              "italic": true
+            }
+          ],
+          "text": "1739 Sayılı Millî Eğitim Temel Kanunu (Basic Law of National Education No. 1739): 14 Haziran 1973'te kabul edilen, Türk eğitim sisteminin \"anayasası\" niteliğindeki temel yasadır; amaçları, temel ilkeleri, sistemin genel yapısını, öğretmenlik mesleğini, bina-tesis/araç-gereçleri ve devletin sorumluluğunu bir sistem bütünlüğü içinde düzenler. (1983'te \"temel eğitim\" terimi \"ilköğretim\" olarak değiştirilmiştir.)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Genel Amaçlar (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "General Aims",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – md. 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Türk Milletinin bütün fertlerini (1) "
+            },
+            {
+              "type": "text",
+              "text": "Yurttaş",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Atatürk inkılap ve ilkelerine bağlı, demokratik-laik-sosyal hukuk devletine karşı görevini bilen), (2) "
+            },
+            {
+              "type": "text",
+              "text": "Kişilik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (beden-zihin-ahlak-ruh-duygu dengeli, hür ve bilimsel düşünen, insan haklarına saygılı) ve (3) "
+            },
+            {
+              "type": "text",
+              "text": "Meslek",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (ilgi-yetenek doğrultusunda hayata ve mesleğe hazırlanan) boyutlarıyla yetiştirmektir ("
+            },
+            {
+              "type": "text",
+              "text": "Kodlama: YKM",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Genel Amaçlar (General Aims – md. 2): Türk Milletinin bütün fertlerini (1) Yurttaş (Atatürk inkılap ve ilkelerine bağlı, demokratik-laik-sosyal hukuk devletine karşı görevini bilen), (2) Kişilik (beden-zihin-ahlak-ruh-duygu dengeli, hür ve bilimsel düşünen, insan haklarına saygılı) ve (3) Meslek (ilgi-yetenek doğrultusunda hayata ve mesleğe hazırlanan) boyutlarıyla yetiştirmektir (Kodlama: YKM)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Özel Amaçlar (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Specific Aims",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – md. 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Çeşitli derece ve türdeki eğitim kurumlarının genel amaçlara ve temel ilkelere uygun olarak belirlenen kademe/kurum/ders amaçlarıdır."
+            }
+          ],
+          "text": "Özel Amaçlar (Specific Aims – md. 3): Çeşitli derece ve türdeki eğitim kurumlarının genel amaçlara ve temel ilkelere uygun olarak belirlenen kademe/kurum/ders amaçlarıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgün Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Formal Schooling",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – md. 18):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kurumlarını kapsayan; belirli yaş gruplarına yönelik, kademeli ve diploma odaklı eğitimdir."
+            }
+          ],
+          "text": "Örgün Eğitim (Formal Schooling – md. 18): Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kurumlarını kapsayan; belirli yaş gruplarına yönelik, kademeli ve diploma odaklı eğitimdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaygın Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Non-formal Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – md. 18, 40–42):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Örgün eğitime hiç girmemiş, herhangi bir kademesinde bulunan ya da ayrılmış/bitirmiş bireylere örgün eğitimin yanında veya dışında düzenlenen, "
+            },
+            {
+              "type": "text",
+              "text": "genel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "mesleki-teknik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " bölümlerden oluşan hayat boyu eğitim etkinlikleridir; koordinasyonu MEB'e aittir."
+            }
+          ],
+          "text": "Yaygın Eğitim (Non-formal Education – md. 18, 40–42): Örgün eğitime hiç girmemiş, herhangi bir kademesinde bulunan ya da ayrılmış/bitirmiş bireylere örgün eğitimin yanında veya dışında düzenlenen, genel ve mesleki-teknik bölümlerden oluşan hayat boyu eğitim etkinlikleridir; koordinasyonu MEB'e aittir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Merkeziyetçi Teşkilat Yapısı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Centralized Structure",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Türk millî eğitim sistemi, OECD ülkeleri içinde en merkeziyetçi örgütlenen sistemlerin başında yer alır; yükseköğretim dışında ve diğer bazı bakanlıklara bağlı kurumlar hariç tüm eğitim kurumları MEB'e bağlıdır."
+            }
+          ],
+          "text": "Merkeziyetçi Teşkilat Yapısı (Centralized Structure): Türk millî eğitim sistemi, OECD ülkeleri içinde en merkeziyetçi örgütlenen sistemlerin başında yer alır; yükseköğretim dışında ve diğer bazı bakanlıklara bağlı kurumlar hariç tüm eğitim kurumları MEB'e bağlıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "1 Numaralı Cumhurbaşkanlığı Kararnamesi (2018):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " MEB'in güncel merkez, taşra ve yurt dışı teşkilat yapısını ve görevlerini belirleyen düzenlemedir "
+            },
+            {
+              "type": "text",
+              "text": "(önceki yasal evrim: 789 s. Kanun 1926 → 2287 s. Kanun 1933 → 3797 s. Kanun 1992)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "1 Numaralı Cumhurbaşkanlığı Kararnamesi (2018): MEB'in güncel merkez, taşra ve yurt dışı teşkilat yapısını ve görevlerini belirleyen düzenlemedir (önceki yasal evrim: 789 s. Kanun 1926 → 2287 s. Kanun 1933 → 3797 s. Kanun 1992)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Usta Öğretici (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Master Instructor",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ustalık yeterliğini kazanmış; aday çırak, çırak, kalfa ve mesleki-teknik öğrenciler ile yaygın eğitim faaliyetlerinde görevlendirilen kişidir."
+            }
+          ],
+          "text": "Usta Öğretici (Master Instructor): Ustalık yeterliğini kazanmış; aday çırak, çırak, kalfa ve mesleki-teknik öğrenciler ile yaygın eğitim faaliyetlerinde görevlendirilen kişidir."
+        }
+      ]
+    },
+    {
+      "id": "7-3-tables-3",
+      "kind": "tables",
+      "title": "3. Yasal Çerçeve, İlkeler ve Sistem Yapısı Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Yasal Çerçeve, İlkeler ve Sistem Yapısı Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. 1739 Sayılı Kanun'un 14 Temel İlkesi (md. 4–17)",
+              "bold": true
+            }
+          ],
+          "text": "A. 1739 Sayılı Kanun'un 14 Temel İlkesi (md. 4–17)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "#",
+                  "bold": true
+                }
+              ],
+              "text": "#"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel İlke",
+                  "bold": true
+                }
+              ],
+              "text": "Temel İlke"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Özü ve Anahtar Kavramlar",
+                  "bold": true
+                }
+              ],
+              "text": "Özü ve Anahtar Kavramlar"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1",
+                    "bold": true
+                  }
+                ],
+                "text": "1"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Genellik ve Eşitlik (md. 4)",
+                    "bold": true
+                  }
+                ],
+                "text": "Genellik ve Eşitlik (md. 4)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dil, ırk, cinsiyet, "
+                  },
+                  {
+                    "type": "text",
+                    "text": "engellilik",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(2014'te 6518 s. kanunla eklendi)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve din ayrımı gözetmeksizin herkese açık; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "imtiyaz yok",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Dil, ırk, cinsiyet, engellilik (2014'te 6518 s. kanunla eklendi) ve din ayrımı gözetmeksizin herkese açık; imtiyaz yok."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2",
+                    "bold": true
+                  }
+                ],
+                "text": "2"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ferdin ve Toplumun İhtiyaçları (md. 5)",
+                    "bold": true
+                  }
+                ],
+                "text": "Ferdin ve Toplumun İhtiyaçları (md. 5)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenleme."
+                  }
+                ],
+                "text": "Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenleme."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "3",
+                    "bold": true
+                  }
+                ],
+                "text": "3"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yöneltme (md. 6)",
+                    "bold": true
+                  }
+                ],
+                "text": "Yöneltme (md. 6)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlgi, istidat ve kabiliyet ölçüsünde program/okula yöneltme; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "rehberlik ve objektif ölçme",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " araçlarından yararlanma."
+                  }
+                ],
+                "text": "İlgi, istidat ve kabiliyet ölçüsünde program/okula yöneltme; rehberlik ve objektif ölçme araçlarından yararlanma."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "4",
+                    "bold": true
+                  }
+                ],
+                "text": "4"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitim Hakkı (md. 7)",
+                    "bold": true
+                  }
+                ],
+                "text": "Eğitim Hakkı (md. 7)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlköğretim (temel eğitim) görmek her vatandaşın hakkıdır; sonrası ilgi ve yetenek ölçüsünde."
+                  }
+                ],
+                "text": "İlköğretim (temel eğitim) görmek her vatandaşın hakkıdır; sonrası ilgi ve yetenek ölçüsünde."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "5",
+                    "bold": true
+                  }
+                ],
+                "text": "5"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Fırsat ve İmkân Eşitliği (md. 8)",
+                    "bold": true
+                  }
+                ],
+                "text": "Fırsat ve İmkân Eşitliği (md. 8)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kadın-erkek eşitliği; maddi imkânsızlık yaşayan başarılı öğrencilere "
+                  },
+                  {
+                    "type": "text",
+                    "text": "burs, parasız yatılılık, kredi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; özel eğitim/korunmaya muhtaçlara özel tedbir."
+                  }
+                ],
+                "text": "Kadın-erkek eşitliği; maddi imkânsızlık yaşayan başarılı öğrencilere burs, parasız yatılılık, kredi; özel eğitim/korunmaya muhtaçlara özel tedbir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6",
+                    "bold": true
+                  }
+                ],
+                "text": "6"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Süreklilik (md. 9)",
+                    "bold": true
+                  }
+                ],
+                "text": "Süreklilik (md. 9)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Genel ve mesleki eğitimin "
+                  },
+                  {
+                    "type": "text",
+                    "text": "hayat boyu",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " sürmesi; yetişkinlerin sürekli eğitimi."
+                  }
+                ],
+                "text": "Genel ve mesleki eğitimin hayat boyu sürmesi; yetişkinlerin sürekli eğitimi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "7",
+                    "bold": true
+                  }
+                ],
+                "text": "7"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği (md. 10)",
+                    "bold": true
+                  }
+                ],
+                "text": "Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği (md. 10)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Program ve faaliyetlerde temel alınması; millî ahlak/kültürün korunması ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Türk dilinin",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " geliştirilmesi."
+                  }
+                ],
+                "text": "Program ve faaliyetlerde temel alınması; millî ahlak/kültürün korunması ve Türk dilinin geliştirilmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "8",
+                    "bold": true
+                  }
+                ],
+                "text": "8"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Demokrasi Eğitimi (md. 11)",
+                    "bold": true
+                  }
+                ],
+                "text": "Demokrasi Eğitimi (md. 11)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Demokrasi bilinci ve sorumluluk; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "okulda siyasi ve ideolojik telkin ile günlük siyasi tartışmalara karışma yasağı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Demokrasi bilinci ve sorumluluk; okulda siyasi ve ideolojik telkin ile günlük siyasi tartışmalara karışma yasağı."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "9",
+                    "bold": true
+                  }
+                ],
+                "text": "9"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Laiklik (md. 12)",
+                    "bold": true
+                  }
+                ],
+                "text": "Laiklik (md. 12)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Türk eğitiminde laiklik esastır; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Din Kültürü ve Ahlak Öğretimi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ilköğretim ve ortaöğretimde zorunlu derstir (1982 Anayasası md. 24)."
+                  }
+                ],
+                "text": "Türk eğitiminde laiklik esastır; Din Kültürü ve Ahlak Öğretimi ilköğretim ve ortaöğretimde zorunlu derstir (1982 Anayasası md. 24)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "10",
+                    "bold": true
+                  }
+                ],
+                "text": "10"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilimsellik (md. 13)",
+                    "bold": true
+                  }
+                ],
+                "text": "Bilimsellik (md. 13)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Program, yöntem ve araç-gereçlerin "
+                  },
+                  {
+                    "type": "text",
+                    "text": "bilimsel araştırma",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve teknolojik yeniliklere göre sürekli geliştirilmesi."
+                  }
+                ],
+                "text": "Program, yöntem ve araç-gereçlerin bilimsel araştırma ve teknolojik yeniliklere göre sürekli geliştirilmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "11",
+                    "bold": true
+                  }
+                ],
+                "text": "11"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Planlılık (md. 14)",
+                    "bold": true
+                  }
+                ],
+                "text": "Planlılık (md. 14)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İktisadi, sosyal ve kültürel kalkınma hedeflerine göre eğitim–insan gücü–istihdam dengesi; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "mesleki-teknik eğitime ağırlık",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "İktisadi, sosyal ve kültürel kalkınma hedeflerine göre eğitim–insan gücü–istihdam dengesi; mesleki-teknik eğitime ağırlık."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "12",
+                    "bold": true
+                  }
+                ],
+                "text": "12"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Karma Eğitim (md. 15)",
+                    "bold": true
+                  }
+                ],
+                "text": "Karma Eğitim (md. 15)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Okullarda kız ve erkek "
+                  },
+                  {
+                    "type": "text",
+                    "text": "karma eğitim esastır",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; tür, imkân ve zorunluluklara göre bazı okullar tek cinsiyete ayrılabilir."
+                  }
+                ],
+                "text": "Okullarda kız ve erkek karma eğitim esastır; tür, imkân ve zorunluluklara göre bazı okullar tek cinsiyete ayrılabilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "13",
+                    "bold": true
+                  }
+                ],
+                "text": "13"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitim Kampüsleri ve Okul–Aile İş Birliği (md. 16)",
+                    "bold": true
+                  }
+                ],
+                "text": "Eğitim Kampüsleri ve Okul–Aile İş Birliği (md. 16)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Birden fazla örgün/yaygın kurum aynı alanda kampüs kurabilir; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "okul-aile birliği (OAB)",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " kurulur, veli "
+                  },
+                  {
+                    "type": "text",
+                    "text": "bağışa zorlanamaz",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Birden fazla örgün/yaygın kurum aynı alanda kampüs kurabilir; okul-aile birliği (OAB) kurulur, veli bağışa zorlanamaz."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "14",
+                    "bold": true
+                  }
+                ],
+                "text": "14"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Her Yerde Eğitim (md. 17)",
+                    "bold": true
+                  }
+                ],
+                "text": "Her Yerde Eğitim (md. 17)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitimin yalnız okulda değil "
+                  },
+                  {
+                    "type": "text",
+                    "text": "evde, çevrede, iş yerinde",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " her fırsatta yürütülmesi; tüm faaliyetlerin "
+                  },
+                  {
+                    "type": "text",
+                    "text": "MEB denetimine",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " tabi olması."
+                  }
+                ],
+                "text": "Eğitimin yalnız okulda değil evde, çevrede, iş yerinde her fırsatta yürütülmesi; tüm faaliyetlerin MEB denetimine tabi olması."
+              }
+            ]
+          ],
+          "rowCount": 14,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Türk Millî Eğitim Sisteminin Örgün Eğitim Kademeleri (md. 18–39)",
+              "bold": true
+            }
+          ],
+          "text": "B. Türk Millî Eğitim Sisteminin Örgün Eğitim Kademeleri (md. 18–39)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kademe",
+                  "bold": true
+                }
+              ],
+              "text": "Kademe"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kapsam ve Süre",
+                  "bold": true
+                }
+              ],
+              "text": "Kapsam ve Süre"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zorunluluk / Maliyet & Kritik Ayrıntı",
+                  "bold": true
+                }
+              ],
+              "text": "Zorunluluk / Maliyet & Kritik Ayrıntı"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Okul Öncesi (md. 19–21)",
+                    "bold": true
+                  }
+                ],
+                "text": "Okul Öncesi (md. 19–21)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mecburi ilköğrenim çağına gelmemiş çocuklar"
+                  }
+                ],
+                "text": "Mecburi ilköğrenim çağına gelmemiş çocuklar"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İsteğe bağlı.",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Bağımsız anaokulu, anasınıfı veya uygulama sınıfı. Amaç: ilköğretime hazırlık, ortak yetişme ortamı, Türkçeyi doğru konuşma."
+                  }
+                ],
+                "text": "İsteğe bağlı. Bağımsız anaokulu, anasınıfı veya uygulama sınıfı. Amaç: ilköğretime hazırlık, ortak yetişme ortamı, Türkçeyi doğru konuşma."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlköğretim (md. 22–25)",
+                    "bold": true
+                  }
+                ],
+                "text": "İlköğretim (md. 22–25)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6–14 yaş",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "4 yıl ilkokul + 4 yıl ortaokul / İHO",
+                    "bold": true
+                  }
+                ],
+                "text": "6–14 yaş; 4 yıl ilkokul + 4 yıl ortaokul / İHO"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Zorunlu ve devlet okullarında parasız.",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " 1. sınıfa o yılın "
+                  },
+                  {
+                    "type": "text",
+                    "text": "31 Aralık tarihinde 72 ayını dolduran",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " çocuk kaydedilir. Son yıl rehberlik tanıtımı yapılır."
+                  }
+                ],
+                "text": "Zorunlu ve devlet okullarında parasız. 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuk kaydedilir. Son yıl rehberlik tanıtımı yapılır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ortaöğretim (md. 26–33)",
+                    "bold": true
+                  }
+                ],
+                "text": "Ortaöğretim (md. 26–33)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlköğretime dayalı "
+                  },
+                  {
+                    "type": "text",
+                    "text": "4 yıllık",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " genel, mesleki-teknik okullar ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "MESEM",
+                    "bold": true
+                  }
+                ],
+                "text": "İlköğretime dayalı 4 yıllık genel, mesleki-teknik okullar ve MESEM"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Zorunlu",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(2012–2013'ten beri; örgün veya yaygın tamamlanabilir)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ". Asgari ortak genel kültür ve üst öğrenime/mesleğe hazırlık. MESEM diploma için fark dersi gerektirir."
+                  }
+                ],
+                "text": "Zorunlu (2012–2013'ten beri; örgün veya yaygın tamamlanabilir). Asgari ortak genel kültür ve üst öğrenime/mesleğe hazırlık. MESEM diploma için fark dersi gerektirir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yükseköğretim (md. 34–39)",
+                    "bold": true
+                  }
+                ],
+                "text": "Yükseköğretim (md. 34–39)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ortaöğretime dayalı "
+                  },
+                  {
+                    "type": "text",
+                    "text": "en az 2 yıllık",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " kurumlar"
+                  }
+                ],
+                "text": "Ortaöğretime dayalı en az 2 yıllık kurumlar"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Paralıdır (md. 38)",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; başarılı ve ihtiyaç sahibi öğrenciye burs/kredi/yatılılık. Kurumlar: üniversite, fakülte, enstitü, yüksekokul, konservatuvar, MYO, uygulama-araştırma merkezi."
+                  }
+                ],
+                "text": "Paralıdır (md. 38); başarılı ve ihtiyaç sahibi öğrenciye burs/kredi/yatılılık. Kurumlar: üniversite, fakülte, enstitü, yüksekokul, konservatuvar, MYO, uygulama-araştırma merkezi."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "C. 1739 Sayılı Kanun'daki Önemli Değişiklikler ve MEB'i Şekillendiren Yasalar",
+              "bold": true
+            }
+          ],
+          "text": "C. 1739 Sayılı Kanun'daki Önemli Değişiklikler ve MEB'i Şekillendiren Yasalar"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yasa / Düzenleme",
+                  "bold": true
+                }
+              ],
+              "text": "Yasa / Düzenleme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Getirdiği Temel Yenilik",
+                  "bold": true
+                }
+              ],
+              "text": "Getirdiği Temel Yenilik"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "430 s. Tevhid-i Tedrisat (1924)",
+                    "bold": true
+                  }
+                ],
+                "text": "430 s. Tevhid-i Tedrisat (1924)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tüm eğitim-öğretim kurumlarının Maarif Vekâleti çatısında birleştirilmesi."
+                  }
+                ],
+                "text": "Tüm eğitim-öğretim kurumlarının Maarif Vekâleti çatısında birleştirilmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "789 s. Maarif Teşkilatı (1926)",
+                    "bold": true
+                  }
+                ],
+                "text": "789 s. Maarif Teşkilatı (1926)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Taşra teşkilatının ve Talim ve Terbiye Kurulu'nun temellerinin atılması."
+                  }
+                ],
+                "text": "Taşra teşkilatının ve Talim ve Terbiye Kurulu'nun temellerinin atılması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "222 s. İlköğretim ve Eğitim (1961)",
+                    "bold": true
+                  }
+                ],
+                "text": "222 s. İlköğretim ve Eğitim (1961)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlköğretimin zorunlu ve parasız temel ilkelerinin düzenlenmesi."
+                  }
+                ],
+                "text": "İlköğretimin zorunlu ve parasız temel ilkelerinin düzenlenmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2547 s. Yükseköğretim (1981)",
+                    "bold": true
+                  }
+                ],
+                "text": "2547 s. Yükseköğretim (1981)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yükseköğretim kurumlarının tek çatı (YÖK) ve özel yasa altında düzenlenmesi."
+                  }
+                ],
+                "text": "Yükseköğretim kurumlarının tek çatı (YÖK) ve özel yasa altında düzenlenmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2842 (1983) / 3308 (1986)",
+                    "bold": true
+                  }
+                ],
+                "text": "2842 (1983) / 3308 (1986)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Atatürk milliyetçiliği, demokrasi, laiklik vurguları; Mesleki Eğitim Kanunu."
+                  }
+                ],
+                "text": "Atatürk milliyetçiliği, demokrasi, laiklik vurguları; Mesleki Eğitim Kanunu."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "5917 (2009) / 6287 (2012)",
+                    "bold": true
+                  }
+                ],
+                "text": "5917 (2009) / 6287 (2012)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitim kampüsleri ve okul-aile iş birliği; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "4+4+4",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve zorunlu ortaöğretim."
+                  }
+                ],
+                "text": "Eğitim kampüsleri ve okul-aile iş birliği; 4+4+4 ve zorunlu ortaöğretim."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6764 (2016) / 7243 (2020)",
+                    "bold": true
+                  }
+                ],
+                "text": "6764 (2016) / 7243 (2020)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mesleki Eğitim Merkezleri (MESEM); öğretmen izinleri ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "md. 50/A",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ": yaz tatilinde aralıksız 2 ay, kısaltmada/rehber öğretmende ≥1 ay)."
+                  }
+                ],
+                "text": "Mesleki Eğitim Merkezleri (MESEM); öğretmen izinleri (md. 50/A: yaz tatilinde aralıksız 2 ay, kısaltmada/rehber öğretmende ≥1 ay)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1 s. CBK (2018) / 7528 (2024) / 176 s. CBK (2024)",
+                    "bold": true
+                  }
+                ],
+                "text": "1 s. CBK (2018) / 7528 (2024) / 176 s. CBK (2024)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "MEB teşkilatı; 1739 md. 43–45 (7354 ile) mülga olmuş, 7528 s. Kanun 7354'ü yürürlükten kaldırıp Millî Eğitim Akademisi'ni kurmuştur; 176 s. CBK ile ÖYGGM kaldırılmıştır."
+                  }
+                ],
+                "text": "MEB teşkilatı; 1739 md. 43–45 (7354 ile) mülga olmuş, 7528 s. Kanun 7354'ü yürürlükten kaldırıp Millî Eğitim Akademisi'ni kurmuştur; 176 s. CBK ile ÖYGGM kaldırılmıştır."
+              }
+            ]
+          ],
+          "rowCount": 8,
+          "colCount": 2
+        }
+      ]
+    },
+    {
+      "id": "7-3-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Genellik ve Eşitlik vs. Fırsat ve İmkân Eşitliği:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "\"Dil, ırk, cinsiyet, engellilik, din ayrımı yok; herkese açık, imtiyaz yok\"",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " = "
+            },
+            {
+              "type": "text",
+              "text": "Genellik ve Eşitlik (md. 4)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". "
+            },
+            {
+              "type": "text",
+              "text": "\"Kadın-erkek eşitliği, maddi durumu yetersiz başarılı öğrenciye ",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "burs, parasız yatılılık, kredi",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve özel eğitim tedbirleri\"",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " = "
+            },
+            {
+              "type": "text",
+              "text": "Fırsat ve İmkân Eşitliği (md. 8)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Genellik ve Eşitlik vs. Fırsat ve İmkân Eşitliği: \"Dil, ırk, cinsiyet, engellilik, din ayrımı yok; herkese açık, imtiyaz yok\" = Genellik ve Eşitlik (md. 4). \"Kadın-erkek eşitliği, maddi durumu yetersiz başarılı öğrenciye burs, parasız yatılılık, kredi ve özel eğitim tedbirleri\" = Fırsat ve İmkân Eşitliği (md. 8)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yöneltme vs. Planlılık:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Yöneltme (md. 6)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " bireyi rehberlik ve objektif ölçmeyle uygun okul/programa yerleştirmeyi; "
+            },
+            {
+              "type": "text",
+              "text": "Planlılık (md. 14)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise kalkınma hedeflerine göre insan gücü-istihdam dengesi ve mesleki-teknik eğitime ağırlık vermeyi ifade eder."
+            }
+          ],
+          "text": "Yöneltme vs. Planlılık: Yöneltme (md. 6) bireyi rehberlik ve objektif ölçmeyle uygun okul/programa yerleştirmeyi; Planlılık (md. 14) ise kalkınma hedeflerine göre insan gücü-istihdam dengesi ve mesleki-teknik eğitime ağırlık vermeyi ifade eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Öncesi vs. İlköğretim vs. Ortaöğretim vs. Yükseköğretim:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okul öncesi "
+            },
+            {
+              "type": "text",
+              "text": "isteğe bağlı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; ilköğretim ve ortaöğretim "
+            },
+            {
+              "type": "text",
+              "text": "zorunlu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; yükseköğretim "
+            },
+            {
+              "type": "text",
+              "text": "isteğe bağlı ve paralı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (en az 2 yıl)dır."
+            }
+          ],
+          "text": "Okul Öncesi vs. İlköğretim vs. Ortaöğretim vs. Yükseköğretim: Okul öncesi isteğe bağlı; ilköğretim ve ortaöğretim zorunlu; yükseköğretim isteğe bağlı ve paralı (en az 2 yıl)dır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Açma İzni (md. 58):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir dernek veya özel girişim, "
+            },
+            {
+              "type": "text",
+              "text": "MEB'den izin almadan",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ilköğretim, lise veya dengi okul açamaz."
+            }
+          ],
+          "text": "Okul Açma İzni (md. 58): Bir dernek veya özel girişim, MEB'den izin almadan ilköğretim, lise veya dengi okul açamaz."
+        }
+      ]
+    },
+    {
+      "id": "7-3-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Kurumsal / Yönetsel Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Kurumsal / Yönetsel Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (72 Ay Hesabı – md. 22):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 2026 Mart doğumlu bir çocuk 31 Aralık 2031'de 69 aylık (zorunlu 72 ay altı), 31 Aralık 2032'de ise 81 aylık olacağı için 2032–2033 eğitim-öğretim yılında zorunlu olarak ilkokul 1. sınıfa kaydedilir. (Yönetmelik md. 11 uyarınca 30 Eylül 2031'de 66 aylık olduğundan veli yazılı isteğiyle 2031–2032'de erken başlatabilir.)"
+            }
+          ],
+          "text": "Senaryo 1 (72 Ay Hesabı – md. 22): 2026 Mart doğumlu bir çocuk 31 Aralık 2031'de 69 aylık (zorunlu 72 ay altı), 31 Aralık 2032'de ise 81 aylık olacağı için 2032–2033 eğitim-öğretim yılında zorunlu olarak ilkokul 1. sınıfa kaydedilir. (Yönetmelik md. 11 uyarınca 30 Eylül 2031'de 66 aylık olduğundan veli yazılı isteğiyle 2031–2032'de erken başlatabilir.)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (İlke Ayrımı – Okul Müdürünün Günlük Kararları):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yoksul ama başarılı öğrenciye burs/yatılılık ayarlamak → "
+            },
+            {
+              "type": "text",
+              "text": "Fırsat ve imkân eşitliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; sınav/rehberlikle alan seçtirmek → "
+            },
+            {
+              "type": "text",
+              "text": "Yöneltme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; okulda siyasi broşür dağıtımını reddetmek → "
+            },
+            {
+              "type": "text",
+              "text": "Demokrasi eğitimi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; OAB toplantısında \"veli bağışa zorlanamaz\" demek → "
+            },
+            {
+              "type": "text",
+              "text": "Okul-aile iş birliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; yetişkinin halk eğitim kursuna gitmesi → "
+            },
+            {
+              "type": "text",
+              "text": "Süreklilik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Senaryo 2 (İlke Ayrımı – Okul Müdürünün Günlük Kararları): Yoksul ama başarılı öğrenciye burs/yatılılık ayarlamak → Fırsat ve imkân eşitliği; sınav/rehberlikle alan seçtirmek → Yöneltme; okulda siyasi broşür dağıtımını reddetmek → Demokrasi eğitimi; OAB toplantısında \"veli bağışa zorlanamaz\" demek → Okul-aile iş birliği; yetişkinin halk eğitim kursuna gitmesi → Süreklilik."
+        }
+      ]
+    },
+    {
+      "id": "7-3-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Türk Eğitim Tarihi (Ünite 1.3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 1924 Tevhid-i Tedrisat Kanunu ile kurulan merkezi ve laik yapı, 1973 tarihli 1739 Sayılı Kanun ve 2018 CBK ile kurumsal olarak devam etmektedir."
+            }
+          ],
+          "text": "Türk Eğitim Tarihi (Ünite 1.3): 1924 Tevhid-i Tedrisat Kanunu ile kurulan merkezi ve laik yapı, 1973 tarihli 1739 Sayılı Kanun ve 2018 CBK ile kurumsal olarak devam etmektedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Rehberlik ve Özel Eğitim (Modül 6):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Yöneltme (md. 6)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkesi doğrudan Ünite 6.1'deki PDR hizmetlerinin; "
+            },
+            {
+              "type": "text",
+              "text": "Fırsat ve imkân eşitliği (md. 8)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kapsamındaki özel eğitim tedbirleri ise Ünite 6.3'teki kapsayıcı eğitim ve BEP uygulamalarının yasal zeminidir."
+            }
+          ],
+          "text": "Rehberlik ve Özel Eğitim (Modül 6): Yöneltme (md. 6) ilkesi doğrudan Ünite 6.1'deki PDR hizmetlerinin; Fırsat ve imkân eşitliği (md. 8) kapsamındaki özel eğitim tedbirleri ise Ünite 6.3'teki kapsayıcı eğitim ve BEP uygulamalarının yasal zeminidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgüt ve Liderlik Kuramları (Ünite 7.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " MEB'in yüksek merkeziyetçi yapısı, okul müdürünü bürokratik/yönetsel ("
+            },
+            {
+              "type": "text",
+              "text": "managerial",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") rollere yöneltme riski taşır; bu nedenle okul düzeyinde dönüşümcü ve öğretimsel liderlik önem kazanır."
+            }
+          ],
+          "text": "Örgüt ve Liderlik Kuramları (Ünite 7.1): MEB'in yüksek merkeziyetçi yapısı, okul müdürünü bürokratik/yönetsel (managerial) rollere yöneltme riski taşır; bu nedenle okul düzeyinde dönüşümcü ve öğretimsel liderlik önem kazanır."
+        }
+      ]
+    },
+    {
+      "id": "7-3-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+            }
+          ],
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "1739 Sayılı Millî Eğitim Temel Kanunu Çalışma Notu (evrakburada)",
+              "italic": true
+            }
+          ],
+          "text": "1739 Sayılı Millî Eğitim Temel Kanunu Çalışma Notu (evrakburada)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Millî Eğitim Temel Kanunu (Resmî Gazete 24.6.1973 – TBMM)",
+              "italic": true
+            }
+          ],
+          "text": "Millî Eğitim Temel Kanunu (Resmî Gazete 24.6.1973 – TBMM)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Türk Millî Eğitim Sistemi Mevzuat (Pegem Akademi)",
+              "italic": true
+            }
+          ],
+          "text": "Türk Millî Eğitim Sistemi Mevzuat (Pegem Akademi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Türk Eğitim Sistemi ve Okul Yönetimi (Pegem Akademi)",
+              "italic": true
+            }
+          ],
+          "text": "Türk Eğitim Sistemi ve Okul Yönetimi (Pegem Akademi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "MEB Yaygın Eğitim Kurumları Yönetmeliği",
+              "italic": true
+            }
+          ],
+          "text": "MEB Yaygın Eğitim Kurumları Yönetmeliği"
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "7.3-g-1",
+      "tr": "1739 Sayılı Millî Eğitim Temel Kanunu",
+      "en": "Basic Law of National Education No. 1739",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "14 Haziran 1973'te kabul edilen, Türk eğitim sisteminin \"anayasası\" niteliğindeki temel yasadır; amaçları, temel ilkeleri, sistemin genel yapısını, öğretmenlik mesleğini, bina-tesis/araç-gereçleri ve devletin sorumluluğunu bir sistem bütünlüğü içinde düzenler. "
+        },
+        {
+          "type": "text",
+          "text": "(1983'te \"temel eğitim\" terimi \"ilköğretim\" olarak değiştirilmiştir.)",
+          "italic": true
+        }
+      ],
+      "definitionText": "14 Haziran 1973'te kabul edilen, Türk eğitim sisteminin \"anayasası\" niteliğindeki temel yasadır; amaçları, temel ilkeleri, sistemin genel yapısını, öğretmenlik mesleğini, bina-tesis/araç-gereçleri ve devletin sorumluluğunu bir sistem bütünlüğü içinde düzenler. (1983'te \"temel eğitim\" terimi \"ilköğretim\" olarak değiştirilmiştir.)",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "1"
+    },
+    {
+      "id": "7.3-g-2",
+      "tr": "Genel Amaçlar",
+      "en": "General Aims – md. 2",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Türk Milletinin bütün fertlerini (1) "
+        },
+        {
+          "type": "text",
+          "text": "Yurttaş",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (Atatürk inkılap ve ilkelerine bağlı, demokratik-laik-sosyal hukuk devletine karşı görevini bilen), (2) "
+        },
+        {
+          "type": "text",
+          "text": "Kişilik",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (beden-zihin-ahlak-ruh-duygu dengeli, hür ve bilimsel düşünen, insan haklarına saygılı) ve (3) "
+        },
+        {
+          "type": "text",
+          "text": "Meslek",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (ilgi-yetenek doğrultusunda hayata ve mesleğe hazırlanan) boyutlarıyla yetiştirmektir ("
+        },
+        {
+          "type": "text",
+          "text": "Kodlama: YKM",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Türk Milletinin bütün fertlerini (1) Yurttaş (Atatürk inkılap ve ilkelerine bağlı, demokratik-laik-sosyal hukuk devletine karşı görevini bilen), (2) Kişilik (beden-zihin-ahlak-ruh-duygu dengeli, hür ve bilimsel düşünen, insan haklarına saygılı) ve (3) Meslek (ilgi-yetenek doğrultusunda hayata ve mesleğe hazırlanan) boyutlarıyla yetiştirmektir (Kodlama: YKM).",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "G"
+    },
+    {
+      "id": "7.3-g-3",
+      "tr": "Özel Amaçlar",
+      "en": "Specific Aims – md. 3",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çeşitli derece ve türdeki eğitim kurumlarının genel amaçlara ve temel ilkelere uygun olarak belirlenen kademe/kurum/ders amaçlarıdır."
+        }
+      ],
+      "definitionText": "Çeşitli derece ve türdeki eğitim kurumlarının genel amaçlara ve temel ilkelere uygun olarak belirlenen kademe/kurum/ders amaçlarıdır.",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "Ö"
+    },
+    {
+      "id": "7.3-g-4",
+      "tr": "Örgün Eğitim",
+      "en": "Formal Schooling – md. 18",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kurumlarını kapsayan; belirli yaş gruplarına yönelik, kademeli ve diploma odaklı eğitimdir."
+        }
+      ],
+      "definitionText": "Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kurumlarını kapsayan; belirli yaş gruplarına yönelik, kademeli ve diploma odaklı eğitimdir.",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "Ö"
+    },
+    {
+      "id": "7.3-g-5",
+      "tr": "Yaygın Eğitim",
+      "en": "Non-formal Education – md. 18, 40–42",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Örgün eğitime hiç girmemiş, herhangi bir kademesinde bulunan ya da ayrılmış/bitirmiş bireylere örgün eğitimin yanında veya dışında düzenlenen, "
+        },
+        {
+          "type": "text",
+          "text": "genel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "mesleki-teknik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " bölümlerden oluşan hayat boyu eğitim etkinlikleridir; koordinasyonu MEB'e aittir."
+        }
+      ],
+      "definitionText": "Örgün eğitime hiç girmemiş, herhangi bir kademesinde bulunan ya da ayrılmış/bitirmiş bireylere örgün eğitimin yanında veya dışında düzenlenen, genel ve mesleki-teknik bölümlerden oluşan hayat boyu eğitim etkinlikleridir; koordinasyonu MEB'e aittir.",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "Y"
+    },
+    {
+      "id": "7.3-g-6",
+      "tr": "Merkeziyetçi Teşkilat Yapısı",
+      "en": "Centralized Structure",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Türk millî eğitim sistemi, OECD ülkeleri içinde en merkeziyetçi örgütlenen sistemlerin başında yer alır; yükseköğretim dışında ve diğer bazı bakanlıklara bağlı kurumlar hariç tüm eğitim kurumları MEB'e bağlıdır."
+        }
+      ],
+      "definitionText": "Türk millî eğitim sistemi, OECD ülkeleri içinde en merkeziyetçi örgütlenen sistemlerin başında yer alır; yükseköğretim dışında ve diğer bazı bakanlıklara bağlı kurumlar hariç tüm eğitim kurumları MEB'e bağlıdır.",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "M"
+    },
+    {
+      "id": "7.3-g-7",
+      "tr": "1 Numaralı Cumhurbaşkanlığı Kararnamesi",
+      "en": "2018",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "MEB'in güncel merkez, taşra ve yurt dışı teşkilat yapısını ve görevlerini belirleyen düzenlemedir "
+        },
+        {
+          "type": "text",
+          "text": "(önceki yasal evrim: 789 s. Kanun 1926 → 2287 s. Kanun 1933 → 3797 s. Kanun 1992)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "MEB'in güncel merkez, taşra ve yurt dışı teşkilat yapısını ve görevlerini belirleyen düzenlemedir (önceki yasal evrim: 789 s. Kanun 1926 → 2287 s. Kanun 1933 → 3797 s. Kanun 1992).",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "1"
+    },
+    {
+      "id": "7.3-g-8",
+      "tr": "Usta Öğretici",
+      "en": "Master Instructor",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ustalık yeterliğini kazanmış; aday çırak, çırak, kalfa ve mesleki-teknik öğrenciler ile yaygın eğitim faaliyetlerinde görevlendirilen kişidir."
+        }
+      ],
+      "definitionText": "Ustalık yeterliğini kazanmış; aday çırak, çırak, kalfa ve mesleki-teknik öğrenciler ile yaygın eğitim faaliyetlerinde görevlendirilen kişidir.",
+      "unitId": "7.3",
+      "unitTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+      "domainId": "7",
+      "letter": "U"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Genellik ve Eşitlik vs. Fırsat ve İmkân Eşitliği",
+      "runs": [
+        {
+          "type": "text",
+          "text": "\"Dil, ırk, cinsiyet, engellilik, din ayrımı yok; herkese açık, imtiyaz yok\"",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " = "
+        },
+        {
+          "type": "text",
+          "text": "Genellik ve Eşitlik (md. 4)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ". "
+        },
+        {
+          "type": "text",
+          "text": "\"Kadın-erkek eşitliği, maddi durumu yetersiz başarılı öğrenciye ",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "burs, parasız yatılılık, kredi",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve özel eğitim tedbirleri\"",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " = "
+        },
+        {
+          "type": "text",
+          "text": "Fırsat ve İmkân Eşitliği (md. 8)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "\"Dil, ırk, cinsiyet, engellilik, din ayrımı yok; herkese açık, imtiyaz yok\" = Genellik ve Eşitlik (md. 4). \"Kadın-erkek eşitliği, maddi durumu yetersiz başarılı öğrenciye burs, parasız yatılılık, kredi ve özel eğitim tedbirleri\" = Fırsat ve İmkân Eşitliği (md. 8)."
+    },
+    {
+      "label": "Yöneltme vs. Planlılık",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yöneltme (md. 6)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " bireyi rehberlik ve objektif ölçmeyle uygun okul/programa yerleştirmeyi; "
+        },
+        {
+          "type": "text",
+          "text": "Planlılık (md. 14)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise kalkınma hedeflerine göre insan gücü-istihdam dengesi ve mesleki-teknik eğitime ağırlık vermeyi ifade eder."
+        }
+      ],
+      "text": "Yöneltme (md. 6) bireyi rehberlik ve objektif ölçmeyle uygun okul/programa yerleştirmeyi; Planlılık (md. 14) ise kalkınma hedeflerine göre insan gücü-istihdam dengesi ve mesleki-teknik eğitime ağırlık vermeyi ifade eder."
+    },
+    {
+      "label": "Okul Öncesi vs. İlköğretim vs. Ortaöğretim vs. Yükseköğretim",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Okul öncesi "
+        },
+        {
+          "type": "text",
+          "text": "isteğe bağlı",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; ilköğretim ve ortaöğretim "
+        },
+        {
+          "type": "text",
+          "text": "zorunlu",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; yükseköğretim "
+        },
+        {
+          "type": "text",
+          "text": "isteğe bağlı ve paralı",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (en az 2 yıl)dır."
+        }
+      ],
+      "text": "Okul öncesi isteğe bağlı; ilköğretim ve ortaöğretim zorunlu; yükseköğretim isteğe bağlı ve paralı (en az 2 yıl)dır."
+    },
+    {
+      "label": "Okul Açma İzni (md. 58)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir dernek veya özel girişim, "
+        },
+        {
+          "type": "text",
+          "text": "MEB'den izin almadan",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ilköğretim, lise veya dengi okul açamaz."
+        }
+      ],
+      "text": "Bir dernek veya özel girişim, MEB'den izin almadan ilköğretim, lise veya dengi okul açamaz."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (72 Ay Hesabı – md. 22)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "2026 Mart doğumlu bir çocuk 31 Aralık 2031'de 69 aylık (zorunlu 72 ay altı), 31 Aralık 2032'de ise 81 aylık olacağı için 2032–2033 eğitim-öğretim yılında zorunlu olarak ilkokul 1. sınıfa kaydedilir. (Yönetmelik md. 11 uyarınca 30 Eylül 2031'de 66 aylık olduğundan veli yazılı isteğiyle 2031–2032'de erken başlatabilir.)"
+        }
+      ],
+      "text": "2026 Mart doğumlu bir çocuk 31 Aralık 2031'de 69 aylık (zorunlu 72 ay altı), 31 Aralık 2032'de ise 81 aylık olacağı için 2032–2033 eğitim-öğretim yılında zorunlu olarak ilkokul 1. sınıfa kaydedilir. (Yönetmelik md. 11 uyarınca 30 Eylül 2031'de 66 aylık olduğundan veli yazılı isteğiyle 2031–2032'de erken başlatabilir.)"
+    },
+    {
+      "label": "Senaryo 2 (İlke Ayrımı – Okul Müdürünün Günlük Kararları)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yoksul ama başarılı öğrenciye burs/yatılılık ayarlamak → "
+        },
+        {
+          "type": "text",
+          "text": "Fırsat ve imkân eşitliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; sınav/rehberlikle alan seçtirmek → "
+        },
+        {
+          "type": "text",
+          "text": "Yöneltme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; okulda siyasi broşür dağıtımını reddetmek → "
+        },
+        {
+          "type": "text",
+          "text": "Demokrasi eğitimi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; OAB toplantısında \"veli bağışa zorlanamaz\" demek → "
+        },
+        {
+          "type": "text",
+          "text": "Okul-aile iş birliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; yetişkinin halk eğitim kursuna gitmesi → "
+        },
+        {
+          "type": "text",
+          "text": "Süreklilik",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Yoksul ama başarılı öğrenciye burs/yatılılık ayarlamak → Fırsat ve imkân eşitliği; sınav/rehberlikle alan seçtirmek → Yöneltme; okulda siyasi broşür dağıtımını reddetmek → Demokrasi eğitimi; OAB toplantısında \"veli bağışa zorlanamaz\" demek → Okul-aile iş birliği; yetişkinin halk eğitim kursuna gitmesi → Süreklilik."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Türk Eğitim Tarihi (Ünite 1.3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "1924 Tevhid-i Tedrisat Kanunu ile kurulan merkezi ve laik yapı, 1973 tarihli 1739 Sayılı Kanun ve 2018 CBK ile kurumsal olarak devam etmektedir."
+        }
+      ],
+      "text": "1924 Tevhid-i Tedrisat Kanunu ile kurulan merkezi ve laik yapı, 1973 tarihli 1739 Sayılı Kanun ve 2018 CBK ile kurumsal olarak devam etmektedir.",
+      "linkedUnitIds": [
+        "1.3"
+      ]
+    },
+    {
+      "label": "Rehberlik ve Özel Eğitim (Modül 6)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yöneltme (md. 6)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkesi doğrudan Ünite 6.1'deki PDR hizmetlerinin; "
+        },
+        {
+          "type": "text",
+          "text": "Fırsat ve imkân eşitliği (md. 8)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " kapsamındaki özel eğitim tedbirleri ise Ünite 6.3'teki kapsayıcı eğitim ve BEP uygulamalarının yasal zeminidir."
+        }
+      ],
+      "text": "Yöneltme (md. 6) ilkesi doğrudan Ünite 6.1'deki PDR hizmetlerinin; Fırsat ve imkân eşitliği (md. 8) kapsamındaki özel eğitim tedbirleri ise Ünite 6.3'teki kapsayıcı eğitim ve BEP uygulamalarının yasal zeminidir.",
+      "linkedUnitIds": [
+        "6.1",
+        "6.3"
+      ]
+    },
+    {
+      "label": "Örgüt ve Liderlik Kuramları (Ünite 7.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "MEB'in yüksek merkeziyetçi yapısı, okul müdürünü bürokratik/yönetsel ("
+        },
+        {
+          "type": "text",
+          "text": "managerial",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") rollere yöneltme riski taşır; bu nedenle okul düzeyinde dönüşümcü ve öğretimsel liderlik önem kazanır."
+        }
+      ],
+      "text": "MEB'in yüksek merkeziyetçi yapısı, okul müdürünü bürokratik/yönetsel (managerial) rollere yöneltme riski taşır; bu nedenle okul düzeyinde dönüşümcü ve öğretimsel liderlik önem kazanır.",
+      "linkedUnitIds": [
+        "7.1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+        }
+      ],
+      "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "1739 Sayılı Millî Eğitim Temel Kanunu Çalışma Notu (evrakburada)",
+          "italic": true
+        }
+      ],
+      "text": "1739 Sayılı Millî Eğitim Temel Kanunu Çalışma Notu (evrakburada)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Millî Eğitim Temel Kanunu (Resmî Gazete 24.6.1973 – TBMM)",
+          "italic": true
+        }
+      ],
+      "text": "Millî Eğitim Temel Kanunu (Resmî Gazete 24.6.1973 – TBMM)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Türk Millî Eğitim Sistemi Mevzuat (Pegem Akademi)",
+          "italic": true
+        }
+      ],
+      "text": "Türk Millî Eğitim Sistemi Mevzuat (Pegem Akademi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Türk Eğitim Sistemi ve Okul Yönetimi (Pegem Akademi)",
+          "italic": true
+        }
+      ],
+      "text": "Türk Eğitim Sistemi ve Okul Yönetimi (Pegem Akademi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "MEB Yaygın Eğitim Kurumları Yönetmeliği",
+          "italic": true
+        }
+      ],
+      "text": "MEB Yaygın Eğitim Kurumları Yönetmeliği"
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-7.3] Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Kanun.docx",
+    "title": "Bir Okul Müdürünün Masasındaki Anayasa: Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Kanun",
+    "wordCount": 3598,
+    "readingMinutes": 18,
+    "headingCount": 17,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-7-3-h-1",
+        "level": 2,
+        "text": "Pazartesi Mesaisi: Bir Okul Müdürünün Sekiz Yasal İkilemi"
+      },
+      {
+        "id": "lesson-7-3-h-2",
+        "level": 2,
+        "text": "Sekiz Dosyanın Hukuki Çözümü: 1739 Sayılı Kanun'un İlkeleri ve Kademeleri"
+      },
+      {
+        "id": "lesson-7-3-h-3",
+        "level": 3,
+        "text": "İlk Dört Karar: Kayıt Yaşı, Burs Desteği, Yöneltme ve Tarafsızlık"
+      },
+      {
+        "id": "lesson-7-3-h-4",
+        "level": 3,
+        "text": "Beşinci ve Altıncı Kararlar: Bağış Sınırı, Yaşam Boyu Öğrenme ve Devlet Denetimi"
+      },
+      {
+        "id": "lesson-7-3-h-5",
+        "level": 3,
+        "text": "Kademelerin ve İlkelerin Bütünü: Sistemin İç Tutarlılığı"
+      },
+      {
+        "id": "lesson-7-3-h-6",
+        "level": 2,
+        "text": "Masanın Üstündeki Hiyerarşi: 1 Sayılı CBK ve MEB Teşkilat Yapısı"
+      },
+      {
+        "id": "lesson-7-3-h-7",
+        "level": 3,
+        "text": "Yedinci ve Sekizinci Kararların Kurumsal Adresi: Kimden Onay Alınır?"
+      },
+      {
+        "id": "lesson-7-3-h-8",
+        "level": 3,
+        "text": "Merkezden Okul Kapısına: MEB Teşkilatının Tarihsel Evrimi ve Üçlü Yapısı"
+      },
+      {
+        "id": "lesson-7-3-h-12",
+        "level": 2,
+        "text": "MEB-AGS İçin Tamamlayıcı Yasal Çerçeve ve Türkiye Yüzyılı Maarif Modeli"
+      },
+      {
+        "id": "lesson-7-3-h-13",
+        "level": 3,
+        "text": "222 Sayılı İlköğretim ve Eğitim Kanunu (1961)"
+      },
+      {
+        "id": "lesson-7-3-h-14",
+        "level": 3,
+        "text": "7528 Sayılı Öğretmenlik Mesleği Kanunu (18 Ekim 2024)"
+      },
+      {
+        "id": "lesson-7-3-h-15",
+        "level": 3,
+        "text": "1982 Anayasası’nda Eğitim Hakkı ve Temel Haklar Çerçevesi"
+      },
+      {
+        "id": "lesson-7-3-h-16",
+        "level": 3,
+        "text": "Türkiye Yüzyılı Maarif Modeli (TYMM — 2024)"
+      },
+      {
+        "id": "lesson-7-3-h-9",
+        "level": 2,
+        "text": "Mevzuatın Gölgesindeki Gerilimler: Eşitlik Tuzağı ve Merkeziyetçilik Eleştirisi"
+      },
+      {
+        "id": "lesson-7-3-h-10",
+        "level": 3,
+        "text": "Genellik ve Eşitlik (md. 4) ile Fırsat ve İmkân Eşitliği (md. 8) Tuzağı"
+      },
+      {
+        "id": "lesson-7-3-h-11",
+        "level": 3,
+        "text": "Yüksek Merkeziyetçiliğin Okul Yönetimine Etkisi: Müdür Lider mi, Mevzuat Memuru mu?"
+      },
+      {
+        "id": "lesson-7-3-h-17",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-3-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pazartesi Mesaisi: Bir Okul Müdürünün Sekiz Yasal İkilemi"
+          }
+        ],
+        "text": "Pazartesi Mesaisi: Bir Okul Müdürünün Sekiz Yasal İkilemi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Saat 08.15. Bir ilköğretim ve ortaokul yerleşkesinde görev yapan Okul Müdürü Ayten Hanım odasının kapısını açtığında, masasında yalnızca günlük yoklama çizelgeleri değil, doğrudan Türkiye Cumhuriyeti eğitim mevzuatının sınırlarını test eden sekiz ayrı dosya beklemektedir. İlk sırada, 2026 Mart doğumlu bir çocuğun velisi çocuğunu hangi yıl ilkokula kaydettireceğini ve isterse okul öncesi eğitimi tamamen atlayıp atlayamayacağını sormaktadır. Hemen ardından sınıf öğretmenlerinden biri, ailesinin maddi durumu oldukça yetersiz ancak akademik başarısı yüksek olan yedinci sınıf öğrencisi Mert'in okuldan ayrılma riskiyle karşı karşıya olduğunu bildirir. Öğleye doğru sekizinci sınıfların liseye geçiş tercihleri için velilerden gelen \"Puanı tutmasa da şu programa yazın, ya da çocuğumu kendi istediğim alana yönlendirin\" baskısı başlar."
+          }
+        ],
+        "text": "Saat 08.15. Bir ilköğretim ve ortaokul yerleşkesinde görev yapan Okul Müdürü Ayten Hanım odasının kapısını açtığında, masasında yalnızca günlük yoklama çizelgeleri değil, doğrudan Türkiye Cumhuriyeti eğitim mevzuatının sınırlarını test eden sekiz ayrı dosya beklemektedir. İlk sırada, 2026 Mart doğumlu bir çocuğun velisi çocuğunu hangi yıl ilkokula kaydettireceğini ve isterse okul öncesi eğitimi tamamen atlayıp atlayamayacağını sormaktadır. Hemen ardından sınıf öğretmenlerinden biri, ailesinin maddi durumu oldukça yetersiz ancak akademik başarısı yüksek olan yedinci sınıf öğrencisi Mert'in okuldan ayrılma riskiyle karşı karşıya olduğunu bildirir. Öğleye doğru sekizinci sınıfların liseye geçiş tercihleri için velilerden gelen \"Puanı tutmasa da şu programa yazın, ya da çocuğumu kendi istediğim alana yönlendirin\" baskısı başlar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğleden sonra gerilim daha da somutlaşır. Okul kapısında bekleyen bir veli, yaklaşan seçimler nedeniyle okul bahçesinde ve öğretmenler odasında siyasi parti broşürü dağıtmak için izin ister. Saat 16.00'da toplanan Okul-Aile Birliği yönetiminde ise bazı üyeler, okulun boya ve onarım giderlerini karşılamak üzere kayıt sırasında her veliden zorunlu bir \"katkı payı\" alınmasını önerir. Aynı günün son saatlerinde üç dosya daha masaya gelir: Mahallede faaliyet gösteren bir derneğin izin almaksızın hafta sonu lise dengi kurs ve diploma programı açtığı duyulurken, yetişkin bir veli de kendisi için mesleki beceri kursu sorar; özel eğitim gereksinimi bulunan bir öğrencinin velisi çocuğunun ayrı bir sınıfa alınmasını değil akranlarıyla birlikte okumasını talep eder; son olarak da iki öğretmenin yaz tatili izin kesintisi ile ders kitabındaki bir içerik değişikliğine dair onay sorusu müdürün önüne konur."
+          }
+        ],
+        "text": "Öğleden sonra gerilim daha da somutlaşır. Okul kapısında bekleyen bir veli, yaklaşan seçimler nedeniyle okul bahçesinde ve öğretmenler odasında siyasi parti broşürü dağıtmak için izin ister. Saat 16.00'da toplanan Okul-Aile Birliği yönetiminde ise bazı üyeler, okulun boya ve onarım giderlerini karşılamak üzere kayıt sırasında her veliden zorunlu bir \"katkı payı\" alınmasını önerir. Aynı günün son saatlerinde üç dosya daha masaya gelir: Mahallede faaliyet gösteren bir derneğin izin almaksızın hafta sonu lise dengi kurs ve diploma programı açtığı duyulurken, yetişkin bir veli de kendisi için mesleki beceri kursu sorar; özel eğitim gereksinimi bulunan bir öğrencinin velisi çocuğunun ayrı bir sınıfa alınmasını değil akranlarıyla birlikte okumasını talep eder; son olarak da iki öğretmenin yaz tatili izin kesintisi ile ders kitabındaki bir içerik değişikliğine dair onay sorusu müdürün önüne konur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ayten Hanım bu sekiz sorunun hiçbirini kişisel kanaatine, iyi niyetine ya da anlık pratik çözümlere göre yanıtlayamaz. Çünkü Türk eğitim sisteminde okul yöneticileri ve öğretmenler, 14 Haziran 1973 tarihinde kabul edilen ve eğitim sisteminin anayasası niteliğindeki 1739 Sayılı Millî Eğitim Temel Kanunu ile Anayasa'nın 24 ve 42. maddelerinin çizdiği hukuki çerçeveye göre hareket etmek zorundadır."
+          }
+        ],
+        "text": "Ayten Hanım bu sekiz sorunun hiçbirini kişisel kanaatine, iyi niyetine ya da anlık pratik çözümlere göre yanıtlayamaz. Çünkü Türk eğitim sisteminde okul yöneticileri ve öğretmenler, 14 Haziran 1973 tarihinde kabul edilen ve eğitim sisteminin anayasası niteliğindeki 1739 Sayılı Millî Eğitim Temel Kanunu ile Anayasa'nın 24 ve 42. maddelerinin çizdiği hukuki çerçeveye göre hareket etmek zorundadır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kanun'un 2. maddesi, Türk milletinin bütün fertlerini üç temel boyutta yetiştirmeyi genel amaç olarak belirler: Atatürk inkılap ve ilkelerine, demokratik, laik ve sosyal bir hukuk devletine karşı görev ve sorumluluklarını bilen "
+          },
+          {
+            "type": "text",
+            "text": "yurttaşlar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; beden, zihin, ahlak, ruh ve duygu bakımından dengeli, hür ve bilimsel düşünen "
+          },
+          {
+            "type": "text",
+            "text": "kişilikler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; ilgi ve yeteneği doğrultusunda hayata ve topluma katkı sunacak "
+          },
+          {
+            "type": "text",
+            "text": "meslek sahipleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Kanun'un 3. maddesi gereğince hiçbir okulun veya dersin özel amacı bu üç genel amaca ve 14 temel ilkeye aykırı kurgulanamaz. Dolayısıyla Ayten Hanım'ın masadaki her kararı, bu yasal omurganın somut bir sınavıdır."
+          }
+        ],
+        "text": "Kanun'un 2. maddesi, Türk milletinin bütün fertlerini üç temel boyutta yetiştirmeyi genel amaç olarak belirler: Atatürk inkılap ve ilkelerine, demokratik, laik ve sosyal bir hukuk devletine karşı görev ve sorumluluklarını bilen yurttaşlar; beden, zihin, ahlak, ruh ve duygu bakımından dengeli, hür ve bilimsel düşünen kişilikler; ilgi ve yeteneği doğrultusunda hayata ve topluma katkı sunacak meslek sahipleri. Kanun'un 3. maddesi gereğince hiçbir okulun veya dersin özel amacı bu üç genel amaca ve 14 temel ilkeye aykırı kurgulanamaz. Dolayısıyla Ayten Hanım'ın masadaki her kararı, bu yasal omurganın somut bir sınavıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-3-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sekiz Dosyanın Hukuki Çözümü: 1739 Sayılı Kanun'un İlkeleri ve Kademeleri"
+          }
+        ],
+        "text": "Sekiz Dosyanın Hukuki Çözümü: 1739 Sayılı Kanun'un İlkeleri ve Kademeleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul müdürünün masadaki ilk altı dosyasını çözmek, 1739 Sayılı Kanun'un 14 temel ilkesinin (madde 4–17) ve örgün-yaygın eğitim kademelenmesinin (madde 18–42) soyut madde başlıklarından çıkıp canlı birer yönetsel ölçüte dönüşmesini sağlar. Her karar, doğrudan ilgili maddenin çizdiği hukuki sınırla karşılık bulur."
+          }
+        ],
+        "text": "Okul müdürünün masadaki ilk altı dosyasını çözmek, 1739 Sayılı Kanun'un 14 temel ilkesinin (madde 4–17) ve örgün-yaygın eğitim kademelenmesinin (madde 18–42) soyut madde başlıklarından çıkıp canlı birer yönetsel ölçüte dönüşmesini sağlar. Her karar, doğrudan ilgili maddenin çizdiği hukuki sınırla karşılık bulur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İlk Dört Karar: Kayıt Yaşı, Burs Desteği, Yöneltme ve Tarafsızlık"
+          }
+        ],
+        "text": "İlk Dört Karar: Kayıt Yaşı, Burs Desteği, Yöneltme ve Tarafsızlık"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Birinci dosyada, 2026 Mart doğumlu çocuğun kayıt yılı sorusu "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Hakkı (madde 7)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "İlköğretim kademesi (madde 22–25)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hükümleriyle çözülür. İlköğretim görmek her Türk vatandaşının hakkıdır ve 1982 Anayasası'nın 42. maddesi (eğitim ve öğrenim hakkı ve ödevi; kimsenin bu haktan yoksun bırakılamayacağı ve ilköğretimin devlet okullarında parasız oluşu) ile 1739 Sayılı Kanun gereğince 6–14 yaş mecburi çağında, 4 yıl ilkokul ve 4 yıl ortaokul/imam-hatip ortaokulu şeklinde zorunlu ve devlet okullarında parasızdır. 1739 Sayılı Kanun'un 22. maddesi (7180 s. Kanunla güncel) gereğince ilkokul birinci sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar kaydedilir."
+          }
+        ],
+        "text": "Birinci dosyada, 2026 Mart doğumlu çocuğun kayıt yılı sorusu Eğitim Hakkı (madde 7) ve İlköğretim kademesi (madde 22–25) hükümleriyle çözülür. İlköğretim görmek her Türk vatandaşının hakkıdır ve 1982 Anayasası'nın 42. maddesi (eğitim ve öğrenim hakkı ve ödevi; kimsenin bu haktan yoksun bırakılamayacağı ve ilköğretimin devlet okullarında parasız oluşu) ile 1739 Sayılı Kanun gereğince 6–14 yaş mecburi çağında, 4 yıl ilkokul ve 4 yıl ortaokul/imam-hatip ortaokulu şeklinde zorunlu ve devlet okullarında parasızdır. 1739 Sayılı Kanun'un 22. maddesi (7180 s. Kanunla güncel) gereğince ilkokul birinci sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar kaydedilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Uygulama ayrıntısını belirleyen MEB Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği'nin 11. maddesi ise Eylül ayı sonunu (30 Eylül) esas alır: 72 ay ve üzeri zorunludur; 69–71 aylık çocuklar veli dilekçesiyle bir yıl ertelenebilir; 66–68 aylık çocuklar ise velinin yazılı isteğiyle erken başlatılabilir."
+          }
+        ],
+        "text": "Uygulama ayrıntısını belirleyen MEB Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği'nin 11. maddesi ise Eylül ayı sonunu (30 Eylül) esas alır: 72 ay ve üzeri zorunludur; 69–71 aylık çocuklar veli dilekçesiyle bir yıl ertelenebilir; 66–68 aylık çocuklar ise velinin yazılı isteğiyle erken başlatılabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dolayısıyla 2026 Mart doğumlu bir çocuk 31 Aralık 2031'de 69 aylık olduğundan zorunlu 72 ay şartını henüz sağlamaz; 72 ayını Mart 2032'de tamamlayıp 31 Aralık 2032'de 81 aylık olacağı için 2032–2033 eğitim-öğretim yılında zorunlu olarak ilkokula başlar (veli isterse 30 Eylül 2031'de 66 aylık olduğu için 2031–2032'de dilekçeyle erken kayıt yaptırabilir). Velinin okul öncesi eğitimi atlayıp atlayamayacağı sorusunun yanıtı ise 19. maddededir: Mecburi ilköğretim çağına gelmemiş çocukları kapsayan ve bağımsız anaokulu (36–68 ay) ve anasınıfı (57–68 ay; fiziki imkân uygunsa 45–56 aylık çocuklar da kaydedilebilir) veya uygulama sınıfı olarak açılan okul öncesi eğitim "
+          },
+          {
+            "type": "text",
+            "text": "isteğe bağlıdır",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; ancak şartları elverişsiz çevrelerden gelen çocuklar için ortak yetişme ortamı yaratma ve Türkçeyi doğru konuşma açısından kritik bir hazırlık işlevi görür."
+          }
+        ],
+        "text": "Dolayısıyla 2026 Mart doğumlu bir çocuk 31 Aralık 2031'de 69 aylık olduğundan zorunlu 72 ay şartını henüz sağlamaz; 72 ayını Mart 2032'de tamamlayıp 31 Aralık 2032'de 81 aylık olacağı için 2032–2033 eğitim-öğretim yılında zorunlu olarak ilkokula başlar (veli isterse 30 Eylül 2031'de 66 aylık olduğu için 2031–2032'de dilekçeyle erken kayıt yaptırabilir). Velinin okul öncesi eğitimi atlayıp atlayamayacağı sorusunun yanıtı ise 19. maddededir: Mecburi ilköğretim çağına gelmemiş çocukları kapsayan ve bağımsız anaokulu (36–68 ay) ve anasınıfı (57–68 ay; fiziki imkân uygunsa 45–56 aylık çocuklar da kaydedilebilir) veya uygulama sınıfı olarak açılan okul öncesi eğitim isteğe bağlıdır; ancak şartları elverişsiz çevrelerden gelen çocuklar için ortak yetişme ortamı yaratma ve Türkçeyi doğru konuşma açısından kritik bir hazırlık işlevi görür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci dosyadaki yoksul ama başarılı öğrenci Mert için Ayten Hanım'ın devreye sokacağı ilke "
+          },
+          {
+            "type": "text",
+            "text": "Fırsat ve İmkân Eşitliği (madde 8)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesidir. Kanun, kadın ve erkek herkese fırsat ve imkân eşitliği sağlanmasını emrederken, maddi imkânlardan yoksun başarılı öğrencilerin en yüksek eğitim kademelerine kadar öğrenim görebilmeleri için parasız yatılılık, burs, kredi ve başka yollarla yardım yapılmasını hükme bağlar. Mert'in okulda kalmasını sağlayacak burs ve yatılılık mekanizmasının işletilmesi, yalnızca insani bir yardım değil doğrudan yasal bir yükümlülüktür."
+          }
+        ],
+        "text": "İkinci dosyadaki yoksul ama başarılı öğrenci Mert için Ayten Hanım'ın devreye sokacağı ilke Fırsat ve İmkân Eşitliği (madde 8) ilkesidir. Kanun, kadın ve erkek herkese fırsat ve imkân eşitliği sağlanmasını emrederken, maddi imkânlardan yoksun başarılı öğrencilerin en yüksek eğitim kademelerine kadar öğrenim görebilmeleri için parasız yatılılık, burs, kredi ve başka yollarla yardım yapılmasını hükme bağlar. Mert'in okulda kalmasını sağlayacak burs ve yatılılık mekanizmasının işletilmesi, yalnızca insani bir yardım değil doğrudan yasal bir yükümlülüktür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü dosyada, sekizinci sınıf öğrencilerinin lise ve alan seçimi sürecindeki veli baskısına karşı müdür "
+          },
+          {
+            "type": "text",
+            "text": "Yöneltme (madde 6)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesine dayanır. Bireyler eğitimleri süresince ilgi, istidat ve kabiliyetleri ölçüsünde çeşitli programlara veya okullara yöneltilerek yetiştirilir; bu süreçte kişisel keyfiyete değil "
+          },
+          {
+            "type": "text",
+            "text": "rehberlik hizmetlerine ve objektif ölçme ve değerlendirme metotlarına",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " başvurulur. İlköğretimin son ders yılının ikinci yarısında rehberlik servislerinin ortaöğretim programları ve meslekler hakkında tanıtıcı bilgi vermesi (madde 23) de bu ilkenin kurumsal uzantısıdır. Öte yandan, bu yöneltme sürecinin ülke genelindeki kalkınma hedefleri, insan gücü-istihdam dengesi ve mesleki-teknik eğitime ağırlık verilmesiyle birleştiği nokta ise "
+          },
+          {
+            "type": "text",
+            "text": "Planlılık (madde 14)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesidir."
+          }
+        ],
+        "text": "Üçüncü dosyada, sekizinci sınıf öğrencilerinin lise ve alan seçimi sürecindeki veli baskısına karşı müdür Yöneltme (madde 6) ilkesine dayanır. Bireyler eğitimleri süresince ilgi, istidat ve kabiliyetleri ölçüsünde çeşitli programlara veya okullara yöneltilerek yetiştirilir; bu süreçte kişisel keyfiyete değil rehberlik hizmetlerine ve objektif ölçme ve değerlendirme metotlarına başvurulur. İlköğretimin son ders yılının ikinci yarısında rehberlik servislerinin ortaöğretim programları ve meslekler hakkında tanıtıcı bilgi vermesi (madde 23) de bu ilkenin kurumsal uzantısıdır. Öte yandan, bu yöneltme sürecinin ülke genelindeki kalkınma hedefleri, insan gücü-istihdam dengesi ve mesleki-teknik eğitime ağırlık verilmesiyle birleştiği nokta ise Planlılık (madde 14) ilkesidir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dördüncü dosyada, okul bahçesinde siyasi parti broşürü dağıtmak isteyen velinin talebi "
+          },
+          {
+            "type": "text",
+            "text": "Demokrasi Eğitimi (madde 11)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği (madde 10)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkeleri uyarınca kesin biçimde reddedilir. Kanun'a göre okullarda öğrencilere demokrasi bilinci, yurt yönetimine ait sorumluluk duygusu ve manevi değerlere saygı kazandırılır; ancak eğitim kurumlarında Anayasa'da ifadesini bulan Atatürk milliyetçiliğine aykırı siyasi ve ideolojik telkinler yapılmasına ve "
+          },
+          {
+            "type": "text",
+            "text": "günlük siyasi olay ve tartışmalara karışılmasına hiçbir şekilde meydan verilmez",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Okul, yurttaş yetiştirme (madde 2) görevini günlük parti propagandasının alanı haline gelmeden yürütmekle yükümlüdür."
+          }
+        ],
+        "text": "Dördüncü dosyada, okul bahçesinde siyasi parti broşürü dağıtmak isteyen velinin talebi Demokrasi Eğitimi (madde 11) ve Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği (madde 10) ilkeleri uyarınca kesin biçimde reddedilir. Kanun'a göre okullarda öğrencilere demokrasi bilinci, yurt yönetimine ait sorumluluk duygusu ve manevi değerlere saygı kazandırılır; ancak eğitim kurumlarında Anayasa'da ifadesini bulan Atatürk milliyetçiliğine aykırı siyasi ve ideolojik telkinler yapılmasına ve günlük siyasi olay ve tartışmalara karışılmasına hiçbir şekilde meydan verilmez. Okul, yurttaş yetiştirme (madde 2) görevini günlük parti propagandasının alanı haline gelmeden yürütmekle yükümlüdür."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beşinci ve Altıncı Kararlar: Bağış Sınırı, Yaşam Boyu Öğrenme ve Devlet Denetimi"
+          }
+        ],
+        "text": "Beşinci ve Altıncı Kararlar: Bağış Sınırı, Yaşam Boyu Öğrenme ve Devlet Denetimi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beşinci dosyada, Okul-Aile Birliği toplantısında gündeme gelen \"zorunlu bağış\" önerisi "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Kampüsleri ve Okul ile Ailenin İş Birliği (madde 16)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hükmüyle durdurulur. 2009 yılında 5917 sayılı Kanun'la eğitim kampüsleri hükmü eklenerek güncellenen bu ilke, birden fazla örgün veya yaygın kurumun ortak alanda eğitim kampüsü kurabilmesine ve okullarda okul-aile birliklerinin oluşturulmasına imkân tanırken, okul-aile iş birliğinin veliyi mali baskı altına alacak bir zorunluluğa dönüşmesini yasaklar: MEB Okul-Aile Birliği Yönetmeliği uyarınca veli hiçbir biçimde bağışa zorlanamaz."
+          }
+        ],
+        "text": "Beşinci dosyada, Okul-Aile Birliği toplantısında gündeme gelen \"zorunlu bağış\" önerisi Eğitim Kampüsleri ve Okul ile Ailenin İş Birliği (madde 16) hükmüyle durdurulur. 2009 yılında 5917 sayılı Kanun'la eğitim kampüsleri hükmü eklenerek güncellenen bu ilke, birden fazla örgün veya yaygın kurumun ortak alanda eğitim kampüsü kurabilmesine ve okullarda okul-aile birliklerinin oluşturulmasına imkân tanırken, okul-aile iş birliğinin veliyi mali baskı altına alacak bir zorunluluğa dönüşmesini yasaklar: MEB Okul-Aile Birliği Yönetmeliği uyarınca veli hiçbir biçimde bağışa zorlanamaz."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Altıncı dosyada ise birbirine bağlı iki kritik talep vardır: yetişkin velinin mesleki beceri kursu arayışı ve mahalledeki derneğin izinsiz okul/kurs açma girişimi. Yetişkin velinin talebi "
+          },
+          {
+            "type": "text",
+            "text": "Süreklilik (madde 9)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Ferdin ve Toplumun İhtiyaçları (madde 5)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Yaygın Eğitim (madde 40–42)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hükümleriyle karşılanır. Süreklilik ilkesi genel ve mesleki eğitimin hayat boyunca devam etmesini ve yetişkinlerin sürekli eğitimi için tedbir alınmasını esas alır."
+          }
+        ],
+        "text": "Altıncı dosyada ise birbirine bağlı iki kritik talep vardır: yetişkin velinin mesleki beceri kursu arayışı ve mahalledeki derneğin izinsiz okul/kurs açma girişimi. Yetişkin velinin talebi Süreklilik (madde 9), Ferdin ve Toplumun İhtiyaçları (madde 5) ve Yaygın Eğitim (madde 40–42) hükümleriyle karşılanır. Süreklilik ilkesi genel ve mesleki eğitimin hayat boyunca devam etmesini ve yetişkinlerin sürekli eğitimi için tedbir alınmasını esas alır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Örgün eğitime hiç girmemiş, bir kademesinden ayrılmış veya devam ederken yeni yeterlik kazanmak isteyen bireylere örgün eğitimin yanında veya dışında sunulan yaygın eğitim, MEB Yaygın Eğitim Kurumları Yönetmeliği çerçevesinde halk eğitimi merkezleri, kurslar, hizmet içi eğitimler ve usta öğreticiler aracılığıyla yürütülür; okuma-yazmadan meslek edindirmeye kadar uzanan sekiz özel amacı vardır ancak lisans diploması vermez. Aynı yetişkin ya da örgün ortaöğretim çağındaki genç, isterse 2012–2013'te 6287 sayılı Kanun'la 4 yıl zorunlu hale gelen ortaöğretimi (madde 26–33) yaygın eğitim yoluyla ya da 3308 sayılı Kanun ve 2016 tarihli 6764 sayılı düzenleme kapsamındaki Mesleki Eğitim Merkezleri (MESEM) üzerinden fark derslerini tamamlayarak diploma alacak şekilde sürdürebilir."
+          }
+        ],
+        "text": "Örgün eğitime hiç girmemiş, bir kademesinden ayrılmış veya devam ederken yeni yeterlik kazanmak isteyen bireylere örgün eğitimin yanında veya dışında sunulan yaygın eğitim, MEB Yaygın Eğitim Kurumları Yönetmeliği çerçevesinde halk eğitimi merkezleri, kurslar, hizmet içi eğitimler ve usta öğreticiler aracılığıyla yürütülür; okuma-yazmadan meslek edindirmeye kadar uzanan sekiz özel amacı vardır ancak lisans diploması vermez. Aynı yetişkin ya da örgün ortaöğretim çağındaki genç, isterse 2012–2013'te 6287 sayılı Kanun'la 4 yıl zorunlu hale gelen ortaöğretimi (madde 26–33) yaygın eğitim yoluyla ya da 3308 sayılı Kanun ve 2016 tarihli 6764 sayılı düzenleme kapsamındaki Mesleki Eğitim Merkezleri (MESEM) üzerinden fark derslerini tamamlayarak diploma alacak şekilde sürdürebilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Buna karşılık mahalledeki derneğin MEB'den izin almadan ilköğretim, lise veya dengi bir eğitim kurumu açma girişimi "
+          },
+          {
+            "type": "text",
+            "text": "Her Yerde Eğitim (madde 17)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Devletin Görev ve Sorumluluğu (madde 56–58)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hükümlerine takılır. Kanun eğitimin evde, çevrede ve iş yerlerinde her fırsatta sürdürülmesini öngörse de, resmî, özel ve gönüllü her kuruluşun eğitimle ilgili faaliyetleri Millî Eğitim Bakanlığı'nın gözetim ve denetimine tabidir. 57. madde askerî maksatla açılan okullar hariç Kanun'a aykırı hiçbir eğitim faaliyetine izin vermez; 58. madde ise ilköğretim okulu, lise ve dengi okulların "
+          },
+          {
+            "type": "text",
+            "text": "MEB'in izni olmadan açılamayacağını",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", hatta diğer bakanlıklara bağlı liselerin program ve yönetmeliklerinin dahi ilgili bakanlıkla birlikte hazırlanıp MEB tarafından onanacağını açıkça hükme bağlar."
+          }
+        ],
+        "text": "Buna karşılık mahalledeki derneğin MEB'den izin almadan ilköğretim, lise veya dengi bir eğitim kurumu açma girişimi Her Yerde Eğitim (madde 17) ve Devletin Görev ve Sorumluluğu (madde 56–58) hükümlerine takılır. Kanun eğitimin evde, çevrede ve iş yerlerinde her fırsatta sürdürülmesini öngörse de, resmî, özel ve gönüllü her kuruluşun eğitimle ilgili faaliyetleri Millî Eğitim Bakanlığı'nın gözetim ve denetimine tabidir. 57. madde askerî maksatla açılan okullar hariç Kanun'a aykırı hiçbir eğitim faaliyetine izin vermez; 58. madde ise ilköğretim okulu, lise ve dengi okulların MEB'in izni olmadan açılamayacağını, hatta diğer bakanlıklara bağlı liselerin program ve yönetmeliklerinin dahi ilgili bakanlıkla birlikte hazırlanıp MEB tarafından onanacağını açıkça hükme bağlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kademelerin ve İlkelerin Bütünü: Sistemin İç Tutarlılığı"
+          }
+        ],
+        "text": "Kademelerin ve İlkelerin Bütünü: Sistemin İç Tutarlılığı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ayten Hanım'ın kararları tek tek bakıldığında parçalı görünse de, 1739 Sayılı Kanun bu kararları bütünlüklü bir okul mimarisi içinde birbirine bağlar. Belirli yaş gruplarına yönelik, kademeli ve diploma odaklı eğitim olan örgün eğitim (madde 18) dört kademeden oluşur ve isteğe bağlı okul öncesi ile başlar; 6–14 yaş arası 4+4 yapısında zorunlu ve parasız "
+          },
+          {
+            "type": "text",
+            "text": "ilköğretimle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " devam eder; 2012–2013'ten beri zorunlu olan 4 yıllık "
+          },
+          {
+            "type": "text",
+            "text": "ortaöğretimle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (genel, mesleki-teknik liseler ve MESEM) sürer ve en az 2 yıllık, 2547 sayılı Yükseköğretim Kanunu'na tabi, başarılı-yoksul öğrencilere burs/kredi sağlanmakla birlikte "
+          },
+          {
+            "type": "text",
+            "text": "paralı olan yükseköğretimle (madde 38)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tamamlanır."
+          }
+        ],
+        "text": "Ayten Hanım'ın kararları tek tek bakıldığında parçalı görünse de, 1739 Sayılı Kanun bu kararları bütünlüklü bir okul mimarisi içinde birbirine bağlar. Belirli yaş gruplarına yönelik, kademeli ve diploma odaklı eğitim olan örgün eğitim (madde 18) dört kademeden oluşur ve isteğe bağlı okul öncesi ile başlar; 6–14 yaş arası 4+4 yapısında zorunlu ve parasız ilköğretimle devam eder; 2012–2013'ten beri zorunlu olan 4 yıllık ortaöğretimle (genel, mesleki-teknik liseler ve MESEM) sürer ve en az 2 yıllık, 2547 sayılı Yükseköğretim Kanunu'na tabi, başarılı-yoksul öğrencilere burs/kredi sağlanmakla birlikte paralı olan yükseköğretimle (madde 38) tamamlanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu kademelerin tamamında "
+          },
+          {
+            "type": "text",
+            "text": "Karma Eğitim (madde 15)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " esastır (tür, imkân ve zorunluluklara göre tek cinsiyete ayrılan okullar istisnadır); "
+          },
+          {
+            "type": "text",
+            "text": "Laiklik (madde 12)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi ve 1982 Anayasası'nın 24. maddesi uyarınca Din Kültürü ve Ahlak Öğretimi ilköğretim ve ortaöğretimde zorunlu ders olarak yer alır; program ve yöntemler ise "
+          },
+          {
+            "type": "text",
+            "text": "Bilimsellik (madde 13)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi gereğince bilimsel araştırma ve teknolojik yeniliklere göre sürekli güncellenir."
+          }
+        ],
+        "text": "Bu kademelerin tamamında Karma Eğitim (madde 15) esastır (tür, imkân ve zorunluluklara göre tek cinsiyete ayrılan okullar istisnadır); Laiklik (madde 12) ilkesi ve 1982 Anayasası'nın 24. maddesi uyarınca Din Kültürü ve Ahlak Öğretimi ilköğretim ve ortaöğretimde zorunlu ders olarak yer alır; program ve yöntemler ise Bilimsellik (madde 13) ilkesi gereğince bilimsel araştırma ve teknolojik yeniliklere göre sürekli güncellenir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-3-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Masanın Üstündeki Hiyerarşi: 1 Sayılı CBK ve MEB Teşkilat Yapısı"
+          }
+        ],
+        "text": "Masanın Üstündeki Hiyerarşi: 1 Sayılı CBK ve MEB Teşkilat Yapısı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pazartesi mesaisinin yedinci ve sekizinci dosyaları, okul müdürünün yalnızca 1739 Sayılı Kanun'un maddelerini bilmesinin yetmediğini; kararların hangi kurumsal birime, hangi hiyerarşik hat üzerinden taşınacağını da bilmesi gerektiğini gösterir. Bu nokta, doğrudan Millî Eğitim Bakanlığı'nın (MEB) teşkilat yapısına çıkar."
+          }
+        ],
+        "text": "Pazartesi mesaisinin yedinci ve sekizinci dosyaları, okul müdürünün yalnızca 1739 Sayılı Kanun'un maddelerini bilmesinin yetmediğini; kararların hangi kurumsal birime, hangi hiyerarşik hat üzerinden taşınacağını da bilmesi gerektiğini gösterir. Bu nokta, doğrudan Millî Eğitim Bakanlığı'nın (MEB) teşkilat yapısına çıkar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yedinci ve Sekizinci Kararların Kurumsal Adresi: Kimden Onay Alınır?"
+          }
+        ],
+        "text": "Yedinci ve Sekizinci Kararların Kurumsal Adresi: Kimden Onay Alınır?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yedinci kararda, özel eğitim gereksinimi olan öğrencinin akranlarıyla birlikte okuması ve gerekli destek tedbirlerinin alınması talebi iki yasal dayanağa sahiptir. İlki "
+          },
+          {
+            "type": "text",
+            "text": "Genellik ve Eşitlik (madde 4)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesine 2014 yılında 6518 sayılı Kanun'la eklenen "
+          },
+          {
+            "type": "text",
+            "text": "engellilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ayrımı yasağıdır; ikincisi ise "
+          },
+          {
+            "type": "text",
+            "text": "Fırsat ve İmkân Eşitliği (madde 8)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " maddesinin \"özel eğitime ve korunmaya muhtaç çocukları yetiştirmek için özel tedbirler alınır\" hükmüdür. Ayten Hanım bu öğrenci için gerekli destek ve yönlendirme süreçlerini yürütürken, ilçedeki ve ildeki taşra teşkilatı (İlçe ve İl Millî Eğitim Müdürlükleri) üzerinden merkezdeki "
+          },
+          {
+            "type": "text",
+            "text": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " mevzuatına ve ilke kararlarına bağlı hareket eder."
+          }
+        ],
+        "text": "Yedinci kararda, özel eğitim gereksinimi olan öğrencinin akranlarıyla birlikte okuması ve gerekli destek tedbirlerinin alınması talebi iki yasal dayanağa sahiptir. İlki Genellik ve Eşitlik (madde 4) ilkesine 2014 yılında 6518 sayılı Kanun'la eklenen engellilik ayrımı yasağıdır; ikincisi ise Fırsat ve İmkân Eşitliği (madde 8) maddesinin \"özel eğitime ve korunmaya muhtaç çocukları yetiştirmek için özel tedbirler alınır\" hükmüdür. Ayten Hanım bu öğrenci için gerekli destek ve yönlendirme süreçlerini yürütürken, ilçedeki ve ildeki taşra teşkilatı (İlçe ve İl Millî Eğitim Müdürlükleri) üzerinden merkezdeki Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü mevzuatına ve ilke kararlarına bağlı hareket eder."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sekizinci karardaki iki konudan ilki öğretmenlerin yaz tatili izinlerinin kesintiye uğramasıdır. 1739 Sayılı Kanun'un 2020 yılında 7243 sayılı Kanun'la eklenen 50/A maddesine göre öğretmenler yaz tatillerinde "
+          },
+          {
+            "type": "text",
+            "text": "aralıksız iki ay",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " izinli sayılır; eğitim-öğretimin iki haftadan fazla yapılamaması nedeniyle bu sürenin kısaltılması gerektiğinde dahi izin bir aydan az olamaz ve rehberlik öğretmenlerinin izni de bir aydan aşağı düşürülemez. Yöneticilik görevi verilen öğretmenlerin izinleri ise 657 sayılı Kanun'un 102–103. maddelerine tabi olup okul müdürü ve müdür yardımcıları izinlerini sırayla kullanır."
+          }
+        ],
+        "text": "Sekizinci karardaki iki konudan ilki öğretmenlerin yaz tatili izinlerinin kesintiye uğramasıdır. 1739 Sayılı Kanun'un 2020 yılında 7243 sayılı Kanun'la eklenen 50/A maddesine göre öğretmenler yaz tatillerinde aralıksız iki ay izinli sayılır; eğitim-öğretimin iki haftadan fazla yapılamaması nedeniyle bu sürenin kısaltılması gerektiğinde dahi izin bir aydan az olamaz ve rehberlik öğretmenlerinin izni de bir aydan aşağı düşürülemez. Yöneticilik görevi verilen öğretmenlerin izinleri ise 657 sayılı Kanun'un 102–103. maddelerine tabi olup okul müdürü ve müdür yardımcıları izinlerini sırayla kullanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öte yandan, öğretmenlik mesleğine ilişkin 1739'daki eski 43 ve 45. maddeler 2022 tarihli 7354 sayılı Kanun'la mülga kılınmış; 18 Ekim 2024 tarihli 7528 sayılı Öğretmenlik Mesleği Kanunu ise 7354 sayılı Kanun'u yürürlükten kaldırarak öğretmenlik mesleğine hazırlık ve kariyer süreçlerini yeni kurulan Millî Eğitim Akademisi çatısında düzenlemiştir. Bu doğrultuda 28 Aralık 2024 tarihli 176 sayılı CBK ile Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü kaldırılarak görevleri Millî Eğitim Akademisi'ne devredilmiş, atama ve özlük işlemleri ise Personel Genel Müdürlüğü hattında sürdürülmektedir. Aynı dosyadaki ikinci başlık olan ders kitapları ve müfredat içeriği değişikliği ise doğrudan 1739'un 54 ve 55. maddeleri kapsamında MEB'in hazırlama, seçme ve tavsiye etme yetkisi altındadır; bu alandaki bilimsel ve pedagojik onay mercii ise merkez teşkilatındaki "
+          },
+          {
+            "type": "text",
+            "text": "Talim ve Terbiye Kurulu Başkanlığı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dır."
+          }
+        ],
+        "text": "Öte yandan, öğretmenlik mesleğine ilişkin 1739'daki eski 43 ve 45. maddeler 2022 tarihli 7354 sayılı Kanun'la mülga kılınmış; 18 Ekim 2024 tarihli 7528 sayılı Öğretmenlik Mesleği Kanunu ise 7354 sayılı Kanun'u yürürlükten kaldırarak öğretmenlik mesleğine hazırlık ve kariyer süreçlerini yeni kurulan Millî Eğitim Akademisi çatısında düzenlemiştir. Bu doğrultuda 28 Aralık 2024 tarihli 176 sayılı CBK ile Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü kaldırılarak görevleri Millî Eğitim Akademisi'ne devredilmiş, atama ve özlük işlemleri ise Personel Genel Müdürlüğü hattında sürdürülmektedir. Aynı dosyadaki ikinci başlık olan ders kitapları ve müfredat içeriği değişikliği ise doğrudan 1739'un 54 ve 55. maddeleri kapsamında MEB'in hazırlama, seçme ve tavsiye etme yetkisi altındadır; bu alandaki bilimsel ve pedagojik onay mercii ise merkez teşkilatındaki Talim ve Terbiye Kurulu Başkanlığıdır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Merkezden Okul Kapısına: MEB Teşkilatının Tarihsel Evrimi ve Üçlü Yapısı"
+          }
+        ],
+        "text": "Merkezden Okul Kapısına: MEB Teşkilatının Tarihsel Evrimi ve Üçlü Yapısı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul müdürünün her kararında muhatap olduğu bu yapı, Cumhuriyet tarihi boyunca aşamalı bir merkezîleşmenin ürünüdür. 1923'te Maarif Vekâleti ile başlayan süreç, 1924'te 430 sayılı Tevhid-i Tedrisat Kanunu ile tüm okulların tek çatı altında toplanmasıyla kurumsal zemin kazanmış; 1926 tarihli 789 sayılı Maarif Teşkilatına Dair Kanun ile taşra teşkilatı ve Talim ve Terbiye Dairesi (Kurulu) kurulmuştur. Ardından 1933'te 2287 sayılı Kanun ve 1992'de 3797 sayılı Kanun ile yeniden düzenlenen bakanlık yapısı, son olarak 2018 yılında yürürlüğe giren "
+          },
+          {
+            "type": "text",
+            "text": "1 Numaralı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi (CBK)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile bugünkü biçimini almıştır."
+          }
+        ],
+        "text": "Okul müdürünün her kararında muhatap olduğu bu yapı, Cumhuriyet tarihi boyunca aşamalı bir merkezîleşmenin ürünüdür. 1923'te Maarif Vekâleti ile başlayan süreç, 1924'te 430 sayılı Tevhid-i Tedrisat Kanunu ile tüm okulların tek çatı altında toplanmasıyla kurumsal zemin kazanmış; 1926 tarihli 789 sayılı Maarif Teşkilatına Dair Kanun ile taşra teşkilatı ve Talim ve Terbiye Dairesi (Kurulu) kurulmuştur. Ardından 1933'te 2287 sayılı Kanun ve 1992'de 3797 sayılı Kanun ile yeniden düzenlenen bakanlık yapısı, son olarak 2018 yılında yürürlüğe giren 1 Numaralı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi (CBK) ile bugünkü biçimini almıştır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1 sayılı CBK'ye göre Millî Eğitim Bakanlığı (MEB) üç ana örgütsel ayaktan oluşur: "
+          },
+          {
+            "type": "text",
+            "text": "Merkez Teşkilatı, Taşra Teşkilatı ve Yurt Dışı Teşkilatı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (1739 md. 59 uyarınca askerî öğrenciler hariç yurt dışındaki eğitim ve ihtisas hizmetlerinden de MEB sorumludur). En tepede Bakan ve Bakan Yardımcıları yer alır; taşradaki il ve ilçe müdürleri ile okul müdürleri mevzuat, plan, program ve emirlere uygunluktan üst kademeye karşı sorumludur."
+          }
+        ],
+        "text": "1 sayılı CBK'ye göre Millî Eğitim Bakanlığı (MEB) üç ana örgütsel ayaktan oluşur: Merkez Teşkilatı, Taşra Teşkilatı ve Yurt Dışı Teşkilatı (1739 md. 59 uyarınca askerî öğrenciler hariç yurt dışındaki eğitim ve ihtisas hizmetlerinden de MEB sorumludur). En tepede Bakan ve Bakan Yardımcıları yer alır; taşradaki il ve ilçe müdürleri ile okul müdürleri mevzuat, plan, program ve emirlere uygunluktan üst kademeye karşı sorumludur."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kurul ve Akademi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Talim ve Terbiye Kurulu Başkanlığı (TTKB) program ve ders kitabı onayı verir; 28 Aralık 2024 tarihli 176 sayılı CBK ile Öğretmen Yetiştirme ve Geliştirme GM kaldırılmış ve görevleri 7528 sayılı Kanunla kurulan Millî Eğitim Akademisi'ne devredilmiştir."
+              }
+            ],
+            "text": "Kurul ve Akademi: Talim ve Terbiye Kurulu Başkanlığı (TTKB) program ve ders kitabı onayı verir; 28 Aralık 2024 tarihli 176 sayılı CBK ile Öğretmen Yetiştirme ve Geliştirme GM kaldırılmış ve görevleri 7528 sayılı Kanunla kurulan Millî Eğitim Akademisi'ne devredilmiştir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "11 Eğitim/Alan Genel Müdürlüğü: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Temel Eğitim, Ortaöğretim, Mesleki ve Teknik Eğitim, Din Öğretimi, Özel Eğitim ve Rehberlik Hizmetleri, Hayat Boyu Öğrenme, Özel Öğretim Kurumları, Ölçme-Değerlendirme ve Sınav Hizmetleri, Yenilik ve Eğitim Teknolojileri, Yükseköğretim ve Yurt Dışı Eğitim ile AB ve Dış İlişkiler GM."
+              }
+            ],
+            "text": "11 Eğitim/Alan Genel Müdürlüğü: Temel Eğitim, Ortaöğretim, Mesleki ve Teknik Eğitim, Din Öğretimi, Özel Eğitim ve Rehberlik Hizmetleri, Hayat Boyu Öğrenme, Özel Öğretim Kurumları, Ölçme-Değerlendirme ve Sınav Hizmetleri, Yenilik ve Eğitim Teknolojileri, Yükseköğretim ve Yurt Dışı Eğitim ile AB ve Dış İlişkiler GM.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "3 İdari/Destek Genel Müdürlüğü: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hukuk Hizmetleri, Destek Hizmetleri ve Personel Genel Müdürlükleri."
+              }
+            ],
+            "text": "3 İdari/Destek Genel Müdürlüğü: Hukuk Hizmetleri, Destek Hizmetleri ve Personel Genel Müdürlükleri.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Başkanlıklar, Daireler ve Danışma Birimleri (md. 303): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Strateji Geliştirme, Teftiş Kurulu ve İç Denetim Birimi Başkanlıkları; Bilgi İşlem Dairesi Başkanlığı, İnşaat ve Emlak Dairesi Başkanlığı, Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı; Basın ve Halkla İlişkiler Müşavirliği ve Özel Kalem Müdürlüğü."
+              }
+            ],
+            "text": "Başkanlıklar, Daireler ve Danışma Birimleri (md. 303): Strateji Geliştirme, Teftiş Kurulu ve İç Denetim Birimi Başkanlıkları; Bilgi İşlem Dairesi Başkanlığı, İnşaat ve Emlak Dairesi Başkanlığı, Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı; Basın ve Halkla İlişkiler Müşavirliği ve Özel Kalem Müdürlüğü.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-3-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "MEB-AGS İçin Tamamlayıcı Yasal Çerçeve ve Türkiye Yüzyılı Maarif Modeli"
+          }
+        ],
+        "text": "MEB-AGS İçin Tamamlayıcı Yasal Çerçeve ve Türkiye Yüzyılı Maarif Modeli"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1739 Sayılı Kanun ve 1 sayılı CBK omurgasının sınavlarda en sık birlikte sorulduğu üç tamamlayıcı hukuki kaynak ile 2024'te yürürlüğe giren güncel program çerçevesi, okul yöneticisinin ve öğretmenin sahadaki günlük pusulasını tamamlar."
+          }
+        ],
+        "text": "1739 Sayılı Kanun ve 1 sayılı CBK omurgasının sınavlarda en sık birlikte sorulduğu üç tamamlayıcı hukuki kaynak ile 2024'te yürürlüğe giren güncel program çerçevesi, okul yöneticisinin ve öğretmenin sahadaki günlük pusulasını tamamlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "222 Sayılı İlköğretim ve Eğitim Kanunu (1961)"
+          }
+        ],
+        "text": "222 Sayılı İlköğretim ve Eğitim Kanunu (1961)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1739 Sayılı Kanun genel çerçeveyi çizerken, 5 Ocak 1961 tarihli "
+          },
+          {
+            "type": "text",
+            "text": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " doğrudan ilköğretimin zorunluluk, devam, denetim ve finansman kurallarını düzenler. Sınavlarda öne çıkan temel hükümleri şunlardır:"
+          }
+        ],
+        "text": "1739 Sayılı Kanun genel çerçeveyi çizerken, 5 Ocak 1961 tarihli 222 Sayılı İlköğretim ve Eğitim Kanunu doğrudan ilköğretimin zorunluluk, devam, denetim ve finansman kurallarını düzenler. Sınavlarda öne çıkan temel hükümleri şunlardır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Mecburi Çağ ve Kayıt Yaşı (md. 3): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Mecburi ilköğretim çağı 6–14 yaş grubunu kapsar; ilkokul birinci sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuk kaydedilir (erken başlama/erteleme yönetmelikle düzenlenir)."
+              }
+            ],
+            "text": "Mecburi Çağ ve Kayıt Yaşı (md. 3): Mecburi ilköğretim çağı 6–14 yaş grubunu kapsar; ilkokul birinci sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuk kaydedilir (erken başlama/erteleme yönetmelikle düzenlenir).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kurum Türleri (md. 6): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Mecburi olanlar (gündüzlü, pansiyonlu, yatılı ve gezici ilköğretim okulları; yetiştirici/tamamlayıcı sınıflar; özel eğitim okulları/sınıfları) ve isteğe bağlı olanlar (okul öncesi eğitim kurumları ve tamamlayıcı kurslar) olarak ikiye ayrılır."
+              }
+            ],
+            "text": "Kurum Türleri (md. 6): Mecburi olanlar (gündüzlü, pansiyonlu, yatılı ve gezici ilköğretim okulları; yetiştirici/tamamlayıcı sınıflar; özel eğitim okulları/sınıfları) ve isteğe bağlı olanlar (okul öncesi eğitim kurumları ve tamamlayıcı kurslar) olarak ikiye ayrılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kayıt ve Devam Sorumluluğu (md. 46, 52): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Veli, vasi veya aile başkanı çocuğu zamanında kaydettirmek ve düzenli devamını sağlamakla yükümlüdür; geçerli özür halinde durum en geç 3 gün içinde okul idaresine bildirilir."
+              }
+            ],
+            "text": "Kayıt ve Devam Sorumluluğu (md. 46, 52): Veli, vasi veya aile başkanı çocuğu zamanında kaydettirmek ve düzenli devamını sağlamakla yükümlüdür; geçerli özür halinde durum en geç 3 gün içinde okul idaresine bildirilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tebligat ve İdari Para Cezası (md. 55–56): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Özürsüz devamsızlıkta okul idaresi durumu köyde muhtara, diğer yerlerde mülki amire bildirir; tebligat en geç 3 gün içinde yapılır. Tebligata rağmen çocuğu okula göndermeyen veliye devam edilmeyen her gün için idari para cezası uygulanır."
+              }
+            ],
+            "text": "Tebligat ve İdari Para Cezası (md. 55–56): Özürsüz devamsızlıkta okul idaresi durumu köyde muhtara, diğer yerlerde mülki amire bildirir; tebligat en geç 3 gün içinde yapılır. Tebligata rağmen çocuğu okula göndermeyen veliye devam edilmeyen her gün için idari para cezası uygulanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlköğretim Gelirleri (md. 76): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Devlet gelirlerinin en az %3'ü, il özel idare bütçelerinin en az %20'si, köy bütçelerinin en az %10'u, kesilen idari para cezaları, vakıf hasılatları ile bağış ve vasiyetler temel kaynakları oluşturur."
+              }
+            ],
+            "text": "İlköğretim Gelirleri (md. 76): Devlet gelirlerinin en az %3'ü, il özel idare bütçelerinin en az %20'si, köy bütçelerinin en az %10'u, kesilen idari para cezaları, vakıf hasılatları ile bağış ve vasiyetler temel kaynakları oluşturur.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "7528 Sayılı Öğretmenlik Mesleği Kanunu (18 Ekim 2024)"
+          }
+        ],
+        "text": "7528 Sayılı Öğretmenlik Mesleği Kanunu (18 Ekim 2024)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "7354 sayılı önceki kanunu yürürlükten kaldıran "
+          },
+          {
+            "type": "text",
+            "text": "7528 Sayılı Öğretmenlik Mesleği Kanunu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğretmenlerin mesleğe hazırlık, istihdam, ödev ve kariyer basamaklarını "
+          },
+          {
+            "type": "text",
+            "text": "Millî Eğitim Akademisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " merkezinde yeniden yapılandırmıştır:"
+          }
+        ],
+        "text": "7354 sayılı önceki kanunu yürürlükten kaldıran 7528 Sayılı Öğretmenlik Mesleği Kanunu, öğretmenlerin mesleğe hazırlık, istihdam, ödev ve kariyer basamaklarını Millî Eğitim Akademisi merkezinde yeniden yapılandırmıştır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Millî Eğitim Akademisi Hazırlık Eğitimi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Adaylar MEB-AGS sonrasında Akademide teorik ve uygulamalı hazırlık eğitimine alınır; normal süre 4 dönemdir (her dönem 10–14 hafta). Mezuniyet programının niteliğine göre Akademik Kurul kararıyla bu süre 3 dönem olarak uygulanabilir."
+              }
+            ],
+            "text": "Millî Eğitim Akademisi Hazırlık Eğitimi: Adaylar MEB-AGS sonrasında Akademide teorik ve uygulamalı hazırlık eğitimine alınır; normal süre 4 dönemdir (her dönem 10–14 hafta). Mezuniyet programının niteliğine göre Akademik Kurul kararıyla bu süre 3 dönem olarak uygulanabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sözleşmeli → Kadrolu Geçiş (3 Yıl): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hazırlık eğitimini başarıyla tamamlayıp sözleşmeli öğretmen olarak atananlar, 3 yıllık çalışma süresini doldurduklarında talepleri hâlinde kadrolu öğretmenliğe atanırlar."
+              }
+            ],
+            "text": "Sözleşmeli → Kadrolu Geçiş (3 Yıl): Hazırlık eğitimini başarıyla tamamlayıp sözleşmeli öğretmen olarak atananlar, 3 yıllık çalışma süresini doldurduklarında talepleri hâlinde kadrolu öğretmenliğe atanırlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uzman Öğretmenlik (10 Yıl): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretmenlikte en az 10 yıl hizmeti olan, kademe ilerlemesinin durdurulması cezası bulunmayan ve Akademi eğitim programını tamamlayanlara uzman öğretmen unvanı verilir."
+              }
+            ],
+            "text": "Uzman Öğretmenlik (10 Yıl): Öğretmenlikte en az 10 yıl hizmeti olan, kademe ilerlemesinin durdurulması cezası bulunmayan ve Akademi eğitim programını tamamlayanlara uzman öğretmen unvanı verilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Başöğretmenlik (10 Yıl / Geçici 20 Yıl): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Uzman öğretmenlikte en az 10 yıl hizmeti olan ve ilgili şartları sağlayanlar başöğretmen olur. Geçici madde gereğince 18 Ekim 2024'te görevde bulunan ve toplam 20 yıllık çalışma süresini dolduran uzman öğretmenler, uzmanlıkta 10 yıl şartı aranmaksızın başvurabilir."
+              }
+            ],
+            "text": "Başöğretmenlik (10 Yıl / Geçici 20 Yıl): Uzman öğretmenlikte en az 10 yıl hizmeti olan ve ilgili şartları sağlayanlar başöğretmen olur. Geçici madde gereğince 18 Ekim 2024'te görevde bulunan ve toplam 20 yıllık çalışma süresini dolduran uzman öğretmenler, uzmanlıkta 10 yıl şartı aranmaksızın başvurabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Ödev ve Haklar (md. 5): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretmen; öğrenciyi Anayasa ve Atatürk ilkeleri doğrultusunda yetiştirmek, kişilik haklarına saygı göstermek, güvenli ortam sağlamak ve mesleki gelişimini sürdürmekle yükümlüdür. Olağanüstü hâl, afet ve salgın istisnaları dışında meslekle ilgisiz işlerde rızası dışında görevlendirilemez (md. 5/3)."
+              }
+            ],
+            "text": "Temel Ödev ve Haklar (md. 5): Öğretmen; öğrenciyi Anayasa ve Atatürk ilkeleri doğrultusunda yetiştirmek, kişilik haklarına saygı göstermek, güvenli ortam sağlamak ve mesleki gelişimini sürdürmekle yükümlüdür. Olağanüstü hâl, afet ve salgın istisnaları dışında meslekle ilgisiz işlerde rızası dışında görevlendirilemez (md. 5/3).",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-15",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1982 Anayasası’nda Eğitim Hakkı ve Temel Haklar Çerçevesi"
+          }
+        ],
+        "text": "1982 Anayasası’nda Eğitim Hakkı ve Temel Haklar Çerçevesi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Türk eğitim sisteminin en üst normu 1982 Anayasası'dır. Eğitim hakkını, laiklik/din öğretimini ve insan hakları ilkelerini doğrudan güvence altına alan temel anayasal ölçütler şunlardır:"
+          }
+        ],
+        "text": "Türk eğitim sisteminin en üst normu 1982 Anayasası'dır. Eğitim hakkını, laiklik/din öğretimini ve insan hakları ilkelerini doğrudan güvence altına alan temel anayasal ölçütler şunlardır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kimse Eğitim Hakkından Yoksun Bırakılamaz (md. 42/1): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Eğitim ve öğrenim hem bir hak hem ödevdir; kapsamı kanunla belirlenir ve eğitim-öğretim faaliyetleri hiçbir biçimde engellenemez."
+              }
+            ],
+            "text": "Kimse Eğitim Hakkından Yoksun Bırakılamaz (md. 42/1): Eğitim ve öğrenim hem bir hak hem ödevdir; kapsamı kanunla belirlenir ve eğitim-öğretim faaliyetleri hiçbir biçimde engellenemez.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Atatürk İlkeleri, Çağdaş Bilim ve Devlet Denetimi (md. 42/3): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Eğitim Atatürk ilke ve inkılapları doğrultusunda, çağdaş bilim esaslarına göre ve Devletin gözetim/denetiminde yürütülür; bu esaslara aykırı eğitim yerleri açılamaz."
+              }
+            ],
+            "text": "Atatürk İlkeleri, Çağdaş Bilim ve Devlet Denetimi (md. 42/3): Eğitim Atatürk ilke ve inkılapları doğrultusunda, çağdaş bilim esaslarına göre ve Devletin gözetim/denetiminde yürütülür; bu esaslara aykırı eğitim yerleri açılamaz.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Zorunlu İlköğretim ve Sosyal Devlet (md. 42/5, 8–9): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İlköğretim kız ve erkek tüm vatandaşlar için zorunludur ve Devlet okullarında parasızdır. Devlet maddi imkândan yoksun başarılı öğrencilere burs ve yardım sağlar; özel eğitime ihtiyacı olanları topluma yararlı kılacak tedbirleri alır."
+              }
+            ],
+            "text": "Zorunlu İlköğretim ve Sosyal Devlet (md. 42/5, 8–9): İlköğretim kız ve erkek tüm vatandaşlar için zorunludur ve Devlet okullarında parasızdır. Devlet maddi imkândan yoksun başarılı öğrencilere burs ve yardım sağlar; özel eğitime ihtiyacı olanları topluma yararlı kılacak tedbirleri alır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğretim Dili Kuralı (md. 42/11): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Türkçeden başka hiçbir dil, eğitim ve öğretim kurumlarında Türk vatandaşlarına ana dilleri olarak okutulamaz ve öğretilemez; yabancı dille eğitimin esasları kanunla düzenlenir."
+              }
+            ],
+            "text": "Öğretim Dili Kuralı (md. 42/11): Türkçeden başka hiçbir dil, eğitim ve öğretim kurumlarında Türk vatandaşlarına ana dilleri olarak okutulamaz ve öğretilemez; yabancı dille eğitimin esasları kanunla düzenlenir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Din ve Vicdan Hürriyeti (md. 24): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Din kültürü ve ahlak öğretimi ilk ve ortaöğretim kurumlarında zorunlu dersler arasında yer alır; bunun dışındaki din eğitim ve öğretimi kişinin kendi isteğine ve küçüklerin kanuni temsilcisinin talebine bağlıdır."
+              }
+            ],
+            "text": "Din ve Vicdan Hürriyeti (md. 24): Din kültürü ve ahlak öğretimi ilk ve ortaöğretim kurumlarında zorunlu dersler arasında yer alır; bunun dışındaki din eğitim ve öğretimi kişinin kendi isteğine ve küçüklerin kanuni temsilcisinin talebine bağlıdır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-16",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Türkiye Yüzyılı Maarif Modeli (TYMM — 2024)"
+          }
+        ],
+        "text": "Türkiye Yüzyılı Maarif Modeli (TYMM — 2024)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "2024–2025 öğretim yılından itibaren kademeli olarak uygulamaya konulan "
+          },
+          {
+            "type": "text",
+            "text": "Türkiye Yüzyılı Maarif Modeli (TYMM)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bilgi yükünü sadeleştirerek beceri, değer ve eğilim temelli "
+          },
+          {
+            "type": "text",
+            "text": "“Yetkin ve Erdemli İnsan”",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " profilini merkeze alan bütüncül öğretim programı çerçevesidir:"
+          }
+        ],
+        "text": "2024–2025 öğretim yılından itibaren kademeli olarak uygulamaya konulan Türkiye Yüzyılı Maarif Modeli (TYMM), bilgi yükünü sadeleştirerek beceri, değer ve eğilim temelli “Yetkin ve Erdemli İnsan” profilini merkeze alan bütüncül öğretim programı çerçevesidir:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Erdem–Değer–Eylem Çerçevesi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Üç çatı değer — adalet, saygı ve sorumluluk — etrafında kurulur; amaç soyut değer ezberi değil, eylemlerden değerlere ve erdemli insana ulaşmaktır."
+              }
+            ],
+            "text": "Erdem–Değer–Eylem Çerçevesi: Üç çatı değer — adalet, saygı ve sorumluluk — etrafında kurulur; amaç soyut değer ezberi değil, eylemlerden değerlere ve erdemli insana ulaşmaktır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kavramsal ve Alan Becerileri: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Temel, bütünleşik ve üst düzey düşünce becerilerinden oluşan kavramsal beceriler, her disipline özgü alan becerileriyle doğrudan öğrenme çıktılarına bağlanır."
+              }
+            ],
+            "text": "Kavramsal ve Alan Becerileri: Temel, bütünleşik ve üst düzey düşünce becerilerinden oluşan kavramsal beceriler, her disipline özgü alan becerileriyle doğrudan öğrenme çıktılarına bağlanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eğilimler: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin sahip olduğu bilgi ve beceriyi eyleme geçirmesini tetikleyen merak, esneklik, kararlılık, empati gibi kişisel yönelim örüntüleridir."
+              }
+            ],
+            "text": "Eğilimler: Öğrencinin sahip olduğu bilgi ve beceriyi eyleme geçirmesini tetikleyen merak, esneklik, kararlılık, empati gibi kişisel yönelim örüntüleridir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Programlar Arası Bileşenler: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sosyal-Duygusal Öğrenme Becerileri (SDÖB), Erdem–Değer–Eylem Çerçevesi ve Okuryazarlık Becerileri (farkındalık → işlevsellik → eylemsellik sarmalında) ayrı bir ders değil, tüm derslere nüfuz eden ortak dokudur."
+              }
+            ],
+            "text": "Programlar Arası Bileşenler: Sosyal-Duygusal Öğrenme Becerileri (SDÖB), Erdem–Değer–Eylem Çerçevesi ve Okuryazarlık Becerileri (farkındalık → işlevsellik → eylemsellik sarmalında) ayrı bir ders değil, tüm derslere nüfuz eden ortak dokudur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Farklılaştırma (Zenginleştirme & Destekleme): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenme çıktısından ödün vermeden süreç, içerik ve ürünün esnetilmesidir. Zorlanan öğrencilere ek yapı iskelesiyle destekleme; hızlı ve ileri düzey öğrencilere ise derinleştirilmiş görevlerle zenginleştirme uygulanır."
+              }
+            ],
+            "text": "Farklılaştırma (Zenginleştirme & Destekleme): Öğrenme çıktısından ödün vermeden süreç, içerik ve ürünün esnetilmesidir. Zorlanan öğrencilere ek yapı iskelesiyle destekleme; hızlı ve ileri düzey öğrencilere ise derinleştirilmiş görevlerle zenginleştirme uygulanır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-3-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mevzuatın Gölgesindeki Gerilimler: Eşitlik Tuzağı ve Merkeziyetçilik Eleştirisi"
+          }
+        ],
+        "text": "Mevzuatın Gölgesindeki Gerilimler: Eşitlik Tuzağı ve Merkeziyetçilik Eleştirisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1739 Sayılı Kanun ve 1 sayılı CBK, kâğıt üzerinde son derece tutarlı, kapsamlı ve koruyucu bir hukuki mimari sunar. Ancak eğitim bilimleri ve okul yönetimi açısından bu yapının iki temel kavramsal ve yapısal gerilimi eleştirel biçimde sorgulanmayı gerektirir: eşitlik ilkelerinin karıştırılma tuzağı ile aşırı merkeziyetçiliğin okul yönetimi üzerindeki ağırlığı."
+          }
+        ],
+        "text": "1739 Sayılı Kanun ve 1 sayılı CBK, kâğıt üzerinde son derece tutarlı, kapsamlı ve koruyucu bir hukuki mimari sunar. Ancak eğitim bilimleri ve okul yönetimi açısından bu yapının iki temel kavramsal ve yapısal gerilimi eleştirel biçimde sorgulanmayı gerektirir: eşitlik ilkelerinin karıştırılma tuzağı ile aşırı merkeziyetçiliğin okul yönetimi üzerindeki ağırlığı."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Genellik ve Eşitlik (md. 4) ile Fırsat ve İmkân Eşitliği (md. 8) Tuzağı"
+          }
+        ],
+        "text": "Genellik ve Eşitlik (md. 4) ile Fırsat ve İmkân Eşitliği (md. 8) Tuzağı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim mevzuatı çalışmalarında ve okul uygulamalarında en sık düşülen kavramsal tuzak, Kanun'un 4. maddesindeki "
+          },
+          {
+            "type": "text",
+            "text": "Genellik ve Eşitlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile 8. maddesindeki "
+          },
+          {
+            "type": "text",
+            "text": "Fırsat ve İmkân Eşitliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkelerini özdeş sanmaktır. Oysa bu iki ilke, eşitliğin birbirinden tamamen farklı iki boyutunu temsil eder. 4. madde negatif ve kapı açıcı bir eşitlik tanımlar: Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı gözetmeksizin herkese açıktır ve hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz. Yani okul kapısından içeri girişte kimseye ayrımcılık yapmamak 4. maddenin gereğidir."
+          }
+        ],
+        "text": "Eğitim mevzuatı çalışmalarında ve okul uygulamalarında en sık düşülen kavramsal tuzak, Kanun'un 4. maddesindeki Genellik ve Eşitlik ile 8. maddesindeki Fırsat ve İmkân Eşitliği ilkelerini özdeş sanmaktır. Oysa bu iki ilke, eşitliğin birbirinden tamamen farklı iki boyutunu temsil eder. 4. madde negatif ve kapı açıcı bir eşitlik tanımlar: Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı gözetmeksizin herkese açıktır ve hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz. Yani okul kapısından içeri girişte kimseye ayrımcılık yapmamak 4. maddenin gereğidir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ne var ki okul kapısını herkese açmak, sosyoekonomik veya bireysel dezavantajları kendiliğinden ortadan kaldırmaz. Yoksul ama başarılı bir öğrenci olan Mert'e yalnızca \"seni de okula kaydettik, kimseye imtiyaz tanımıyoruz\" demek, onun maddi imkânsızlık nedeniyle okuldan kopmasını engellemez. İşte 8. madde tam bu noktada devreye girerek pasif ayrımcılık yasağını aşar ve "
+          },
+          {
+            "type": "text",
+            "text": "telafi edici, aktif bir destek yükümlülüğü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " getirir: Kadın-erkek eşitliğinin yanı sıra maddi imkânlardan yoksun başarılı öğrencilere parasız yatılılık, burs ve kredi verilmesini, özel eğitime ve korunmaya muhtaç çocuklar için ise özel tedbirler alınmasını zorunlu kılar. Bir okul müdürü veya politika yapıcı, 4. maddedeki \"herkese açık olma\" ilkesini yeterli görüp 8. maddedeki telafi edici destekleri işletmediğinde, hukuken eşit görünen bir okul fiilen eşitsizliği sürdüren bir yapıya dönüşür."
+          }
+        ],
+        "text": "Ne var ki okul kapısını herkese açmak, sosyoekonomik veya bireysel dezavantajları kendiliğinden ortadan kaldırmaz. Yoksul ama başarılı bir öğrenci olan Mert'e yalnızca \"seni de okula kaydettik, kimseye imtiyaz tanımıyoruz\" demek, onun maddi imkânsızlık nedeniyle okuldan kopmasını engellemez. İşte 8. madde tam bu noktada devreye girerek pasif ayrımcılık yasağını aşar ve telafi edici, aktif bir destek yükümlülüğü getirir: Kadın-erkek eşitliğinin yanı sıra maddi imkânlardan yoksun başarılı öğrencilere parasız yatılılık, burs ve kredi verilmesini, özel eğitime ve korunmaya muhtaç çocuklar için ise özel tedbirler alınmasını zorunlu kılar. Bir okul müdürü veya politika yapıcı, 4. maddedeki \"herkese açık olma\" ilkesini yeterli görüp 8. maddedeki telafi edici destekleri işletmediğinde, hukuken eşit görünen bir okul fiilen eşitsizliği sürdüren bir yapıya dönüşür."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-3-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yüksek Merkeziyetçiliğin Okul Yönetimine Etkisi: Müdür Lider mi, Mevzuat Memuru mu?"
+          }
+        ],
+        "text": "Yüksek Merkeziyetçiliğin Okul Yönetimine Etkisi: Müdür Lider mi, Mevzuat Memuru mu?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci temel gerilim, Türk millî eğitim sisteminin örgütlenme biçiminden doğar. Pegem Akademi'nin aktardığı OECD araştırmasına göre Türk Millî Eğitim Sistemi, OECD ülkeleri içinde "
+          },
+          {
+            "type": "text",
+            "text": "en merkeziyetçi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak örgütlenmiş eğitim sistemlerinin başında gelmektedir. Yükseköğretim kurumları ve diğer bazı bakanlıklara bağlı kurumlar dışındaki neredeyse tüm okul ve eğitim süreçleri MEB'e bağlıdır; ders programlarından kitap seçimine, öğretmen atama ve izinlerinden yaygın eğitim modüllerinin onayına kadar karar yetkisi merkezde toplanmıştır. 1 sayılı CBK'nin taşra ve okul yöneticilerini üst kademe yöneticilerine karşı mevzuat, plan, program ve emirlere uygunluk bakımından sorumlu tutması, bu dikey hiyerarşiyi pekiştirir."
+          }
+        ],
+        "text": "İkinci temel gerilim, Türk millî eğitim sisteminin örgütlenme biçiminden doğar. Pegem Akademi'nin aktardığı OECD araştırmasına göre Türk Millî Eğitim Sistemi, OECD ülkeleri içinde en merkeziyetçi olarak örgütlenmiş eğitim sistemlerinin başında gelmektedir. Yükseköğretim kurumları ve diğer bazı bakanlıklara bağlı kurumlar dışındaki neredeyse tüm okul ve eğitim süreçleri MEB'e bağlıdır; ders programlarından kitap seçimine, öğretmen atama ve izinlerinden yaygın eğitim modüllerinin onayına kadar karar yetkisi merkezde toplanmıştır. 1 sayılı CBK'nin taşra ve okul yöneticilerini üst kademe yöneticilerine karşı mevzuat, plan, program ve emirlere uygunluk bakımından sorumlu tutması, bu dikey hiyerarşiyi pekiştirir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu yüksek merkeziyetçiliğin okul yönetimi üzerindeki etkisi çift yönlüdür. Bir yandan ülke genelinde asgari standartları, laik ve millî birlik çerçevesini ve denetim bütünlüğünü korumayı hedeflerken; diğer yandan okul müdürünün günlük mesaisini ağır bir "
+          },
+          {
+            "type": "text",
+            "text": "yönetsel ve bürokratik uyum",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yükü altında bırakır. Eğitim kurumlarında örgütsel çatışma yönetimi üzerine yapılan çalışmaların da işaret ettiği üzere, Türk millî eğitim sisteminde uzun süre \"eğitim hizmetlerinde esas olan öğretmenliktir\" anlayışı baskın olduğu için eğitim yöneticiliği ayrı bir meslek ve uzmanlık alanı olarak geç kurumsallaşmıştır."
+          }
+        ],
+        "text": "Bu yüksek merkeziyetçiliğin okul yönetimi üzerindeki etkisi çift yönlüdür. Bir yandan ülke genelinde asgari standartları, laik ve millî birlik çerçevesini ve denetim bütünlüğünü korumayı hedeflerken; diğer yandan okul müdürünün günlük mesaisini ağır bir yönetsel ve bürokratik uyum yükü altında bırakır. Eğitim kurumlarında örgütsel çatışma yönetimi üzerine yapılan çalışmaların da işaret ettiği üzere, Türk millî eğitim sisteminde uzun süre \"eğitim hizmetlerinde esas olan öğretmenliktir\" anlayışı baskın olduğu için eğitim yöneticiliği ayrı bir meslek ve uzmanlık alanı olarak geç kurumsallaşmıştır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu tarihsel mirasla birleşen aşırı merkezîlik, okul müdürünü yerel sorunlara yaratıcı çözümler üreten bir "
+          },
+          {
+            "type": "text",
+            "text": "öğretimsel ve dönüşümcü lider",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olmaktan uzaklaştırıp, yalnızca merkezden gelen genelge ve yönetmelikleri hatasız uygulayan bir \"mevzuat memuruna\" dönüştürme riski taşır. Oysa Ayten Hanım örneğinde görüldüğü gibi mevzuat, okul müdürünün elini kolunu bağlayan kuru bir yasaklar listesi değil; doğru yorumlandığında öğrencinin eğitim hakkını, fırsat eşitliğini ve demokratik okul iklimini koruyan kurumsal bir güvence olarak işletilmek zorundadır."
+          }
+        ],
+        "text": "Bu tarihsel mirasla birleşen aşırı merkezîlik, okul müdürünü yerel sorunlara yaratıcı çözümler üreten bir öğretimsel ve dönüşümcü lider olmaktan uzaklaştırıp, yalnızca merkezden gelen genelge ve yönetmelikleri hatasız uygulayan bir \"mevzuat memuruna\" dönüştürme riski taşır. Oysa Ayten Hanım örneğinde görüldüğü gibi mevzuat, okul müdürünün elini kolunu bağlayan kuru bir yasaklar listesi değil; doğru yorumlandığında öğrencinin eğitim hakkını, fırsat eşitliğini ve demokratik okul iklimini koruyan kurumsal bir güvence olarak işletilmek zorundadır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-3-h-17",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Genellik ve Eşitlik (md. 4) vs. Fırsat ve İmkân Eşitliği (md. 8): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "md. 4 ayrımcılık ve imtiyaz yasağıdır (“kapı herkese açık”). md. 8 telafi edici aktif destektir (burs, yatılılık, kredi, özel eğitim tedbiri)."
+              }
+            ],
+            "text": "Genellik ve Eşitlik (md. 4) vs. Fırsat ve İmkân Eşitliği (md. 8): md. 4 ayrımcılık ve imtiyaz yasağıdır (“kapı herkese açık”). md. 8 telafi edici aktif destektir (burs, yatılılık, kredi, özel eğitim tedbiri).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yöneltme (md. 6) vs. Planlılık (md. 14): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yöneltme bireyi rehberlik/objektif ölçmeyle ilgi-yeteneğine uygun programa yönlendirir; Planlılık kalkınma ve istihdam dengesini gözetir."
+              }
+            ],
+            "text": "Yöneltme (md. 6) vs. Planlılık (md. 14): Yöneltme bireyi rehberlik/objektif ölçmeyle ilgi-yeteneğine uygun programa yönlendirir; Planlılık kalkınma ve istihdam dengesini gözetir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlkokul Kayıt Yaşı (Kanun vs. Yönetmelik): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "1739 md. 22 ve 222 md. 3: 31 Aralık tarihinde 72 ay. MEB Yönetmelik md. 11: 30 Eylül itibarıyla 72+ zorunlu, 69–71 erteleme, 66–68 dilekçeyle erken kayıt."
+              }
+            ],
+            "text": "İlkokul Kayıt Yaşı (Kanun vs. Yönetmelik): 1739 md. 22 ve 222 md. 3: 31 Aralık tarihinde 72 ay. MEB Yönetmelik md. 11: 30 Eylül itibarıyla 72+ zorunlu, 69–71 erteleme, 66–68 dilekçeyle erken kayıt.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "222 s. Kanun Kritik Sayılar: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Özür bildirimi = 3 gün; muhtar/mülki amir tebligatı = 3 gün; gelirler = Devlet ≥%3, İl Özel İdare ≥%20, Köy ≥%10."
+              }
+            ],
+            "text": "222 s. Kanun Kritik Sayılar: Özür bildirimi = 3 gün; muhtar/mülki amir tebligatı = 3 gün; gelirler = Devlet ≥%3, İl Özel İdare ≥%20, Köy ≥%10.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "7528 s. Kanun Kritik Sayılar: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Akademi hazırlık = 4 dönem (istisna 3); sözleşmeliden kadroya = 3 yıl; uzman = 10 yıl; başöğretmen = uzmanlıkta 10 yıl (18.10.2024 geçiş: toplam 20 yıl)."
+              }
+            ],
+            "text": "7528 s. Kanun Kritik Sayılar: Akademi hazırlık = 4 dönem (istisna 3); sözleşmeliden kadroya = 3 yıl; uzman = 10 yıl; başöğretmen = uzmanlıkta 10 yıl (18.10.2024 geçiş: toplam 20 yıl).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "TYMM Farklılaştırma Ayrımı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Destekleme = zorlanan öğrenciye ek iskele ve basitleştirme; Zenginleştirme = erken kavrayan öğrenciye derin bağlam ve karmaşık görev."
+              }
+            ],
+            "text": "TYMM Farklılaştırma Ayrımı: Destekleme = zorlanan öğrenciye ek iskele ve basitleştirme; Zenginleştirme = erken kavrayan öğrenciye derin bağlam ve karmaşık görev.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

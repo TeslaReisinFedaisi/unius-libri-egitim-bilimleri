@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "exam-1.1-1",
+    "unitId": "1.1",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Eğitim Felsefesi · İlerlemecilik / Yeniden Kurmacılık",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir sosyal bilgiler öğretmeni, 'Adalet ve Eşitlik' ünitesinde öğrencilerini mahalledeki okul kütüphanesi eksikliğini araştırmaya yönlendirir. Öğrenciler anket verisi toplar, rapor hazırlar ve belediye meclisine sunulmak üzere somut bir çözüm önerisi geliştirir.\nBu öğretmenin uygulaması öncelikle hangi eğitim felsefesi akımının sınıf yansımasıdır?",
+    "options": [
+      "Yeniden Kurmacılık",
+      "İlerlemecilik",
+      "Daimicilik",
+      "Esasicilik",
+      "Politeknik Eğitim"
+    ],
+    "correctIndex": 0,
+    "explanation": "Doğru cevap Yeniden Kurmacılık’tır; çünkü okul yalnızca bireysel gelişimle sınırlı tutulmamış, yerel bir toplumsal eşitsizliği araştırıp kamuoyuna reform önerisi sunan bir sosyal dönüşüm merkezine dönüştürülmüştür. İlerlemecilik en güçlü çeldiricidir; ancak İlerlemecilik birey ve sınıf içi yaşantı merkezli kalırken Yeniden Kurmacılık odağı doğrudan toplumsal reforma ve gelecek inşasına kaydırır. Daimicilik klasik eserleri, Esasicilik temel bilgi aktarımını ve Politeknik Eğitim üretim araçları ile atölye emeğini merkeze alır.",
+    "examHint": "Problem çözme sınıf içinde bireyi geliştiriyorsa İlerlemecilik, toplumsal bir sorunu değiştirme ve kamuoyu/reform eylemine dönüşüyorsa Yeniden Kurmacılık seçilir.",
+    "sourceLabel": "Ünite 1.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.1-2",
+    "unitId": "1.1",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Yaşanılmış vs. Kazanılmış Yaşantı · Kültürleme",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Ege, bir bilim müzesini sınıfça gezerken çok sayıda deney düzeneğine dokunur ve rehberin bütün anlatımlarını dinler. Okula döndüklerinde öğretmen sorduğunda Ege, yalnızca kendi yaptığı kaldırma kuvveti deneyini hatırlayıp benzer bir günlük yaşam sorusunu doğru çözer; diğer salonlardaki bilgileri hiç anımsamaz.\nBu durum sırasıyla aşağıdaki kavram çiftlerinden hangisini en doğru örnekler?",
+    "options": [
+      "İnformal eğitim — Örgün eğitim",
+      "Zoraki kültürleme — Kasıtlı kültürleme",
+      "Yaşanılmış yaşantı — Kazanılmış yaşantı",
+      "Gelişigüzel kültürleme — Doksa",
+      "Educere — Episteme"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ege’nin müzede maruz kaldığı tüm etkileşimler yaşanılmış yaşantı, buna karşılık kalıcı iz bırakarak yeni bir problemi çözmesini sağlayan kaldırma kuvveti deneyimi ise kazanılmış yaşantıdır. Müze gezisi okulun planlı etkinliği olduğundan informal eğitim seçeneği elenir; bireyin iradesini bastıran propaganda bulunmadığı için zoraki kültürleme de uygun değildir.",
+    "examHint": "Bir etkileşimden geriye kalıcı izli davranış değişikliği kalıyorsa kazanılmış yaşantı, kalmıyorsa yalnızca yaşanılmış yaşantı vardır.",
+    "sourceLabel": "Ünite 1.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.1-3",
+    "unitId": "1.1",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Daimicilik vs. Esasicilik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "İki farklı lise öğretmeninden Ayşe Öğretmen, dersinde öğrencilere Platon’un Devlet eserinden bölümler okutup Sokratik sorgulama ile değişmez evrensel adalet ilkesini tartışır. Mehmet Öğretmen ise anayasa ve hukuk tarihinin temel kavramlarını sistemli biçimde tahtaya yazdırıp düzenli tekrar ve standart testlerle konunun eksiksiz kavranmasını denetler.\nBu iki öğretmenin benimsediği eğitim felsefeleri sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Esasicilik — Daimicilik",
+      "İlerlemecilik — Esasicilik",
+      "Politeknik Eğitim — İlerlemecilik",
+      "Yeniden Kurmacılık — Daimicilik",
+      "Daimicilik — Esasicilik"
+    ],
+    "correctIndex": 4,
+    "explanation": "Ayşe Öğretmen klasik eserler, Sokratik diyalog ve değişmez evrensel hakikat vurgusuyla Daimiciliği; Mehmet Öğretmen ise zamanın süzgecinden geçmiş temel bilgilerin sıkı çalışma, tekrar ve standart testlerle aktarılması üzerinden Esasiciliği temsil eder. İkisi de öğretmen ve konu merkezli olduğundan sınavlarda sıklıkla birbirinin ters sırasıyla çeldirici olarak verilir.",
+    "examHint": "Büyük klasik eserler, mantık ve değişmez evrensel doğa Daimicilik; temel dersler, tekrar, ezber ve standart test disiplini Esasiciliktir.",
+    "sourceLabel": "Ünite 1.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.1-4",
+    "unitId": "1.1",
+    "domainId": "1",
+    "type": "ayrim",
+    "topicTag": "Formal Eğitim · Örgün ve Yaygın",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "I. Belirli bir yaş grubuna yönelik olması ve kademeler arası önkoşul zinciri izlemesi\nII. Her yaş grubundan bireyin ihtiyacına göre esnek modüller halinde yürütülmesi\nIII. Planlı, programlı ve yetkili kurumlarca denetlenen bir süreç olması\nIV. Süreç sonunda resmî belge (diploma veya sertifika) verilmemesi\nYukarıdaki özelliklerden hangileri örgün ve yaygın eğitimin ikisi için de ortaktır?",
+    "options": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 1,
+    "explanation": "Örgün ve yaygın eğitimin ikisi de formal eğitimin alt kolları olduğundan planlı, programlı ve kurumsal denetime tabi olmaları (III) ortaktır. I yalnızca örgün eğitime, II yalnızca yaygın eğitime aittir. IV ise informal eğitimin özelliğidir; örgün eğitim diploma, yaygın eğitim sertifika veya katılım belgesi verir.",
+    "examHint": "Örgün = yaş/önkoşul/diploma; Yaygın = her yaş/esnek/sertifika; ikisinin ortak paydası planlı ve programlı (formal) olmalarıdır.",
+    "sourceLabel": "Ünite 1.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.1-5",
+    "unitId": "1.1",
+    "domainId": "1",
+    "type": "yorum",
+    "topicTag": "Educare · Educere · Kültürleme",
+    "examStyle": "KPSS / MEB-AGS Tarzı · İlke Yorumu",
+    "question": "Bir eğitim bilimci, 'Tıp veya havacılık gibi alanlarda öğrencinin yalnızca kendi içsel keşiflerine dayanması toplumsal güvenlik açısından kabul edilemez; ancak eğitimin salt piyasa standartlarına göre tek tipleştirilmesi de bireyin özgür özneleşme gücünü yok eder.' demiştir.\nBu değerlendirmede eğitim kavramının hangi iki Latince ilkesi arasındaki denge vurgulanmaktadır?",
+    "options": [
+      "Episteme — Doksa",
+      "Kasıtlı kültürleme — Zoraki kültürleme",
+      "İdealizm — Diyalektik materyalizm",
+      "Educare — Educere",
+      "Örgün eğitim — İnformal eğitim"
+    ],
+    "correctIndex": 3,
+    "explanation": "Metin, bireyi dışsal toplumsal ve mesleki standartlara göre biçimlendirme zorunluluğunu (educare) ile bireyin kendi özündeki potansiyeli özgürce açığa çıkarma sürecini (educere) dengelemeyi savunur. Episteme–doksa bilginin kanıtlanabilirliğiyle ilgilidir; zoraki kültürleme ise bireyin iradesini dışladığı için eğitim kapsamının tamamen dışında tutulur.",
+    "examHint": "Dışsal standart/toplumsal kalıp vurgusu educare, içsel potansiyel ve özgür özneleşme vurgusu educeredir.",
+    "sourceLabel": "Ünite 1.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.2-1",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Bourdieu · Kültürel ve Sosyal Sermaye",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Aynı merkezi lise giriş sınavına hazırlanan iki öğrenciden Deniz, evdeki zengin kütüphane, ebeveynlerin akademik dili ve tanıdık uzmanların yönlendirmeleriyle avantajlı başlamıştır. Okul kültürü de Deniz’in dil kodlarıyla örtüştüğünden başarılı olan Deniz’e karşılık, bu kaynaklardan yoksun akranının başarısızlığı sistemce 'yetersiz çaba' olarak yorumlanmıştır.\nBourdieu’nun kuramı açısından bu tablo öncelikle aşağıdaki kavramlardan hangisini örnekler?",
+    "options": [
+      "Yapısal işlevselciliğin meritokratik eşitliğini",
+      "Kültürel sermayenin sınav üzerinden eşitsizliği yeniden üretimini",
+      "Devletin baskı aygıtlarıyla sağlanan doğrudan itaati",
+      "İnsan sermayesinin dışsal sosyal yararlarını",
+      "Eğitimin görece özerk praksis işlevini"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bourdieu’ya göre okul ve sınavın meşru kabul ettiği dil, estetik beğeni ve alışkanlıklar üst sınıfların kültürel sermayesiyle örtüştüğünde, yapısal avantaj 'yetenek ve çaba' gibi görünerek eşitsizliği yeniden üretir. Yapısal işlevselcilik bu süreci tam tersine adil bir liyakat asansörü sayar; baskı aygıtları (polis/mahkeme) ise rıza değil açık zor kullanır.",
+    "examHint": "Soru ev içi dil, beğeni, kitap/kültür kodlarının okulda ödüllendirilmesinden söz ediyorsa Bourdieu ve kültürel sermayeyi arayın.",
+    "sourceLabel": "Ünite 1.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.2-2",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Althusser · Devletin İdeolojik Aygıtları",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir eğitim sosyoloğu, okulun yalnızca polis veya mahkemeler gibi açık zor kullanmadan, günlük ders rutinleri, kurallar ve ortak yurttaşlık söylemleriyle öğrencilerin mevcut toplumsal düzene gönüllü rıza göstermesini sağlayan en uzun süreli kurumsal mekanizma olduğunu savunmaktadır.\nBu görüş Louis Althusser’in hangi temel kavramına dayanır?",
+    "options": [
+      "İçsel büyüme faktörü",
+      "Sosyal Darwinizm",
+      "Teknokratik yönetim",
+      "Devletin İdeolojik Aygıtları (ISA)",
+      "Yatay toplumsal hareketlilik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Althusser, siyasal iktidarın yalnızca açık zor kullanan baskı aygıtlarıyla değil, aile, din, basın ve özellikle zorunlu okul gibi rıza üreten Devletin İdeolojik Aygıtları (ISA) ile yeniden üretildiğini belirtir. İçsel büyüme ekonomik bir kuram, teknokrasi ise uzman seçkinlerin yönetim gücünü tanımlayan politik bir kavramdır.",
+    "examHint": "Okulun açık zor kullanmadan rıza ve ideolojik uyum ürettiğini anlatan soru doğrudan Althusser ve ISA’yı işaret eder.",
+    "sourceLabel": "Ünite 1.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.2-3",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Açık İşlev vs. Gizil İşlev · Örtük Program",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir üniversite yöneticisi yeni açılan bölümlerin 'nitelikli mühendis yetiştirme ve bilimsel araştırma yürütme' amacıyla kurulduğunu duyurur. Bir araştırmacı ise bu eğitimin aynı zamanda genç nüfusun işsizlik istatistiklerine erken katılmasını geciktirdiğini ve öğrencilerin kampüste yaşam boyu sürecek evlilik ve arkadaşlık ağları kurmasını sağladığını saptar.\nAraştırmacının saptadığı bu iki sonuç eğitimin hangi boyutunu ifade eder?",
+    "options": [
+      "Gizil (örtük) işlevlerini",
+      "Açık (bildirilen) işlevlerini",
+      "Beşeri sermayenin doğrudan ücret getirisini",
+      "Dikey hareketliliğin yasal garantisini",
+      "Nomokrasi ilkesinin piyasalaşma sonucunu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resmî belgelerde ilan edilmeyen ancak eğitimin yan sonucu olarak ortaya çıkan genç işsizliğini erteleme, eş bulma ve statü/tanıdık çevresi genişletme gibi etkiler eğitimin gizil işlevleridir. Mühendis yetiştirme ve araştırma ise açık işlevdir; ayrıca okulun zil/hiyerarşi yoluyla itaat öğretmesi örtük programla daha doğrudan ilişkilidir.",
+    "examHint": "Planlanmış ve ilan edilmiş sonuç açık işlev; amaçlanmadan doğan toplumsal yan etki (eş bulma, işsizliği erteleme) gizil işlevdir.",
+    "sourceLabel": "Ünite 1.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.2-4",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "ayrim",
+    "topicTag": "Ekonomik Büyüme · Kalkınma · Beşeri Sermaye",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "I. Bir ülkede bir yıl içinde üretilen mal ve hizmet hacmindeki nicel artışın ölçülmesi\nII. Eğitim harcamalarının bireysel verimliliği artıran bir yatırım kalemi sayılması\nIII. Nüfus artışının dengelenmesi, suç oranlarının düşmesi ve çevre bilincinin güçlenmesi\nYukarıdakiler eğitim ekonomisinde sırasıyla hangi kavramlarla eşleşir?",
+    "options": [
+      "Kalkınma — Neoliberalizm — Açık işlev",
+      "Dışsal yarar — Ekonomik büyüme — Sosyal sermaye",
+      "Beşeri sermaye — Kalkınma — İçsel büyüme",
+      "Ekonomik büyüme — Tüketim harcaması — Teknokrasi",
+      "Ekonomik büyüme — Beşeri sermaye yatırımı — Dışsal (sosyal) yarar"
+    ],
+    "correctIndex": 4,
+    "explanation": "I nicel üretim artışını tanımladığı için ekonomik büyüme; II eğitimi verimlilik ve gelir artıran yatırım gören Schultz ve Becker’in beşeri sermaye yaklaşımı; III ise piyasada doğrudan fiyatlanmayan toplumsal getiriler olduğu için eğitimin dışsal (sosyal) yararıdır. Kalkınma, nicel büyümenin eğitim-sağlık-refahta yapısal dönüşüme evrilmesidir.",
+    "examHint": "Nicel GSYH artışı büyüme, yapısal refah dönüşümü kalkınma, suçun azalması ve sağlık bilinci ise eğitimin dışsal yararıdır.",
+    "sourceLabel": "Ünite 1.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.2-5",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "yorum",
+    "topicTag": "Türk Sosyolojisi · Gökalp / Sabahattin / Baltacıoğlu",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kuramcı Karşılaştırması",
+    "question": "Bir kırsal eğitim çalıştayında konuşmacı, 'Okulumuz köyün gerçek yaşamından kopuk olmamalı; tarım, zanaat ve çevre kalkınmasını sınıfın içine taşıyan üretici bir Topluluk Okulu gibi işlemelidir.' görüşünü savunmuştur.\nBu düşünce aşağıdaki Türk eğitim sosyologlarından hangisinin yaklaşımıyla doğrudan örtüşür?",
+    "options": [
+      "Ziya Gökalp",
+      "Prens Sabahattin",
+      "İsmail Hakkı Baltacıoğlu",
+      "Louis Althusser",
+      "Theodore Schultz"
+    ],
+    "correctIndex": 2,
+    "explanation": "İsmail Hakkı Baltacıoğlu, mesleki-teknik öğretim ile çevrenin kalkınma merkezi olmayı birleştiren 'Topluluk Okulu' fikrini savunmuştur. Ziya Gökalp ulusal kültür birliği ve dayanışmaya; Prens Sabahattin ise 'teşebbüs-i şahsi' (bireysel girişimcilik) ve adem-i merkeziyetçi özerk birey yetiştirmeye odaklanır.",
+    "examHint": "Ulusal kültür birliği → Gökalp; bireysel girişimcilik (teşebbüs-i şahsi) → Prens Sabahattin; Topluluk Okulu ve üretim → Baltacıoğlu.",
+    "sourceLabel": "Ünite 1.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.3-1",
+    "unitId": "1.3",
+    "domainId": "1",
+    "type": "mevzuat",
+    "topicTag": "1869 Nizamnamesi vs. 1924 Tevhid-i Tedrisat",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Tarihsel Kırılma",
+    "question": "Osmanlı’da 1869 Maarif-i Umumiye Nizamnamesi ilk kez kademeli bir okul sistemi (sıbyan, ibtidai, rüştiye, idadi, sultani, Dârülfünûn) oluşturmuş, ancak mevcut medreselerin iç işleyişine dokunmadığı için eğitimdeki çok başlılık sürmüştür.\nBu parçaya göre 1869 düzenlemesi ile 3 Mart 1924 tarihli 430 sayılı Tevhid-i Tedrisat Kanunu arasındaki temel fark aşağıdakilerden hangisidir?",
+    "options": [
+      "1869 düzenlemesinde Türkçe öğretim dilinin reddedilmesi",
+      "1924 Kanunu’nun yalnızca yabancı misyoner okullarını kapsaması",
+      "1869’un eklemeci ikiliği sürdürmesine karşın 1924’ün bütünleştirici yönetim ve amaç birliği kurması",
+      "1924 Kanunu’nun mesleki din eğitimini anayasal düzeyde tamamen yasaklaması",
+      "1869’un kız çocuklarının ortaöğretime devamını yasaklaması"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tanzimat modernleşmesi geleneksel kurumlara dokunmadan yanına yenilerini koyduğu için 'eklemeci' bir ikilik yaratmıştır. 430 sayılı Tevhid-i Tedrisat Kanunu ise tüm kurumları Maarif Vekâleti çatısında birleştirerek bütünleştirici ve laik bir ulusal eğitim birliği kurmuştur. Üstelik 1924 Kanunu mesleki din eğitimini yasaklamamış, devlet denetimine almıştır; 1869 ise kız ortaöğretiminin ve Türkçenin öğretim dili olmasının yolunu açmıştır.",
+    "examHint": "Osmanlı/Tanzimat = eklemeci (eskinin yanına yeni); Cumhuriyet/Tevhid-i Tedrisat = bütünleştirici (tek bakanlık, tek amaç).",
+    "sourceLabel": "Ünite 1.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.3-2",
+    "unitId": "1.3",
+    "domainId": "1",
+    "type": "mevzuat",
+    "topicTag": "430 s. Tevhid-i Tedrisat · 637 s. Kanun",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Mevzuat & Tarih",
+    "question": "3 Mart 1924 tarihli Tevhid-i Tedrisat Kanunu ile Türkiye sınırları içindeki tüm bilim ve öğretim kurumları Maarif Vekâleti’ne bağlanmıştır.\nBu düzenlemenin ardından askerî okulların durumuyla ilgili olarak aşağıdaki gelişmelerden hangisi gerçekleşmiştir?",
+    "options": [
+      "22 Nisan 1925 tarihli ve 637 sayılı Kanun’la yeniden Millî Savunma Bakanlığı’na devredilmişlerdir.",
+      "1928 Harf İnkılabı ile tamamen kapatılarak sivilleştirilmişlerdir.",
+      "1940 yılında Köy Enstitüleri ile birleştirilerek ortak müfredata alınmışlardır.",
+      "Vakıflar Genel Müdürlüğü’ne bağlı özerk okullar statüsüne geçirilmişlerdir.",
+      "Yalnızca yükseköğretim düzeyindeki askerî akademiler Maarif bünyesinde bırakılmıştır."
+    ],
+    "correctIndex": 0,
+    "explanation": "430 sayılı Tevhid-i Tedrisat Kanunu gereği ilk aşamada Maarif Vekâleti’ne bağlanan askerî okullar, kendi özgün disiplin ve görev ihtiyaçları dikkate alınarak 22 Nisan 1925 tarihli ve 637 sayılı Kanun ile yeniden Millî Savunma Bakanlığı’na (Müdâfaa-i Milliye Vekâleti) devredilmiştir. Diğer şıklar tarihsel kronolojiyle uyuşmaz.",
+    "examHint": "Tevhid-i Tedrisat (1924) ile önce Maarif’e bağlanan askerî okulların 1925’te (637 s. Kanun) Millî Savunma’ya iade edildiğini unutmayın.",
+    "sourceLabel": "Ünite 1.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.3-3",
+    "unitId": "1.3",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Millet Mektepleri · A ve B Dershaneleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "1929 yılında bir Anadolu kasabasında yaşayan 28 yaşındaki bir esnaf, yeni Türk alfabesini hiç bilmediği için akşamları Millet Mektebi’ne kayıt olur. Esnaf ilk aşamada alfabe, imla ve temel hesap öğrenerek belge alır; ardından sağlık bilgisi, anayasa, seçimler ve yurt bilgisi derslerinin verildiği ikinci aşamaya devam eder.\nBu esnafın sırasıyla devam ettiği Millet Mektebi dershaneleri aşağıdakilerden hangisidir?",
+    "options": [
+      "Rüştiye şubesi — İdadi şubesi",
+      "Seyyar muallim — Köy Yatı Dershanesi",
+      "B dershanesi (2 ay) — A dershanesi (4 ay)",
+      "Dârülmuallimîn — Dârülmuallimât",
+      "A dershanesi (4 ay) — B dershanesi (2 ay)"
+    ],
+    "correctIndex": 4,
+    "explanation": "1 Ocak 1929’da açılan Millet Mekteplerinde 16–45 yaş yetişkinlere iki kademeli yaygın eğitim verilmiştir: Hiç okuma yazma bilmeyenler için 4 aylık A dershanelerinde alfabe, imla, kıraat ve temel hesap; okuma yazma bilenler veya A’yı bitirenler için 2 aylık B dershanelerinde sağlık, anayasa, seçimler ve yurt bilgisi öğretilmiştir.",
+    "examHint": "Millet Mektepleri: A dershanesi = okuma yazma bilmeyen (4 ay); B dershanesi = yurttaşlık/sağlık/anayasa (2 ay).",
+    "sourceLabel": "Ünite 1.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.3-4",
+    "unitId": "1.3",
+    "domainId": "1",
+    "type": "ayrim",
+    "topicTag": "Köy Enstitüleri · 3803 ve 6234 s. Kanunlar",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Tarihsel Değerlendirme",
+    "question": "1940 yılında 3803 sayılı Kanun ile kurulan Köy Enstitülerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Hasan Ali Yücel ve İsmail Hakkı Tonguç’un öncülüğünde kırsal kalkınmayı hedeflemiştir.",
+      "Programının tamamı yalnızca kuramsal kültür ve yabancı dil derslerine ayrılmıştır.",
+      "John Dewey’in yaparak-yaşayarak öğrenme ve iş içinde eğitim ilkelerinden esinlenilmiştir.",
+      "1948’e kadar Türkiye’nin farklı bölgelerinde toplam 21 enstitü açılmıştır.",
+      "27 Ocak 1954 tarihli 6234 sayılı Kanun’la İlköğretmen Okulu’na dönüştürülmüştür."
+    ],
+    "correctIndex": 1,
+    "explanation": "Köy Enstitülerinin 5 yıllık programı salt kuramsal derslerden oluşmaz; yaklaşık yarısı kültür derslerine, dörtte biri tarım dersleri ve uygulamalarına, dörtte biri ise sanat ve teknik derslerine ayrılmıştır. Diğer dört seçenek kuruluş kadrosunu, pedagojik ilkesini, enstitü sayısını ve 1954’teki dönüşüm yasasını doğru yansıtır.",
+    "examHint": "Köy Enstitüleri programı: %50 kültür + %25 tarım + %25 sanat/teknik; kapanış yılı 1954 (6234 s. Kanun).",
+    "sourceLabel": "Ünite 1.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-1.3-5",
+    "unitId": "1.3",
+    "domainId": "1",
+    "type": "yorum",
+    "topicTag": "Millî Eğitim Şûraları · 1997 ve 2012",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Karşılaştırmalı Analiz",
+    "question": "Bir araştırmacı, 'Millî Eğitim Şûralarının kararları tek başına hukuken bağlayıcı değildir; ancak siyasal iktidar değişimleri ve dönemin konjonktürü bu tavsiye kararlarının uygulanma hızını belirler. 1997 ve 2012 reformları bu ilişkinin iki farklı yüzünü gösterir.' değerlendirmesini yapmıştır.\nBu değerlendirmeyi destekleyen en doğru tarihsel eşleştirme aşağıdakilerden hangisidir?",
+    "options": [
+      "1869 Nizamnamesi: 12 yıllık zorunlu eğitim — 1924 Kanunu: katsayı uygulaması",
+      "1997 (4306 s. Kanun): 4+4+4 sistemi — 2012 (6287 s. Kanun): 5 yıllık ilkokul",
+      "XV. Şûra (1997): Bağlayıcı anayasa değişikliği — XX. Şûra (2021): Köy Enstitüleri açılışı",
+      "XV. Şûra (Mayıs 1996) ve 4306 s. Kanun (1997): kesintisiz 8 yıl — XVIII. Şûra (2010) ve 6287 s. Kanun (2012): kademeli 4+4+4",
+      "I. Şûra (1939): Harf İnkılabı — XII. Şûra (1988): Tevhid-i Tedrisat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mayıs 1996 tarihli XV. Şûra ve 28 Şubat 1997 sürecinin ardından çıkarılan 4306 sayılı Kanun zorunlu eğitimi kesintisiz 8 yıla çıkarmıştır; XVIII. Şûra (2010) ve 6287 sayılı Kanun (2012) ise zorunlu eğitimi 12 yıla genişletip kademeli 4+4+4 yapısına geçmiştir. Diğer şıklarda tarihler, yasa numaraları veya şûra içerikleri birbiriyle karıştırılmıştır.",
+    "examHint": "1997 = 4306 s. Kanun (kesintisiz 8 yıl); 2012 = 6287 s. Kanun (kademeli 4+4+4, 12 yıl). XV. Şûra Mayıs 1996’dadır.",
+    "sourceLabel": "Ünite 1.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.1-1",
+    "unitId": "2.1",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Piaget · Korunum ve Odaklanma",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Öğretmen, beş yaşındaki Aslı’nın önünde iki özdeş oyun hamurundan birini yuvarlayıp ince uzun bir şerit haline getirir. Aslı şeride bakıp 'Bunda daha çok hamur var çünkü çok uzadı!' der; hamur tekrar top haline getirilirse aynı miktarın geri dönmeyeceğini düşünür.\nPiaget’nin bilişsel gelişim kuramına göre Aslı’nın bu yanıtı hangi dönemin hangi sınırlılıklarıyla açıklanır?",
+    "options": [
+      "Duyusal-motor dönem — Nesne sürekliliğinin kazanılmaması",
+      "Somut işlemler dönemi — Hipotetik düşünememe",
+      "Soyut işlemler dönemi — Ergen benmerkezciliği",
+      "İşlem öncesi dönem — Odaklanma ve tersine çevirememe",
+      "İşlem öncesi dönem — Çok yönlü sınıflama ve korunum"
+    ],
+    "correctIndex": 3,
+    "explanation": "Beş yaşındaki Aslı işlem öncesi dönemdedir (2–7 yaş). Yalnızca tek bir görsel boyuta (uzunluğa) takıldığı için odaklanma (centration) ve yapılan dönüşümü zihnen geri alamadığı için tersine çevirememe sınırlılığı yaşamaktadır; bu nedenle korunuma henüz ulaşamamıştır.",
+    "examHint": "Miktarın değiştiğini sanma = korunum yok; tek boyuta bakma = odaklanma; başa saramama = tersine çevirememe.",
+    "sourceLabel": "Ünite 2.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.1-2",
+    "unitId": "2.1",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Vygotsky · ZPD ve Özel Konuşma",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Anaokulu öğrencisi Kerem, zor bir yapbozu çözerken kendi kendine sesli biçimde 'Önce mavi köşeyi bulayım, düz kenarlar dışarıya gelsin' diye konuşur. Öğretmeni parçayı yerine kendisi koymak yerine 'Düz kenarlı başka hangi parça var?' diye ipucu verir; Kerem sonraki denemelerinde ipucu olmadan çözer.\nVygotsky’nin kuramına göre öğretmenin sunduğu geçici destek ve Kerem’in sesli konuşması sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Özümleme — Toplumsallaşmış konuşma",
+      "Yapı iskelesi (scaffolding) — Özel konuşma (private speech)",
+      "Dengeleme — Benmerkezci konuşma",
+      "İçsel konuşma — Uyumsama",
+      "Olgunlaşma — Koşullu tepki"
+    ],
+    "correctIndex": 1,
+    "explanation": "Öğretmenin yetkinlik arttıkça geri çektiği aşamalı ipucu desteği yapı iskelesi (scaffolding) olarak tanımlanır ve Yakınsal Gelişim Alanı (ZPD) içinde öğrenmeyi ilerletir. Vygotsky, çocuğun problem çözerken kendi davranışını yönlendirmek için yaptığı sesli konuşmayı sosyal yetersizlik değil, öz-düzenleme aracı olan özel konuşma sayar.",
+    "examHint": "Vygotsky’de sesli düşünme = özel konuşma (7 yaş civarında sessiz içsel konuşmaya dönüşür); Piaget’de = benmerkezci konuşmadır.",
+    "sourceLabel": "Ünite 2.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.1-3",
+    "unitId": "2.1",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Marcia · 4 Kimlik Statüsü",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Lise son sınıf öğrencisi Selin, mühendislik ve mimarlık arasındaki farkları araştırmak, meslek uzmanlarıyla görüşmek ve staj yapmak yerine, 'Bizim ailede herkes hukuk okur, başka seçenek düşünmedim; ben de doğrudan hukuk yazacağım.' demiştir.\nJames Marcia’nın kimlik statüleri modeline göre Selin aşağıdaki statülerden hangisindedir?",
+    "options": [
+      "Başarılı kimlik",
+      "Moratoryum (askıya alınmış kimlik)",
+      "Dağınık kimlik",
+      "Kimlik karmaşası (kriz +, bağlanma −)",
+      "İpotekli kimlik"
+    ],
+    "correctIndex": 4,
+    "explanation": "Selin herhangi bir sorgulama/araştırma (kriz −) yaşamadan ailesinin beklentisine doğrudan bağlanmıştır (bağlanma +); bu tablo Marcia’nın ipotekli kimlik statüsüdür. Başarılı kimlikte hem kriz hem bağlanma vardır; moratoryumda arayış sürer ama bağlanma henüz yoktur; dağınıkta ise ne arayış ne de bağlanma bulunur.",
+    "examHint": "Marcia’da tek tek kontrol et: Araştırma/Kriz var mı? Bağlanma var mı? Kriz (−), Bağlanma (+) = İpotekli.",
+    "sourceLabel": "Ünite 2.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.1-4",
+    "unitId": "2.1",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Bronfenbrenner · Ekolojik Sistemler",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "İlkokul öğrencisi Ece’nin sınıf öğretmeni, Ece’nin okuma isteğini artırmak amacıyla ailesiyle düzenli toplantılar yaparak evde ortak okuma rutini kurar. Aynı dönemde Ece’nin annesinin iş yerinde vardiya saatleri değiştiği için annenin eve geliş saati gecikir ve bu durum dolaylı olarak Ece’nin akşam çalışma düzenini etkiler.\nBronfenbrenner’ın ekolojik sistemler kuramına göre öğretmen–aile iş birliği ve annenin iş yeri vardiya değişikliği sırasıyla hangi sistemlerdedir?",
+    "options": [
+      "Mezosistem — Ekzosistem",
+      "Mikrosistem — Makrosistem",
+      "Ekzosistem — Kronosistem",
+      "Mezosistem — Makrosistem",
+      "Mikrosistem — Mezosistem"
+    ],
+    "correctIndex": 0,
+    "explanation": "Öğretmen ile ailenin (iki ayrı mikrosistemin) Ece yararına kurduğu etkileşim mezosistemdedir. Ece’nin doğrudan bulunmadığı hâlde annesinin iş yerindeki vardiya değişikliğinden dolaylı etkilenmesi ise ekzosistem örneğidir. Makrosistem kültür ve yasaları, kronosistem ise zaman ve tarihsel kırılmaları kapsar.",
+    "examHint": "İki yakın çevrenin ilişkisi = mezosistem; çocuğun bulunmadığı ortamın dolaylı etkisi = ekzosistem.",
+    "sourceLabel": "Ünite 2.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.1-5",
+    "unitId": "2.1",
+    "domainId": "2",
+    "type": "ayrim",
+    "topicTag": "Kohlberg · Freud · Bağlanma · Hazırbulunuşluk",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka & Ayrım",
+    "question": "Bir öğrenci, okulun devamsızlık kuralını 'Herkes kafasına göre gelirse okulda düzen kalmaz, kurallar herkes için eşit uygulanmalı.' gerekçesiyle savunmaktadır. Diğer taraftan sınıfındaki bir başka öğrenci, ince motor kasları kalem tutmaya biyolojik olarak uygun olmasına rağmen derse ilgi duymadığı ve ön bilgisi eksik olduğu için okuma-yazma etkinliğinde başarısız olmaktadır.\nBu iki durum sırasıyla aşağıdaki kavramlardan hangileriyle en doğru açıklanır?",
+    "options": [
+      "Evre 1 (İtaat-Ceza) — Büyüme yetersizliği",
+      "Evre 5 (Toplumsal Sözleşme) — Kritik dönem kaybı",
+      "Evre 4 (Kanun ve Düzen) — Hazırbulunuşluk eksikliği",
+      "Evre 3 (İyi Çocuk) — Olgunlaşma eksikliği",
+      "Evre 6 (Evrensel Etik) — Anal saplanma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kuralların toplumsal düzeni korumak için herkese eşit uygulanması gerektiği gerekçesi Kohlberg’in Geleneksel Düzey Evre 4 (Kanun ve Düzen) yönelimidir. İkinci öğrencide biyolojik olgunlaşma tam olduğu hâlde ilgi ve ön bilgi eksik olduğundan yaşanan sorun olgunlaşma değil hazırbulunuşluk eksikliğidir.",
+    "examHint": "Düzen/yasa vurgusu Evre 4; biyolojik yeterlik varken ön bilgi veya güdülenme eksiği hazırbulunuşluk eksikliğidir.",
+    "sourceLabel": "Ünite 2.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.2-1",
+    "unitId": "2.2",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Edimsel Koşullanma · Olumsuz Pekiştirme vs. Ceza",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir öğretmen, 'Bugünkü sınıf içi problemi hatasız çözen öğrenciler hafta sonu ek alıştırma ödevinden muaf tutulacak.' der. Bunun üzerine öğrenciler daha önce yapmadıkları kadar dikkatli çalışmaya ve soruları tamamlamaya başlar.\nEdimsel koşullanma açısından öğretmenin uyguladığı bu düzenek aşağıdakilerden hangisidir?",
+    "options": [
+      "I. Tip Ceza (Pozitif Ceza)",
+      "II. Tip Ceza (Negatif Ceza)",
+      "Olumlu pekiştirme",
+      "Klasik sönme",
+      "Olumsuz pekiştirme"
+    ],
+    "correctIndex": 4,
+    "explanation": "Hafta sonu ek alıştırma öğrenciler için itici bir uyarandır. Bu itici uyaran ortamdan kaldırılarak (−) problem çözme ve dikkatli çalışma davranışının sıklığı artırıldığı (↑) için süreç olumsuz pekiştirmedir. Ceza türlerinde davranışın sıklığı azalır; olumlu pekiştirmede ise hoşa giden bir uyaran eklenir.",
+    "examHint": "Önce etkiye bakın: Davranış artıyor mu (pekiştirme), azalıyor mu (ceza)? İtici uyaran çıkıyorsa (− / ↑) olumsuz pekiştirmedir.",
+    "sourceLabel": "Ünite 2.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.2-2",
+    "unitId": "2.2",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Klasik Koşullanma · Gölgeleme / Engelleme / Garcia",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir köpek önce zil sesini duyduktan sonra yiyecek verilerek zil sesine salya salgılamaya koşullandırılır. Haftalar sonra deneyci zil sesiyle birlikte bir de yeşil ışık yakarak yiyecek sunar; ancak köpek tek başına yeşil ışığa hiçbir koşullanma geliştirmez.\nKlasik koşullanma literatüründe ikinci uyaranın öğrenilememesi aşağıdakilerden hangisiyle açıklanır?",
+    "options": [
+      "Gölgeleme (overshadowing)",
+      "Duyusal ön koşullanma",
+      "Engelleme (blocking)",
+      "Kendiliğinden geri gelme",
+      "Garcia etkisi (olumsuz tat kaçınması)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Birinci uyaran (zil) koşulsuz uyarana önceden koşullandığı için yiyeceği zaten haber vermekte, dolayısıyla sonradan eklenen ikinci uyaran (ışık) bilgi değeri taşımadığı için koşullanamamaktadır; bu olgu engellemedir (blocking). Gölgeleme ise iki nötr uyaranın en başta aynı anda sunulup daha güçlü olanın baskın çıkmasıdır.",
+    "examHint": "İki uyaran baştan birlikteyse gölgeleme; biri önceden koşullandıktan sonra diğeri ekleniyorsa engellemedir.",
+    "sourceLabel": "Ünite 2.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.2-3",
+    "unitId": "2.2",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Premack İlkesi · Kademeli Yaklaşma · Zincirleme",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Üçüncü sınıf öğretmeni, okumaktan kaçınan ancak resim çizmeyi çok seven Mert’e 'Önce bu iki sayfalık hikâyeyi okuyup özetle, hemen ardından yarım saat serbest resim çizebilirsin.' der. Aynı sınıftaki başka bir öğrenciye ise kendi başına diş fırçalama becerisini öğretirken fırçayı ıslatma, macun sürme, fırçalama ve çalkalama adımlarını sırayla birleştirir.\nBu iki uygulama sırasıyla hangi edimsel teknikleri örnekler?",
+    "options": [
+      "Premack ilkesi — Zincirleme",
+      "Kademeli yaklaşma — Premack ilkesi",
+      "Zıt tepki — Eşik yöntemi",
+      "Değişken oranlı tarife — Sönme",
+      "Kaçınma öğrenmesi — Gölgeleme"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sevilen yüksek olasılıklı etkinliği (resim çizme) daha az sevilen etkinliği (okuma) pekiştirmek için kullanmak Premack ilkesidir (büyükanne kuralı). Birden fazla alt beceriyi belirli sırada birleştirerek karmaşık bir beceri oluşturmak ise zincirlemedir (chaining). Kademeli yaklaşma ise tek bir yeni davranışa adım adım yaklaşan tepkileri pekiştirmektir.",
+    "examHint": "“Önce istemediğini yap, sonra sevdiğini” = Premack; birden çok alt adımın sıralı birleşimi = zincirleme.",
+    "sourceLabel": "Ünite 2.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.2-4",
+    "unitId": "2.2",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Tolman · Gizil Öğrenme ve Bilişsel Harita",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Yeni taşındığı mahalleyi haftalar boyunca hiçbir ödül beklentisi olmadan dolaşan bir öğrenci, acil bir gün en yakın nöbetçi eczaneye gitmesi gerektiğinde daha önce hiç denemediği kestirme bir ara sokaktan doğrudan eczaneye ulaşır.\nÖğrenmenin pekiştireç olmadan gerçekleşip ihtiyaç anında performansa dönüşmesi aşağıdaki kuramcılardan hangisinin hangi kavramıyla açıklanır?",
+    "options": [
+      "Skinner — Değişken aralıklı pekiştirme",
+      "Guthrie — Bıktırma (yorma) yöntemi",
+      "Pavlov — Üst düzey koşullanma",
+      "Tolman — Gizil öğrenme ve bilişsel harita",
+      "Watson — Zamansal bitişiklik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tolman ve Honzik’in (1930) labirent deneylerinde gösterdiği üzere, canlılar ödül almadan da çevrenin zihinsel bir temsilini (bilişsel harita) oluşturabilir; bu bilgi güdülenme veya ihtiyaç doğana dek gizil (örtük) kalır ve gerektiğinde kestirme yoldan performansa dökülür. Skinner’a göre pekiştireç davranış sıklığını artıran temel mekanizmadır.",
+    "examHint": "Ödülsüz edinim + ihtiyaç/ödül anında birden ortaya çıkan kestirme çözüm = Tolman (gizil öğrenme & bilişsel harita).",
+    "sourceLabel": "Ünite 2.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.2-5",
+    "unitId": "2.2",
+    "domainId": "2",
+    "type": "ayrim",
+    "topicTag": "Bandura · Gestalt · Pekiştirme Tarifeleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Karşılaştırmalı Analiz",
+    "question": "Bir matematik öğretmeni, tahtada hata yapsa da strateji geliştirip soruyu çözen orta düzeydeki bir öğrenciyi sınıf önünde takdir eder. Bu olayı izleyen kaygılı bir öğrenci, kendi defterinde soru çözmeye cesaret eder. Aynı öğretmen, öğrenme materyalindeki bilinmeyen değişkenleri tek bir renkle, sabit sayıları ise farklı bir renkle kodlayarak sunar.\nBu iki uygulama sırasıyla hangi mekanizmaları devreye sokar?",
+    "options": [
+      "Doğrudan pekiştirme — Gestalt Tamamlama Yasası",
+      "Dolaylı pekiştirme — Gestalt Benzerlik Yasası",
+      "Öz-pekiştirme — Gestalt Süreklilik Yasası",
+      "Sürekli pekiştirme — Klasik genelleme",
+      "Geri koşullanma — Prägnanz Yasası"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kendisine benzer bir akranın çabasının takdir edildiğini izleyerek deneme eğiliminin artması Bandura’nın dolaylı pekiştirme mekanizmasıdır. Benzer işlevdeki değişkenleri aynı renkle, sabit sayıları farklı renkle gruplamak ise Gestalt algısal örgütleme yasalarından Benzerlik Yasası’na dayanır.",
+    "examHint": "Başkasının ödülünü izleyip davranışı artırmak dolaylı pekiştirme; ortak renk/biçimle gruplamak Benzerlik Yasası’dır.",
+    "sourceLabel": "Ünite 2.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.3-1",
+    "unitId": "2.3",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Bilişsel Yük · Bölünmüş Dikkat vs. Gereksizlik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir biyoloji öğretmeni, tek başına eksiksiz ve anlaşılır bir kan dolaşımı şemasının yanına şemadaki her bilgiyi kelimesi kelimesine tekrar eden uzun bir paragraf koyup aynı metni sesli olarak okur. Öğrenciler dikkatlerini toplayamadıklarını ve konuyu kavrayamadıklarını belirtir.\nBilişsel Yük Kuramı’na göre bu slayttaki temel sorun ve doğru tasarım çözümü aşağıdakilerden hangisidir?",
+    "options": [
+      "Gereksizlik etkisi — Tekrar eden yazılı metin paragrafını çıkarmak",
+      "Bölünmüş dikkat etkisi — Paragrafı şemadan uzaklaştırmak",
+      "Asıl yükün düşüklüğü — Slayta daha fazla süsleyici ikon eklemek",
+      "Etkili yük fazlalığı — Öğrencilerin ön bilgisini azaltmak",
+      "Uzmanlık tersine dönme — Acemilerden tüm şemaları gizlemek"
+    ],
+    "correctIndex": 0,
+    "explanation": "İki bilgi kaynağı kendi başına tam anlaşılır olduğu hâlde aynı bilginin ikinci kez eksiksiz sunulması gereksizlik etkisidir (redundancy) ve çalışma belleğini gereksiz dışsal yükle tüketir. Çözüm, kaynakları birleştirmek değil tekrar eden kaynağı çıkarmaktır. Bölünmüş dikkatte ise kaynaklar tek başına anlaşılamadığı için birleştirilmeleri gerekir.",
+    "examHint": "Kaynaklar tek başına anlaşılmıyorsa bölünmüş dikkat (birleştir); aynı bilgi tekrarlanıyorsa gereksizlik (çıkar).",
+    "sourceLabel": "Ünite 2.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.3-2",
+    "unitId": "2.3",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Ket Vurma · Seri Pozisyon Etkisi",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Üçüncü sınıf öğretmenliği yapan Elif, geçen yıl kullandığı öğrenci numarasını hâlâ aklında tuttuğu için yeni atandığı okuldaki sınıfın numarasını söylerken sık sık eski numarayı telaffuz etmektedir. Aynı hafta bir arkadaşı ise 20 kelimelik bir listeyi okuduğunda ilk üç ve son üç kelimeyi kolayca hatırlamış, ortadakilerin çoğunu unutmuştur.\nBu iki örnek sırasıyla hangi bellek olgularını yansıtır?",
+    "options": [
+      "Geriye ket vurma — İz bozulması",
+      "İleriye ket vurma — İkili kodlama",
+      "Geriye ket vurma — Öncelik–sonralık etkisi",
+      "Koruyucu tekrar — Çalışma belleği doygunluğu",
+      "İleriye ket vurma — Öncelik–sonralık (seri pozisyon) etkisi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Eski öğrenmenin yeni öğrenmenin hatırlanmasını engellemesi (eski → yeni) ileriye ket vurmadır. Uzun bir listede baştaki öğelerin uzun süreli belleğe geçişle (öncelik), sondakilerin çalışma belleğinde taze kalışla (sonralık) daha iyi hatırlanıp ortadakilerin unutulması ise seri pozisyon (öncelik–sonralık) etkisidir.",
+    "examHint": "Yeni bilgi unutuluyorsa ileriye ket vurma, eski bilgi unutuluyorsa geriye ket vurmadır; baş+son hatırlama = seri pozisyon.",
+    "sourceLabel": "Ünite 2.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.3-3",
+    "unitId": "2.3",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Weiner · Yükleme Kuramı",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Deneme sınavında düşük puan alan lise öğrencisi Can, 'Benim sayısal zekâm doğuştan yok, ne kadar çalışsam da değişmez.' diyerek ertesi haftaki derslere katılmaktan vazgeçer. Öğretmeni ise 'Önceki ünitede formülleri doğru kurmuştun; bu kez aralıklı tekrar yapmadan sadece okuyarak hazırlandığın için sorular karıştı.' geri bildirimini verir.\nÖğretmen, Can’ın yükleme örüntüsünü Weiner’in hangi boyutlarına taşımaya çalışmaktadır?",
+    "options": [
+      "Dışsal — Kalıcı — Kontrolsüz",
+      "İçsel — Kalıcı — Kontrolsüz",
+      "İçsel — Geçici — Kontrol edilebilir",
+      "Dışsal — Geçici — Kontrolsüz",
+      "İçsel — Kalıcı — Kontrol edilebilir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Can başarısızlığını yeteneksizliğe bağladığında içsel, kalıcı ve kontrolsüz bir yükleme yaparak öğrenilmiş çaresizlik üretmektedir. Öğretmenin strateji ve çalışma yöntemine vurgu yapan geri bildirimi ise nedeni yine öğrenciye bağlı (içsel), değişebilir (geçici) ve öğrencinin müdahale edebileceği (kontrol edilebilir) bir zemine taşır.",
+    "examHint": "Çaba/strateji = içsel + geçici + kontrol edilebilir; doğuştan yetenek = içsel + kalıcı + kontrolsüz (çaresizlik riski).",
+    "sourceLabel": "Ünite 2.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.3-4",
+    "unitId": "2.3",
+    "domainId": "2",
+    "type": "ayrim",
+    "topicTag": "Gagné · 5 Öğrenme Ürünü",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Bir öğrenci derste (I) $z$ ve $T$ standart puan formüllerini uygulayarak verilen bir dağılımda puan hesaplamakta, (II) zor metinleri okurken önemli kavramları kendi zihin haritasında özetleyerek öğrenme sürecini yönetmektedir.\nGagné’nin beş öğrenme ürünü sınıflamasına göre (I) ve (II) sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Sözel bilgi — Tutumlar",
+      "Zihinsel beceriler — Bilişsel stratejiler",
+      "Psikomotor beceriler — Zihinsel beceriler",
+      "Bilişsel stratejiler — Sözel bilgi",
+      "Tutumlar — Psikomotor beceriler"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dışsal bir kuralı veya formülü ($z$, $T$ hesaplama) uygulamak Gagné’nin zihinsel beceriler (kural kullanma / problem çözme) kategorisidir. Bireyin kendi öğrenme, dikkat ve hatırlama sürecini yönetmek için zihin haritası seçip uygulaması ise bilişsel strateji örneğidir. Sözel bilgi 'ne?' olgularını, tutum ise davranış tercihlerini kapsar.",
+    "examHint": "Formül/kural uygulama = zihinsel beceri; kendi öğrenmesini planlama ve izleme = bilişsel strateji.",
+    "sourceLabel": "Ünite 2.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-2.3-5",
+    "unitId": "2.3",
+    "domainId": "2",
+    "type": "yorum",
+    "topicTag": "Uzmanlık Tersine Dönme · Rehberliği Azaltma",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kuramsal Yorum",
+    "question": "Bir programlama dersi, dönemin başında her satırı ayrıntılı açıklanan çözümlü örneklerle sunulduğunda acemi öğrencilerin sınav başarısını belirgin biçimde artırır. Ancak aynı ayrıntılı satır satır açıklamalar dönem sonunda ileri düzey öğrencilere verildiğinde bu öğrencilerin çözüm süresini uzatır ve performansını düşürür.\nKalyuga, Ayres, Chandler ve Sweller’ın (2003) çalışmasına göre bu olgu ve gerektirdiği öğretim ilkesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Koruyucu tekrar etkisi — Tekrar sayısını artırmak",
+      "Modalite etkisi — Tüm açıklamaları yalnızca metinle vermek",
+      "İkili kodlama etkisi — Görsel şemaları kaldırmak",
+      "Uzmanlık tersine dönme etkisi — Rehberliği kademeli olarak azaltmak",
+      "Öz-belirleme etkisi — Özerkliği tamamen kısıtlamak"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acemiler için şema kurmayı kolaylaştıran ayrıntılı rehberlik, uzmanlaşan öğrencide otomatikleşmiş bilgiyle çakışarak gereksiz konu dışı yük üretir; buna uzmanlık tersine dönme etkisi (expertise reversal effect) denir. Doğru tasarım, rehberliği azaltma ilkesi (guidance-fading) uyarınca tam çözümlü örnekten tamamlama problemine ve bağımsız çözüme geçmektir.",
+    "examHint": "Acemide işe yarayan yoğun rehberliğin uzmanda performansı düşürmesi = uzmanlık tersine dönme etkisi.",
+    "sourceLabel": "Ünite 2.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.1-1",
+    "unitId": "3.1",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "Posner · Program Türleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir ortaokulun öğretim programında \"öğrenciler farklı görüşlere saygı duyar ve eleştirel soru sorar\" kazanımı yer almasına rağmen, bir öğretmen sınav süresini gerekçe göstererek tartışma etkinliklerini tamamen atlamaktadır. Ayrıca derste kitaptaki cümleyi aynen tekrar eden öğrencileri övmekte, itiraz eden öğrencilerin ise sözünü kesmektedir.\n\nGeorge Posner’ın sınıflamasına göre bu durumda öğretmenin tartışma etkinliklerini atlayarak dışarıda bırakması ve sınıf iklimiyle itaat tutumunu pekiştirmesi sırasıyla hangi program türlerine örnektir?",
+    "options": [
+      "Ekstra program — İşlevsel program",
+      "Resmî program — İhmal edilen program",
+      "İhmal edilen program — Örtük program",
+      "İşlevsel program — Ekstra program",
+      "Örtük program — Resmî program"
+    ],
+    "correctIndex": 2,
+    "explanation": "Öğretmenin kazanımda yer aldığı hâlde bilinçli ya da bilinçsiz olarak öğretmediği ve atladığı tartışma etkinlikleri ihmal edilen (geçersiz) programı (Eisner, 1979) oluşturur. Yazılı olmayan sınıf iklimi, söz kesme ve ezberi ödüllendirme yoluyla itaat tutumunun kendiliğinden öğrenilmesi ise örtük (gizil) programdır. İşlevsel program fiilen işlenen kısmı, ekstra program ise ders dışı planlı etkinlikleri ifade ettiği için diğer seçenekler elenir.",
+    "examHint": "Sınavda \"bilinçli/bilinçsiz atlanan konu\" ihmal edilen, \"iklim ve tutumla gizil öğrenilen değer/itaat\" örtük programdır.",
+    "sourceLabel": "Ünite 3.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.1-2",
+    "unitId": "3.1",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "Tyler vs. Taba Modeli",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir il millî eğitim müdürlüğündeki program ekibi, yeni hazırlanacak yerel çevre eğitimi dersi için iki farklı yol tartışmaktadır. Birinci grup, işe öğrencilerin hazırbulunuşluğunu doğrudan gözlemleyen sınıf öğretmenlerinin ihtiyaç tespitiyle başlanmasını ve içeriğin bilimsel geçerlik kontrolünü de öğretmenlerin yapmasını savunmaktadır. İkinci grup ise merkezdeki uzman kurulun öğrenci, toplum ve konu alanından aday amaçlar toplayıp bunları felsefe ve psikoloji süzgeçlerinden geçirmesini önermektedir.\n\nBu iki grubun savunduğu program geliştirme modelleri sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Taba Modeli — Tyler Modeli",
+      "Tyler Modeli — Wheeler Modeli",
+      "Hunkins Modeli — Taba Modeli",
+      "Oliva Modeli — Kerr Modeli",
+      "Taba–Tyler Modeli — Provus Modeli"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hilda Taba (1962) programı uygulayıcıların, yani öğretmenlerin aşağıdan yukarıya (tümevarımcı) geliştirmesini savunur; ilk adımı ihtiyaç tespitidir ve içerik seçiminde geçerlik/anlamlılık kontrolü vurgulanır. Ralph Tyler (1949) ise yukarıdan aşağıya rasyonel akışla öğrenci, toplum ve konu alanı kaynaklarından aday amaçlar çıkarıp felsefe ve psikoloji süzgeçlerinden geçirir. Wheeler değerlendirmeyi dairesel kılar; Hunkins sürdürme aşamasını ekler.",
+    "examHint": "Soru kökünde \"öğretmenler geliştirir / tümevarım\" varsa Taba, \"3 kaynak + 2 süzgeç\" varsa Tyler aranır.",
+    "sourceLabel": "Ünite 3.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.1-3",
+    "unitId": "3.1",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "CIPP · Değerlendirme Modelleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir üniversite, açtığı uzaktan öğretmenlik sertifika programının etkililiğini incelerken dört aşamalı bir rapor hazırlamaktadır: Önce bölgedeki öğretmen adaylarının erişim sorunları ve ihtiyaçları sorgulanmış, ardından seçilen çevrimiçi araçların ve bütçenin yeterliği gözden geçirilmiştir. Dönem içinde canlı derslere katılım ve teknik aksaklıklar izlenmiş, dönem sonunda ise mezunların sınıf içi başarı düzeyleri ölçülmüştür.\n\nÜniversitenin kullandığı bu program değerlendirme modeli aşağıdakilerden hangisidir?",
+    "options": [
+      "Tyler’ın Hedefe Dayalı Değerlendirme Modeli",
+      "Eisner’ın Eğitsel Eleştiri ve Uzmanlık Modeli",
+      "Provus’un Farklar Yaklaşımı Modeli",
+      "Stake’in İhtiyaca Cevap Verici Modeli",
+      "Stufflebeam’in CIPP Değerlendirme Modeli"
+    ],
+    "correctIndex": 4,
+    "explanation": "Stufflebeam’in CIPP (1966/1971) modeli yönetici kararlarını beslemek için sırasıyla Bağlam (ihtiyaç/sorun), Girdi (kaynak, bütçe, strateji), Süreç (uygulama içi aksaklıklar) ve Ürün (nihai çıktı/başarı) değerlendirmesi yapar. Provus standart ile performans arasındaki farka (discrepancy), Eisner nitel sanat eleştirisi geleneğine, Tyler ise yalnızca ön test–son test hedef erişisine odaklanır.",
+    "examHint": "İhtiyaç + kaynak + uygulama izleme + çıktı dörtlüsünü gördüğünüzde doğrudan CIPP modelini seçin.",
+    "sourceLabel": "Ünite 3.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.1-4",
+    "unitId": "3.1",
+    "domainId": "3",
+    "type": "ayrim",
+    "topicTag": "Program Tasarım Yaklaşımları",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Aşağıdakilerden hangisi program geliştirmede kullanılan \"sorun merkezli\" tasarım yaklaşımının, \"konu merkezli\" ve \"öğrenen merkezli\" tasarımlardan temel farkını en doğru biçimde ifade eder?",
+    "options": [
+      "Ders içeriklerini her yıl öğrencinin anlık ilgilerine göre sıfırdan oluşturması ve hiçbir plan yapmaması",
+      "Odağını bireysel ilgiden veya akademik disiplinden alıp gerçek yaşam ve toplum sorunlarının çözümüne yöneltmesi",
+      "Öğretim programını yalnızca bilim dallarının kendi içindeki mantıksal bütünlüğe göre yapılandırması",
+      "Programın tek bir ders saati için yazılan en dar kapsamlı uygulama planı olarak tanımlanması",
+      "Değerlendirmeyi yalnızca mesleki iş ve görev analizine dayalı mezun izleme anketleriyle sınırlaması"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sorun merkezli (problem-centered) tasarımlar, odağı soyut akademik disiplinlerden (konu merkezli) ve salt bireysel ilgi/yeteneklerden (öğrenen merkezli) alarak toplumun gerçek yaşam sorunlarına ve toplumsal kalkınmaya taşır. İlk seçenek yaşantı merkezli öğrenen tasarımına, üçüncü seçenek konu merkezli tasarıma, dördüncü seçenek ders programına, beşinci seçenek ise mesleki-teknik yeterlik modellerine aittir.",
+    "examHint": "Konu = bilgi disiplini; Öğrenen = ilgi/ihtiyaç; Sorun = toplumsal ve gerçek yaşam problemi.",
+    "sourceLabel": "Ünite 3.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.1-5",
+    "unitId": "3.1",
+    "domainId": "3",
+    "type": "yorum",
+    "topicTag": "Hunkins · Oliva · Program Modelleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Öncüllü Yorum",
+    "question": "Program geliştirme modellerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Hunkins modelinde süreç değerlendirmeyle bitmez; programın zamanla \"yamalı bohça\" hâline gelmemesi için sürdürülmesi safhası eklenir.\nII. Peter Oliva’nın 12 bileşenli modeli, program alt modeli ile öğretim alt modelini tek bir sürekli geri besleme ağında bütünleştirir.\nIII. Sezgin ve Mahiroğlu’nun mesleki-teknik modellerinde başlangıç noktası felsefe süzgeci yerine doğrudan iş ve görev analizidir.",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I, II ve III",
+      "II ve III"
+    ],
+    "correctIndex": 3,
+    "explanation": "Üç öncül de doğrudur: Francis Hunkins (1980) her aşamada dönüt–düzeltme ile en sona programın sürdürülmesi safhasını ekler; Peter Oliva (1982/1992) 1–4 ve 12. bileşenlerde programı, 5–11. bileşenlerde öğretimi kapsayarak iki alt modeli birleştirir; Davies, Sezgin ve Mahiroğlu’nun yeterliğe dayalı mesleki modellerinde ise süreç doğrudan iş tanımı ve iş/görev analiziyle başlatılır.",
+    "examHint": "\"Programın sürdürülmesi\" Hunkins’in, \"12 bileşen + iki alt model\" Oliva’nın, \"iş/görev analizi\" mesleki modellerin imza özelliğidir.",
+    "sourceLabel": "Ünite 3.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.2-1",
+    "unitId": "3.2",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "Delphi vs. Progel (DACUM)",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir meslek odası, piyasada acilen ihtiyaç duyulan \"Güneş Enerjisi Panel Montaj Teknisyeni\" sertifika programı için atölye ustalarını iş ortamında iki günlüğüne yüz yüze toplayarak temel iş adımlarını ve beceri listesini hızla çıkarmıştır. Buna karşılık bir bakanlık kurulu, 10 yıl sonraki yapay zekâ okuryazarlığı standartlarını belirlemek için farklı şehirlerdeki akademisyenlere ardışık anketler göndermiş ve uzmanların birbirinden etkilenmesini önlemiştir.\n\nBu iki kurumun kullandığı ihtiyaç belirleme teknikleri sırasıyla hangileridir?",
+    "options": [
+      "Meslek–İş Analizi — Gözlem Tekniği",
+      "Progel (DACUM) — Delphi Tekniği",
+      "Delphi Tekniği — Progel (DACUM)",
+      "Progel (DACUM) — Meslek–İş Analizi",
+      "Betimsel Yaklaşım — Demokratik Yaklaşım"
+    ],
+    "correctIndex": 1,
+    "explanation": "Deneyimli ustalarla işin yapıldığı ortamda yüz yüze ve kısa sürede mesleğin tanımı ile beceri adımlarını çıkarma tekniği Progel (DACUM)’dır. Alan uzmanlarını bir araya getirmeden, prima-donna (baskın kişi) etkisini önlemek amacıyla ardışık anketlerle gelecek standartlarında uzlaşma sağlama tekniği ise Delphi’dir. Meslek–İş Analizi çok daha uzun süren ve bilişsel-duyuşsal-psikomotor tüm boyutları ayrıntılı çözen tekniktir.",
+    "examHint": "\"Yüz yüze + atölye + hızlı\" Progel; \"bir araya gelmeden + anket + gelecek tahmini\" Delphi.",
+    "sourceLabel": "Ünite 3.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.2-2",
+    "unitId": "3.2",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "Yenilenmiş Bloom Taksonomisi",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir fen bilimleri öğretmeni, öğrencilerine \"Verilen iki farklı haber grafiğindeki ölçek hatalarını tespit edip hangi grafiğin daha güvenilir olduğunu bilimsel ölçütlere dayanarak gerekçeli biçimde seçer\" kazanımını yazmıştır.\n\nAnderson ve Krathwohl’un (2001) Yenilenmiş Bloom Taksonomisi’ne göre bu kazanım sırasıyla hangi bilişsel süreç basamaklarını ve bilgi boyutunu yoklamaktadır?",
+    "options": [
+      "Anlama ve Uygulama — Olgusal bilgi",
+      "Uygulama ve Çözümleme — İşlemsel bilgi",
+      "Çözümleme ve Yaratma — Biliş üstü bilgi",
+      "Çözümleme ve Değerlendirme — Kavramsal bilgi",
+      "Hatırlama ve Değerlendirme — Olgusal bilgi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Grafikteki ölçek hatalarını öğelerine ayırarak tespit etme Çözümleme (Analiz), bilimsel ölçütlere göre hangisinin daha güvenilir olduğuna gerekçeli karar verme ise Değerlendirme basamağıdır. İlkeler, ölçütler ve genellemeler arası ilişkilere dayandığı için bilgi boyutu Kavramsal bilgidir. Yaratma özgün yeni bir ürün üretmeyi gerektirirdi; burada iki mevcut grafik arasında yargılama yapılmaktadır.",
+    "examHint": "2001 Bloom’da 5. basamak Değerlendirme (ölçütlü yargı), 6. basamak Yaratmadır (özgün yeni ürün).",
+    "sourceLabel": "Ünite 3.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.2-3",
+    "unitId": "3.2",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "Piramitsel vs. Çekirdek İçerik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "İki farklı lisans programı incelendiğinde her ikisinde de öğrencilerin ilk yıl aynı ortak temel dersleri aldığı görülmektedir. Ancak A programında öğrencilerin ilerleyeceği uzmanlaşma dalı en baştan sabittir ve ilerleyen yıllarda kapsam daralırken tek alanda derinleşme artmaktadır. B programında ise ortak temel tamamlandıktan sonra öğrenci uzmanlaşacağı alanı kendisi seçebilmekte, isterse yandal veya çift anadalla birden fazla alanda derinleşebilmektedir.\n\nBu iki programın içerik düzenleme yaklaşımları sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Piramitsel yaklaşım — Çekirdek yaklaşım",
+      "Çekirdek yaklaşım — Piramitsel yaklaşım",
+      "Modüler yaklaşım — Doğrusal yaklaşım",
+      "Sarmal yaklaşım — Tematik yaklaşım",
+      "Konu ağı–proje yaklaşımı — Sorgulama merkezli yaklaşım"
+    ],
+    "correctIndex": 0,
+    "explanation": "Piramitsel yaklaşımda ilk yıl ortak tabanlı derslerin ardından kapsam daralıp ayrıntı artar; uzmanlaşma alanı baştan sabittir ve esneklik yoktur (örn. klasik mühendislik). Çekirdek yaklaşımda ise ortak temel sonrasında direksiyon öğrenciye geçer ve birden fazla alanda uzmanlaşmaya (yandal/çift anadal) izin verilir. Modülerde ön koşul yoktur; sarmalda eski konular tekrar edilerek genişletilir.",
+    "examHint": "İlk yıl ortak taban + baştan sabit tek uzmanlık = Piramitsel; ortak taban + seçilebilir esnek uzmanlık = Çekirdek.",
+    "sourceLabel": "Ünite 3.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.2-4",
+    "unitId": "3.2",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "Krathwohl · Duyuşsal Alan",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir öğrenci okulda başlatılan sıfır atık projesini önce sınıfça dinlemiş, ardından gönüllü olarak toplama kutularının hazırlanmasına katılmıştır. Daha sonra boş zamanlarında arkadaşlarını bilinçlendirmek için afiş hazırlamış, sonunda ise okul dışında ve ev yaşamında da tüm tüketim alışkanlıklarını geri dönüşüm ilkesine göre sürdürerek bunu kalıcı bir yaşam biçimi hâline getirmiştir.\n\nÖğrencinin ev ve okul dışındaki yaşamında geri dönüşümü kalıcı yaşam biçimi hâline getirmesi, Krathwohl ve arkadaşlarının (1964) Duyuşsal Alan Taksonomisi’nde hangi basamağa karşılık gelir?",
+    "options": [
+      "Alma",
+      "Tepkide bulunma",
+      "Değer verme",
+      "Örgütleme",
+      "Kişilik hâline getirme"
+    ],
+    "correctIndex": 4,
+    "explanation": "Krathwohl vd. (1964) duyuşsal alanında dinleme Alma, gönüllü katılma Tepkide Bulunma, başka işlere yeğleyip zaman ayırma Değer Verme, değerleri birleştirip savunmaya dönüştürme Örgütleme, davranışı tutarlı ve kalıcı bir yaşam biçimi/karakter hâline getirme ise en üst basamak olan Kişilik Hâline Getirme (İçselleştirme) aşamasıdır.",
+    "examHint": "Duyuşsal alanda \"tutarlı, her ortamda, yaşam biçimi hâline gelmiş davranış\" ifadesi doğrudan Kişilik Hâline Getirme işaretidir.",
+    "sourceLabel": "Ünite 3.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-3.2-5",
+    "unitId": "3.2",
+    "domainId": "3",
+    "type": "ayrim",
+    "topicTag": "Simpson · İçerik Düzenleme",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Simpson’ın (1972) özgün yedi basamaklı psikomotor alan taksonomisinde, \"becerinin artık otomatikleşmiş ve hızlı biçimde sergilendiği karmaşık uzmanlık aşamasının hemen ardından, bu becerinin beklenmedik ve yeni bir koşula uyarlanarak değiştirilmesi\" hangi basamağı tanımlar?",
+    "options": [
+      "Kılavuzla yapma",
+      "Mekanizma (beceri hâline getirme)",
+      "Duruma uydurma (uyarlama)",
+      "Kurulma",
+      "Yaratma (özgünleştirme)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Simpson’ın (1972) yedi basamağı sırasıyla Algılama, Kurulma, Kılavuzla Yapma, Mekanizma, Karmaşık Açık Tepki, Duruma Uydurma (Uyarlama) ve Yaratma (Özgünleştirme) şeklindedir. Mevcut usta beceriyi yeni veya beklenmedik bir koşula değiştirerek aktarmak 6. basamak olan Duruma Uydurma’dır; tamamen sıfırdan özgün bir hareket/teknik üretmek ise 7. basamak olan Yaratma’dır.",
+    "examHint": "Mevcut beceriyi yeni koşula değiştirmek = Uyarlama; tamamen yeni/özgün beceri üretmek = Yaratma.",
+    "sourceLabel": "Ünite 3.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.1-1",
+    "unitId": "4.1",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Sunuş vs. Düz Anlatım",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir tarih öğretmeni, ünitenin başında \"Devlet ve Yönetim Biçimleri\" başlığını tahtaya yazıp öğrencilerin önceki dersten hatırladıkları kavramlarla bağlantı kuran görsel bir kavram haritası sunmuştur. Ardından temel ilkeyi tanımlayıp alt kavramlara inmiş, olumlu ve olumsuz örnekleri karşılaştırarak ders boyunca soru-cevap yoluyla öğrencilerin kendi çevrelerinden örnekler üretmesini sağlamıştır.\n\nBu dersin \"monoton düz anlatım\" yerine Ausubel’in Sunuş yoluyla öğretim stratejisi sayılmasını sağlayan temel özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "Öğretmenin konuyu tamamen öğrencilerin kendi deneyimleriyle keşfetmesine bırakması",
+      "Derste yalnızca öğrencilerin hipotez kurarak veri toplamasına izin verilmesi",
+      "Konunun sınıf dışı gezi-gözlem ve proje çalışmalarıyla yürütülmesi",
+      "Ön düzenleyiciler, bol olumlu/zıt örnek ve yoğun etkileşimle anlamlı öğrenmenin kurulması",
+      "Tüm öğrencilerin aynı hızda çalışabilmesi için izleme ve ek öğretim testi uygulanması"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ausubel’in Sunuş yoluyla öğretim stratejisi ezberci düz anlatımdan farklı olarak anlamlı öğrenmeyi hedefler. Bunun üç temel şartı ön düzenleyici (advance organizer) kavram haritalarıyla ön bilgileri bağlamak, genelden özele bol olumlu/zıt örnek sunmak ve süreç boyunca öğretmen–öğrenci etkileşimini (soru-cevap, öğrenci örneği) canlı tutmaktır. İlk iki seçenek Buluş ve Araştırma–İnceleme, son seçenek Tam Öğrenmedir.",
+    "examHint": "ÖSYM tuzağı: Sunuş ≠ Düz anlatım. Ön düzenleyici + örnek/zıt örnek + etkileşim varsa Sunuş stratejisidir.",
+    "sourceLabel": "Ünite 4.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.1-2",
+    "unitId": "4.1",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Buluş vs. Araştırma–İnceleme",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir fizik öğretmeni \"Maddeler ısındıkça genleşir\" ilkesini baştan söylemek yerine, önce oda sıcaklığındaki metal küreyi halkadan geçirmiş; küreyi ısıttığında geçmediğini, soğuttuğunda ise yeniden geçtiğini göstermiştir. Ardından yönlendirici sorularla öğrencilerin ortak ilişkiyi fark edip genellemeye kendilerinin ulaşmasını sağlamıştır.\n\nÖğretmenin bu uygulaması hangi öğretim stratejisi ve akıl yürütme yönüne dayanmaktadır?",
+    "options": [
+      "Sunuş yoluyla öğretim — Tümdengelim",
+      "Araştırma–inceleme yoluyla öğretim — Yalnızca tümdengelim",
+      "Buluş yoluyla öğretim — Tümevarım",
+      "Sunuş yoluyla öğretim — Analoji",
+      "Buluş yoluyla öğretim — Tümdengelim"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kuralı başta vermeden örnek olan ve örnek olmayan (zıt) durumları ardışık sunup yönlendirici sorularla ilkeyi öğrenciye buldurmak Jerome Bruner’in (yapılandırılmış/rehberli) Buluş yoluyla öğretim stratejisidir. Özel gözlemlerden genel ilkeye gidildiği için akıl yürütme yönü tümevarımdır. Sunuşta genelden özele tümdengelim, Araştırma–İncelemede ise bilimsel hipotez-veri-sınama döngüsü kullanılır.",
+    "examHint": "Öğretmen kuralı bilir + örnek/zıt örnekle sezdirir = Buluş (tümevarım).",
+    "sourceLabel": "Ünite 4.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.1-3",
+    "unitId": "4.1",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Öğretim İlkeleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir ilkokul öğretmeni birinci sınıfta toplama işlemini işlerken soyut rakam sembollerine geçmeden önce sayı boncukları ve gerçek fasulye taneleri kullandırmıştır. Haftanın sonunda ise öğrencilere aileleriyle markete gidip iki ürünün toplam tutarını ve para üstünü hesaplama görevi vermiştir.\n\nÖğretmenin sınıfta sayı boncuğu kullanması ve eve market alışverişi görevi vermesi sırasıyla hangi öğretim ilkeleriyle doğrudan ilişkilidir?",
+    "options": [
+      "Yakından uzağa — Güncellik (aktüalite)",
+      "Somuttan soyuta — Yaşama yakınlık (hayatilik)",
+      "Açıklık (alenilik) — Ekonomiklik",
+      "Bilinenden bilinmeyene — Bütünlük",
+      "Kolaydan zora — Sosyallik"
+    ],
+    "correctIndex": 1,
+    "explanation": "İlkokul çağındaki öğrencilere soyut sayı kavramını dokunulabilir nesnelerle (boncuk, fasulye) kavratıp sonra sembollere geçmek somuttan soyuta ilkesidir. Öğrenilen beceriyi gerçek günlük yaşam işinde (market alışverişinde para üstü hesaplama) işlevsel hâle getirmek ise yaşama yakınlık (hayatilik) ilkesidir. Güncellik ise o haftanın haber ve güncel olaylarını derse taşımaktır.",
+    "examHint": "Elle tutulur nesneden sembole geçiş = Somuttan soyuta; günlük hayatta işe yararlık = Hayatilik; güncel haber = Aktüalite.",
+    "sourceLabel": "Ünite 4.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.1-4",
+    "unitId": "4.1",
+    "domainId": "4",
+    "type": "ayrim",
+    "topicTag": "Somuttan Soyuta vs. Açıklık",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Öğretim ilkeleri içinde sıklıkla karıştırılan \"açıklık (alenilik)\" ile \"somuttan soyuta\" ilkeleri ve Edgar Dale’in Yaşantı Konisi ile ilgili aşağıdaki yargılardan hangisi bilimsel açıdan doğrudur?",
+    "options": [
+      "Açıklık, yalın dil ve çoklu duyu desteğiyle belirsizliği giderir; Dale (1946/1969) konisinde sayısal yüzde belirtmemiştir",
+      "Açıklık ilkesi yalnızca ilkokul düzeyinde gerçek nesne kullanımını zorunlu kılar",
+      "Edgar Dale’in Yaşantı Konisi’nde görme duyusunun kesin olarak yüzde 75 etkili olduğu kanıtlanmıştır",
+      "Somuttan soyuta ilkesi öğretmenin ders anlatımında anlaşılır cümleler kurmasını ifade eder",
+      "Yaşantı Konisi’ne göre en kalıcı öğrenme basamağı sözlü sembollerle yapılan tek yönlü anlatımdır"
+    ],
+    "correctIndex": 0,
+    "explanation": "Açıklık (alenilik) ilkesi öğretmenin kullandığı dilin yalın, anlaşılır olması ve anlatımı birden fazla duyu organına hitap eden materyallerle desteklemesidir. Somuttan soyuta ise bilişsel gelişim gereği nesneden sembole gidiş sırasıdır. Edgar Dale’in (1946/1969) Yaşantı Konisi nitel bir modeldir; literatürde dolaşan %75/%13 veya %10/%90 gibi kesin oranlar Dale’e ait değildir ve evrensel ampirik veri sayılmaz.",
+    "examHint": "Açıklık = anlaşılır dil + çoklu duyu; Dale konisi = nitel sıralama (kesin yüzde yanılgısına düşmeyin).",
+    "sourceLabel": "Ünite 4.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.1-5",
+    "unitId": "4.1",
+    "domainId": "4",
+    "type": "yorum",
+    "topicTag": "Karar Hiyerarşisi · İlkeler",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Yorum",
+    "question": "Bir beden eğitimi öğretmeni, \"denge hareketlerini yardımsız sergiler\" kazanımını öğrencilere yalnızca tahtada sözel olarak anlatarak öğretmeye çalışmaktadır. Bunun yerine gösterip yaptırma yöntemini seçmesi gerektiğini fark eden meslektaşı, ona hangi temel öğretim ilkesini ihlal ettiğini ve karar mimarisinde hangi iki basamak arasında uyumsuzluk yaşadığını söylemelidir?",
+    "options": [
+      "Ekonomiklik — Yaklaşım ile taktik",
+      "Güncellik — Strateji ile taktik",
+      "Bütünlük — Teknik ile taktik",
+      "Yakından uzağa — Model ile teknik",
+      "Hedefe görelik — Kazanım (hedef) ile yöntem"
+    ],
+    "correctIndex": 4,
+    "explanation": "Devinişsel (psikomotor) bir kazanım için yalnızca sözlü anlatım kullanmak hedefe görelik (amaca uygunluk) ilkesinin doğrudan ihlalidir. Karar mimarisi genişten dara Yaklaşım/Model → Strateji → Yöntem → Teknik → Taktik biçimindedir; burada belirlenen kazanım ile seçilen öğretim yöntemi (anlatım yerine gösterip yaptırma) arasında uyumsuzluk vardır.",
+    "examHint": "Devinişsel kazanımda anlatım, bilişsel üst düzeyde ezber sorusu varsa ilk ihlal edilen ilke Hedefe Göreliktir.",
+    "sourceLabel": "Ünite 4.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.2-1",
+    "unitId": "4.2",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Tam Öğrenme · İstasyon",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir matematik öğretmeni ünite sonunda not verme amacı taşımayan kısa bir izleme testi uygulamıştır. Öğrencilerin %30’unun kesirlerde payda eşitlemede zorlandığını görünce bu gruba alternatif görseller ve akran desteğiyle düzeltici ek öğretim vermiş; ölçütü ilk seferde aşan %70’lik grubu ise boş bekletmek yerine farklı masalarda afiş, öykü ve problem tasarladıkları dönüşümlü görevlere yönlendirmiştir.\n\nÖğretmenin uyguladığı çağdaş model ve hızlı öğrenen grup için seçtiği zenginleştirme tekniği sırasıyla hangileridir?",
+    "options": [
+      "Proje Tabanlı Öğrenme — Akvaryum",
+      "Ters Yüz Sınıf — Konuşma halkası",
+      "Basamaklı Öğretim — Köşeleme",
+      "7E Modeli — Münazara",
+      "Tam Öğrenme — İstasyon"
+    ],
+    "correctIndex": 4,
+    "explanation": "Carroll (1963), Bloom (1968/1976) ve Guskey (1985/2005) çizgisindeki Tam Öğrenme Modeli; biçimlendirici (izleme) değerlendirme + düzeltici ek öğretim + zenginleştirme döngüsüyle başarı varyansını azaltmayı hedefler. Hızlı öğrenen öğrencilerin dönüşümlü çalışma masalarında önceki grubun bıraktığı ortak ürüne katkı sunmaları ise istasyon tekniğidir.",
+    "examHint": "İzleme testi + ek öğretim + zenginleştirme üçlüsü varsa model kesinlikle Tam Öğrenmedir.",
+    "sourceLabel": "Ünite 4.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.2-2",
+    "unitId": "4.2",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Jigsaw vs. ÖTBB / TOT",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir sosyal bilgiler öğretmeni sınıfı dört kişilik heterojen ana gruplara ayırır ve \"Coğrafi Bölgeler\" konusunu dört alt başlığa böler. Her ana gruptan farklı alt konuyu alan öğrenciler aynı başlıktaki diğer arkadaşlarıyla yeni \"uzmanlık grupları\" kurarak derinleşirler. Ardından herkes kendi ana grubuna dönerek öğrendiği bölümü arkadaşlarına öğretir.\n\nÖğretmenin uyguladığı bu işbirlikli öğrenme tekniği aşağıdakilerden hangisidir?",
+    "options": [
+      "Öğrenci Takımları–Başarı Bölümleri (ÖTBB / STAD)",
+      "Jigsaw (Ayrılıp Birleşme)",
+      "Takım–Oyun–Turnuva (TOT / TGT)",
+      "Düşün–Eşleş–Paylaş",
+      "Philips 66"
+    ],
+    "correctIndex": 1,
+    "explanation": "Elliot Aronson’ın (1978) geliştirdiği Jigsaw (Ayrılıp Birleşme) tekniğinde öğrenciler ana gruptan ayrılıp aynı alt konuyu seçenlerle uzmanlık grubu kurar, ardından ana gruba dönüp birbirine öğretir. ÖTBB (Slavin)’de bireysel sınavla temel puana göre ilerleme hesaplanır; TOT’ta eşit düzey turnuva masaları kurulur; Philips 66’da ise 6 kişi 6 dakika tartışır.",
+    "examHint": "\"Ana grup → uzmanlık grubu → ana gruba dönüp öğretme\" akışı her zaman Jigsaw (Ayrılıp Birleşme)’dir.",
+    "sourceLabel": "Ünite 4.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.2-3",
+    "unitId": "4.2",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Ters Yüz Sınıf · F-L-I-P",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir bilişim teknolojileri öğretmeni, öğrencilerinin evde kendi hızlarında kısa videolar izleyerek temel döngü sözdizimini öğrenmelerini istemekte; yüz yüze ders saatini ise tamamen çiftler hâlinde hata ayıklama, vaka analizi ve öğretmen dönütüne ayırmaktadır.\n\nBu uygulama Bloom taksonomisi açısından hangi değişimi hedefler ve Flipped Learning Network (2014) tarafından tanımlanan en kritik risk nedir?",
+    "options": [
+      "Üst basamakları eve taşıyarak öğrencinin ezberini güçlendirmek; en büyük risk öğretmen iş yükünün azalmasıdır",
+      "Tüm basamakları dijital platforma bırakmak; en büyük risk sınıf içi zamanın artmasıdır",
+      "Yalnızca psikomotor becerileri geliştirmek; en büyük risk videoların kısa olmasıdır",
+      "Alt basamakları (hatırlama/anlama) ders dışına, üst basamakları sınıf içine taşımak; en büyük risk ön hazırlık yapılmadan sınıfa gelinmesi ve dijital erişim eşitsizliğidir",
+      "Değerlendirmeyi yalnızca dönem sonu ürün dosyasına indirmek; en büyük risk akran etkileşiminin azalmasıdır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bergmann ve Sams’ın (2012) öncülük ettiği Ters Yüz Sınıf, Bloom’un alt basamaklarını (hatırlama ve ağırlıklı anlama) ders öncesine, uygulama/analiz/değerlendirme gibi üst basamakları ise aktif öğrenme ve dönütle sınıf içine taşır. Başarı yalnızca video izlemekten değil sınıf içi aktif zamandan gelir; en büyük sınav riski ise öğrencilerin ön hazırlığı izlemeden gelmesi ve evde dijital erişim eşitsizliğidir.",
+    "examHint": "Ters Yüz Sınıfın özü \"video izlemek\" değil, \"sınıf saatini Bloom’un üst basamaklarına açmak\"tır.",
+    "sourceLabel": "Ünite 4.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.2-4",
+    "unitId": "4.2",
+    "domainId": "4",
+    "type": "ayrim",
+    "topicTag": "5E / 7E · Nunley · Tomlinson",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Aşağıdaki eşleştirmelerden hangisi çağdaş öğretim modeli ve ayırt edici yapısal özelliği bakımından YANLIŞTIR?",
+    "options": [
+      "7E Modeli (Eisenkraft, 2003) — 5E’nin başına Teşvik Etme (Elicit) ve sonuna Kapsamına Alma (Extend) eklenmesi",
+      "Basamaklı Öğretim (Kathie Nunley) — C (temel bilgi), B (uygulama) ve A (eleştirel düşünme) görev katmanları",
+      "Farklılaştırılmış Öğretim (Tomlinson) — Öğrenci farklarına göre yalnızca sınav süresinin eşitlenmesi",
+      "Altı Şapkalı Düşünme (de Bono, 1985) — Veri, duygu, risk, fayda, yaratıcılık ve süreç perspektiflerinin sırayla işletilmesi",
+      "Beyin Fırtınası (Osborn, 1953) — Fikir üretme aşamasında erken eleştirinin ertelenip ardından eleme yapılması"
+    ],
+    "correctIndex": 2,
+    "explanation": "Carol Ann Tomlinson’ın Farklılaştırılmış Öğretim yaklaşımı yalnızca sınav süresini eşitlemeyi değil; öğrencilerin hazırbulunuşluk, ilgi ve öğrenme profillerine göre içerik, süreç, ürün ve öğrenme ortamı olmak üzere dört unsuru bilinçli olarak esnetmeyi savunur. Diğer dört eşleştirmenin tamamı kuramcıları ve temel yapısal özellikleriyle doğrudur.",
+    "examHint": "Tomlinson = İçerik + Süreç + Ürün + Öğrenme Ortamı; Nunley = C–B–A katmanları.",
+    "sourceLabel": "Ünite 4.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.2-5",
+    "unitId": "4.2",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Tartışma Teknikleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir edebiyat öğretmeni tartışmalı bir toplumsal konuda sınıfın duvarlarına \"Kesinlikle Katılıyorum\", \"Katılıyorum\", \"Kararsızım\", \"Katılmıyorum\" ve \"Kesinlikle Katılmıyorum\" kartonlarını asar. Öğrencilerden kendi görüşlerine uygun kartonun önünde durup gerekçelerini açıklamalarını ister; ikna olan öğrencilerin tartışma sürerken başka bir kartonun önüne geçebileceğini belirtir.\n\nÖğretmenin kullandığı bu tartışma tekniği aşağıdakilerden hangisidir?",
+    "options": [
+      "Görüş geliştirme",
+      "Akvaryum",
+      "Zıt panel",
+      "Konuşma halkası",
+      "Münazara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Farklı katılma derecelerinin duvarlara asıldığı, öğrencilerin gerekçe sunarak ikna olduklarında yer değiştirebildiği teknik Görüş Geliştirme’dir. Akvaryum iç içe iki çember (veya boş sandalye) düzenidir; zıt panel sınıfın soru soran ve cevaplayan iki gruba ayrılmasıdır; konuşma halkası duyuşsal paylaşım çemberidir; münazara ise jüri önünde tez–antitez yarışmasıdır.",
+    "examHint": "\"Katılıyorum–katılmıyorum skalası + ikna olunca yer değiştirme\" ifadesi doğrudan Görüş Geliştirmeyi işaret eder.",
+    "sourceLabel": "Ünite 4.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.3-1",
+    "unitId": "4.3",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Dick & Carey · 5. Adım",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir öğretim tasarımcısı, \"Rubrik Temelli Etkili Geri Bildirim Yazma\" adlı çevrimiçi modülü hazırlarken performans hedeflerini yazdıktan hemen sonra —henüz tek bir video çekmeden ve hangi öğretim stratejisini kullanacağına karar vermeden— final rubriğini ve puanlama görevini oluşturmuştur.\n\nDick ve Carey Sistem Yaklaşımı Modeli’nde bu sıralamanın tercih edilmesinin temel gerekçesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Öğretim stratejisini ve materyallerini baştan hedef–ölçme performansına tam olarak hizalamak",
+      "Öğrenenlerin giriş davranışları analizini gereksiz kılarak zamandan tasarruf sağlamak",
+      "Biçimlendirici değerlendirmeyi yalnızca dönem sonunda tek seferlik bir sınava dönüştürmek",
+      "Öğretim tasarımını doğrusal ve revizyona kapalı katı bir çizgide tutmak",
+      "Ders içeriğinin mutlaka uzman olmayan kişilerce hazırlanmasını güvenceye almak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dick ve Carey modelinin (1978; James O. Carey, 2001) en ayırt edici özelliği, 5. adımdaki ölçme araçlarının 6. adımdaki öğretim stratejisinden ve 7. adımdaki materyal geliştirmeden önce yazılmasıdır. Bu sayede tasarımcı hedef dışı ayrıntılara savrulmadan strateji ve materyallerini doğrudan kanıtlanacak performansa hizalar. Model giriş davranışlarını (3. adım) ve sürekli revizyonu (9. kutu) özellikle korur.",
+    "examHint": "Dick & Carey = 4. Performans hedefleri → 5. Ölçme araçları → 6. Öğretim stratejisi (önce ölçme, sonra strateji!).",
+    "sourceLabel": "Ünite 4.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.3-2",
+    "unitId": "4.3",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Gagné · 7. vs. 8. Durum",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir yazılım eğitiminde öğrenciler önce kontrollü simülasyonda örnek bir rapor hazırlar ve sistem yanlış yaptıkları her tıklamada puan kesmeden açıklayıcı düzeltme mesajları gösterir. Bir sonraki aşamada ise öğrenciler hiçbir ipucu veya koçluk almadan yeni bir veri setiyle bağımsız bir rapor oluşturup en az yüzde 85 başarı ölçütünü karşılamak zorundadır.\n\nGagné’nin Öğretimin Dokuz Durumu’na göre bu iki aşama sırasıyla hangi durumlara karşılık gelir?",
+    "options": [
+      "Ön bilgileri hatırlatma — İçeriği sunma",
+      "Dikkat çekme — Öğrenme rehberliği sağlama",
+      "Performansı ortaya çıkarma — Kalıcılığı ve transferi artırma",
+      "İçeriği sunma — Dönüt verme",
+      "Dönüt verme — Performansı değerlendirme"
+    ],
+    "correctIndex": 4,
+    "explanation": "Gagné’nin (1965) 7. durumu olan Dönüt verme, öğrenme ve anlamsal kodlama sürecinin biçimlendirici parçasıdır; puanlanmaz ve açıklayıcı düzeltme içerir. 8. durum olan Performansı değerlendirme ise ipucu, koçluk veya dış yardım olmaksızın bağımsız geri getirmeyi sınayan düzey belirleyici kontroldür (genelde %80–90 ölçüt). 9. durum iş yardımcıları ve yeni bağlama transferdir.",
+    "examHint": "Gagné’de 7 = puanlanmayan/düzeltici dönüt; 8 = ipuçsuz/yardımsız bağımsız değerlendirme.",
+    "sourceLabel": "Ünite 4.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.3-3",
+    "unitId": "4.3",
+    "domainId": "4",
+    "type": "ayrim",
+    "topicTag": "ADDIE · Dick & Carey · Gagné Ölçeği",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "ADDIE, Dick & Carey ve Gagné’nin Dokuz Öğretim Durumu modelleri arasındaki ölçek ve tamamlayıcılık ilişkisi aşağıdakilerden hangisinde en doğru özetlenmiştir?",
+    "options": [
+      "Üçü de birbirinin alternatifi olup aynı derste yalnızca biri seçilmek zorundadır",
+      "Gagné makro müfredat planı, ADDIE ise tek bir ders içi dikkat çekme tekniği sunar",
+      "ADDIE makro şemsiye çerçeve, Dick & Carey ayrıntılı sistem tasarımı, Gagné ise mikro ders içi akış sunar",
+      "Dick & Carey yalnızca askeri eğitimlerde, ADDIE ise yalnızca okul öncesi sınıflarda kullanılabilir",
+      "ADDIE’nin 1975 tarihli ilk raporunda kısaltma adı zaten mevcuttur ve hiç değişmemiştir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bu üç model rakip değil tamamlayıcıdır: ADDIE bir kurs veya programı yöneten en geniş makro şemsiye çerçevedir; Dick & Carey makro–mezo düzeyde 10 bileşenli sıkı bağlı sistem mühendisliğidir; Gagné’nin 9 durumu ise mikro düzeyde tek bir ders saatinde zihinsel süreçleri destekler ve Dick & Carey’nin 6. adımına yerleştirilebilir. Ayrıca Molenda (2003/2015), ADDIE kısaltmasının 1975 FSU raporunda değil 1980–90’larda yaygınlaştığını göstermiştir.",
+    "examHint": "Ölçek sıralaması genişten dara: ADDIE (makro) → Dick & Carey (makro–mezo) → Gagné (mikro ders akışı).",
+    "sourceLabel": "Ünite 4.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.3-4",
+    "unitId": "4.3",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Kirkpatrick · Değerlendirme Düzeyleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir okul zinciri öğretmenlerine yönelik hizmet içi eğitim sonrasında şu veriyi toplamıştır: \"Öğretmenler eğitimi çok faydalı buldu (1), eğitim sonu testinde yüksek puan aldı (2); ancak üç ay sonra yapılan sınıf gözlemlerinde öğrendikleri geri bildirim tekniğini derslerinde neredeyse hiç uygulamadıkları görüldü (3).\"\n\nDonald Kirkpatrick’in (1959) dört düzeyli değerlendirme modeline göre bu eğitimde aksayan düzey aşağıdakilerden hangisidir?",
+    "options": [
+      "1. düzey — Tepki",
+      "2. düzey — Öğrenme",
+      "4. düzey — Sonuçlar",
+      "3. düzey — Davranış (işe transfer)",
+      "Giriş davranışları analizi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kirkpatrick’in (1959) dört düzeyi sırasıyla Tepki (memnuniyet), Öğrenme (bilgi/beceri artışı), Davranış (öğrenilenlerin iş/sınıf ortamına aktarımı) ve Sonuçlar (kurumsal etki)’dır. Öğretmenler eğitimi beğenmiş (1) ve testi geçmiş (2), ancak öğrendiklerini üç ay sonra sınıfta uygulamamışlarsa aksama 3. düzey olan Davranış (transfer) düzeyindedir.",
+    "examHint": "Memnuniyet = Tepki; test puanı = Öğrenme; sınıfta/işte uygulama = Davranış; kurum çıktısı = Sonuçlar.",
+    "sourceLabel": "Ünite 4.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-4.3-5",
+    "unitId": "4.3",
+    "domainId": "4",
+    "type": "yorum",
+    "topicTag": "ASSURE · Hızlı Prototipleme",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Öncüllü Yorum",
+    "question": "Modern öğretim tasarımı yaklaşımlarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. ASSURE modeli (Heinich, Molenda, Russell ve Smaldino), teknoloji ve medya entegrasyonunu altı adımda ders düzeyine taşır.\nII. Hızlı Prototipleme, katı doğrusal tasarım süreçlerinin hantallığını aşmak için erken bir taslağı kullanıcı dönütleriyle yinelemeli biçimde iyileştirir.\nIII. Gagné’nin 9. durumu olan kalıcılık ve transferi artırma, günlük kullanıma yönelik tek sayfalık başvuru kartları (job-aid) ve farklı senaryo tekrarlarıyla desteklenir.",
+    "options": [
+      "Yalnız I",
+      "I, II ve III",
+      "I ve II",
+      "Yalnız III",
+      "II ve III"
+    ],
+    "correctIndex": 1,
+    "explanation": "Üç yargı da doğrudur: ASSURE (Analyze, State, Select, Utilize, Require, Evaluate) teknoloji ve medya entegrasyonunu yalın 6 adıma indirir; Hızlı Prototipleme (Rapid Prototyping) yinelemeli tasarım döngüsüyle gecikmeyi önler; Gagné’nin 9. durumu ise öğrenilen becerinin ders dışına genellenmesini özet kartlar (job-aid) ve aralıklı transfer görevleriyle güçlendirir.",
+    "examHint": "ASSURE = 6 adımlı teknoloji/medya planı; job-aid/özet kart = Gagné 9. durum (kalıcılık ve transfer).",
+    "sourceLabel": "Ünite 4.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.1-1",
+    "unitId": "5.1",
+    "domainId": "5",
+    "type": "vaka",
+    "topicTag": "Hata Türleri · Geçerlik ve Güvenirlik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir tarih öğretmeni yazılı sınav kâğıtlarını okurken üç farklı uygulama yapmıştır:\nI. Her öğrencinin toplam puanına $+4$ puan eklemiştir.\nII. Yalnızca el yazısı düzenli olan öğrencilere $+6$ puan vermiştir.\nIII. Yorgun olduğu için bazı kâğıtlarda madde puanlarını yanlış toplamıştır.\nBu uygulamaların hata türü ve ölçme aracının temel nitelikleri üzerindeki birincil etkisine ilişkin aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "options": [
+      "I sistematik hatadır ve öncelikle güvenirliği düşürür; II sabit hatadır ve geçerliği bozar.",
+      "II tesadüfi hatadır ve puan kararlılığını bozar; III sistematik hatadır ve geçerliği düşürür.",
+      "I sabit, II sistematik hatadır ve öncelikle geçerliği bozar; III tesadüfi hatadır ve öncelikle güvenirliği düşürür.",
+      "I ve III tesadüfi hatadır ve güvenirliği düşürür; II sabit hatadır ve yalnızca bağıl ölçütü etkiler.",
+      "I, II ve III'ün tamamı yalnızca puanlama güvenirliğini düşürür; kapsam geçerliğini etkilemez."
+    ],
+    "correctIndex": 2,
+    "explanation": "Tüm ölçümlere aynı miktarda ve aynı yönde karışan $+4$ puan sabit hatadır; ölçülen özellikle ilgisiz bir değişkene (yazı güzelliği) bağlı verilen $+6$ puan sistematik hatadır. Her ikisi de ölçme sonuçlarının amaca uygunluğunu ve özellikle mutlak ölçüt kararlarını bozduğu için doğrudan geçerliği düşürür. Yorgunluğa bağlı yönü ve miktarı kestirilemeyen toplama yanlışları ise tesadüfi hatadır ve öncelikle güvenirliği (dolaylı olarak geçerliği) sarsar.",
+    "examHint": "Sınavda \"herkese aynı puan\" sabit, \"bir koşula göre değişen puan\" sistematik (ikisi de geçerliği), \"yorgunluk/şans/dikkatsizlik\" ise tesadüfi hatadır (güvenirliği bozar).",
+    "sourceLabel": "Ünite 5.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.1-2",
+    "unitId": "5.1",
+    "domainId": "5",
+    "type": "vaka",
+    "topicTag": "Geçerlik · Güvenirlik İlişkisi",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir edebiyat öğretmeni, öğrencilerin metin yorumlama ve eleştirel okuma becerisini ölçmek amacıyla 40 soruluk çoktan seçmeli bir sınav hazırlar. Aynı sınavı iki hafta arayla uyguladığında öğrencilerin başarı sıralamasının neredeyse hiç değişmediğini ($r = 0{,}91$) ve iki farklı optik okuyucunun aynı puanları ürettiğini görür. Ancak sınav maddeleri incelendiğinde soruların tamamının yalnızca yazar-eser eşleştirmeye ve yayımlanma yıllarına dayandığı anlaşılır.\nBu ölçme aracıyla ilgili en doğru psikometrik yargı aşağıdakilerden hangisidir?",
+    "options": [
+      "Sınavın güvenirliği yüksek olmasına karşın hedeflenen beceriyi temsil etmediği için kapsam ve yapı geçerliği düşüktür.",
+      "Tekrar uygulamada yüksek korelasyon elde edildiğinden sınavın hem güvenirliği hem de yapı geçerliği yüksektir.",
+      "Sınavın puanlama nesnelliği yüksek olduğundan görünüş geçerliği kanıtlanmış ve bilimsel geçerlik sağlanmıştır.",
+      "Yalnızca ezber soruları içerdiği için test-tekrar test güvenirliği düşük, ancak yordama geçerliği yüksektir.",
+      "Soruların net ve tek doğru yanıtlı olması, ölçülen yapıdan bağımsız biçimde geçerliği garanti altına alır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Aynı öğrencilerin farklı zamanlarda benzer puanlar alması ve optik puanlamanın tutarlılığı sınavın güvenirliğinin yüksek olduğunu gösterir. Ancak hedeflenen beceri 'metin yorumlama' iken sorular yalnızca ezber bilgi yokladığından araç yanlış özelliği ölçmekte, dolayısıyla kapsam ve yapı geçerliğini kaybetmektedir. İkinci seçenek güvenirliği geçerlikle karıştırır; görünüş geçerliği ise bilimsel bir geçerlik kanıtı değildir.",
+    "examHint": "Hedef tahtası ilkesini hatırla: Güvenirlik geçerlik için gerekli ama yetersiz koşuldur; oklar aynı yanlış köşede toplanabilir.",
+    "sourceLabel": "Ünite 5.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.1-3",
+    "unitId": "5.1",
+    "domainId": "5",
+    "type": "islem",
+    "topicTag": "Standart Hata · Güven Aralığı",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Sayısal İşlem",
+    "question": "Bir okulda uygulanan çoktan seçmeli deneme sınavının puan dağılımında standart sapma $S_x = 15$ ve testin güvenirlik katsayısı $r_{xx'} = 0{,}84$ olarak hesaplanmıştır.\nBu sınavdan $X = 68$ ham puan alan bir öğrencinin gerçek puanının yaklaşık %95 olasılıkla bulunacağı güven aralığı ($X \\pm 2S_e$ yaklaşımıyla) aşağıdakilerden hangisidir?",
+    "options": [
+      "$[65{,}6,\\; 70{,}4]$",
+      "$[62,\\; 74]$",
+      "$[60,\\; 76]$",
+      "$[56,\\; 80]$",
+      "$[53,\\; 83]$"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ölçmenin standart hatası $S_e = S_x\\sqrt{1 - r_{xx'}} = 15\\sqrt{1 - 0{,}84} = 15\\sqrt{0{,}16} = 15 \\times 0{,}40 = 6$ olarak bulunur. %68 güven aralığı $X \\pm 1S_e = 68 \\pm 6 = [62,\\; 74]$ iken, sorulan yaklaşık %95 güven aralığı $X \\pm 2S_e = 68 \\pm 12 = [56,\\; 80]$ aralığıdır. B seçeneği %68 güven aralığını veren güçlü çeldiricidir.",
+    "examHint": "Önce $S_e = S_x\\sqrt{1-r_{xx'}}$ hesapla; %68 için $\\pm 1S_e$, pratik %95 için $\\pm 2S_e$ ($1{,}96S_e$), %99 için $\\pm 2{,}58S_e$ uygula.",
+    "sourceLabel": "Ünite 5.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.1-4",
+    "unitId": "5.1",
+    "domainId": "5",
+    "type": "islem",
+    "topicTag": "KR-20 · KR-21 · Cronbach Alfa",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Uygulamalı Yorum",
+    "question": "Bir ölçme uzmanı, doğru-yanlış ($1/0$) puanlanan 30 maddelik bir başarı testinin tek uygulamada iç tutarlılığını KR-20 ile $0{,}82$, KR-21 ile $0{,}74$ olarak bulmuştur. Aynı çalışmada öğrencilerin derse yönelik tutumlarını 5'li Likert tipi bir ölçekle ölçmek ve iç tutarlılığını kestirmek istemektedir.\nBu verilere dayanarak aşağıdaki değerlendirmelerden hangisine ulaşılabilir?",
+    "options": [
+      "KR-21 değeri hesaplama hatası içermektedir; çünkü tüm maddeler aynı ağırlığa sahipse KR-21 daima KR-20'den büyük çıkar.",
+      "KR-21'in daha düşük çıkması madde güçlüklerinin birbirinden farklı olduğunu gösterir; Likert ölçeğinde ise Cronbach alfa kullanılmalıdır.",
+      "KR-20 katsayısının $0{,}82$ olması, faktör analizine gerek kalmadan testin kesinlikle tek boyutlu olduğunu kanıtlar.",
+      "Likert tipi ölçeğin puanlanmasında da madde güçlükleri eşit varsayılarak KR-21 formülü kullanılmalıdır.",
+      "İç tutarlılığı artırmak için testin tüm maddelerini yalnızca en kolay tek bir alt konudan seçmek kapsam geçerliğini yükseltir."
+    ],
+    "correctIndex": 1,
+    "explanation": "KR-20 her maddenin gerçek güçlük varyansını ($p_j q_j$) ayrı ayrı toplarken, KR-21 tüm maddelerin güçlüklerini eşit varsaydığından $\\sum p_j q_j \\le k\\bar{p}\\bar{q}$ eşitsizliği oluşur ve $r_{\\text{KR-21}} \\le r_{\\text{KR-20}}$ çıkar. Çok kategorili/dereceli (Likert) ölçeklerde ise KR-20'nin genelleştirilmiş biçimi olan Cronbach alfa kullanılır. Yüksek KR-20 tek başına faktör analizi olmadan tek boyutluluğu kanıtlamaz.",
+    "examHint": "İkili ($1/0$) puanlamada KR-20/21 (her zaman KR-21 $\\le$ KR-20), dereceli/Likert ölçeklerde Cronbach alfa seçilir.",
+    "sourceLabel": "Ünite 5.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.1-5",
+    "unitId": "5.1",
+    "domainId": "5",
+    "type": "ayrim",
+    "topicTag": "Ölçek Düzeyleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Bir eğitim araştırmacısı veri analizi sırasında şu üç işlemi yapmıştır:\nI. Sınıf takımlarındaki öğrencilerin forma numaralarını toplayıp ortalamasını almıştır.\nII. Öğrencilerin kompozisyon düzeylerini \"zayıf = 1, orta = 2, iyi = 3\" şeklinde kodladıktan sonra aritmetik ortalama ve standart sapma hesaplamıştır.\nIII. Laboratuvar sıcaklığında $20\\,^\\circ\\text{C}$'nin $10\\,^\\circ\\text{C}$'nin iki katı sıcak olduğunu raporlamıştır.\nÖlçek düzeyleri ve izin verilen istatistiksel işlemler açısından bu uygulamaların hangilerinde ölçek varsayımı ihlal edilmiştir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correctIndex": 4,
+    "explanation": "I'de forma numaraları sınıflama (nominal) ölçeğindedir; yalnızca frekans ve mod alınabilir, ortalama anlamsızdır. II'de 'zayıf-orta-iyi' düzeyleri sıralama (ordinal) ölçeğindedir; ardışık düzeyler arasındaki farkın eşit olduğu bilinmediğinden aritmetik ortalama ve standart sapma geçersizdir. III'te santigrat derece ($^\\circ\\text{C}$) eşit aralıklı ölçektedir ve sıfır noktası yapaydır; bu nedenle oranlama (iki katı) yapılamaz.",
+    "examHint": "Sınıflamada yalnızca mod/frekans, sıralamada medyan/yüzdelik, eşit aralıklıda toplama-çıkarma-ortalama-SS (oranlama yok!), oranlıda her işlem yapılır.",
+    "sourceLabel": "Ünite 5.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.2-1",
+    "unitId": "5.2",
+    "domainId": "5",
+    "type": "islem",
+    "topicTag": "z ve T Standart Puanları",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Sayısal İşlem",
+    "question": "Aynı sınıfta öğrenim gören Zeynep'in üç farklı dersten aldığı ham puanlar ile sınıf ortalaması ve standart sapmaları şöyledir:\n- Türkçe: $X = 76$, $\\bar{X} = 70$, $S = 6$\n- Matematik: $X = 64$, $\\bar{X} = 46$, $S = 9$\n- Tarih: $X = 88$, $\\bar{X} = 76$, $S = 8$\nZeynep'in sınıf içindeki bağıl başarısının en yüksek olduğu ders ve bu dersteki $T$ standart puanı aşağıdakilerden hangisidir?",
+    "options": [
+      "Türkçe — $T = 60$",
+      "Tarih — $T = 65$",
+      "Tarih — $T = 70$",
+      "Matematik — $T = 65$",
+      "Matematik — $T = 70$"
+    ],
+    "correctIndex": 4,
+    "explanation": "Standart puan formülleri $z = (X - \\bar{X})/S$ ve $T = 50 + 10z$ uygulandığında: Türkçe $z = (76-70)/6 = +1{,}00$ ($T = 60$), Matematik $z = (64-46)/9 = 18/9 = +2{,}00$ ($T = 70$), Tarih $z = (88-76)/8 = 12/8 = +1{,}50$ ($T = 65$). Ham puanı en düşük görünse de Zeynep'in grup içindeki bağıl başarısı en yüksek Matematik dersindedir. Tarih ham puanına aldananlar B seçeneğine yönelebilir.",
+    "examHint": "Farklı sınavlardaki başarıyı kıyaslarken ham puanı değil $z = (X-\\bar{X})/S$ değerini karşılaştır; $T = 50 + 10z$ ile dönüştür.",
+    "sourceLabel": "Ünite 5.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.2-2",
+    "unitId": "5.2",
+    "domainId": "5",
+    "type": "islem",
+    "topicTag": "Madde Analizi · Güçlük ve Ayırt Edicilik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Sayısal İşlem",
+    "question": "Uygulanan bir çoktan seçmeli testin madde analizinde üst ve alt grupların her birinde 20 öğrenci ($N = 40$) yer almaktadır. Testteki 14. maddeyi üst gruptaki öğrencilerden $8$'i, alt gruptaki öğrencilerden ise $14$'ü doğru yanıtlamıştır.\nBu madde için hesaplanan madde güçlük indeksi ($p_j$), madde ayırt edicilik indeksi ($r_{jx}$) ve alınması gereken karar aşağıdakilerden hangisidir?",
+    "options": [
+      "$p_j = 0{,}55$, $r_{jx} = +0{,}30$ — İyi maddedir, doğrudan teste alınır.",
+      "$p_j = 0{,}55$, $r_{jx} = -0{,}30$ — Ters çalışan maddedir, testten çıkarılır veya kökten düzeltilir.",
+      "$p_j = 0{,}30$, $r_{jx} = -0{,}55$ — Zor ama ayırt edicidir, kısmi düzeltmeyle korunur.",
+      "$p_j = 0{,}55$, $r_{jx} = -0{,}15$ — Zayıf ama orta güçlükte olduğundan teste bırakılır.",
+      "$p_j = 0{,}70$, $r_{jx} = +0{,}30$ — Kolay ve yeterince ayırt edicidir."
+    ],
+    "correctIndex": 1,
+    "explanation": "Madde güçlüğü $p_j = (n_{\\text{dü}} + n_{\\text{da}})/N = (8 + 14)/40 = 22/40 = 0{,}55$ (orta güçlük); madde ayırt ediciliği $r_{jx} = (n_{\\text{dü}} - n_{\\text{da}})/n_{\\text{üst}} = (8 - 14)/20 = -6/20 = -0{,}30$'dur. Yalnızca güçlüğe bakılırsa ideal orta güçlükte sanılabilir; ancak negatif ayırt edicilik, bilmeyenlerin bilenlerden daha fazla doğru yanıtladığını gösterdiğinden madde testten çıkarılmalıdır.",
+    "examHint": "Payda tuzaklarına dikkat: $p_j$ için payda $N = n_{\\text{üst}} + n_{\\text{alt}}$, $r_{jx}$ için payda yalnızca $n_{\\text{üst}}$ alınır.",
+    "sourceLabel": "Ünite 5.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.2-3",
+    "unitId": "5.2",
+    "domainId": "5",
+    "type": "yorum",
+    "topicTag": "Çarpıklık ve Basıklık (Kurtosis)",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Grafik ve Dağılım Yorumu",
+    "question": "A ve B şubelerine aynı sınav uygulanmış; A şubesinin dağılımında mod $= 88$, medyan $= 78$ ve aritmetik ortalama $= 64$ olarak hesaplanmıştır. Ayrıca A şubesinin standart sapması B şubesine göre oldukça küçüktür.\nBu bilgilere göre A şubesinin puan dağılımı için aşağıdaki yorumlardan hangisi doğrudur?",
+    "options": [
+      "Dağılım sola (negatif) çarpıktır; puanlar yüksek değerlerde yığılmış olup grup B şubesine göre daha homojen ve sivri (leptokurtik) yapıdadır.",
+      "Dağılım sağa (pozitif) çarpıktır; sınav öğrencilere zor gelmiş ve grup B şubesine göre daha heterojendir.",
+      "Dağılım normal (mezokurtik) simetrik bir dağılımdır; öğrencilerin yarısı 64 puanın altında kalmıştır.",
+      "Dağılım basık (platikurtik) yapıdadır; çünkü aritmetik ortalama ile mod arasındaki fark küçüktür.",
+      "Dağılım sağa çarpık olduğu için sınıfın başarı düzeyini en iyi gösteren merkezi eğilim ölçüsü aritmetik ortalamadır."
+    ],
+    "correctIndex": 0,
+    "explanation": "$\\bar{X} (64) < \\text{Medyan} (78) < \\text{Mod} (88)$ sıralaması dağılımın sola (negatif) çarpık olduğunu gösterir; yani öğrencilerin çoğu yüksek puan almış, kuyruk düşük puanlara uzanmıştır (kolay sınav). Standart sapmanın küçük olması grubun daha homojen ve puanların ortalama çevresinde daha sivri (leptokurtik) toplandığına işaret eder. Çarpık dağılımlarda ortanca ortalamadan daha güvenilirdir.",
+    "examHint": "Sola çarpık = $\\bar{X} < \\text{Medyan} < \\text{Mod}$ (kolay sınav); sağa çarpık = $\\text{Mod} < \\text{Medyan} < \\bar{X}$ (zor sınav).",
+    "sourceLabel": "Ünite 5.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.2-4",
+    "unitId": "5.2",
+    "domainId": "5",
+    "type": "vaka",
+    "topicTag": "Kontrol Listesi vs. Analitik Rubrik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir fen bilimleri öğretmeni öğrencilerin laboratuvar deneyi kurma performanslarını puanlayacaktır. Öğretmen yalnızca adımların yapılıp yapılmadığını görmekle yetinmek istememekte; hipotez yazımı, düzenek kurma, güvenlik ve veri kaydetme boyutlarının her birinde öğrencinin mükemmellik düzeyini ayrı ayrı teşhis edip ödevle birlikte beklentileri önceden paylaşmayı amaçlamaktadır.\nBu öğretmenin kullanması gereken en uygun ölçme aracı ve gerekçesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Kontrol listesi; çünkü davranışın niteliğini 4 düzeyli sözlü tanımlarla puanlayarak ayrıntılı geri bildirim sağlar.",
+      "Bütüncül (holistik) rubrik; çünkü her alt boyuta ayrı ayrı ağırlık ve puan atayıp zayıf boyutu teşhis eder.",
+      "Doğru-yanlış testi; çünkü şans başarısını tamamen ortadan kaldırarak üst düzey deney becerisini ölçer.",
+      "Analitik rubrik; çünkü performansı alt boyutlara ayırıp her düzeyi sözlü tanımlarla betimleyerek süreç içi teşhis ve puanlama nesnelliği sağlar.",
+      "Sadece sözlü yoklama; çünkü puanlayıcılar arası tutarlılığı en üst düzeye çıkararak öznellik riskini sıfırlar."
+    ],
+    "correctIndex": 3,
+    "explanation": "Analitik rubrik performansı alt ölçütlere ayırır, genellikle 3–5 düzeyde sözlü performans tanımları içerir ve hangi boyutta ne tür gelişim gerektiğini öğrenciye net biçimde gösterir. Kontrol listesi yalnızca var/yok (1/0) bilgisini verir; bütüncül rubrik ise tüm performansa tek bir genel puan verdiğinden alt boyut bazlı teşhis sunmada zayıftır.",
+    "examHint": "Var/yok = kontrol listesi; tek genel puan = bütüncül rubrik; alt boyut + sözlü düzey tanımı + ayrıntılı dönüt = analitik rubrik.",
+    "sourceLabel": "Ünite 5.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-5.2-5",
+    "unitId": "5.2",
+    "domainId": "5",
+    "type": "vaka",
+    "topicTag": "Tamamlayıcı Ölçme Araçları",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir biyoloji öğretmeni, hücre bölünmesi ünitesinin sonunda öğrencilerin tek bir şıkkı ezberden işaretlemesini engellemek ister. Bu amaçla 12 numaralı kutucuğa kavramlar, şekiller ve örnekler yerleştirir; her soruda bu kutucuklardan doğru olanların tamamını (bazen 2, bazen 4 kutucuk) sırasıyla yazmalarını talep eder.\nÖğretmenin kullandığı tamamlayıcı ölçme aracı aşağıdakilerden hangisidir?",
+    "options": [
+      "Tanılayıcı dallanmış ağaç (TDA)",
+      "Kelime ilişkilendirme testi (KİT)",
+      "Yapılandırılmış grid",
+      "Kavram haritası",
+      "Öz değerlendirme formu"
+    ],
+    "correctIndex": 2,
+    "explanation": "Yapılandırılmış grid genellikle 9, 12 veya 16 numaralı kutucuktan oluşur ve öğrenciden sorulara uygun kutucukların tamamını seçmesini isteyerek kısmi bilgiyi ve kavramlar arası ilişkileri düşük şans başarısıyla ölçer. Tanılayıcı dallanmış ağaç bağlantılı doğru-yanlış dallarından oluşur; KİT ise verilen anahtar kavrama sınırlı sürede çağrışım sözcükleri yazmaya dayanır.",
+    "examHint": "Bağlantılı D/Y yolları = TDA; 9–12–16 numaralı kutucuk = Yapılandırılmış Grid; 30 sn çağrışım listesi = KİT.",
+    "sourceLabel": "Ünite 5.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.1-1",
+    "unitId": "6.1",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Doğrudan / Dolaylı PDR · Müşavirlik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Okul psikolojik danışmanı, sürekli derslerde söz kesen ve evde ödev yapmaktan kaçınan 4. sınıf öğrencisi Efe hakkında sınıf öğretmeni ve ailesiyle sistematik toplantılar düzenler. Toplantılarda öğrencinin gelişim özelliklerine uygun ortak tutum, sınıf içi olumlu pekiştirme ve ev rutini oluşturma konularında PDR alanındaki uzmanlık bilgisini paydaşların hizmetine sunar.\nOkul psikolojik danışmanının doğrudan öğrenciyle değil paydaşlarla yürüttüğü bu hizmet aşağıdakilerden hangisidir?",
+    "options": [
+      "Oryantasyon (duruma alıştırma) — doğrudan hizmet",
+      "Müşavirlik (konsültasyon) — dolaylı hizmet",
+      "Sevk (refere) — doğrudan hizmet",
+      "Bireysel psikolojik danışma — doğrudan hizmet",
+      "Yöneltme ve yerleştirme — dolaylı hizmet"
+    ],
+    "correctIndex": 1,
+    "explanation": "Müşavirlik (konsültasyon), psikolojik danışmanın uzmanlık bilgi ve becerilerini öğretmen, yönetici ve velilere sistematik biçimde sunarak ortak bir rehberlik anlayışı oluşturduğu dolaylı bir hizmettir. Özellikle okul öncesi ve ilkokul kademelerinde aile/öğretmenle yoğun yürütülür. Diğer seçeneklerdeki oryantasyon, sevk, psikolojik danışma ve yöneltme öğrenciye yüz yüze sunulan doğrudan hizmetlerdir.",
+    "examHint": "Uzmanlığın öğrenciye değil öğretmen/veli/yöneticiye sistematik aktarımı soruluyorsa cevap daima dolaylı hizmet olan müşavirliktir.",
+    "sourceLabel": "Ünite 6.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.1-2",
+    "unitId": "6.1",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Test Dışı Bireyi Tanıma Teknikleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir sınıf öğretmeni sınıfa sosyometri uyguladığında Can'ın hiçbir arkadaşı tarafından seçilmediğini (terk edilmiş/yalnız konumda olduğunu) fark eder. Öğretmen, Can'ın bu dışlanma durumunun ardından sınıf içinde hangi kişilik özellikleriyle algılandığını ve Can'ın kendisini algılayışı ile arkadaşlarının onu algılayışının uyuşup uyuşmadığını (bağdaşım) incelemek istemektedir.\nÖğretmenin sosyometrinin sınırını aşmak için kullanması gereken en uygun teknik aşağıdakilerden hangisidir?",
+    "options": [
+      "Arzu listesi",
+      "Zaman cetveli",
+      "Anekdot (olay kaydı)",
+      "Kime göre ben neyim?",
+      "Kimdir Bu? (Bil Kim?)"
+    ],
+    "correctIndex": 4,
+    "explanation": "Sosyometri gruptaki çekim-dışlanma ağını ve statüyü verir ancak nedenini ve özellik algısını göstermez. 'Kimdir Bu? (Bil Kim?)' tekniği verilen olumlu/olumsuz özelliklerin sınıfta kimlere yakıştırıldığını belirleyerek öğrencinin öz-algısı ile akran algısı arasındaki bağdaşımı ölçer. 'Kime göre ben neyim?' yalnızca öğrencinin kendi gözünden tahmini yansıtır; akran verisini toplamaz.",
+    "examHint": "Grup içi statü = Sosyometri; öz-algı ile akran algısı uyumu (bağdaşım) = Kimdir Bu?; sadece bireyin başkalarından beklediği algı = Kime Göre Ben Neyim?",
+    "sourceLabel": "Ünite 6.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.1-3",
+    "unitId": "6.1",
+    "domainId": "6",
+    "type": "mevzuat",
+    "topicTag": "2020 MEB RPD Yönetmeliği · Görev Dağılımı",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Mevzuat Uygulaması",
+    "question": "14 Ağustos 2020 tarihli (31213 sayılı Resmî Gazete) MEB Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği çerçevesinde bir ortaokulda görev dağılımı yapılmaktadır.\nAşağıdaki uygulamalardan hangisi ilgili yönetmeliğin hükümlerine uygundur?",
+    "options": [
+      "Sınıf rehber öğretmeninin, sınıf yıllık rehberlik planını en geç ekim ayının ikinci haftasında okul müdürüne onaylatıp bir örneğini rehberlik servisiyle paylaşması",
+      "Okul müdürünün, disiplin sorunu yaşayan öğrenci hakkında yürütülen psikolojik danışma görüşmesinin kayıtlarını gizlilik ilkesini aşarak istemesi",
+      "Psikolojik danışmanın (rehber öğretmenin), haftalık programında boş saatleri bulunduğu gerekçesiyle kat nöbetiyle görevlendirilmesi",
+      "Sınıf rehber öğretmeninin, sınıftaki öğrencilere ileri düzey kişilik ve zekâ testlerini tek başına uygulayıp raporlaştırması",
+      "Risk altındaki öğrencilere ilişkin sınıf verilerinin rehberlik servisine yalnızca eğitim öğretim yılının sonunda tek seferde bildirilmesi"
+    ],
+    "correctIndex": 0,
+    "explanation": "2020 MEB RPD Yönetmeliği'nin 23. maddesine göre sınıf rehber öğretmeni sınıf yıllık rehberlik planını en geç ekim ayının ikinci haftasında okul müdürüne onaylatır ve bir örneğini rehberlik servisiyle paylaşır (risk verileri ise kasım ayında iletilir). Yönetmeliğin 21. maddesi gereği rehber öğretmenlere nöbet görevi verilemez; gizlilik esastır ve uzmanlık gerektiren testler yalnızca psikolojik danışman tarafından uygulanır.",
+    "examHint": "2020 RPD Yönetmeliğinde üç kilit detay: müdür fiziki şart/onay (m. 18), rehber öğretmene nöbet yok (m. 21), sınıf öğretmeni planı Ekim + risk verisi Kasım (m. 23).",
+    "sourceLabel": "Ünite 6.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.1-4",
+    "unitId": "6.1",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Kariyer Kuramları · Holland RIASEC",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir lise öğrencisi somut makinelerle çalışmaktan, arızalı cihazları onarmaktan ve açık havada tek başına üretmekten büyük doyum aldığını belirtmektedir. Sınıf arkadaşı ise insanlarla iletişim kurmak, yardım etmek, grup etkinlikleri yürütmek ve öğretmenlik benzeri mesleklere yönelmek istemektedir. Psikolojik danışman, bu iki öğrenciye kişilik tipleriyle örtüşen meslek çevrelerini ($\\text{R}$: Gerçekçi ve $\\text{S}$: Sosyal) karşılaştırmalı olarak tanıtır.\nDanışmanın yararlandığı mesleki gelişim kuramı aşağıdakilerden hangisidir?",
+    "options": [
+      "Super'in Yaşam Boyu, Yaşam Alanı Kuramı",
+      "Ginzberg'in Gelişimsel Uzlaşma Kuramı",
+      "Roe'nun Erken Çocukluk İhtiyaç Kuramı",
+      "Holland'ın Kişilik Tipolojisi Kuramı (RIASEC)",
+      "Parsons'ın Yalnızca Meslek Analizine Dayalı Tarihi Yaklaşımı"
+    ],
+    "correctIndex": 3,
+    "explanation": "John Holland'ın RIASEC tipolojisi bireyleri ve meslek çevrelerini altı tipte (Gerçekçi, Araştırmacı, Sanatçı, Sosyal, Girişimci, Geleneksel) sınıflar; bireyin kişilik tipi ile meslek çevresi örtüştüğünde mesleki doyum ve istikrar artar. Super yaşam boyu benlik ve kariyer evrelerine (büyüme–çöküş), Ginzberg fantezi-deneme-gerçekçi dönemlerine, Roe ise ebeveyn tutumlarına odaklanır.",
+    "examHint": "Altı kişilik tipi ve meslek çevresi uyumu = Holland (RIASEC); yaşam boyu evreler ve benlik = Super; anne-baba tutumları = Roe.",
+    "sourceLabel": "Ünite 6.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.1-5",
+    "unitId": "6.1",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Sınıf Yönetimi Modelleri · Başar",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Yedinci sınıf öğretmeni, dönem başında kuralları öğrencilerle birlikte oluşturur ve oturma düzenini planlar. Ergenlik dönemindeki hareketlilik ihtiyacını gözeterek ders etkinliklerini 15'er dakikalık etkileşimli bölümlere ayırır. Küçük dikkat dağılmalarını göz teması ve fiziksel yakınlıkla yatıştırırken, cezai sınırı yalnızca sınıf güvenliğini tehdit eden durumlarda devreye sokar ve süreci okul rehberlik servisiyle paylaşır.\nBaşar'ın (2005) sınıflamasına göre bu öğretmenin benimsediği sınıf yönetimi modeli aşağıdakilerden hangisidir?",
+    "options": [
+      "Geleneksel model",
+      "Tepkisel (reaktif) model",
+      "Bütünsel (sistem) model",
+      "Yalnızca gelişimsel model",
+      "Otoriter ödül-ceza modeli"
+    ],
+    "correctIndex": 2,
+    "explanation": "Öğretmen önlemsel düzenlemelere öncelik vermekte (ortak kurallar, oturma düzeni), gelişimsel özellikleri dikkate almakta (15 dakikalık etkinlikler), tepkisel müdahaleyi en düşük düzeyde tutmakta ve süreci okulun rehberlik sistemiyle birleştirmektedir. Bu durumsal sentez Bütünsel (sistem) modelin tanımıdır. Tepkisel model yalnızca davranış sonrası sonuca/bireye odaklanır.",
+    "examHint": "Önlemsel öncelik + gelişimsel uyum + en düşük tepkisellik + okul çevresiyle bütünlük = Bütünsel (sistem) model.",
+    "sourceLabel": "Ünite 6.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.2-1",
+    "unitId": "6.2",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Psikanalitik Kuram · Savunma ve Aktarım",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Deneme sınavlarında başarısız olmaktan derin kaygı duyan bir lise öğrencisi, psikolojik danışmana \"Zaten bu sınav sistemi tamamen saçma, gerçekten zeki insanlar buna çalışmaz\" demektedir. İlerleyen oturumlarda ise otoriter babasına karşı bastırdığı öfkeyi ve kırgınlığı oturum süresi nedeniyle danışmana yöneltmeye başlar.\nPsikanalitik yaklaşıma göre öğrencinin sırasıyla sergilediği bu iki olgu aşağıdakilerden hangisidir?",
+    "options": [
+      "Gerileme — Karşı aktarım",
+      "Karşıt tepki geliştirme — Katarsis",
+      "Yüceltme — Direnç analizi",
+      "Mantığa bürüme — Aktarım",
+      "İnkâr — Bilinçdışı bastırma"
+    ],
+    "correctIndex": 3,
+    "explanation": "Başarısızlık kaygısıyla yüzleşmek yerine sınav sistemini değersizleştirerek görünürde akılcı bir bahane üretmek 'mantığa bürüme' (rationalization) savunma mekanizmasıdır. Geçmişte önemli bir kişiye (baba) yönelik duygu ve çatışmaların şimdide psikolojik danışmana yöneltilmesi ise 'aktarım' (transference) kavramını karşılar. Karşı aktarım danışanın değil danışmanın tepkisidir.",
+    "examHint": "Bahane üretme = mantığa bürüme; danışanın geçmiş duygusunu danışmana taşıması = aktarım; danışmanın kendi tepkisi = karşı aktarım.",
+    "sourceLabel": "Ünite 6.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.2-2",
+    "unitId": "6.2",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Davranışçı · Sistematik Duyarsızlaştırma",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Topluluk önünde sunum yaparken yoğun kaygı yaşayan bir öğrenciyle çalışan okul psikolojik danışmanı, önce derin nefes ve kas gevşetme egzersizlerini öğretir. Ardından 'evde aynaya konuşma $\\rightarrow$ iki arkadaşa sunum $\\rightarrow$ küçük grup $\\rightarrow$ tüm sınıf' şeklinde kademeli bir kaygı hiyerarşisi hazırlar ve gevşemiş durumdayken öğrenciyi bu basamaklara adım adım maruz bırakır.\nWolpe temelli bu müdahalenin tekniği ve dayandığı temel ilke aşağıdakilerden hangisidir?",
+    "options": [
+      "Sistematik duyarsızlaştırma — Karşılıklı engelleme",
+      "Taşarma (flooding) — Olumsuz pekiştirme",
+      "Model alma — Bilişsel yeniden yapılandırma",
+      "Atılganlık eğitimi — Edimsel sönme",
+      "Davranış sözleşmesi — Cezalandırma"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gevşeme eğitimi, kademeli kaygı hiyerarşisi ve gevşemiş hâlde düşükten yükseğe maruz bırakma üçlemesi Joseph Wolpe'un 'sistematik duyarsızlaştırma' tekniğidir. Dayandığı 'karşılıklı engelleme' ilkesine göre birey aynı anda hem fizyolojik olarak gevşemiş hem de kaygılı olamaz. Taşarma ise hiyerarşi olmadan doğrudan yoğun uyaranla yüzleştirmedir.",
+    "examHint": "Gevşeme + kademeli hiyerarşi = sistematik duyarsızlaştırma (karşılıklı engelleme); aniden yoğun uyarana maruz bırakma = taşarma.",
+    "sourceLabel": "Ünite 6.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.2-3",
+    "unitId": "6.2",
+    "domainId": "6",
+    "type": "ayrim",
+    "topicTag": "Beck (BDT) vs. Ellis (ADDT/REBT)",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Sınavda düşük alacağını düşünen bir öğrenciye iki farklı psikolojik danışman şu tepkileri verir:\nI. Danışman: \"'Başarısız olursam hayatım biter' düşüncesini bir hipotez gibi ele alıp onu destekleyen ve çürüten somut kanıtları birlikte listeleyelim, ardından küçük bir deneyle test edelim.\"\nII. Danışman: \"Sınavı istemekle 'kesinlikle kazanmalıyım, yoksa değersizim' demek farklıdır; bu mutlakçı inancın mantıksal olarak geçerli olduğunu gösteren kural nerede yazıyor?\"\nBu iki müdahale sırasıyla hangi kuramcıların terapötik duruşunu yansıtır?",
+    "options": [
+      "I: Ellis (ADDT) — II: Rogers (Kişi Merkezli)",
+      "I: Perls (Gestalt) — II: Beck (BDT)",
+      "I: Beck (BDT) — II: Ellis (ADDT/REBT)",
+      "I: Ellis (ADDT) — II: Beck (BDT)",
+      "I: Freud (Psikanalitik) — II: Frankl (Logoterapi)"
+    ],
+    "correctIndex": 2,
+    "explanation": "I'deki danışman öğrencinin düşüncesini doğrudan 'akıl dışı' diye etiketlemek yerine işbirlikli deneycilik ve Sokratik sorgulamayla kanıt toplamaya yönlendirmektedir; bu Aaron Beck'in BDT yaklaşımıdır. II'deki danışman ise daha doğrudan ve didaktik bir tutumla mutlakçı '-meli/-malı' inancını akılcı tartışmaya (D — disputing) tabi tutmaktadır; bu Albert Ellis'in ADDT/REBT yaklaşımıdır.",
+    "examHint": "Kanıt toplama, düşünce kaydı ve davranışsal deney = Beck (BDT); '-meli/-malı' dayatmalarına doğrudan mantıksal tartışma = Ellis (ADDT).",
+    "sourceLabel": "Ünite 6.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.2-4",
+    "unitId": "6.2",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Rogers · Koşulsuz Olumlu Kabul",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Sınavda kopya çektiği için disiplin sürecine giren bir öğrenci, okul psikolojik danışmanına yaptığı hatadan dolayı yoğun utanç ve ailesini kaybetme korkusu yaşadığını ağlayarak anlatır. Danışman, kopya çekmenin kabul edilemez bir davranış olduğunu saklamamakla birlikte öğrenciyi yargılamadan, bir insan olarak değer koşullarına bağlamadan dinler ve duygularını yansıtır.\nCarl Rogers'ın kişi merkezli yaklaşımına göre bu tutumun en doğru yorumu aşağıdakilerden hangisidir?",
+    "options": [
+      "Kural ihlalini onayladığı için danışmanlık etiğiyle çelişen aşırı hoşgörülü bir tutumdur.",
+      "Danışanın geçmiş çatışmalarını yorumlayarak aktarım geliştirilmesini hedefleyen psikanalitik bir tekniktir.",
+      "Sadece empatik sempati gösterip danışmanın kendi sınırlarını ve saydamlığını terk ettiğini gösterir.",
+      "Bilişsel çarpıtmaları doğrudan çürütmek amacıyla kullanılan yapılandırılmış bir ev ödevi tekniğidir.",
+      "Dışsal her davranışı onaylamadan kişinin kendisine ve duygusuna yargısız değer veren koşulsuz olumlu kabuldür."
+    ],
+    "correctIndex": 4,
+    "explanation": "Rogers'ın 'koşulsuz olumlu kabul' ilkesi danışanın duygu ve yaşantılarına sahip olma hakkını yargılamadan tanımaktır; kural dışı veya zararlı dışsal davranışları onaylamak anlamına gelmez. Sempati acıma içerir; oysa burada yargısız kabul ve empatik anlama söz konusudur. B seçeneği Freud'a, D seçeneği BDT/ADDT'ye aittir.",
+    "examHint": "Koşulsuz olumlu kabul 'her davranışı onaylamak' değildir; davranışa sınır koyarken bireyin değerini koşula bağlamamaktır.",
+    "sourceLabel": "Ünite 6.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.2-5",
+    "unitId": "6.2",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Glasser · Gerçeklik Terapisi (WDEP)",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Ödevlerini sürekli erteleyip \"Evde ortam uygun değil\" diyen bir öğrenciyle görüşen okul psikolojik danışmanı, geçmiş yaşantılara dönmek yerine şu dört soruyu sırasıyla sorar: \"Bu dersten gerçekten ne istiyorsun?\", \"Şu an tam olarak ne yapıyorsun?\", \"Bu erteleme davranışın seni istediğin sonuca ulaştırıyor mu?\", \"Gelecek hafta uygulayabileceğin gerçekçi bir planın ne olabilir?\"\nDanışmanın uyguladığı kuram ve döngü aşağıdakilerden hangisidir?",
+    "options": [
+      "Perls'ün Gestalt Terapisi — Boş sandalye çalışması",
+      "Glasser'ın Gerçeklik Terapisi (Seçim Teorisi) — WDEP döngüsü",
+      "Yalom'un Varoluşçu Yaklaşımı — Dört verili koşul",
+      "Frankl'ın Logoterapisi — Paradoksal niyet tekniği",
+      "Wolpe'un Davranışçı Yaklaşımı — Karşılıklı engelleme"
+    ],
+    "correctIndex": 1,
+    "explanation": "William Glasser'ın Gerçeklik Terapisi (Seçim Teorisi) geçmiş mazeretleri değil şimdiki seçimleri ve sorumluluğu merkeze alır. Sorular tam olarak WDEP döngüsüne karşılık gelir: İstekler (W — Wants), Yapılanlar (D — Doing), Değerlendirme (E — Evaluation) ve Planlama (P — Planning). Diğer seçenekler farklı ekollerin kavram ve teknikleridir.",
+    "examHint": "Mazeret kabul etmeme, beş temel ihtiyaç ve 'Ne istiyorsun / Ne yapıyorsun / İşe yarıyor mu / Planın ne?' = Glasser WDEP.",
+    "sourceLabel": "Ünite 6.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.3-1",
+    "unitId": "6.3",
+    "domainId": "6",
+    "type": "ayrim",
+    "topicTag": "Kaynaştırma vs. Kapsayıcı Eğitim",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "İki ilkokulun uygulamaları incelendiğinde:\n- X okulu, özel gereksinimli öğrencileri genel sınıfa kabul etmekte; ancak onların mevcut öğretim hızına ve standart sınıf kurallarına hazır olup uyum sağlamasını beklemektedir.\n- Y okulu ise tüm çocukların çeşitliliğini doğal kabul ederek ders materyallerini, fiziksel ortamı ve ölçme süreçlerini baştan erişim, katılım ve destek ilkelerine göre yapısal biçimde uyarlamaktadır.\nBu iki okulun yaklaşımı aşağıdakilerden hangisiyle en doğru eşleştirilmiştir?",
+    "options": [
+      "X: Dışlama — Y: Ayrıştırma",
+      "X: Kapsayıcı eğitim — Y: Kaynaştırma/bütünleştirme",
+      "X: Kaynaştırma/bütünleştirme — Y: Kapsayıcı eğitim",
+      "X: Ayrıştırma — Y: Dışlama",
+      "X: Tam zamanlı özel eğitim sınıfı — Y: Destek eğitim odası"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kaynaştırma/bütünleştirme odağına yalnızca özel gereksinimli bireyleri alır ve çocuğun mevcut genel eğitim ortamına uyum sağlamasını bekler. Kapsayıcı eğitim ise tüm çocukları odağa alır; çocuğu katı sisteme uydurmak yerine ortamı yapısal ve işlevsel olarak çocukların çeşitliliğine göre düzenler (erişim, katılım ve destek). Dışlama sistem dışında bırakmayı, ayrıştırma ise ayrı okul/sınıfı ifade eder.",
+    "examHint": "Öğrencinin ortama uyması = Kaynaştırma; ortamın tüm çocuklara uyması = Kapsayıcı Eğitim.",
+    "sourceLabel": "Ünite 6.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.3-2",
+    "unitId": "6.3",
+    "domainId": "6",
+    "type": "mevzuat",
+    "topicTag": "Destek Eğitim Odası · m. 25",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Mevzuat ve Hesap",
+    "question": "Haftalık toplam $30$ ders saati olan bir ilkokulda tam zamanlı kaynaştırma/bütünleştirme yoluyla eğitim gören bir öğrenci için BEP Geliştirme Birimi destek eğitim odası planlaması yapacaktır.\n7 Temmuz 2018 tarihli (30471 sayılı Resmî Gazete) Özel Eğitim Hizmetleri Yönetmeliği'nin 25. maddesine göre aşağıdaki planlamalardan hangisi mevzuata uygundur?",
+    "options": [
+      "Haftalık $10$ ders saati destek eğitiminin, performans düzeyi aynı $2$ öğrenciyle birlikte branş öğretmeni tarafından verilmesi",
+      "Haftalık $15$ ders saati destek eğitiminin bire bir olarak sınıf öğretmeni tarafından verilmesi",
+      "Haftalık $9$ ders saati destek eğitiminin, özel eğitim ihtiyacı olan $5$ öğrenciyle grup hâlinde yürütülmesi",
+      "Haftalık $8$ ders saati destek eğitiminin, ek ders karşılığında okul müdür yardımcısı tarafından yürütülmesi",
+      "Haftalık $12$ ders saatinin tamamının, aile onayı olmadan yalnızca sınıf öğretmeninin tek taraflı kararıyla belirlenmesi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yönetmeliğin 25. maddesine göre destek eğitim odası haftalık toplam ders saatinin %40'ını aşamaz ($30 \\times 0{,}40 = 12$ saat üst sınır); bu nedenle $10$ saat uygundur ($15$ saat sınırı aşar). Eğitim bire bir veya aynı düzeyde en fazla $3$ öğrenciyle grup olarak yapılabilir ($5$ öğrenci aykırıdır). Okul müdürü ve müdür yardımcıları görevlendirilemez ($m.\\,25/1$-ğ); kararı tek öğretmen değil BEP Geliştirme Birimi verir.",
+    "examHint": "Destek eğitim odasında 3 altın sayı: ≤%40 haftalık saat (m. 25/1-a), grupta ≤3 öğrenci (m. 25/1-ç), müdür/yardımcı görevlendirilmez (m. 25/1-ğ).",
+    "sourceLabel": "Ünite 6.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.3-3",
+    "unitId": "6.3",
+    "domainId": "6",
+    "type": "mevzuat",
+    "topicTag": "BEP · Disiplin İş Birliği · m. 22/5",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Mevzuat Uygulaması",
+    "question": "DEHB tanısı olan tam zamanlı kaynaştırma öğrencisi bir ortaokul öğrencisi, yazılı sınav baskısı sırasında öfkelenerek ders akışını bozan bir davranış sergiler. Okulun Ödül ve Disiplin Kurulu, sınıf öğretmeninin tutanağına dayanarak diğer öğrencilerle aynı standart prosedürle doğrudan uzaklaştırma cezası vermeyi gündemine alır.\n2018 Özel Eğitim Hizmetleri Yönetmeliği'ne göre izlenmesi gereken doğru yasal süreç aşağıdakilerden hangisidir?",
+    "options": [
+      "Kurul, eşitlik ilkesi gereği özel bir danışma süreci yürütmeden standart disiplin yaptırımını uygular.",
+      "Rehber öğretmen, öğrencinin BEP amaçlarını tek başına iptal edip aileyi yönetmelikteki m. 57 kapsamında okula çağırır.",
+      "Öğrencinin başarısı BEP'e göre değil yalnızca sınıfın genel ortalamasına göre yeniden değerlendirilir.",
+      "RAM'ın yeni bir tanılama raporu göndermesi beklenmeden öğrencinin kaynaştırma kaydı doğrudan sonlandırılır.",
+      "Kurul tek başına karar alamaz; m. 22/5 uyarınca BEP Geliştirme Birimi ile iş birliği yaparak davranışın kökenini ve destek tedbirlerini değerlendirir."
+    ],
+    "correctIndex": 4,
+    "explanation": "Yönetmeliğin m. 22/5 hükmüne göre Öğrenci Davranışlarını Değerlendirme Kurulu ile Ödül ve Disiplin Kurulu, kaynaştırma öğrencileri hakkında tek başına karar alamaz; BEP Geliştirme Birimi ile iş birliği yapmak zorundadır. Ayrıca aile eğitimi m. 57'de değil (m. 57 eski yönetmeliğin yürürlükten kaldırılmasıdır) m. 18'de yer alır ve başarı daima BEP amaçlarına göre ölçülür.",
+    "examHint": "2018 Yönetmeliği maddelerini karıştırma: m. 7 tanılama, m. 18 aile eğitimi, m. 20 BEP, m. 22/5 disiplin iş birliği, m. 23–24 değerlendirme.",
+    "sourceLabel": "Ünite 6.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.3-4",
+    "unitId": "6.3",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "ÖÖG · Tanı Sınırı · m. 7",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "İkinci sınıf öğretmeni, okuma sırasında harfleri karıştıran ve satır atlayan öğrencisinin velisini arayarak \"Çocuğunuz kesinlikle disleksi; özel öğrenme güçlüğü tanısı koymamız ve hemen ayrı bir özel eğitim sınıfına almamız gerekiyor\" der. Ayrıca öğrenci için sınıf içinde hiçbir ön uyarlama denemeden rehberlik servisini devre dışı bırakır.\nÖğretmenin bu tutumunda ihlal ettiği temel yasal ve pedagojik ilkeler aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca veliyle telefonla iletişim kurma kuralını ihlal etmiştir; öğretmen sınıf içi gözlemle tanı koymaya yetkilidir.",
+      "Tanı koyma yetkisini aşmıştır (m. 7 uyarınca RAM yetkilidir); gönderme öncesi uyarlamaları denemeli ve rehberlik/yönetimle yönlendirme başlatmalıdır.",
+      "Disleksiyi yalnızca yazılı anlatım güçlüğü olarak tanımladığı için kavramsal hata yapmış, ancak yerleştirme kararında haklıdır.",
+      "Öğrenciyi doğrudan BİLSEM'in uyum programına aday göstermesi gerekirken gecikmiştir.",
+      "Özel eğitimde en az kısıtlayıcı ortam ilkesi gereği önce ayrı özel eğitim okulunun denenmesi zorunludur."
+    ],
+    "correctIndex": 1,
+    "explanation": "Türkiye'de eğitsel değerlendirme ve tanılama yalnızca RAM bünyesindeki özel eğitim değerlendirme kurulu tarafından yapılır (m. 7); öğretmen asla tanı koyamaz ve yetersizlik türünü/düzeyini belirleyemez. Öğretmen önce sınıf içi gönderme öncesi uyarlamaları (kısa yönerge, görsel destek, hazırlıksız sesli okumadan kaçınma) uygular ve sonuç alınamazsa rehberlik servisi/yönetim aracılığıyla RAM sürecini başlatır.",
+    "examHint": "Soru kökünde 'öğretmen kesin tanı koydu' varsa doğrudan m. 7'yi ve 'ilk gözlem → gönderme öncesi uyarlama → RAM' sırasını ara.",
+    "sourceLabel": "Ünite 6.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-6.3-5",
+    "unitId": "6.3",
+    "domainId": "6",
+    "type": "mevzuat",
+    "topicTag": "Özel Yetenekliler · BİLSEM",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Program Akışı",
+    "question": "Genel zihinsel yetenek alanında BİLSEM'e kayıt hakkı kazanan bir öğrenci, Uyum (Oryantasyon) ve Destek Eğitimi programlarını başarıyla tamamlamıştır. Öğrencinin şimdi farklı disiplin atölyelerinde ilgi ve güçlü alanlarını keşfetmesi hedeflenmekte; ilerleyen lise yıllarında ise özgün bilimsel veya sanatsal ürün ortaya koyacağı son aşamaya geçeceği planlanmaktadır.\nMEB BİLSEM Yönergesi'ne göre öğrencinin şu an başlayacağı program ile son aşamadaki program sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Özel Yetenekleri Geliştirme (ÖYG) — Destek Eğitimi",
+      "Destek Eğitimi — Özel Yetenekleri Geliştirme (ÖYG)",
+      "Bireysel Yetenekleri Fark Ettirme (BYF) — Özel Yetenekleri Geliştirme (ÖYG)",
+      "Bireysel Yetenekleri Fark Ettirme (BYF) — Proje Üretimi ve Yönetimi",
+      "Uyum Programı — Bireysel Yetenekleri Fark Ettirme (BYF)"
+    ],
+    "correctIndex": 3,
+    "explanation": "BİLSEM'de beş kademeli program sırası şöyledir: (1) Uyum (Oryantasyon), (2) Destek Eğitimi, (3) Bireysel Yetenekleri Fark Ettirme (BYF — ağırlıkla genel zihinsel alanda farklı atölyeleri keşfetme), (4) Özel Yetenekleri Geliştirme (ÖYG — belirlenen alanda derinleşme), (5) Proje Üretimi ve Yönetimi (lise sonuna dek özgün proje ve yarışma/sergi üretimi). Dolayısıyla doğru çift BYF ve Proje Üretimi ve Yönetimi'dir.",
+    "examHint": "BİLSEM sırasını 'U–D–B–Ö–P' diye kodla: Uyum → Destek → BYF (keşif) → ÖYG (derinleşme) → Proje (ürün).",
+    "sourceLabel": "Ünite 6.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.1-1",
+    "unitId": "7.1",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Örgüt Kuramları · Klasik vs. İnsan İlişkileri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Yeni atanan bir lise müdürü, öğretmenler odasındaki isteksizliği ve derslere geç girme eğilimini gidermek için imza çizelgelerini sıkılaştırır, her nöbet yerinin yazılı görev tanımını yeniler ve performans hedeflerine göre ders yükünü yeniden düzenler. Buna karşılık aynı okuldaki rehber öğretmen ise asıl sorunun kararlara katılamama, takdir görmeme ve öğretmenler odasında oluşan savunmacı informal grup normları olduğunu savunur.\nMüdür ile rehber öğretmenin teşhisleri sırasıyla hangi örgüt kuramı yaklaşımlarını yansıtmaktadır?",
+    "options": [
+      "Açık sistem kuramı — Bürokrasi yaklaşımı",
+      "İnsan ilişkileri yaklaşımı — Davranışçı yaklaşım",
+      "Klasik yönetim yaklaşımı — İnsan ilişkileri yaklaşımı",
+      "Durumsallık yaklaşımı — Bilimsel yönetim yaklaşımı",
+      "Yönetim süreci yaklaşımı — Açık sistem kuramı"
+    ],
+    "correctIndex": 2,
+    "explanation": "Müdürün sorunu yazılı kurallar, görev tanımları, imza çizelgeleri ve iş bölümü düzenlemesinde araması yapı ve verimlilik odaklı Klasik Yönetim yaklaşımına aittir. Rehber öğretmenin takdir edilme, kararlara katılım ve informal grup normlarına odaklanması ise Hawthorne araştırmalarıyla şekillenen İnsan İlişkileri yaklaşımının tipik teşhisidir. Açık sistem yaklaşımı tekil bir boyuta değil, girdi–dönüşüm–çıktı ve çevre dönütüne bütüncül bakar.",
+    "examHint": "Sınavda yazılı kural, denetim ve iş bölümü vurgusu Klasik; informal grup, moral, takdir ve katılım vurgusu İnsan İlişkileri yaklaşımını işaret eder.",
+    "sourceLabel": "Ünite 7.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.1-2",
+    "unitId": "7.1",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Durumsal Liderlik · Hersey & Blanchard",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir okul müdürü aynı hafta içinde iki farklı öğretmenle çalışır. Mesleğe yeni başlayan ve sınıf yönetiminde zorlanan ancak öğrenmeye çok istekli A öğretmenine ayrıntılı haftalık plan, açık yönergeler ve yakın takip sunar. Alanında çok yetkin ve okula yüksek bağlılık duyan kıdemli zümre başkanı B öğretmenine ise yeni bir bilim şenliği projesini tasarlama ve yürütme konusunda tam özerklik tanır.\nHersey ve Blanchard'ın Durumsal Liderlik modeline göre müdürün A ve B öğretmenlerine uyguladığı stiller sırasıyla hangisidir?",
+    "options": [
+      "Yönlendirme — Yetki devretme",
+      "Koçluk — Destekleme",
+      "Destekleme — Yetki devretme",
+      "Yönlendirme — Koçluk",
+      "Koçluk — Yönlendirme"
+    ],
+    "correctIndex": 0,
+    "explanation": "Durumsal liderlikte görev yetkinliği düşük ama isteği/bağlılığı yüksek yeni çalışana net yönerge ve yapı sunan stil 'yönlendirme'dir (directing). Hem yetkinliği hem de kurumsal bağlılığı yüksek olan kıdemli çalışana tam özerklik bırakmak ise 'yetki devretme' (delegating) stilidir. Destekleme stili yetkinliği yeterli fakat motivasyonu/özgüveni düşmüş öğretmenler için; koçluk ise temel becerisi oluşup hevesi kırılmış öğretmenler için kullanılır.",
+    "examHint": "Hersey–Blanchard sorularında öğretmenin 'yetkinlik' ve 'bağlılık/özgüven' ikilisini okuyarak dört stilden doğru eşleşmeyi seçin.",
+    "sourceLabel": "Ünite 7.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.1-3",
+    "unitId": "7.1",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Dönüşümcü Liderlik · Bass 4I Boyutu",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Kronik devamsızlık ve düşük motivasyon yaşayan bir ortaokulun müdürü, öğretmenler kurulunda sorunu eski alışkanlıklarla çözmek yerine zümreleri araştırmaya dayalı yeni öğretim uygulamaları denemeye davet eder; mevcut ders programı ve değerlendirme kalıplarını eleştirel biçimde sorgulamalarını teşvik eder ve başarısız denemelerden öğrenme fırsatı çıkarılacağını belirtir.\nMüdürün bu tutumu, Bass'ın Dönüşümcü Liderlik (4I) boyutlarından en doğrudan hangisini örneklendirir?",
+    "options": [
+      "İdealize etki (Idealized influence)",
+      "İlham verici güdüleme (Inspirational motivation)",
+      "Bireyselleştirilmiş ilgi (Individualized consideration)",
+      "Koşullu ödül (Contingent reward)",
+      "Entelektüel uyarım (Intellectual stimulation)"
+    ],
+    "correctIndex": 4,
+    "explanation": "Alışılmış kalıpları sorgulatma, mevcut uygulamalara yeni bakış açıları arama ve yaratıcı/araştırmaya dayalı çözüm önerilerini teşvik etme doğrudan 'Entelektüel uyarım' boyutudur. İdealize etki etik rol modelliği, ilham verici güdüleme ortak vizyon ve coşkuyu, bireyselleştirilmiş ilgi ise her öğretmene özel koçluk ve gelişim alanı açmayı ifade eder. Koşullu ödül ise dönüşümcü değil etkileşimci liderliğe aittir.",
+    "examHint": "Dönüşümcü 4I sorularında 'kalıpları sorgulama ve yenilikçi çözüm' → Entelektüel uyarım; 'etik rol model' → İdealize etki anahtarını kullanın.",
+    "sourceLabel": "Ünite 7.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.1-4",
+    "unitId": "7.1",
+    "domainId": "7",
+    "type": "ayrim",
+    "topicTag": "Örgüt ve Liderlik · Kritik Ayrımlar",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Eğitim yönetimi alanyazınındaki klasik ve çağdaş yaklaşımlara ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Taylor tekil işin zaman–hareket verimliliğine, Fayol ise tepe yönetimin beş süreci (PODCC) ve on dört evrensel ilkesine odaklanır.",
+      "Etkileşimci liderlikte lider, çalışanların etik değerlerini dönüştürerek içsel bağlılık üretir; dönüşümcü liderlikte ise performans yalnızca ödül-ceza alışverişiyle yönetilir.",
+      "Hawthorne araştırmaları, fiziksel koşullardan çok informal grup normları, takdir ve iletişim dinamiklerinin verimliliği etkilediğini göstermiştir.",
+      "Açık sistem kuramına göre okul, çevresinden girdi alıp dönüşüm sürecinden geçiren ve dönütlerle dinamik dengesini koruyan bir bütündür.",
+      "Weber'in bürokrasi modeli; keyfiliği azaltmak için yazılı kurallar, açık hiyerarşi, nesnel ilişkiler ve teknik liyakat ilkelerini esas alır."
+    ],
+    "correctIndex": 1,
+    "explanation": "B seçeneğinde iki liderlik modelinin tanımları ters çevrilmiştir: Etkileşimci (transactional) liderlik koşullu ödül ve istisnalarla yönetim üzerinden karşılıklı alışverişe dayanırken; Dönüşümcü (transformational) liderlik ortak vizyon, değer ve etik zemin üzerinde içsel güdülenmeyi yükseltir. Diğer seçeneklerdeki Taylor–Fayol, Hawthorne, Açık Sistem ve Weber bürokrasi tanımları doğrudur.",
+    "examHint": "Sınavda 'ters verilmiş ikili' sorularında Etkileşimci ↔ Dönüşümcü, Taylor ↔ Fayol ve Yönetsel ↔ Öğretimsel çiftlerini ilk olarak kontrol edin.",
+    "sourceLabel": "Ünite 7.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.1-5",
+    "unitId": "7.1",
+    "domainId": "7",
+    "type": "yorum",
+    "topicTag": "Yönetsel vs. Öğretimsel Liderlik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Öncüllü Yorum",
+    "question": "Bir eğitim yöneticisinin mesaisinin neredeyse tamamını evrak, bina güvenliği ve genelge uyumuna ayırdığı bir okulda öğretimsel liderlik anlayışını güçlendirmek istenmektedir.\nBuna göre;\nI. Okul müdürünün yönetsel görevlerini bütünüyle değersiz sayıp terk etmesi,\nII. Zümre ve bölüm başkanlarının öğretimsel liderler olarak yetkilendirilmesi,\nIII. Karar ve program düzenlemelerinde doğrudan sınıf içi öğrenme niteliğinin merkeze alınması\nuygulamalarından hangileri çağdaş öğretimsel liderlik (ve Bush'un uyarısı) ile uyumludur?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correctIndex": 3,
+    "explanation": "Çağdaş öğretimsel liderlik (ve Shaked'in orta kademe liderlik vurgusu), müdürün bu rolü tekeline almak yerine zümre başkanlarını yetkilendirmesini (II) ve tüm okul düzenini öğrenme niteliğine odaklamasını (III) gerektirir. Ancak Tony Bush'un uyardığı gibi yönetsel liderlik tamamen dışlanamaz; etkili yönetim olmadan vizyon uygulanamaz, bu nedenle I. öncül yanlıştır.",
+    "examHint": "Eğitim yönetiminde 'tümüyle terk etmek / tek başına üstlenmek' gibi uç ifadeler çoğunlukla elenen çeldirici öncüllerdir.",
+    "sourceLabel": "Ünite 7.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.2-1",
+    "unitId": "7.2",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Okul Kültürü vs. Okul İklimi",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Yeni bir okul müdürü göreve başladıktan yalnızca üç ay sonra şeffaf toplantılar, adil nöbet çizelgesi ve açık geri bildirim uygulamalarıyla öğretmenlerin günlük çalışma ortamına dair güven ve moral algısını belirgin biçimde yükseltmiştir. Ancak okulda yıllardır süren 'deneyimli öğretmenler yeni fikirleri sessizce bekletir' şeklindeki sorgulanmadan kabul edilen ortak alışkanlık henüz değişmemiştir.\nBu durum aşağıdakilerden hangisiyle en doğru açıklanır?",
+    "options": [
+      "Okul kültürü günlük iletişimden hemen etkilenirken okul iklimi ancak onlarca yılda değişir.",
+      "Liderlik tarzı okulun günlük algılanan iklimini görece hızlı değiştirebilir; köklü okul kültürü ise daha derin olup uzun soluklu iletişim ve değer inşası gerektirir.",
+      "Okulda örgütsel sinizmin yüksek olması nedeniyle iklim değişimi tamamen engellenmiştir.",
+      "Yöneticinin görev odaklı davranışı nedeniyle kapalı iklim oluşmuştur.",
+      "Antropoloji kökenli okul iklimi ile sosyal psikoloji kökenli okul kültürü özdeş kavramlardır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Alanyazında (Aydın, Van Houtte, Uysal meta-analizi) okul iklimi bireylerin ortama dair ortak algısıdır ('okulun kişiliği') ve yöneticinin liderlik davranışlarından görece hızlı etkilenir. Okul kültürü ise antropoloji kökenli, tarihsel ve derin varsayımlardan oluştuğu için ancak uzun vadeli, tutarlı ve güvene dayalı örgütsel iletişimle dönüşür. E seçeneği disipliner kökenleri ters verdiği için yanlıştır.",
+    "examHint": "Kültür = antropoloji, derin/tarihsel varsayım, yavaş değişim; İklim = sosyal psikoloji, algılanan hava, hızlı değişim.",
+    "sourceLabel": "Ünite 7.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.2-2",
+    "unitId": "7.2",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Thomas–Kilmann · Çatışma Stratejileri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir ortaokulda Fen Bilimleri ve Bilişim zümreleri aynı çok amaçlı atölyeyi salı ve çarşamba öğleden önce kullanmak istemektedir. Okul müdürü iki zümreyi toplayıp her birinin asıl pedagojik ihtiyacını (deney güvenliği, araç erişimi, öğrenci dikkati) dinler. Birlikte program incelendiğinde, laboratuvarın modüler olarak ikiye ayrılabileceği ve haftalık ortak disiplinlerarası deney-tasarım saatleri kurulabileceği bulunur; böylece iki zümre de temel ihtiyacından vazgeçmeden tam verim elde eder.\nMüdürün kullandığı çatışma yönetimi stratejisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Uzlaşma (Compromising)",
+      "Ödün verme / Uyum sağlama (Obliging / Accommodating)",
+      "Kaçınma (Avoiding)",
+      "Tümleştirme / İşbirliği (Integrating / Collaborating)",
+      "Hükmetme / Rekabet (Dominating / Competing)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tarafların yüksek atılganlık ve yüksek işbirliği sergileyerek bilgi alışverişiyle sorunun köküne inmesi ve hiçbir tarafın temel ihtiyacından ödün vermediği yaratıcı bir kazan–kazan çözümü üretmesi 'Tümleştirme / İşbirliği' stratejisidir. 'Uzlaşma'da ise iki taraf da ideal beklentisinden kısmen taviz verip orta noktada (ör. bir gün biri, bir gün diğeri) buluşur.",
+    "examHint": "Metinde 'karşılıklı taviz / yarı yarıya paylaşma' varsa Uzlaşma; 'her iki tarafın temel ihtiyacını tam karşılayan yaratıcı ortak çözüm' varsa Tümleştirme seçin.",
+    "sourceLabel": "Ünite 7.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.2-3",
+    "unitId": "7.2",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Hoy & Miskel · 4 İklim Tipi",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir lisede okul müdürü öğretmenlerin görüş ve eleştirilerine tamamen kapalıdır; kararları yalnızca kendi çevresindeki birkaç yöneticiyle alır, taraflı tutumları öğretmenler odasında gruplaşmalara yol açar ve öğrenciler arasında empati düzeyi ile adalet algısı oldukça düşüktür.\nHoy ve Miskel'in okul iklimi sınıflamasına göre bu okulun iklim tipi aşağıdakilerden hangisidir?",
+    "options": [
+      "Kapalı iklim",
+      "Çözülmüş iklim",
+      "Bağımlı (ilgili) iklim",
+      "Açık iklim",
+      "Girişimci iklim"
+    ],
+    "correctIndex": 0,
+    "explanation": "İletişim ve iş birliğinin sınırlandığı, empati ve adalet algısının zayıfladığı, taraflı tutumların gruplaşma ürettiği katı ve otoriter ortam Hoy ve Miskel'e göre 'Kapalı iklim'dir. Çözülmüş iklimde baskıcı otoriteden ziyade eşgüdüm ve ortak bağ zayıflığı/kopukluk öne çıkar. 'Girişimci iklim' Hoy & Miskel iklim tipi değil, Şişman'ın kültür sınıflamasına aittir.",
+    "examHint": "Kapalı iklimde 'katı otorite, adaletsizlik ve gruplaşma', Çözülmüş iklimde ise 'bağ kopukluğu ve eşgüdümsüzlük' ipucunu arayın.",
+    "sourceLabel": "Ünite 7.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.2-4",
+    "unitId": "7.2",
+    "domainId": "7",
+    "type": "ayrim",
+    "topicTag": "Çatışma & Okul Kültürü Bulguları",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Araştırma & Ayrım",
+    "question": "Okul kültürü, örgütsel iletişim ve çatışma yönetimi üzerine yapılan ampirik araştırmaların bulguları dikkate alındığında aşağıdaki yargılardan hangisi yanlıştır?",
+    "options": [
+      "Okul müdürünün empatik dinleme ve şeffaf geri bildirim becerileri arttıkça öğretmenlerde örgütsel sinizm azalır.",
+      "Olumlu ve adil okul iklimi ile okul içi şiddet ve zorbalık eğilimleri arasında negatif yönlü bir ilişki bulunur.",
+      "Mersin örneklemli Özkara ve Tunç araştırmasında ortaokul öğretmenleri ilkokula göre yöneticilerinin hükmetme stratejisini daha sık kullandığını bildirmiştir.",
+      "Uzlaşma ve tümleştirme stratejileri okul kültürüyle olumlu yönde ilişkilenir.",
+      "Hükmetme stratejisi kısa vadede hızlı karar ürettiği için uzun vadede okul kültürüyle pozitif ve yüksek düzeyde ilişkilidir."
+    ],
+    "correctIndex": 4,
+    "explanation": "Özkara ve Tunç'un 622 öğretmen üzerindeki çalışması, yöneticilerin otoriterliğe dayalı hükmetme (rekabet) stratejisini kullanması ile okul kültürü arasında ters yönlü (negatif) bir ilişki olduğunu ortaya koymuştur. Diğer dört seçenekteki sinizm, şiddet–iklim, kademe farkı ve yapıcı strateji bulguları ampirik alanyazınla tam uyumludur.",
+    "examHint": "Hükmetme/otoriter baskı kısa vadede sessizlik sağlasa da uzun vadede okul kültürü ve güveniyle her zaman negatif ilişkilidir.",
+    "sourceLabel": "Ünite 7.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.2-5",
+    "unitId": "7.2",
+    "domainId": "7",
+    "type": "yorum",
+    "topicTag": "Schein · Okul Kültürü Buzdağı",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Yorum",
+    "question": "Bir okulda gözlemlenen;\nI. Yıl sonu mezuniyet törenleri, okul marşı ve koridorlardaki başarı panoları,\nII. Öğretmenlerin 'her öğrencinin öğrenebileceğine' ilişkin sorgulanmadan kabul edilmiş derin inancı,\nIII. Zümre toplantılarında yazılı olarak benimsenen iş birliği ve şeffaflık normları\nöğelerinin Edgar Schein'ın buzdağı modelinde yüzeyden en derine (görünürden görünmeyene) doğru sıralaması aşağıdakilerden hangisidir?",
+    "options": [
+      "I – II – III",
+      "II – III – I",
+      "I – III – II",
+      "III – I – II",
+      "III – II – I"
+    ],
+    "correctIndex": 2,
+    "explanation": "Schein'ın buzdağı modelinde en üstte (suyun üzerinde) gözlemlenebilir semboller, törenler ve fiziksel düzenler olan yapay ürünler (I) yer alır. Orta katmanda paylaşılan değerler ve normlar (III), suyun en derininde ise sorgulanmadan doğru kabul edilen temel varsayımlar (II) bulunur. Bu nedenle yüzeyden derine sıralama I – III – II'dir.",
+    "examHint": "Buzdağında sırayı 'Gördüğüm (tören/sembol) → Söylediğim (değer/norm) → Hiç sorgulamadığım (temel varsayım)' koduyla hatırlayın.",
+    "sourceLabel": "Ünite 7.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.3-1",
+    "unitId": "7.3",
+    "domainId": "7",
+    "type": "mevzuat",
+    "topicTag": "1739 s. Kanun · Temel İlkeler",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Mevzuat Vakası",
+    "question": "Bir ortaokulda; (1) maddi imkânları yetersiz ancak akademik başarısı yüksek bir öğrenciye parasız yatılılık ve burs başvurusu yapılması, (2) Okul-Aile Birliği toplantısında kayıt sırasında velilerden zorunlu 'katkı payı' alınması önerisinin müdür tarafından reddedilmesi ve (3) okul bahçesinde siyasi parti broşürü dağıtmak isteyen bir veliye izin verilmemesi uygulamaları yürütülmüştür.\nBu üç karar 1739 Sayılı Millî Eğitim Temel Kanunu'nun sırasıyla hangi temel ilkeleriyle doğrudan ilgilidir?",
+    "options": [
+      "Genellik ve eşitlik — Süreklilik — Laiklik",
+      "Yöneltme — Her yerde eğitim — Planlılık",
+      "Fırsat ve imkân eşitliği — Planlılık — Karma eğitim",
+      "Fırsat ve imkân eşitliği — Eğitim kampüsleri ve okul-aile iş birliği — Demokrasi eğitimi",
+      "Eğitim hakkı — Ferdin ve toplumun ihtiyaçları — Bilimsellik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Yoksul ama başarılı öğrenciye burs ve parasız yatılılık sağlanması madde 8 (Fırsat ve İmkân Eşitliği); Okul-Aile Birliği'nin veliyi bağışa zorlayamaması madde 16 (Eğitim Kampüsleri ve Okul–Aile İş Birliği + OAB Yönetmeliği); okulda siyasi/ideolojik telkin ve günlük parti propagandasına izin verilmemesi ise madde 11 (Demokrasi Eğitimi) kapsamındadır.",
+    "examHint": "Burs/yatılılık/özel tedbir = md. 8; ayrımcılık/imtiyaz yasağı = md. 4; bağış yasağı = md. 16; siyasi broşür yasağı = md. 11.",
+    "sourceLabel": "Ünite 7.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.3-2",
+    "unitId": "7.3",
+    "domainId": "7",
+    "type": "mevzuat",
+    "topicTag": "222 s. Kanun · İlköğretim Devamsızlık & Gelirler",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Mevzuat Vakası",
+    "question": "Bir köy ilkokulunda 3. sınıf öğrencisi geçerli bir mazereti olmaksızın üst üste beş gündür okula gelmemektedir. Okul müdürü 222 Sayılı İlköğretim ve Eğitim Kanunu hükümlerine göre süreci başlatmak ister.\nBu durumda aşağıdakilerden hangisi 222 Sayılı Kanun'a uygun doğru uygulamadır?",
+    "options": [
+      "Özürsüz devamsızlıkta okul idaresi doğrudan idari para cezası makbuzu düzenleyerek veliye gönderir.",
+      "Okul idaresi durumu köyde muhtarlığa derhal bildirir; muhtar en geç üç gün içinde veliye tebligat yapar ve tebligata rağmen çocuk okula gönderilmezse devam edilmeyen her gün için idari para cezası uygulanır.",
+      "Veli çocuğun hastalık özrünü okul idaresine en geç on beş gün içinde bildirmekle yükümlüdür.",
+      "Köy bütçelerinden ilköğretime ayrılacak zorunlu ödenek oranı genel gelirlerin en az yüzde üçüdür.",
+      "İlkokul birinci sınıfa kayıt yaşında 222 Sayılı Kanun ile 1739 Sayılı Kanun farklı yaş ölçütleri benimsemiştir."
+    ],
+    "correctIndex": 1,
+    "explanation": "222 Sayılı Kanun md. 55–56 uyarınca okul idaresi özürsüz devamsızlığı köyde muhtarlığa, diğer yerlerde mülki amirliğe derhal bildirir; tebligat en geç 3 gün içinde yapılır ve tebligata rağmen göndermeyen veliye devam edilmeyen her gün için mülki amirce idari para cezası uygulanır. Özür bildirimi 3 gündür (md. 52), köy bütçesi ödeneği en az %10'dur (Devlet bütçesi ≥%3, İl özel idare ≥%20; md. 76) ve her iki kanunda da 31 Aralık tarihinde 72 ay ölçütü aynıdır.",
+    "examHint": "222 s. Kanunda '3' sayısını unutmayın: özür bildirimi 3 gün, tebligat 3 gün, devlet geliri en az %3 (İl özel %20, Köy %10).",
+    "sourceLabel": "Ünite 7.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.3-3",
+    "unitId": "7.3",
+    "domainId": "7",
+    "type": "mevzuat",
+    "topicTag": "7528 s. ÖMK · Millî Eğitim Akademisi & Kariyer",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Mevzuat Vakası",
+    "question": "18 Ekim 2024 tarihli 7528 Sayılı Öğretmenlik Mesleği Kanunu ve 176 Sayılı CBK ile yapılan güncel düzenlemelere göre aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Öğretmen yetiştirme görevleri merkez teşkilatındaki Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü tarafından sürdürülmektedir.",
+      "Millî Eğitim Akademisinde hazırlık eğitimi sonrasında sözleşmeli atanan öğretmenler bir yıllık hizmetin sonunda kadrolu atanır.",
+      "Öğretmenler normal koşullarda da rızaları alınmaksızın meslekleriyle ilgisiz idari işlerde sürekli görevlendirilebilir.",
+      "Uzman öğretmen unvanı için öğretmenlikte beş yıl, başöğretmen unvanı için uzman öğretmenlikte beş yıl hizmet şartı aranır.",
+      "7528 sayılı Kanunla Millî Eğitim Akademisi kurulmuş; normal hazırlık eğitimi dört dönem (istisnaen Akademik Kurul kararıyla üç dönem), sözleşmeliden kadroya geçiş üç yıl, uzman öğretmenlik on yıl hizmet olarak düzenlenmiştir."
+    ],
+    "correctIndex": 4,
+    "explanation": "7528 s. Kanun (18 Ekim 2024) ile 7354 sayılı kanun yürürlükten kaldırılmış ve Millî Eğitim Akademisi kurulmuştur. Hazırlık eğitimi normalde 4 dönem (istisnai olarak 3 dönem; her dönem 10–14 hafta), sözleşmeliden kadroya geçiş 3 yıl, uzman öğretmenlik 10 yıl, başöğretmenlik ise uzmanlıkta 10 yıl (geçiş hükmüyle toplam 20 yıl) hizmet gerektirir. 176 s. CBK ile ÖYGGM kaldırılmıştır ve md. 5/3 rıza dışı meslek dışı görevlendirmeyi (OHAL/afet/salgın hariç) yasaklar.",
+    "examHint": "7528 s. Kanun rakamlarını sırayla ezberleyin: 4 (istisna 3) dönem hazırlık → 3 yıl sözleşmeli → 10 yıl uzman → +10 yıl (geçici 20 yıl) başöğretmen.",
+    "sourceLabel": "Ünite 7.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.3-4",
+    "unitId": "7.3",
+    "domainId": "7",
+    "type": "mevzuat",
+    "topicTag": "TYMM (2024) · Erdem–Değer–Eylem & Farklılaştırma",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Program Vakası",
+    "question": "Bir sınıf öğretmeni Türkiye Yüzyılı Maarif Modeli (TYMM) kapsamında aynı öğrenme çıktısını işlerken, konuyu erken kavrayan öğrencilerine açık uçlu veri analizi ve uzantı problemi verir; kavramı oturtmakta zorlanan öğrencilerine ise adım adım görsel şema ve basitleştirilmiş yönerge kartları sunar. Ayrıca tüm etkinliklere adalet, saygı ve sorumluluk değerlerini eylem odaklı olarak örer.\nBu öğretmenin zorlanan ve ileri düzey öğrencilere uyguladığı farklılaştırma boyutları ile üç çatı değerin ait olduğu çerçeve aşağıdakilerden hangisidir?",
+    "options": [
+      "Zenginleştirme — Destekleme — Okuryazarlık Becerileri",
+      "Bireyselleştirme — Kaynaştırma — Eğilimler",
+      "Destekleme — Zenginleştirme — Erdem–Değer–Eylem Çerçevesi",
+      "Uyarlama — Muafiyet — Kavramsal Beceriler",
+      "Destekleme — Zenginleştirme — Alan Becerileri"
+    ],
+    "correctIndex": 2,
+    "explanation": "TYMM'de farklılaştırma iki kola ayrılır: öğrenme çıktısına ulaşmakta zorlanan öğrencilere ek yapı iskelesi ve basitleştirilmiş yönerge sunmak 'Destekleme'; çıktıyı erken kavrayanlara derin bağlam ve karmaşık görevler vermek ise 'Zenginleştirme'dir. Adalet, saygı ve sorumluluk ise modelin aksiyolojik omurgasını oluşturan 'Erdem–Değer–Eylem Çerçevesi'nin üç çatı değeridir.",
+    "examHint": "TYMM sorularında '3 çatı değer = Adalet, Saygı, Sorumluluk' ve 'zorlanana Destekleme, ileriye Zenginleştirme' eşleşmesi doğrudan puan getirir.",
+    "sourceLabel": "Ünite 7.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-7.3-5",
+    "unitId": "7.3",
+    "domainId": "7",
+    "type": "ayrim",
+    "topicTag": "1982 Anayasası md. 42 & md. 24",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "1982 Anayasası'nın 42. ve 24. maddeleri ile 1739 Sayılı Kanun'un kademe hükümleri birlikte değerlendirildiğinde aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "İlköğretim ve ortaöğretim kademeleri gibi okul öncesi eğitim de Anayasa'nın 42. maddesi uyarınca bütün vatandaşlar için zorunludur.",
+      "Eğitim ve öğretim, Atatürk ilke ve inkılapları doğrultusunda, çağdaş bilim esaslarına göre ve Devletin gözetim ve denetimi altında yürütülür.",
+      "Devlet, maddi imkândan yoksun başarılı öğrencilerin öğrenimlerini sürdürebilmeleri için burslar ve başka yollarla gerekli yardımları yapar.",
+      "Türkçeden başka hiçbir dil, eğitim ve öğretim kurumlarında Türk vatandaşlarına ana dilleri olarak okutulamaz ve öğretilemez.",
+      "Din kültürü ve ahlak öğretimi ilk ve ortaöğretim kurumlarında zorunlu dersler arasında yer alır; bunun dışındaki din eğitimi kişinin/kanuni temsilcisinin isteğine bağlıdır."
+    ],
+    "correctIndex": 0,
+    "explanation": "1982 Anayasası md. 42/5 yalnızca 'ilköğretimin' kız ve erkek bütün vatandaşlar için zorunlu ve Devlet okullarında parasız olduğunu hükme bağlar. 1739 s. Kanun md. 19 uyarınca okul öncesi eğitim (bağımsız anaokulu 36–68 ay, anasınıfı 57–68 ay) isteğe bağlıdır; ortaöğretim ise 2012'de 6287 s. Kanunla zorunlu hale getirilmiştir. Diğer dört ifade Anayasa md. 42 ve md. 24'ün doğrudan hükümleridir.",
+    "examHint": "Sınavda 'Anayasa'ya göre okul öncesi veya lise zorunludur' tuzağına düşmeyin; Anayasa md. 42 açıkça 'ilköğretim zorunlu ve parasızdır' der.",
+    "sourceLabel": "Ünite 7.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.1-1",
+    "unitId": "8.1",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "PICRAT vs. SAMR · Öğrenci Rolü",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir coğrafya öğretmeni, farklı ülkelerdeki iki okulla canlı bağlantı kurarak iklim verilerini öğrencilerle aynı ortak veri tabanında birleştirir ve öğrencilerin birlikte dijital bir iklim atlası yayımlamalarını sağlar. Ertesi hafta ise aynı sınıfta akıllı tahtada yalnızca bir belgesel açıp öğrencilere not tutturmadan izletir.\nPICRAT matrisine göre öğretmenin sırasıyla ilk ve ikinci hafta etkinlikleri hangi hücrelere yerleşir?",
+    "options": [
+      "CT (Yaratıcı–Dönüştürme) — PR (Pasif–Yerine Koyma)",
+      "CR (Yaratıcı–Yerine Koyma) — IR (Etkileşimli–Yerine Koyma)",
+      "IT (Etkileşimli–Dönüştürme) — PA (Pasif–Artırma)",
+      "CA (Yaratıcı–Güçlendirme) — PT (Pasif–Dönüştürme)",
+      "IA (Etkileşimli–Güçlendirme) — PR (Pasif–Yerine Koyma)"
+    ],
+    "correctIndex": 0,
+    "explanation": "İlk haftada öğrenciler canlı veri birleştirerek somut bir dijital bilgi ürünü (atlas) ürettikleri için öğrenci rolü Yaratıcı (C), görev teknoloji olmadan fiziksel sınıfta mümkün olmadığı için öğretmen pratiği Dönüştürme (T) düzeyindedir → CT. İkinci haftada ise öğrenci yalnızca ekranı izleyerek alıcı kaldığından Pasif (P), öğretmen de klasik anlatımın yerine video koyduğundan Yerine Koyma (R) düzeyindedir → PR.",
+    "examHint": "PICRAT'ta önce 'Öğrenci üretti mi (C), etkileşime girdi mi (I), izledi mi (P)?' sorusunu, sonra öğretmen pratiğini (R/A/T) sorun.",
+    "sourceLabel": "Ünite 8.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.1-2",
+    "unitId": "8.1",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Mayer CTML · Dışsal İşlemeyi Azaltma",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir fen bilimleri öğretmeni hazırladığı kan dolaşımı eğitim videosunu gözden geçirirken şu sorunları tespit eder: köşede sürekli dönen süsleyici 3B kalp logosu vardır, arka planda fon müziği çalmaktadır ve damar isimleri şemanın üzerinde değil slaydın altındaki ayrı bir kutucukta numaralarla listelenmiştir.\nÖğretmenin süsleyici logo ile fon müziğini kaldırması ve damar etiketlerini doğrudan şema üzerindeki ilgili noktaların yanına taşıması Mayer'in sırasıyla hangi ilkelerinin gereğidir?",
+    "options": [
+      "Parçalama — Ön eğitim",
+      "Gereksizlik — Biçim (Kanal)",
+      "Biçim (Kanal) — Zamansal yakınlık",
+      "İşaretleme — Parçalama",
+      "Tutarlılık — Uzamsal yakınlık"
+    ],
+    "correctIndex": 4,
+    "explanation": "Öğrenme hedefine hizmet etmeyen süsleyici grafik, dönen ikon ve arka plan müziğini çıkarmak 'Tutarlılık' (Coherence) ilkesidir. İlgili etiketleri ekranın altındaki ayrı kutucuktan alıp doğrudan diyagramın ilgili bölgesinin yanına koymak ise gözün ekran boyunca gidip gelmesini önleyen 'Uzamsal Yakınlık' (Spatial Contiguity) ilkesidir. İkisi de dışsal işlemeyi azaltan beş ilke arasındadır.",
+    "examHint": "Süsü/müziği çıkar = Tutarlılık; etiketi şeklin yanına taşı = Uzamsal yakınlık; sesle animasyonu aynı anda ver = Zamansal yakınlık.",
+    "sourceLabel": "Ünite 8.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.1-3",
+    "unitId": "8.1",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "TPACK · Bilgi Alanları Kesişimi",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir matematik öğretmeni, fonksiyonların dönüşümünü GeoGebra yazılımıyla görselleştirdiğinde öğrencilerin cebirsel grafik ilişkisini daha kolay kavrayacağını fark eder. Ancak sınıftaki öğrencilerin ön bilgilerinin farklı olduğunu gözeterek bu yazılımı önce yönlendirilmiş keşif çalışma yaprağıyla başlatıp sonra akran tartışmasıyla birleştiren bir ders akışı kurgular.\nÖğretmenin GeoGebra'nın matematiksel temsil gücünü bilmesi ile tüm bu unsurları sınıf pedagojisiyle bütünleştirmesi TPACK çerçevesinde sırasıyla hangi bölgelere karşılık gelir?",
+    "options": [
+      "TK — PCK",
+      "TPK — CK",
+      "TCK — TPACK",
+      "CK — TPK",
+      "PCK — TK"
+    ],
+    "correctIndex": 2,
+    "explanation": "Teknolojinin belirli bir disiplindeki (matematik) içeriği nasıl temsil edip dönüştürdüğünü bilmek Teknolojik Alan Bilgisidir (TCK). Bu TCK bilgisini öğrenci ön bilgilerine uygun öğretim stratejisi, keşif yaprağı ve akran tartışmasıyla (pedagoji) birleştirmek ise üç çemberin merkez kesişimi olan TPACK düzeyini oluşturur.",
+    "examHint": "İçerik + Teknoloji (öğretim yöntemi anılmadan) = TCK; Genel strateji + Teknoloji (branştan bağımsız) = TPK; Üçü birlikte = TPACK.",
+    "sourceLabel": "Ünite 8.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.1-4",
+    "unitId": "8.1",
+    "domainId": "8",
+    "type": "ayrim",
+    "topicTag": "Mayer CTML · Biçim vs. Gereksizlik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Richard Mayer'in Çoklu Ortam Öğrenme Kuramı'ndaki (CTML) 'Biçim (Modality)' ve 'Gereksizlik (Redundancy)' ilkeleri arasındaki temel ayrım aşağıdakilerden hangisidir?",
+    "options": [
+      "Biçim ilkesi arka plan müziğini yasaklar; Gereksizlik ilkesi videonun kısa parçalara bölünmesini ister.",
+      "Biçim ilkesi yalnızca ileri düzey uzman öğrenenlerde geçerlidir; Gereksizlik ilkesi yalnızca düşük ön bilgililerde etkilidir.",
+      "Biçim ilkesi metin ve grafiğin ayrı slaytlarda sunulmasını önerir; Gereksizlik ilkesi her slaydın hem sesli hem yazılı tam metin içermesini savunur.",
+      "Biçim ilkesi görsel materyali yazılı metin yerine sesli anlatımla destekleyerek görsel kanalı rahatlatmayı önerir; Gereksizlik ilkesi ise sesli anlatım varken aynı metnin ekrana ayrıca yazılmasının çalışma belleğini tıkadığını vurgular.",
+      "Biçim ilkesi dışsal işlemeyi azaltmaya; Gereksizlik ilkesi ise asıl işlemeyi yönetmeye yönelik ilkelerdendir."
+    ],
+    "correctIndex": 3,
+    "explanation": "Biçim (Modality) ilkesi 'görsel + yazı' yerine 'görsel + sesli anlatım' kullanarak görsel ve işitsel kanalları dengeler (asıl işlemeyi yöneten 3 ilkeden biridir). Gereksizlik (Redundancy) ilkesi ise 'görsel + ses + aynı yazılı metin' sunumunun iki sözel akışı çakıştırarak dışsal yük yarattığını belirtir. E seçeneği kategorileri ters çevirdiği için yanlıştır.",
+    "examHint": "Biçim = 'yazı yerine ses koy'; Gereksizlik = 'ses varken aynı yazıyı ekrana koyma'.",
+    "sourceLabel": "Ünite 8.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.1-5",
+    "unitId": "8.1",
+    "domainId": "8",
+    "type": "yorum",
+    "topicTag": "ASSURE & Uzmanlık Tersine Dönüş Etkisi",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Öncüllü Yorum",
+    "question": "Teknoloji entegrasyonu ve çoklu ortam tasarımına ilişkin;\nI. ASSURE modelinin ABCD hedef yazımında 'D' harfi performans ölçütünü (Degree) ifade eder.\nII. Bilişsel yük kuramına göre düşük ön bilgili öğrencilere yarar sağlayan ayrıntılı rehberlik, yüksek ön bilgili uzmanlarda tersine bilişsel yükü artırabilir.\nIII. PICRAT modeline göre bir öğrencinin deney raporunu kâğıt yerine kelime işlemcide yazması, sanat eseri olmadığı için 'Pasif' (P) kabul edilir.\nifadelerinden hangileri doğrudur?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correctIndex": 1,
+    "explanation": "ASSURE modelinde ABCD: Audience (hedef kitle), Behavior (davranış), Condition (koşul), Degree (ölçüt) olduğundan I doğrudur. Uzmanlık tersine dönüş etkisi (expertise reversal effect) II. öncülü doğrular. III. öncül yanlıştır; çünkü PICRAT'ta 'Yaratıcı (Creative)' sanatsal yeteneği değil, yapılandırmacılık anlamında öğrencinin somut bilgi ürünü (artifact) üretmesini ifade eder (CR hücresi).",
+    "examHint": "Kelime işlemcide özgün rapor yazma = SAMR'da S, ama PICRAT'ta PR değil CR (Yaratıcı–Yerine Koyma).",
+    "sourceLabel": "Ünite 8.1 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.2-1",
+    "unitId": "8.2",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Transaksiyonel Uzaklık · Moore (1993)",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Aynı üniversitede yürütülen iki dersten biri 220 kişilik yüz yüze amfide yalnızca tek yönlü slayt sunumu ve katı bir ders çizelgesiyle işlenmekte, öğrencilere soru sorma veya seçim yapma olanağı tanınmamaktadır. Diğeri ise farklı şehirlerden katılan 18 öğrencinin küçük çevrimiçi tartışma odalarında çalıştığı, esnek görev seçenekleri bulunan ve anlık dönüt verilen bir derstir.\nMichael Moore'un Transaksiyonel Uzaklık Kuramı'na göre bu iki dersin karşılaştırılması aşağıdakilerden hangisidir?",
+    "options": [
+      "Yüz yüze amfi dersinde fiziksel uzaklık kısa olduğu için transaksiyonel uzaklık kesinlikle daha düşüktür.",
+      "Çevrimiçi derste coğrafi mesafe büyük olduğundan diyalog ne kadar yüksek olursa olsun transaksiyonel uzaklık düşmez.",
+      "Her iki derste de program yapısı aynı düzeyde esneklik sağlamaktadır.",
+      "Öğrenen özerkliği yalnızca yüz yüze sınıflarda geliştirilebilir.",
+      "Amfi dersinde fiziksel mesafe kısa olsa da diyalog düşük ve yapı katı olduğu için transaksiyonel uzaklık yüksek; çevrimiçi derste ise diyalog yüksek ve yapı esnek olduğu için transaksiyonel uzaklık düşüktür."
+    ],
+    "correctIndex": 4,
+    "explanation": "Moore'un kuramında transaksiyonel uzaklık coğrafi mesafe değil, diyalog, program yapısı ve öğrenen özerkliğinin etkileşiminden doğan psikolojik ve iletişimsel boşluktur. Dolayısıyla tek yönlü, katı yapılı bir yüz yüze amfi dersinde transaksiyonel uzaklık çok yüksek olabilir; yoğun etkileşimli ve esnek bir çevrimiçi derste ise oldukça düşük olabilir.",
+    "examHint": "Sınavda 'fiziksel uzaklık ≠ transaksiyonel uzaklık' ilkesiyle amfi/çevrimiçi ters köşe sorularını hemen yakalayın.",
+    "sourceLabel": "Ünite 8.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.2-2",
+    "unitId": "8.2",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Community of Inquiry · Bilişsel Buradalık",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Çevrimiçi bir öğretmenlik dersi modülünde öğrenciler şu dört adımı sırasıyla yürütür: (1) Okulda kapsayıcı eğitim ikilemi içeren gerçek bir vaka sunulur, (2) Öğrenciler literatür tarayıp forumda farklı bakış açılarını paylaşır, (3) Dağınık fikirleri birleştirerek ortak bir kavramsal sentez oluştururlar, (4) Sentezi kendi sınıf senaryolarında uygulayarak test ederler.\nGarrison, Anderson ve Archer'ın Sorgulama Topluluğu (CoI) modelindeki Bilişsel Buradalık (Pratik Sorgulama) evreleri sırasıyla hangisidir?",
+    "options": [
+      "Keşfetme — Tetikleyici olay — Çözümleme — Bütünleştirme",
+      "Tetikleyici olay — Bütünleştirme — Keşfetme — Çözümleme",
+      "Tetikleyici olay — Keşfetme — Bütünleştirme — Çözümleme",
+      "Tasarım — Kolaylaştırma — Doğrudan öğretim — Çözümleme",
+      "Duyuşsal ifade — Açık iletişim — Grup uyumu — Çözümleme"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bilişsel buradalığın Pratik Sorgulama döngüsü dört ardışık evreden oluşur: (1) Tetikleyici olay (ikilem/problem), (2) Keşfetme (bilgi ve bakış açısı toplama), (3) Bütünleştirme (ilişki kurma ve sentez) ve (4) Çözümleme (yeni bağlamda test etme/uygulama). D seçeneğindeki üç öğe Öğretimsel Buradalığa, E seçeneğindekiler ise Sosyal Buradalığa aittir.",
+    "examHint": "CoI üçlüsünü ayırın: Tasarım/Kolaylaştırma/Doğrudan Öğretim = Öğretimsel; Duyuşsal/Açık İletişim/Grup Uyumu = Sosyal; 4 Evre = Bilişsel.",
+    "sourceLabel": "Ünite 8.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.2-3",
+    "unitId": "8.2",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Öğrenme Analitikleri · Korelasyon ≠ Nedensellik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Veri & Tasarım Vakası",
+    "question": "Bir üniversitenin LMS panosu, sisteme sık giriş yapan öğrencilerin dönem sonu not ortalamasının belirgin biçimde yüksek olduğunu gösterir. Yönetim bunun üzerine 'Başarıyı artırmak için tüm öğrencilerin sisteme günde en az iki kez giriş yapması zorunlu olsun' kararını önerir.\nÖğrenme analitikleri literatürü açısından bu yönetim kararındaki temel metodolojik hata aşağıdakilerden hangisidir?",
+    "options": [
+      "Makro düzey veri yerine mikro düzey veri kullanılması",
+      "Korelasyonun nedensellik sanılması ve geçmiş başarı/öz-düzenleme gibi karıştırıcı değişkenlerin göz ardı edilmesi",
+      "Biçimlendirici değerlendirme yerine yalnızca quiz madde analizi yapılması",
+      "Asenkron tartışma yerine senkron oturumlara ağırlık verilmesi",
+      "PPEDD ilkeleri kapsamında verilerin şifrelenmemesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Giriş sayısı ile not ortalaması arasındaki güçlü korelasyon, giriş yapmanın yüksek nota neden olduğunu kanıtlamaz; gerçek neden öğrencinin önceki akademik başarısı, öz-düzenleme becerisi veya çalışma disiplini (karıştırıcı değişkenler) olabilir. Ayrıca bağlamdan kopuk tıklama sayılarına dayalı kural koymak Bağlamsız Davranışçı Analitik (BLA) tuzağına düşer.",
+    "examHint": "Analitik sorularında 'tıklama sayısı arttı → not arttı, öyleyse tıklamayı zorunlu yapalım' çıkarımı her zaman Korelasyon ≠ Nedensellik hatasıdır.",
+    "sourceLabel": "Ünite 8.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.2-4",
+    "unitId": "8.2",
+    "domainId": "8",
+    "type": "ayrim",
+    "topicTag": "Öğretimsel Buradalık & Harmanlanmış Öğrenme",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Sorgulama Topluluğu (CoI) ve Öğrenme Analitikleri (LA) konularındaki aşağıdaki kavram ve bulgu eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+      "Öğretimsel buradalıkta 'kolaylaştırma', öğretim üyesinin tüm tartışmayı tek başına yönlendirip doğrudan konu anlatımı yapması anlamına gelir.",
+      "Harmanlanmış derslerde öğrenciler ilk keşfi yüz yüze yapıp bütünleştirme/sentez aşamasını çevrimiçi tartışma panosuna taşıyabilmektedir.",
+      "LD–LA sinerjisi, ham LMS etkileşim loglarının dersin öğrenme tasarımı niyeti ışığında yorumlanmasını savunur.",
+      "Entropi göstergesi yüksek olan bir giriş örüntüsü, düzenli çalışma yerine son dakikaya yığılmaya (cramming) işaret edebilir.",
+      "EVA-LA çerçevesi, önceki hazırbulunuşluk temelini net öğrenme kazanımından ayırarak açıklanabilir katma değerli analiz yapmayı hedefler."
+    ],
+    "correctIndex": 0,
+    "explanation": "Kolaylaştırma (facilitation) tartışma iklimini canlı tutmayı, ilk hafta modelleyip sonraki haftalarda tartışma liderliğini aşamalı olarak öğrencilere devretmeyi içerir; öğretim üyesinin aşırı baskın davranması katılımı bastırır. İçerik doğruluğunu sağlama ve kavram yanılgılarını düzeltme rolü ise 'doğrudan öğretim'dir. Diğer dört seçenek doğrudur.",
+    "examHint": "CoI sorularında 'öğretmenin baskın olup dersi anlatması' kolaylaştırma değil, aşırı doğrudan öğretimdir.",
+    "sourceLabel": "Ünite 8.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.2-5",
+    "unitId": "8.2",
+    "domainId": "8",
+    "type": "yorum",
+    "topicTag": "Öğrenme Analitikleri · Mikro/Mezo/Makro & Etik",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Öncüllü Yorum",
+    "question": "Öğrenme analitiklerinin ölçekleri ve etik ilkeleri dikkate alındığında;\nI. Öz-değerlendirme panolarıyla öğrencinin kendi öz-düzenlemesini desteklemesi makro düzey analitiktir.\nII. Risk altındaki öğrencilerin dönem ortasında belirlenip öğretim üyesince yapı iskelesi desteği sunulması mezo düzey analitiktir.\nIII. PPEDD ve GDPR ilkeleri, verinin öğrenciyi etiketlemek veya cezalandırmak yerine desteklemek ve gizliliğini korumak amacıyla kullanılmasını güvence altına alır.\nifadelerinden hangileri doğrudur?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bireysel öğrencinin öz-düzenlemesini destekleyen panolar 'mikro düzey'dir (I yanlış). Ders düzeyinde öğretim elemanının risk tespiti, quiz madde analizi ve müdahale planlaması 'mezo düzey'dir (II doğru). Kohort/terk/müfredat politikaları ise makro düzeydir. PPEDD (tasarım ve varsayılan olarak koruma, gizlilik, etik) ve GDPR ilkeleri de III. öncülü doğrular.",
+    "examHint": "LA ölçekleri: Mikro = Öğrenci, Mezo = Ders/Öğretim elemanı, Makro = Kurum/Yönetim.",
+    "sourceLabel": "Ünite 8.2 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.3-1",
+    "unitId": "8.3",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Creswell · Karma Yöntem Desenleri",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir araştırmacı önce 600 lise öğrencisine yapay zekâ kullanım sıklığı ve eleştirel düşünme ölçeklerini uygulayarak istatistiksel analiz yapar. Sonuçlarda yapay zekâyı çok sık kullanan öğrenciler arasında keskin bir ayrışma (bir grupta yüksek, diğerinde çok düşük puan) tespit eder. Bu beklenmedik sonucun nedenlerini anlamak amacıyla her iki uç gruptan seçtiği 14 öğrenciyle yarı yapılandırılmış görüşmeler gerçekleştirir.\nCreswell'e göre bu çalışmanın araştırma deseni aşağıdakilerden hangisidir?",
+    "options": [
+      "Sıralı keşfedici karma desen (NİTEL → nicel)",
+      "Sıralı açıklayıcı / açımlayıcı karma desen (NİCEL → nitel)",
+      "Yakınsayan / eşzamanlı üçgenleme deseni (NİCEL + NİTEL)",
+      "Nicel çoklu yöntem araştırması",
+      "Gömülü kuram (Grounded theory)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Çalışma nicel ölçmeyle başlayıp istatistiksel uç sonuçları belirlemiş, ardından nitel görüşmelerle bu nicel bulguların arkasındaki nedenleri açıklamıştır (NİCEL → nitel). Bu yapı 'Sıralı Açıklayıcı / Açımlayıcı Desen'dir. Sıralı keşfedicide nitel ile başlanıp ölçek geliştirilerek nicel test yapılır; yakınsayan desende ise iki veri türü birbirini beklemeden aynı dönemde toplanır.",
+    "examHint": "Sıralı karma sorusunda 'Önce hangisi toplandı?' diye bakın: Nicel→nitel = Açımlayıcı; Nitel→nicel = Keşfedici.",
+    "sourceLabel": "Ünite 8.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.3-2",
+    "unitId": "8.3",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Fenomenoloji vs. Durum Çalışması",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir araştırmacı, bir lisenin yalnızca 11-A sınıfında bir dönem boyunca uygulanan yapay zekâ pilot projesinin nasıl işlediğini; sınıf içi gözlem notları, öğretmen–öğrenci görüşmeleri ve öğrencilerin ödev/komut dokümanlarıyla bütüncül olarak inceler. Bir diğer araştırmacı ise farklı okullardan seçtiği 9 öğretmenle görüşüp kendi önyargılarını paranteze alarak 'mesleki tükenmişlik' olgusunu nasıl deneyimlediklerinin özüne odaklanır.\nBu iki araştırmanın nitel desenleri sırasıyla aşağıdakilerden hangisidir?",
+    "options": [
+      "Durum çalışması — Fenomenoloji (olgubilim)",
+      "Fenomenoloji — Durum çalışması",
+      "Etnografi — Anlatı araştırması",
+      "Gömülü kuram — Durum çalışması",
+      "Anlatı araştırması — Etnografi"
+    ],
+    "correctIndex": 0,
+    "explanation": "İlk araştırma zaman ve mekân sınırları çizilmiş tek bir sistemin (11-A sınıfının bir dönemlik pilot uygulaması) çoklu veri kaynaklarıyla anatomisini çıkardığından 'Durum çalışması'dır (case study). İkinci araştırma farklı okullardan da seçilebilen katılımcıların ortak bir olguya dair yaşanmış deneyim özünü 'paranteze alma' (bracketing) yoluyla aradığından 'Fenomenoloji'dir (olgubilim).",
+    "examHint": "Tek ve sınırları belli bir sınıf/okul/program = Durum çalışması; yaşanmış ortak deneyim özü + paranteze alma = Fenomenoloji.",
+    "sourceLabel": "Ünite 8.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.3-3",
+    "unitId": "8.3",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Gerçek Deneysel vs. Yarı Deneysel",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Vaka Analizi",
+    "question": "Bir araştırmacı okul yönetiminin mevcut şubeleri bozmaya izin vermemesi nedeniyle hazır durumdaki 9-A sınıfını deney, 9-B sınıfını kontrol grubu olarak belirler; her iki şubeye ön test uyguladıktan sonra 9-A'da yeni bir öğretim tasarımı yürütür ve dönem sonunda son test puanlarını karşılaştırır.\nBu desen ve geçerlik açısından taşıdığı temel özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "Gerçek deneysel desen; yansız atama bulunduğu için iç geçerlik en yüksek düzeydedir.",
+      "Kesitsel tarama deseni; değişkenler arasındaki nedensel etkiyi kesin olarak kanıtlar.",
+      "Eşzamanlı gömülü karma desen; yalnızca nitel veri analizine dayanır.",
+      "Yarı deneysel desen; doğal sınıf ortamı korunduğu için dış geçerlik avantajı vardır ancak yansız atama olmadığından ön testle grup denkliği ve iç geçerlik tehditleri denetlenmelidir.",
+      "Sıralı keşfedici desen; önce nitel ölçek geliştirilmesi gerekir."
+    ],
+    "correctIndex": 3,
+    "explanation": "Hazır şubelerin kullanıldığı ve katılımcıların gruplara yansız atama (R) ile dağıtılmadığı deneysel tasarım 'Yarı deneysel desen'dir. Doğal okul ortamını bozmadığı için dış geçerlik avantajı taşır; ancak başlangıçtaki olası grup farkları iç geçerliği tehdit ettiğinden ön testle denklik kontrolü ve istatistiksel denetim zorunludur.",
+    "examHint": "Sınavda 'yansız atama (R) var' = Gerçek deneysel (iç geçerlik yüksek); 'hazır şubeler kullanıldı (R yok)' = Yarı deneysel.",
+    "sourceLabel": "Ünite 8.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.3-4",
+    "unitId": "8.3",
+    "domainId": "8",
+    "type": "ayrim",
+    "topicTag": "Karma Yöntem vs. Çoklu Yöntem",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Ayrım",
+    "question": "Bir eğitim araştırmasının Creswell'e göre gerçek bir 'karma yöntem araştırması' olarak nitelendirilebilmesi için aşağıdaki koşullardan hangisi gereklidir?",
+    "options": [
+      "Aynı çalışmada hem çoktan seçmeli başarı testi hem de Likert tipi tutum ölçeği uygulanması",
+      "Yarı yapılandırılmış görüşmelerin öğrenci günlükleri ve doküman incelemesiyle desteklenmesi",
+      "Yalnızca pragmatist araştırmacıların tek bir veri türünü büyük örneklemde istatistiksel olarak sınaması",
+      "Araştırmacının kendi kişisel görüşlerini paranteze alarak tek bir sınıfta gözlem yapması",
+      "Hem nicel hem de nitel verilerin toplanarak çalışma sürecinde veya ortak gösterimle (joint display) anlamlı biçimde bütünleştirilmesi"
+    ],
+    "correctIndex": 4,
+    "explanation": "A seçeneği nicel çoklu yöntem (iki sayısal araç), B seçeneği ise nitel çoklu yöntemdir; her ikisi de karma yöntem değildir. Gerçek karma yöntem için yalnızca nicel ve nitel verinin aynı raporda yan yana konması bile yetmez; iki veri türünün sıralı inşa veya eşzamanlı karşılaştırma/ortak gösterim yoluyla 'bütünleştirilmesi' (mixing/integration) şarttır.",
+    "examHint": "Çoklu araç ≠ Karma yöntem! Mutlaka 'nicel + nitel' birlikteliği ve sonuç/süreç aşamasında bütünleştirme (entegrasyon) arayın.",
+    "sourceLabel": "Ünite 8.3 · Özgün Sınav Sorusu"
+  },
+  {
+    "id": "exam-8.3-5",
+    "unitId": "8.3",
+    "domainId": "8",
+    "type": "yorum",
+    "topicTag": "Creswell · 4 Felsefi Dünya Görüşü",
+    "examStyle": "KPSS / MEB-AGS Tarzı · Kavramsal Yorum",
+    "question": "Creswell'in dört felsefi dünya görüşü ile araştırma odağı eşleştirmelerinden hangisi doğrudur?",
+    "options": [
+      "Postpozitivizm → Katılımcıların öznel ve çoklu anlamlarını tümevarımla keşfetme",
+      "Sosyal yapılandırmacılık → Nedensel yasaları standart ölçme araçlarıyla yanlışlama",
+      "Savunucu / Katılımcı (Dönüştürücü) → Toplumsal eşitsizlikleri görünür kılıp marjinal grupları güçlendirmeye ve değişime yönelme",
+      "Pragmatizm → Tek ve mutlak nesnel gerçeklik dışındaki tüm veri türlerini reddetme",
+      "Postpozitivizm → Araştırma sorusunu yalnızca işlevselliğe göre hem nicel hem nitel araçlarla yanıtlamak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Savunucu/Katılımcı (güncel Creswell & Creswell baskılarında Dönüştürücü / Transformative) dünya görüşü bilgiyi güç ilişkileri ve toplumsal adaletle ilişkilendirerek dışlanmış grupların güçlenmesini ve reform gündemini hedefler. A ve B seçeneklerinde postpozitivizm ile sosyal yapılandırmacılık ters çevrilmiş, D ve E seçeneklerinde ise pragmatizmin özellikleri yanlış eşleştirilmiştir.",
+    "examHint": "4 Dünya Görüşü eşleşmesi: Postpozitivizm = Nicel; Yapılandırmacılık = Nitel; Dönüştürücü = Adalet/Eylem; Pragmatizm = Karma.",
+    "sourceLabel": "Ünite 8.3 · Özgün Sınav Sorusu"
+  }
+]

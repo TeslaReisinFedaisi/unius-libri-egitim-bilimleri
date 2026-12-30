@@ -1,0 +1,4349 @@
+{
+  "id": "4.1",
+  "slug": "4-1",
+  "domainId": "4",
+  "sourceFile": "[MODÜL-4.1] Öğretim İlkeleri ve Öğretim Stratejileri.docx",
+  "fullTitle": "Ünite 4.1: Öğretim İlkeleri ve Öğretim Stratejileri",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 4.1: Öğretim İlkeleri ve Öğretim Stratejileri"
+    }
+  ],
+  "title": "Öğretim İlkeleri ve Öğretim Stratejileri",
+  "shortTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+  "coreQuestion": "\"Ders hangi ilkeler ve genel stratejik yolla işlenir?\"",
+  "matrixTheorists": "14 Öğretim İlkesi, Dale Yaşantı Konisi, Ausubel (Sunuş), Bruner (Buluş), Dewey (Araştırma–İnceleme)",
+  "matrixCriticalConcepts": "Yaklaşım→Strateji→Yöntem→Teknik→Taktik; sunuş (tümdengelim/etkileşim) vs. düz anlatım; buluş (tümevarım/zıt örnek) vs. araştırma (bilimsel problem çözme); somuttan soyuta vs. açıklık.",
+  "summaryExcerpt": "Bu ünite, programda belirlenen hedef ve içeriğin sınıf ortamında nasıl eyleme dönüştürüleceğini belirleyen Öğretim İlke ve Yöntemleri (ÖYT) alanının temel karar mimarisini kurar. Önce Yaklaşım/Model → Strateji → Yöntem → Teknik → Taktik kavramsal hiyerarşisini ve öğretim…",
+  "wordCount": 1567,
+  "readingMinutes": 9,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 9,
+  "distinctionCount": 5,
+  "scenarioCount": 5,
+  "relatedUnitIds": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "3.2",
+    "8.2"
+  ],
+  "sections": [
+    {
+      "id": "4-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, programda belirlenen hedef ve içeriğin sınıf ortamında nasıl eyleme dönüştürüleceğini belirleyen "
+            },
+            {
+              "type": "text",
+              "text": "Öğretim İlke ve Yöntemleri (ÖYT)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " alanının temel karar mimarisini kurar. Önce "
+            },
+            {
+              "type": "text",
+              "text": "Yaklaşım/Model → Strateji → Yöntem → Teknik → Taktik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kavramsal hiyerarşisini ve öğretim sürecini düzenleyen bilimsel "
+            },
+            {
+              "type": "text",
+              "text": "öğretim ilkelerini",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ortaya koyar; ardından dersin genel çerçevesi ile öğretmen–öğrenci rollerini belirleyen üç ana öğretim stratejisini ("
+            },
+            {
+              "type": "text",
+              "text": "Sunuş, Buluş ve Araştırma–İnceleme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ") kuramcıları, akıl yürütme yönleri, uygulama koşulları ve sınırlılıklarıyla karşılaştırmalı olarak inceler."
+            }
+          ],
+          "text": "Bu ünite, programda belirlenen hedef ve içeriğin sınıf ortamında nasıl eyleme dönüştürüleceğini belirleyen Öğretim İlke ve Yöntemleri (ÖYT) alanının temel karar mimarisini kurar. Önce Yaklaşım/Model → Strateji → Yöntem → Teknik → Taktik kavramsal hiyerarşisini ve öğretim sürecini düzenleyen bilimsel öğretim ilkelerini ortaya koyar; ardından dersin genel çerçevesi ile öğretmen–öğrenci rollerini belirleyen üç ana öğretim stratejisini (Sunuş, Buluş ve Araştırma–İnceleme) kuramcıları, akıl yürütme yönleri, uygulama koşulları ve sınırlılıklarıyla karşılaştırmalı olarak inceler."
+        }
+      ]
+    },
+    {
+      "id": "4-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaklaşım / Model (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Approach / Model",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretimin temel felsefesini ve öğrenme kuramlarına dayalı genel bakış açısını ortaya koyan en geniş çerçevedir (örn. yapılandırmacılık, tam öğrenme, işbirliğine dayalı öğrenme, yaşam boyu öğrenme)."
+            }
+          ],
+          "text": "Yaklaşım / Model (Approach / Model): Öğretimin temel felsefesini ve öğrenme kuramlarına dayalı genel bakış açısını ortaya koyan en geniş çerçevedir (örn. yapılandırmacılık, tam öğrenme, işbirliğine dayalı öğrenme, yaşam boyu öğrenme)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Stratejisi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Instructional Strategy",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Amaçlara ulaşmak için dersin genel çerçevesini çizen, öğretmen ve öğrenci rollerini belirleyen ve kullanılacak yöntem, teknik ile araç-gereçlerin seçimine yön veren genel plan ve tasarımdır. Üç temel strateji vardır: "
+            },
+            {
+              "type": "text",
+              "text": "Sunuş",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Buluş",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Araştırma–İnceleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Öğretim Stratejisi (Instructional Strategy): Amaçlara ulaşmak için dersin genel çerçevesini çizen, öğretmen ve öğrenci rollerini belirleyen ve kullanılacak yöntem, teknik ile araç-gereçlerin seçimine yön veren genel plan ve tasarımdır. Üç temel strateji vardır: Sunuş, Buluş ve Araştırma–İnceleme."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Yöntemi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Teaching Method",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenme ünitesinin hedeflerine ulaşmak amacıyla öğretim stratejisine uygun olarak bilinçli biçimde seçilen ve izlenen düzenli yoldur (beş temel yöntem: "
+            },
+            {
+              "type": "text",
+              "text": "anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Öğretim Yöntemi (Teaching Method): Öğrenme ünitesinin hedeflerine ulaşmak amacıyla öğretim stratejisine uygun olarak bilinçli biçimde seçilen ve izlenen düzenli yoldur (beş temel yöntem: anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Tekniği (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Teaching Technique",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir öğretme yöntemini uygulamaya koyma biçimi ve sınıf içinde yapılan işlemlerin bütünüdür (grupla öğretim: "
+            },
+            {
+              "type": "text",
+              "text": "beyin fırtınası, soru-cevap, altı şapka, istasyon, drama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "; bireysel öğretim: "
+            },
+            {
+              "type": "text",
+              "text": "programlı öğretim, bilgisayar destekli öğretim",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "; sınıf dışı: "
+            },
+            {
+              "type": "text",
+              "text": "gezi, gözlem, proje",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Öğretim Tekniği (Teaching Technique): Bir öğretme yöntemini uygulamaya koyma biçimi ve sınıf içinde yapılan işlemlerin bütünüdür (grupla öğretim: beyin fırtınası, soru-cevap, altı şapka, istasyon, drama; bireysel öğretim: programlı öğretim, bilgisayar destekli öğretim; sınıf dışı: gezi, gözlem, proje)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Taktik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Tactic",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sınıfta belirli bir konu işlenirken çevre koşullarına göre öğretmenin anlık veya özel olarak seçtiği, öğretmenden öğretmene değişebilen ayrıntılı eylem planı ve kısa yoldur."
+            }
+          ],
+          "text": "Taktik (Tactic): Sınıfta belirli bir konu işlenirken çevre koşullarına göre öğretmenin anlık veya özel olarak seçtiği, öğretmenden öğretmene değişebilen ayrıntılı eylem planı ve kısa yoldur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim İlkeleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Principles of Instruction",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Hedef ve kazanımlara ulaştıran, doğruluğu bilimsel olarak kanıtlanmış, her yaş ve düzey için genel kabul görmüş öğretim sürecini düzenleme uygulamalarıdır."
+            }
+          ],
+          "text": "Öğretim İlkeleri (Principles of Instruction): Hedef ve kazanımlara ulaştıran, doğruluğu bilimsel olarak kanıtlanmış, her yaş ve düzey için genel kabul görmüş öğretim sürecini düzenleme uygulamalarıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ön Düzenleyiciler / Ön Örgütleyiciler (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Advance Organizers",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Ausubel):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sunuş yoluyla öğretimde yeni bilgiyi sunmadan önce öğrencinin zihnindeki ön bilgilerle yeni kavramlar arasında köprü kurmak için verilen genel çerçeve, kavram haritası veya özet yapılardır."
+            }
+          ],
+          "text": "Ön Düzenleyiciler / Ön Örgütleyiciler (Advance Organizers – Ausubel): Sunuş yoluyla öğretimde yeni bilgiyi sunmadan önce öğrencinin zihnindeki ön bilgilerle yeni kavramlar arasında köprü kurmak için verilen genel çerçeve, kavram haritası veya özet yapılardır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Anlamlı Öğrenme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Meaningful Learning",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Ausubel):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bilginin ezberlenerek değil, mevcut bilişsel yapıyla (ön bilgilerle) hiyerarşik ve mantıksal biçimde ilişkilendirilerek içselleştirilmesidir."
+            }
+          ],
+          "text": "Anlamlı Öğrenme (Meaningful Learning – Ausubel): Bilginin ezberlenerek değil, mevcut bilişsel yapıyla (ön bilgilerle) hiyerarşik ve mantıksal biçimde ilişkilendirilerek içselleştirilmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaşantı Konisi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Cone of Experience",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Edgar Dale):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenmeye katılan duyu organı sayısı arttıkça ve yaşantılar somuttan soyuta doğru planlandıkça öğrenmenin kalıcılığının arttığını; en etkili öğrenmenin doğrudan edinilen "
+            },
+            {
+              "type": "text",
+              "text": "maksatlı yaşantılarla",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (yaparak-yaşayarak) gerçekleştiğini gösteren modeldir."
+            }
+          ],
+          "text": "Yaşantı Konisi (Cone of Experience – Edgar Dale): Öğrenmeye katılan duyu organı sayısı arttıkça ve yaşantılar somuttan soyuta doğru planlandıkça öğrenmenin kalıcılığının arttığını; en etkili öğrenmenin doğrudan edinilen maksatlı yaşantılarla (yaparak-yaşayarak) gerçekleştiğini gösteren modeldir."
+        }
+      ]
+    },
+    {
+      "id": "4-1-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar, İlkeler ve Stratejiler Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar, İlkeler ve Stratejiler Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Temel Öğretim İlkeleri",
+              "bold": true
+            }
+          ],
+          "text": "A. Temel Öğretim İlkeleri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretim İlkesi",
+                  "bold": true
+                }
+              ],
+              "text": "Öğretim İlkesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Anlamı ve Dayanağı",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Anlamı ve Dayanağı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıf İçi Gösterge / Örnek",
+                  "bold": true
+                }
+              ],
+              "text": "Sınıf İçi Gösterge / Örnek"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hedefe Görelik (Amaca Uygunluk)",
+                    "bold": true
+                  }
+                ],
+                "text": "Hedefe Görelik (Amaca Uygunluk)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sürecin kazanımın alanına (bilişsel, duyuşsal, devinişsel) ve düzeyine uygun yöntem/teknikle yapılandırılmasıdır."
+                  }
+                ],
+                "text": "Sürecin kazanımın alanına (bilişsel, duyuşsal, devinişsel) ve düzeyine uygun yöntem/teknikle yapılandırılmasıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Denge hareketleri yapar\" devinişsel kazanımı için anlatım değil "
+                  },
+                  {
+                    "type": "text",
+                    "text": "gösterip-yaptırma",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " yönteminin seçilmesi."
+                  }
+                ],
+                "text": "\"Denge hareketleri yapar\" devinişsel kazanımı için anlatım değil gösterip-yaptırma yönteminin seçilmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenciye Görelik (Çocuğa Uygunluk)",
+                    "bold": true
+                  }
+                ],
+                "text": "Öğrenciye Görelik (Çocuğa Uygunluk)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrencinin gelişim düzeyi, hazırbulunuşluğu, ilgi, ihtiyaç ve bireysel farklılıklarının merkeze alınmasıdır ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "psikolojik/bireysel temel; ulaşılabilirlik",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")."
+                  }
+                ],
+                "text": "Öğrencinin gelişim düzeyi, hazırbulunuşluğu, ilgi, ihtiyaç ve bireysel farklılıklarının merkeze alınmasıdır (psikolojik/bireysel temel; ulaşılabilirlik)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İşlem öncesi dönemdeki okul öncesi çocuklara dört işlem problemi yerine oyuna dayalı etkinlikler sunulması."
+                  }
+                ],
+                "text": "İşlem öncesi dönemdeki okul öncesi çocuklara dört işlem problemi yerine oyuna dayalı etkinlikler sunulması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yaşama Yakınlık (Hayatilik)",
+                    "bold": true
+                  }
+                ],
+                "text": "Yaşama Yakınlık (Hayatilik)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Okulda öğrenilenlerin gerçek yaşamla ilişkilendirilmesi ve hayatta işe yaramasıdır; dersin girişindeki "
+                  },
+                  {
+                    "type": "text",
+                    "text": "güdüleme",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ile yakından ilişkilidir."
+                  }
+                ],
+                "text": "Okulda öğrenilenlerin gerçek yaşamla ilişkilendirilmesi ve hayatta işe yaramasıdır; dersin girişindeki güdüleme ile yakından ilişkilidir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplama-çıkarma öğrenen çocuğa ebeveyniyle markette alışveriş yapıp para üstü hesaplama görevi verilmesi."
+                  }
+                ],
+                "text": "Toplama-çıkarma öğrenen çocuğa ebeveyniyle markette alışveriş yapıp para üstü hesaplama görevi verilmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Somuttan Soyuta",
+                    "bold": true
+                  }
+                ],
+                "text": "Somuttan Soyuta"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilgilerin önce çok sayıda duyu organına (özellikle dokunma) hitap eden somut nesnelerle, sonra soyut kavramlarla öğretilmesidir (Piaget & Edgar Dale)."
+                  }
+                ],
+                "text": "Bilgilerin önce çok sayıda duyu organına (özellikle dokunma) hitap eden somut nesnelerle, sonra soyut kavramlarla öğretilmesidir (Piaget & Edgar Dale)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. sınıfta sayı kavramını öğretirken sayı boncukları, maket ve gerçek nesneler kullanılması."
+                  }
+                ],
+                "text": "1. sınıfta sayı kavramını öğretirken sayı boncukları, maket ve gerçek nesneler kullanılması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilinenden Bilinmeyene",
+                    "bold": true
+                  }
+                ],
+                "text": "Bilinenden Bilinmeyene"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yeni kavramı (bilinmeyen) anlamlandırmak için öğrencinin ön bilgilerinin (bilinen) hatırlatılıp bağ kurulmasıdır."
+                  }
+                ],
+                "text": "Yeni kavramı (bilinmeyen) anlamlandırmak için öğrencinin ön bilgilerinin (bilinen) hatırlatılıp bağ kurulmasıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yeni konuya geçmeden önceki dersteki temel kavramları yoklayıp yeni bilgiyi onun üzerine kurmak."
+                  }
+                ],
+                "text": "Yeni konuya geçmeden önceki dersteki temel kavramları yoklayıp yeni bilgiyi onun üzerine kurmak."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kolaydan Zora (Basitten Karmaşığa)",
+                    "bold": true
+                  }
+                ],
+                "text": "Kolaydan Zora (Basitten Karmaşığa)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretimin öğrencinin kolayca yapabileceği becerilerden başlayıp kademeli zorlaşmasıdır; özgüveni artırır, "
+                  },
+                  {
+                    "type": "text",
+                    "text": "öğrenilmiş çaresizliği",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " önler."
+                  }
+                ],
+                "text": "Öğretimin öğrencinin kolayca yapabileceği becerilerden başlayıp kademeli zorlaşmasıdır; özgüveni artırır, öğrenilmiş çaresizliği önler."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Önce tek basamaklı, sonra elde gerektiren çok basamaklı işlemlere geçilmesi."
+                  }
+                ],
+                "text": "Önce tek basamaklı, sonra elde gerektiren çok basamaklı işlemlere geçilmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yakından Uzağa",
+                    "bold": true
+                  }
+                ],
+                "text": "Yakından Uzağa"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretimin öğrencinin en yakın çevresinden (zaman/mekân/yaşantı) başlayarak uzak çevreye doğru genişletilmesidir."
+                  }
+                ],
+                "text": "Öğretimin öğrencinin en yakın çevresinden (zaman/mekân/yaşantı) başlayarak uzak çevreye doğru genişletilmesidir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Çevremizi Tanıyalım\" ünitesinde "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Köyümüz → İlçemiz → İlimiz → Bölgemiz → Yurdumuz",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " sırasının izlenmesi."
+                  }
+                ],
+                "text": "\"Çevremizi Tanıyalım\" ünitesinde Köyümüz → İlçemiz → İlimiz → Bölgemiz → Yurdumuz sırasının izlenmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Açıklık (Alenilik)",
+                    "bold": true
+                  }
+                ],
+                "text": "Açıklık (Alenilik)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konunun anlaşılır, yalın bir dille anlatılması ve görme/işitme başta olmak üzere çoklu duyuya hitap eden materyallerle desteklenmesidir "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(kesin %75/%13 gibi oranlar bilimsel veri değil popüler aktarımdır)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Konunun anlaşılır, yalın bir dille anlatılması ve görme/işitme başta olmak üzere çoklu duyuya hitap eden materyallerle desteklenmesidir (kesin %75/%13 gibi oranlar bilimsel veri değil popüler aktarımdır)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Anlatımı sunum, resim ve sembol kartlarıyla destekleyerek belirsizliği gidermek."
+                  }
+                ],
+                "text": "Anlatımı sunum, resim ve sembol kartlarıyla destekleyerek belirsizliği gidermek."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Etkin Katılım (Aktivite / İş)",
+                    "bold": true
+                  }
+                ],
+                "text": "Etkin Katılım (Aktivite / İş)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrencinin pasif dinleyici olmaktan çıkıp okuyan, yazan, soran, yapan, değerlendiren konumda kendi öğrenme sorumluluğunu almasıdır (Dale: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "maksatlı yaşantılar",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")."
+                  }
+                ],
+                "text": "Öğrencinin pasif dinleyici olmaktan çıkıp okuyan, yazan, soran, yapan, değerlendiren konumda kendi öğrenme sorumluluğunu almasıdır (Dale: maksatlı yaşantılar)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrencinin planlama, uygulama ve değerlendirme aşamalarında bizzat görev alması."
+                  }
+                ],
+                "text": "Öğrencinin planlama, uygulama ve değerlendirme aşamalarında bizzat görev alması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Güncellik (Aktüalite)",
+                    "bold": true
+                  }
+                ],
+                "text": "Güncellik (Aktüalite)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Güncel olayların, medya haberlerinin ve belirli gün/hafta etkinliklerinin ders konusuyla ilişkilendirilerek sınıfa taşınmasıdır."
+                  }
+                ],
+                "text": "Güncel olayların, medya haberlerinin ve belirli gün/hafta etkinliklerinin ders konusuyla ilişkilendirilerek sınıfa taşınmasıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ekonomi veya çevre dersinde o haftanın güncel gazete/medya haberini tartışmaya açmak."
+                  }
+                ],
+                "text": "Ekonomi veya çevre dersinde o haftanın güncel gazete/medya haberini tartışmaya açmak."
+              }
+            ]
+          ],
+          "rowCount": 10,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Diğer 4 Temel İlke:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Ekonomiklik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (en az zaman, emek ve maliyetle en yüksek verim), "
+            },
+            {
+              "type": "text",
+              "text": "Bütünlük",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (bireyin bilişsel–duyuşsal–psikomotor bütünlüğü), "
+            },
+            {
+              "type": "text",
+              "text": "Sosyallik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (otoriteye uyum ile özgürlük/sosyalleşme dengesi) ve "
+            },
+            {
+              "type": "text",
+              "text": "Bilgi ve Becerilerin Güvence Altına Alınması",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (tekrar ve pekiştirmeyle kalıcılık)."
+            }
+          ],
+          "text": "Diğer 4 Temel İlke: Ekonomiklik (en az zaman, emek ve maliyetle en yüksek verim), Bütünlük (bireyin bilişsel–duyuşsal–psikomotor bütünlüğü), Sosyallik (otoriteye uyum ile özgürlük/sosyalleşme dengesi) ve Bilgi ve Becerilerin Güvence Altına Alınması (tekrar ve pekiştirmeyle kalıcılık)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Üç Temel Öğretim Stratejisinin Karşılaştırılması",
+              "bold": true
+            }
+          ],
+          "text": "B. Üç Temel Öğretim Stratejisinin Karşılaştırılması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sunuş Yoluyla Öğretim (Expository)",
+                  "bold": true
+                }
+              ],
+              "text": "Sunuş Yoluyla Öğretim (Expository)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Buluş Yoluyla Öğretim (Discovery)",
+                  "bold": true
+                }
+              ],
+              "text": "Buluş Yoluyla Öğretim (Discovery)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Araştırma–İnceleme Yoluyla Öğretim (Inquiry)",
+                  "bold": true
+                }
+              ],
+              "text": "Araştırma–İnceleme Yoluyla Öğretim (Inquiry)"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öncü Kuramcı",
+                    "bold": true
+                  }
+                ],
+                "text": "Öncü Kuramcı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "David Ausubel",
+                    "bold": true
+                  }
+                ],
+                "text": "David Ausubel"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Jerome Bruner",
+                    "bold": true
+                  }
+                ],
+                "text": "Jerome Bruner"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "John Dewey",
+                    "bold": true
+                  }
+                ],
+                "text": "John Dewey"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Akıl Yürütme Yönü",
+                    "bold": true
+                  }
+                ],
+                "text": "Akıl Yürütme Yönü"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tümdengelim",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Genelden özele: kural/ilke → örnekler)",
+                    "italic": true
+                  }
+                ],
+                "text": "Tümdengelim (Genelden özele: kural/ilke → örnekler)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tümevarım",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Özelden genele: örnekler/zıt örnekler → ilke ve genelleme)",
+                    "italic": true
+                  }
+                ],
+                "text": "Tümevarım (Özelden genele: örnekler/zıt örnekler → ilke ve genelleme)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tümevarım + Tümdengelim",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " birlikte "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Bilimsel problem çözme)",
+                    "italic": true
+                  }
+                ],
+                "text": "Tümevarım + Tümdengelim birlikte (Bilimsel problem çözme)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Merkez & Roller",
+                    "bold": true
+                  }
+                ],
+                "text": "Merkez & Roller"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen merkezli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (ancak öğrenciyle "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yoğun etkileşim",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " şarttır); öğretmen organize eder, öğrenci hazır bilgiyi anlamlandırır."
+                  }
+                ],
+                "text": "Öğretmen merkezli (ancak öğrenciyle yoğun etkileşim şarttır); öğretmen organize eder, öğrenci hazır bilgiyi anlamlandırır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci merkezli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (aktif); öğretmen "
+                  },
+                  {
+                    "type": "text",
+                    "text": "rehber",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", öğrenci "
+                  },
+                  {
+                    "type": "text",
+                    "text": "\"bilim insanı\"",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " gibi merakla bilgiyi keşfeder."
+                  }
+                ],
+                "text": "Öğrenci merkezli (aktif); öğretmen rehber, öğrenci \"bilim insanı\" gibi merakla bilgiyi keşfeder."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci merkezli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (en üst düzey özerklik); öğretmen rehber, öğrenci gerçek hayat problemini bilimsel adımlarla çözer."
+                  }
+                ],
+                "text": "Öğrenci merkezli (en üst düzey özerklik); öğretmen rehber, öğrenci gerçek hayat problemini bilimsel adımlarla çözer."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hedef Düzeyi",
+                    "bold": true
+                  }
+                ],
+                "text": "Hedef Düzeyi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilgi ve kavrama düzeyi; ders/ünite girişleri, soyut kavram ve ilkelerin açıklanması."
+                  }
+                ],
+                "text": "Bilgi ve kavrama düzeyi; ders/ünite girişleri, soyut kavram ve ilkelerin açıklanması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilişsel: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "kavrama, uygulama, analiz, sentez/yaratma",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; Duyuşsal: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "örgütleme",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; Psikomotor: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "duruma uydurma",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Bilişsel: kavrama, uygulama, analiz, sentez/yaratma; Duyuşsal: örgütleme; Psikomotor: duruma uydurma."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uygulama, analiz, değerlendirme ve yaratma",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; üst düzey bağımsız ve bilimsel düşünme."
+                  }
+                ],
+                "text": "Uygulama, analiz, değerlendirme ve yaratma; üst düzey bağımsız ve bilimsel düşünme."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Uygulama Mantığı",
+                    "bold": true
+                  }
+                ],
+                "text": "Temel Uygulama Mantığı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ön düzenleyiciler sunulur → Genel kavram/ilke açıklanır → Bol örnek ve karşılaştırmalarla alt kavramlara inilir."
+                  }
+                ],
+                "text": "Ön düzenleyiciler sunulur → Genel kavram/ilke açıklanır → Bol örnek ve karşılaştırmalarla alt kavramlara inilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen örnek ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "zıt örnekler",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " sunar → Öğrenci örüntüyü/ilişkiyi sezerek ilke ve genellemeye ulaşır; oyun, araç-gereç ve alıştırmalarla desteklenir."
+                  }
+                ],
+                "text": "Öğretmen örnek ve zıt örnekler sunar → Öğrenci örüntüyü/ilişkiyi sezerek ilke ve genellemeye ulaşır; oyun, araç-gereç ve alıştırmalarla desteklenir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Problemin hissedilmesi ve tanımlanması → 2. Ön verilerin toplanması ve denencelerin (hipotezlerin) kurulması → 3. Veri toplama ve deney → 4. Verilerin analizi ve denencelerin sınanması → 5. Sonuca ulaşma ve genelleme"
+                  }
+                ],
+                "text": "1. Problemin hissedilmesi ve tanımlanması → 2. Ön verilerin toplanması ve denencelerin (hipotezlerin) kurulması → 3. Veri toplama ve deney → 4. Verilerin analizi ve denencelerin sınanması → 5. Sonuca ulaşma ve genelleme"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Avantajları",
+                    "bold": true
+                  }
+                ],
+                "text": "Avantajları"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kısa zamanda çok bilgi kazandırır; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "ekonomik",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve kolaydır; kalabalık sınıflarda etkilidir; organize ve anlamlı öğrenme sağlar."
+                  }
+                ],
+                "text": "Kısa zamanda çok bilgi kazandırır; ekonomik ve kolaydır; kalabalık sınıflarda etkilidir; organize ve anlamlı öğrenme sağlar."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Problem çözme becerisini geliştirir; aktif katılım sayesinde öğrenme kalıcıdır; araştırma ve düşünmeye sevk eder."
+                  }
+                ],
+                "text": "Problem çözme becerisini geliştirir; aktif katılım sayesinde öğrenme kalıcıdır; araştırma ve düşünmeye sevk eder."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gerçek hayattaki sorunlara çözüm üretme, bağımsız düşünme ve bilimsel yöntem becerilerini en üst düzeyde geliştirir."
+                  }
+                ],
+                "text": "Gerçek hayattaki sorunlara çözüm üretme, bağımsız düşünme ve bilimsel yöntem becerilerini en üst düzeyde geliştirir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınırlılıkları / Riskleri",
+                    "bold": true
+                  }
+                ],
+                "text": "Sınırlılıkları / Riskleri"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düz anlatıma indirgenmesi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", ön düzenleyicilerin eksikliği, bütünün gösterilmemesi ve öğrencinin pasif kalması riski."
+                  }
+                ],
+                "text": "Düz anlatıma indirgenmesi, ön düzenleyicilerin eksikliği, bütünün gösterilmemesi ve öğrencinin pasif kalması riski."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Her konuya uygun değildir; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "ön bilgi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " gerektirir; araç-gereç maliyeti yüksektir; çok zaman alır; uzman öğretmen gerektirir; bazen sonuca ulaşılamayabilir."
+                  }
+                ],
+                "text": "Her konuya uygun değildir; ön bilgi gerektirir; araç-gereç maliyeti yüksektir; çok zaman alır; uzman öğretmen gerektirir; bazen sonuca ulaşılamayabilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok zaman, kaynak ve yüksek öğrenci hazırbulunuşluğu gerektirir; kalabalık sınıflarda ve temel kavram eksikliğinde uygulanması güçtür."
+                  }
+                ],
+                "text": "Çok zaman, kaynak ve yüksek öğrenci hazırbulunuşluğu gerektirir; kalabalık sınıflarda ve temel kavram eksikliğinde uygulanması güçtür."
+              }
+            ]
+          ],
+          "rowCount": 7,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "id": "4-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Strateji vs. Yöntem vs. Teknik:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Strateji",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " en genel yoldur (3 tanedir: Sunuş, Buluş, Araştırma-İnceleme) ve dersin genel çerçevesi ile öğretmen-öğrenci rollerini belirler. "
+            },
+            {
+              "type": "text",
+              "text": "Yöntem",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " stratejinin altında seçilen düzenli yoldur (anlatım, tartışma, örnek olay, problem çözme, gösterip-yaptırma). "
+            },
+            {
+              "type": "text",
+              "text": "Teknik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise yöntemi sınıfta somut olarak uygulama biçimidir (soru-cevap, beyin fırtınası, istasyon vb.)."
+            }
+          ],
+          "text": "Strateji vs. Yöntem vs. Teknik: Strateji en genel yoldur (3 tanedir: Sunuş, Buluş, Araştırma-İnceleme) ve dersin genel çerçevesi ile öğretmen-öğrenci rollerini belirler. Yöntem stratejinin altında seçilen düzenli yoldur (anlatım, tartışma, örnek olay, problem çözme, gösterip-yaptırma). Teknik ise yöntemi sınıfta somut olarak uygulama biçimidir (soru-cevap, beyin fırtınası, istasyon vb.)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sunuş Yoluyla Öğretim vs. Düz Anlatım Yöntemi:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " En sık yapılan hata Sunuş stratejisini tek yönlü, ezberci "
+            },
+            {
+              "type": "text",
+              "text": "düz anlatımla",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " eş tutmaktır. Oysa Ausubel'in Sunuş stratejisi "
+            },
+            {
+              "type": "text",
+              "text": "anlamlı öğrenmeyi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " hedefler, "
+            },
+            {
+              "type": "text",
+              "text": "ön düzenleyiciler",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " kullanır, bol örnek içerir ve "
+            },
+            {
+              "type": "text",
+              "text": "öğretmen–öğrenci arasında yoğun etkileşim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (soru-cevap, tartışma, kavram haritası) gerektirir."
+            }
+          ],
+          "text": "Sunuş Yoluyla Öğretim vs. Düz Anlatım Yöntemi: En sık yapılan hata Sunuş stratejisini tek yönlü, ezberci düz anlatımla eş tutmaktır. Oysa Ausubel'in Sunuş stratejisi anlamlı öğrenmeyi hedefler, ön düzenleyiciler kullanır, bol örnek içerir ve öğretmen–öğrenci arasında yoğun etkileşim (soru-cevap, tartışma, kavram haritası) gerektirir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Buluş Yolu vs. Araştırma–İnceleme Yolu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de öğrenci merkezlidir. Ancak "
+            },
+            {
+              "type": "text",
+              "text": "Buluş",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " stratejisinde ulaşılmak istenen kavram/ilke öğretmence bilinir; öğrenci öğretmen tarafından sunulan örnek ve "
+            },
+            {
+              "type": "text",
+              "text": "zıt örnekler",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " üzerinden "
+            },
+            {
+              "type": "text",
+              "text": "tümevarımla",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " o ilkeyi yeniden keşfeder (çoğunlukla sınıf içi). "
+            },
+            {
+              "type": "text",
+              "text": "Araştırma–İnceleme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " stratejisinde ise gerçek bir problem vardır; öğrenci "
+            },
+            {
+              "type": "text",
+              "text": "denence kurma, veri toplama ve sınama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " adımlarını hem "
+            },
+            {
+              "type": "text",
+              "text": "tümevarım hem tümdengelim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " kullanarak bizzat yürütür (sınıf içi + sınıf dışı)."
+            }
+          ],
+          "text": "Buluş Yolu vs. Araştırma–İnceleme Yolu: İkisi de öğrenci merkezlidir. Ancak Buluş stratejisinde ulaşılmak istenen kavram/ilke öğretmence bilinir; öğrenci öğretmen tarafından sunulan örnek ve zıt örnekler üzerinden tümevarımla o ilkeyi yeniden keşfeder (çoğunlukla sınıf içi). Araştırma–İnceleme stratejisinde ise gerçek bir problem vardır; öğrenci denence kurma, veri toplama ve sınama adımlarını hem tümevarım hem tümdengelim kullanarak bizzat yürütür (sınıf içi + sınıf dışı)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Somuttan Soyuta vs. Açıklık (Alenilik):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de görsel/materyal kullanır. "
+            },
+            {
+              "type": "text",
+              "text": "Somuttan Soyuta",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", bilişsel gelişim gereği soyut bir kavramı (örn. sayı) elle tutulur nesnelerle (sayı boncuğu, maket) kavratma sırasına odaklanır. "
+            },
+            {
+              "type": "text",
+              "text": "Açıklık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ise öğretmenin kullandığı dilin yalın/anlaşılır olması ve anlatımı birden fazla duyu organına (özellikle görme + işitme) hitap edecek biçimde netleştirmesidir."
+            }
+          ],
+          "text": "Somuttan Soyuta vs. Açıklık (Alenilik): İkisi de görsel/materyal kullanır. Somuttan Soyuta, bilişsel gelişim gereği soyut bir kavramı (örn. sayı) elle tutulur nesnelerle (sayı boncuğu, maket) kavratma sırasına odaklanır. Açıklık ise öğretmenin kullandığı dilin yalın/anlaşılır olması ve anlatımı birden fazla duyu organına (özellikle görme + işitme) hitap edecek biçimde netleştirmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaşama Yakınlık (Hayatilik) vs. Güncellik (Aktüalite):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Hayatilik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " bilginin günlük yaşamda "
+            },
+            {
+              "type": "text",
+              "text": "işe yaraması ve işlevsel olması",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "dır (market alışverişinde para üstü hesaplamak). "
+            },
+            {
+              "type": "text",
+              "text": "Aktüalite",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise o günün "
+            },
+            {
+              "type": "text",
+              "text": "güncel olay, haber veya belirli gün/haftalarının",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " derse taşınmasıdır."
+            }
+          ],
+          "text": "Yaşama Yakınlık (Hayatilik) vs. Güncellik (Aktüalite): Hayatilik bilginin günlük yaşamda işe yaraması ve işlevsel olmasıdır (market alışverişinde para üstü hesaplamak). Aktüalite ise o günün güncel olay, haber veya belirli gün/haftalarının derse taşınmasıdır."
+        }
+      ]
+    },
+    {
+      "id": "4-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Aynı Konunun 3 Stratejiyle İşlenmesi — Konu: \"Isının Maddeler Üzerindeki Genleşme Etkisi\"):",
+              "bold": true
+            }
+          ],
+          "text": "Senaryo 1 (Aynı Konunun 3 Stratejiyle İşlenmesi — Konu: \"Isının Maddeler Üzerindeki Genleşme Etkisi\"):"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sunuş Yolu:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen önce \"Isı–Sıcaklık\" ön bilgilerini kavram haritasıyla hatırlatır ("
+            },
+            {
+              "type": "text",
+              "text": "ön düzenleyici",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), ardından \"Maddeler ısındıkça genleşir\" ilkesini tanımlar ve tren rayları, elektrik telleri, termometre örnekleriyle genelden özele açıklar."
+            }
+          ],
+          "text": "Sunuş Yolu: Öğretmen önce \"Isı–Sıcaklık\" ön bilgilerini kavram haritasıyla hatırlatır (ön düzenleyici), ardından \"Maddeler ısındıkça genleşir\" ilkesini tanımlar ve tren rayları, elektrik telleri, termometre örnekleriyle genelden özele açıklar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Buluş Yolu:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen kuralı söylemez; ısınan metal kürenin halkadan geçmediğini, soğuyunca geçtiğini gösterir ("
+            },
+            {
+              "type": "text",
+              "text": "örnek ve zıt örnekler",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), öğrencilere sorular sorarak \"Isınan maddeler genleşir\" ilkesini öğrencilerin kendilerinin keşfetmesini sağlar."
+            }
+          ],
+          "text": "Buluş Yolu: Öğretmen kuralı söylemez; ısınan metal kürenin halkadan geçmediğini, soğuyunca geçtiğini gösterir (örnek ve zıt örnekler), öğrencilere sorular sorarak \"Isınan maddeler genleşir\" ilkesini öğrencilerin kendilerinin keşfetmesini sağlar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Araştırma–İnceleme Yolu:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen \"Yaz aylarında köprü ek yerlerinde neden boşluk bırakılır ve hangi malzeme en az genleşir?\" problemini ortaya atar; öğrenciler hipotez kurar, farklı metallerle deney verisi toplar, veriyi analiz edip hipotezlerini sınar."
+            }
+          ],
+          "text": "Araştırma–İnceleme Yolu: Öğretmen \"Yaz aylarında köprü ek yerlerinde neden boşluk bırakılır ve hangi malzeme en az genleşir?\" problemini ortaya atar; öğrenciler hipotez kurar, farklı metallerle deney verisi toplar, veriyi analiz edip hipotezlerini sınar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Öğretim İlkelerinin Birlikte İşe Koşulması — 1. Sınıf Matematik):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen önce öğrencilerin bildiği günlük paylaşım oyunlarını hatırlatır ("
+            },
+            {
+              "type": "text",
+              "text": "bilinenden bilinmeyene",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), ardından sayı boncuklarıyla toplama yaptırır ("
+            },
+            {
+              "type": "text",
+              "text": "somuttan soyuta",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), tek basamaklı kolay örneklerden zora geçer ("
+            },
+            {
+              "type": "text",
+              "text": "basitten karmaşığa",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve son olarak market alışverişi ödevi verir ("
+            },
+            {
+              "type": "text",
+              "text": "hayatilik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Senaryo 2 (Öğretim İlkelerinin Birlikte İşe Koşulması — 1. Sınıf Matematik): Öğretmen önce öğrencilerin bildiği günlük paylaşım oyunlarını hatırlatır (bilinenden bilinmeyene), ardından sayı boncuklarıyla toplama yaptırır (somuttan soyuta), tek basamaklı kolay örneklerden zora geçer (basitten karmaşığa) ve son olarak market alışverişi ödevi verir (hayatilik)."
+        }
+      ]
+    },
+    {
+      "id": "4-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Somuttan soyuta",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "öğrenciye görelik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkeleri doğrudan Piaget'nin bilişsel gelişim evrelerine (Ünite 2.1); "
+            },
+            {
+              "type": "text",
+              "text": "bilinenden bilinmeyene",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "ön düzenleyiciler",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Bilgiyi İşleme Kuramı'ndaki şema/ayrıntılandırma ve Bilişsel Yük Kuramı'na (Ünite 2.3); "
+            },
+            {
+              "type": "text",
+              "text": "basitten karmaşığa",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkesi ise Skinner ve Weiner'in başarı/öğrenilmiş çaresizlik dinamiklerine dayanır."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Somuttan soyuta ve öğrenciye görelik ilkeleri doğrudan Piaget'nin bilişsel gelişim evrelerine (Ünite 2.1); bilinenden bilinmeyene ve ön düzenleyiciler Bilgiyi İşleme Kuramı'ndaki şema/ayrıntılandırma ve Bilişsel Yük Kuramı'na (Ünite 2.3); basitten karmaşığa ilkesi ise Skinner ve Weiner'in başarı/öğrenilmiş çaresizlik dinamiklerine dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Hedefe görelik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkesi Bloom taksonomisindeki alan (bilişsel/duyuşsal/devinişsel) ve düzey ayrımını (Ünite 3.2) doğrudan öğretim sürecine bağlar; "
+            },
+            {
+              "type": "text",
+              "text": "öğrenciye görelik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise program geliştirmenin psikolojik temelinin sınıf içi karşılığıdır."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): Hedefe görelik ilkesi Bloom taksonomisindeki alan (bilişsel/duyuşsal/devinişsel) ve düzey ayrımını (Ünite 3.2) doğrudan öğretim sürecine bağlar; öğrenciye görelik ise program geliştirmenin psikolojik temelinin sınıf içi karşılığıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Felsefesi (Modül 1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sunuş stratejisi sistematik bilgi aktarımı yönüyle "
+            },
+            {
+              "type": "text",
+              "text": "Esasicilik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "le uyumlu kullanılabileceği gibi anlamlı öğrenme boyutuyla bilişselci bir köprü kurar; Buluş (Bruner) ve Araştırma–İnceleme (Dewey) ise doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "İlerlemecilik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Yeniden Kurmacılık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " felsefelerinin sınıf içi uygulamasıdır."
+            }
+          ],
+          "text": "Eğitim Felsefesi (Modül 1): Sunuş stratejisi sistematik bilgi aktarımı yönüyle Esasicilikle uyumlu kullanılabileceği gibi anlamlı öğrenme boyutuyla bilişselci bir köprü kurar; Buluş (Bruner) ve Araştırma–İnceleme (Dewey) ise doğrudan İlerlemecilik ve Yeniden Kurmacılık felsefelerinin sınıf içi uygulamasıdır."
+        }
+      ]
+    },
+    {
+      "id": "4-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [ÖYT] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Komisyon KPSS Eğitim Bilimleri Konu Anlatımı / Öğretim İlke ve Yöntemleri (Pegem Akademi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "OIY.5 Öğretim İlke ve Stratejileri (A. Gurbetoğlu)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Öğretim Stratejileri (Hacettepe Üni.)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Öğretim Yöntemleri, Teknikleri, Stratejileri (Hacettepe Üni.)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [ÖYT] kaynakları: Komisyon KPSS Eğitim Bilimleri Konu Anlatımı / Öğretim İlke ve Yöntemleri (Pegem Akademi), OIY.5 Öğretim İlke ve Stratejileri (A. Gurbetoğlu), Öğretim Stratejileri (Hacettepe Üni.), Öğretim Yöntemleri, Teknikleri, Stratejileri (Hacettepe Üni.)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Pegem kaynağının önizleme sınırında kaldığı son 4 ilke ("
+            },
+            {
+              "type": "text",
+              "text": "Ekonomiklik, Bütünlük, Sosyallik, Bilgi ve Becerilerin Güvence Altına Alınması",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") temel tanımlarıyla özetlenmiş; metin olarak tam erişilen ilk 10 ilke, kavramsal hiyerarşi ve üç öğretim stratejisi derinlemesine işlenmiştir. Öğretim yöntemleri, teknikleri ve çağdaş modeller (Tam Öğrenme, PBL, Ters Yüz Sınıf) Ünite 4.2'de ele alınacaktır."
+            }
+          ],
+          "text": "Kapsam Notu: Pegem kaynağının önizleme sınırında kaldığı son 4 ilke (Ekonomiklik, Bütünlük, Sosyallik, Bilgi ve Becerilerin Güvence Altına Alınması) temel tanımlarıyla özetlenmiş; metin olarak tam erişilen ilk 10 ilke, kavramsal hiyerarşi ve üç öğretim stratejisi derinlemesine işlenmiştir. Öğretim yöntemleri, teknikleri ve çağdaş modeller (Tam Öğrenme, PBL, Ters Yüz Sınıf) Ünite 4.2'de ele alınacaktır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "4.1-g-1",
+      "tr": "Yaklaşım / Model",
+      "en": "Approach / Model",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğretimin temel felsefesini ve öğrenme kuramlarına dayalı genel bakış açısını ortaya koyan en geniş çerçevedir (örn. yapılandırmacılık, tam öğrenme, işbirliğine dayalı öğrenme, yaşam boyu öğrenme)."
+        }
+      ],
+      "definitionText": "Öğretimin temel felsefesini ve öğrenme kuramlarına dayalı genel bakış açısını ortaya koyan en geniş çerçevedir (örn. yapılandırmacılık, tam öğrenme, işbirliğine dayalı öğrenme, yaşam boyu öğrenme).",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "Y"
+    },
+    {
+      "id": "4.1-g-2",
+      "tr": "Öğretim Stratejisi",
+      "en": "Instructional Strategy",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Amaçlara ulaşmak için dersin genel çerçevesini çizen, öğretmen ve öğrenci rollerini belirleyen ve kullanılacak yöntem, teknik ile araç-gereçlerin seçimine yön veren genel plan ve tasarımdır. Üç temel strateji vardır: "
+        },
+        {
+          "type": "text",
+          "text": "Sunuş",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Buluş",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Araştırma–İnceleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Amaçlara ulaşmak için dersin genel çerçevesini çizen, öğretmen ve öğrenci rollerini belirleyen ve kullanılacak yöntem, teknik ile araç-gereçlerin seçimine yön veren genel plan ve tasarımdır. Üç temel strateji vardır: Sunuş, Buluş ve Araştırma–İnceleme.",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.1-g-3",
+      "tr": "Öğretim Yöntemi",
+      "en": "Teaching Method",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenme ünitesinin hedeflerine ulaşmak amacıyla öğretim stratejisine uygun olarak bilinçli biçimde seçilen ve izlenen düzenli yoldur (beş temel yöntem: "
+        },
+        {
+          "type": "text",
+          "text": "anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Öğrenme ünitesinin hedeflerine ulaşmak amacıyla öğretim stratejisine uygun olarak bilinçli biçimde seçilen ve izlenen düzenli yoldur (beş temel yöntem: anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma).",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.1-g-4",
+      "tr": "Öğretim Tekniği",
+      "en": "Teaching Technique",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir öğretme yöntemini uygulamaya koyma biçimi ve sınıf içinde yapılan işlemlerin bütünüdür (grupla öğretim: "
+        },
+        {
+          "type": "text",
+          "text": "beyin fırtınası, soru-cevap, altı şapka, istasyon, drama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "; bireysel öğretim: "
+        },
+        {
+          "type": "text",
+          "text": "programlı öğretim, bilgisayar destekli öğretim",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "; sınıf dışı: "
+        },
+        {
+          "type": "text",
+          "text": "gezi, gözlem, proje",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Bir öğretme yöntemini uygulamaya koyma biçimi ve sınıf içinde yapılan işlemlerin bütünüdür (grupla öğretim: beyin fırtınası, soru-cevap, altı şapka, istasyon, drama; bireysel öğretim: programlı öğretim, bilgisayar destekli öğretim; sınıf dışı: gezi, gözlem, proje).",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.1-g-5",
+      "tr": "Taktik",
+      "en": "Tactic",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Sınıfta belirli bir konu işlenirken çevre koşullarına göre öğretmenin anlık veya özel olarak seçtiği, öğretmenden öğretmene değişebilen ayrıntılı eylem planı ve kısa yoldur."
+        }
+      ],
+      "definitionText": "Sınıfta belirli bir konu işlenirken çevre koşullarına göre öğretmenin anlık veya özel olarak seçtiği, öğretmenden öğretmene değişebilen ayrıntılı eylem planı ve kısa yoldur.",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "T"
+    },
+    {
+      "id": "4.1-g-6",
+      "tr": "Öğretim İlkeleri",
+      "en": "Principles of Instruction",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Hedef ve kazanımlara ulaştıran, doğruluğu bilimsel olarak kanıtlanmış, her yaş ve düzey için genel kabul görmüş öğretim sürecini düzenleme uygulamalarıdır."
+        }
+      ],
+      "definitionText": "Hedef ve kazanımlara ulaştıran, doğruluğu bilimsel olarak kanıtlanmış, her yaş ve düzey için genel kabul görmüş öğretim sürecini düzenleme uygulamalarıdır.",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.1-g-7",
+      "tr": "Ön Düzenleyiciler / Ön Örgütleyiciler",
+      "en": "Advance Organizers – Ausubel",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Sunuş yoluyla öğretimde yeni bilgiyi sunmadan önce öğrencinin zihnindeki ön bilgilerle yeni kavramlar arasında köprü kurmak için verilen genel çerçeve, kavram haritası veya özet yapılardır."
+        }
+      ],
+      "definitionText": "Sunuş yoluyla öğretimde yeni bilgiyi sunmadan önce öğrencinin zihnindeki ön bilgilerle yeni kavramlar arasında köprü kurmak için verilen genel çerçeve, kavram haritası veya özet yapılardır.",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.1-g-8",
+      "tr": "Anlamlı Öğrenme",
+      "en": "Meaningful Learning – Ausubel",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bilginin ezberlenerek değil, mevcut bilişsel yapıyla (ön bilgilerle) hiyerarşik ve mantıksal biçimde ilişkilendirilerek içselleştirilmesidir."
+        }
+      ],
+      "definitionText": "Bilginin ezberlenerek değil, mevcut bilişsel yapıyla (ön bilgilerle) hiyerarşik ve mantıksal biçimde ilişkilendirilerek içselleştirilmesidir.",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "A"
+    },
+    {
+      "id": "4.1-g-9",
+      "tr": "Yaşantı Konisi",
+      "en": "Cone of Experience – Edgar Dale",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenmeye katılan duyu organı sayısı arttıkça ve yaşantılar somuttan soyuta doğru planlandıkça öğrenmenin kalıcılığının arttığını; en etkili öğrenmenin doğrudan edinilen "
+        },
+        {
+          "type": "text",
+          "text": "maksatlı yaşantılarla",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (yaparak-yaşayarak) gerçekleştiğini gösteren modeldir."
+        }
+      ],
+      "definitionText": "Öğrenmeye katılan duyu organı sayısı arttıkça ve yaşantılar somuttan soyuta doğru planlandıkça öğrenmenin kalıcılığının arttığını; en etkili öğrenmenin doğrudan edinilen maksatlı yaşantılarla (yaparak-yaşayarak) gerçekleştiğini gösteren modeldir.",
+      "unitId": "4.1",
+      "unitTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "domainId": "4",
+      "letter": "Y"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Strateji vs. Yöntem vs. Teknik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Strateji",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " en genel yoldur (3 tanedir: Sunuş, Buluş, Araştırma-İnceleme) ve dersin genel çerçevesi ile öğretmen-öğrenci rollerini belirler. "
+        },
+        {
+          "type": "text",
+          "text": "Yöntem",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " stratejinin altında seçilen düzenli yoldur (anlatım, tartışma, örnek olay, problem çözme, gösterip-yaptırma). "
+        },
+        {
+          "type": "text",
+          "text": "Teknik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise yöntemi sınıfta somut olarak uygulama biçimidir (soru-cevap, beyin fırtınası, istasyon vb.)."
+        }
+      ],
+      "text": "Strateji en genel yoldur (3 tanedir: Sunuş, Buluş, Araştırma-İnceleme) ve dersin genel çerçevesi ile öğretmen-öğrenci rollerini belirler. Yöntem stratejinin altında seçilen düzenli yoldur (anlatım, tartışma, örnek olay, problem çözme, gösterip-yaptırma). Teknik ise yöntemi sınıfta somut olarak uygulama biçimidir (soru-cevap, beyin fırtınası, istasyon vb.)."
+    },
+    {
+      "label": "Sunuş Yoluyla Öğretim vs. Düz Anlatım Yöntemi",
+      "runs": [
+        {
+          "type": "text",
+          "text": "En sık yapılan hata Sunuş stratejisini tek yönlü, ezberci "
+        },
+        {
+          "type": "text",
+          "text": "düz anlatımla",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " eş tutmaktır. Oysa Ausubel'in Sunuş stratejisi "
+        },
+        {
+          "type": "text",
+          "text": "anlamlı öğrenmeyi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " hedefler, "
+        },
+        {
+          "type": "text",
+          "text": "ön düzenleyiciler",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " kullanır, bol örnek içerir ve "
+        },
+        {
+          "type": "text",
+          "text": "öğretmen–öğrenci arasında yoğun etkileşim",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (soru-cevap, tartışma, kavram haritası) gerektirir."
+        }
+      ],
+      "text": "En sık yapılan hata Sunuş stratejisini tek yönlü, ezberci düz anlatımla eş tutmaktır. Oysa Ausubel'in Sunuş stratejisi anlamlı öğrenmeyi hedefler, ön düzenleyiciler kullanır, bol örnek içerir ve öğretmen–öğrenci arasında yoğun etkileşim (soru-cevap, tartışma, kavram haritası) gerektirir."
+    },
+    {
+      "label": "Buluş Yolu vs. Araştırma–İnceleme Yolu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de öğrenci merkezlidir. Ancak "
+        },
+        {
+          "type": "text",
+          "text": "Buluş",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " stratejisinde ulaşılmak istenen kavram/ilke öğretmence bilinir; öğrenci öğretmen tarafından sunulan örnek ve "
+        },
+        {
+          "type": "text",
+          "text": "zıt örnekler",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " üzerinden "
+        },
+        {
+          "type": "text",
+          "text": "tümevarımla",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " o ilkeyi yeniden keşfeder (çoğunlukla sınıf içi). "
+        },
+        {
+          "type": "text",
+          "text": "Araştırma–İnceleme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " stratejisinde ise gerçek bir problem vardır; öğrenci "
+        },
+        {
+          "type": "text",
+          "text": "denence kurma, veri toplama ve sınama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " adımlarını hem "
+        },
+        {
+          "type": "text",
+          "text": "tümevarım hem tümdengelim",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " kullanarak bizzat yürütür (sınıf içi + sınıf dışı)."
+        }
+      ],
+      "text": "İkisi de öğrenci merkezlidir. Ancak Buluş stratejisinde ulaşılmak istenen kavram/ilke öğretmence bilinir; öğrenci öğretmen tarafından sunulan örnek ve zıt örnekler üzerinden tümevarımla o ilkeyi yeniden keşfeder (çoğunlukla sınıf içi). Araştırma–İnceleme stratejisinde ise gerçek bir problem vardır; öğrenci denence kurma, veri toplama ve sınama adımlarını hem tümevarım hem tümdengelim kullanarak bizzat yürütür (sınıf içi + sınıf dışı)."
+    },
+    {
+      "label": "Somuttan Soyuta vs. Açıklık (Alenilik)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de görsel/materyal kullanır. "
+        },
+        {
+          "type": "text",
+          "text": "Somuttan Soyuta",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", bilişsel gelişim gereği soyut bir kavramı (örn. sayı) elle tutulur nesnelerle (sayı boncuğu, maket) kavratma sırasına odaklanır. "
+        },
+        {
+          "type": "text",
+          "text": "Açıklık",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ise öğretmenin kullandığı dilin yalın/anlaşılır olması ve anlatımı birden fazla duyu organına (özellikle görme + işitme) hitap edecek biçimde netleştirmesidir."
+        }
+      ],
+      "text": "İkisi de görsel/materyal kullanır. Somuttan Soyuta, bilişsel gelişim gereği soyut bir kavramı (örn. sayı) elle tutulur nesnelerle (sayı boncuğu, maket) kavratma sırasına odaklanır. Açıklık ise öğretmenin kullandığı dilin yalın/anlaşılır olması ve anlatımı birden fazla duyu organına (özellikle görme + işitme) hitap edecek biçimde netleştirmesidir."
+    },
+    {
+      "label": "Yaşama Yakınlık (Hayatilik) vs. Güncellik (Aktüalite)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Hayatilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " bilginin günlük yaşamda "
+        },
+        {
+          "type": "text",
+          "text": "işe yaraması ve işlevsel olması",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "dır (market alışverişinde para üstü hesaplamak). "
+        },
+        {
+          "type": "text",
+          "text": "Aktüalite",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise o günün "
+        },
+        {
+          "type": "text",
+          "text": "güncel olay, haber veya belirli gün/haftalarının",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " derse taşınmasıdır."
+        }
+      ],
+      "text": "Hayatilik bilginin günlük yaşamda işe yaraması ve işlevsel olmasıdır (market alışverişinde para üstü hesaplamak). Aktüalite ise o günün güncel olay, haber veya belirli gün/haftalarının derse taşınmasıdır."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Aynı Konunun 3 Stratejiyle İşlenmesi — Konu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "\"Isının Maddeler Üzerindeki Genleşme Etkisi\"):",
+          "bold": true
+        }
+      ],
+      "text": "\"Isının Maddeler Üzerindeki Genleşme Etkisi\"):"
+    },
+    {
+      "label": "Sunuş Yolu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen önce \"Isı–Sıcaklık\" ön bilgilerini kavram haritasıyla hatırlatır ("
+        },
+        {
+          "type": "text",
+          "text": "ön düzenleyici",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), ardından \"Maddeler ısındıkça genleşir\" ilkesini tanımlar ve tren rayları, elektrik telleri, termometre örnekleriyle genelden özele açıklar."
+        }
+      ],
+      "text": "Öğretmen önce \"Isı–Sıcaklık\" ön bilgilerini kavram haritasıyla hatırlatır (ön düzenleyici), ardından \"Maddeler ısındıkça genleşir\" ilkesini tanımlar ve tren rayları, elektrik telleri, termometre örnekleriyle genelden özele açıklar."
+    },
+    {
+      "label": "Buluş Yolu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen kuralı söylemez; ısınan metal kürenin halkadan geçmediğini, soğuyunca geçtiğini gösterir ("
+        },
+        {
+          "type": "text",
+          "text": "örnek ve zıt örnekler",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), öğrencilere sorular sorarak \"Isınan maddeler genleşir\" ilkesini öğrencilerin kendilerinin keşfetmesini sağlar."
+        }
+      ],
+      "text": "Öğretmen kuralı söylemez; ısınan metal kürenin halkadan geçmediğini, soğuyunca geçtiğini gösterir (örnek ve zıt örnekler), öğrencilere sorular sorarak \"Isınan maddeler genleşir\" ilkesini öğrencilerin kendilerinin keşfetmesini sağlar."
+    },
+    {
+      "label": "Araştırma–İnceleme Yolu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen \"Yaz aylarında köprü ek yerlerinde neden boşluk bırakılır ve hangi malzeme en az genleşir?\" problemini ortaya atar; öğrenciler hipotez kurar, farklı metallerle deney verisi toplar, veriyi analiz edip hipotezlerini sınar."
+        }
+      ],
+      "text": "Öğretmen \"Yaz aylarında köprü ek yerlerinde neden boşluk bırakılır ve hangi malzeme en az genleşir?\" problemini ortaya atar; öğrenciler hipotez kurar, farklı metallerle deney verisi toplar, veriyi analiz edip hipotezlerini sınar."
+    },
+    {
+      "label": "Senaryo 2 (Öğretim İlkelerinin Birlikte İşe Koşulması — 1. Sınıf Matematik)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen önce öğrencilerin bildiği günlük paylaşım oyunlarını hatırlatır ("
+        },
+        {
+          "type": "text",
+          "text": "bilinenden bilinmeyene",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), ardından sayı boncuklarıyla toplama yaptırır ("
+        },
+        {
+          "type": "text",
+          "text": "somuttan soyuta",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), tek basamaklı kolay örneklerden zora geçer ("
+        },
+        {
+          "type": "text",
+          "text": "basitten karmaşığa",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve son olarak market alışverişi ödevi verir ("
+        },
+        {
+          "type": "text",
+          "text": "hayatilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "text": "Öğretmen önce öğrencilerin bildiği günlük paylaşım oyunlarını hatırlatır (bilinenden bilinmeyene), ardından sayı boncuklarıyla toplama yaptırır (somuttan soyuta), tek basamaklı kolay örneklerden zora geçer (basitten karmaşığa) ve son olarak market alışverişi ödevi verir (hayatilik)."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Somuttan soyuta",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "öğrenciye görelik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkeleri doğrudan Piaget'nin bilişsel gelişim evrelerine (Ünite 2.1); "
+        },
+        {
+          "type": "text",
+          "text": "bilinenden bilinmeyene",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "ön düzenleyiciler",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " Bilgiyi İşleme Kuramı'ndaki şema/ayrıntılandırma ve Bilişsel Yük Kuramı'na (Ünite 2.3); "
+        },
+        {
+          "type": "text",
+          "text": "basitten karmaşığa",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkesi ise Skinner ve Weiner'in başarı/öğrenilmiş çaresizlik dinamiklerine dayanır."
+        }
+      ],
+      "text": "Somuttan soyuta ve öğrenciye görelik ilkeleri doğrudan Piaget'nin bilişsel gelişim evrelerine (Ünite 2.1); bilinenden bilinmeyene ve ön düzenleyiciler Bilgiyi İşleme Kuramı'ndaki şema/ayrıntılandırma ve Bilişsel Yük Kuramı'na (Ünite 2.3); basitten karmaşığa ilkesi ise Skinner ve Weiner'in başarı/öğrenilmiş çaresizlik dinamiklerine dayanır.",
+      "linkedUnitIds": [
+        "2.1",
+        "2.3"
+      ]
+    },
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Hedefe görelik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkesi Bloom taksonomisindeki alan (bilişsel/duyuşsal/devinişsel) ve düzey ayrımını (Ünite 3.2) doğrudan öğretim sürecine bağlar; "
+        },
+        {
+          "type": "text",
+          "text": "öğrenciye görelik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise program geliştirmenin psikolojik temelinin sınıf içi karşılığıdır."
+        }
+      ],
+      "text": "Hedefe görelik ilkesi Bloom taksonomisindeki alan (bilişsel/duyuşsal/devinişsel) ve düzey ayrımını (Ünite 3.2) doğrudan öğretim sürecine bağlar; öğrenciye görelik ise program geliştirmenin psikolojik temelinin sınıf içi karşılığıdır.",
+      "linkedUnitIds": [
+        "3.2"
+      ]
+    },
+    {
+      "label": "Eğitim Felsefesi (Modül 1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sunuş stratejisi sistematik bilgi aktarımı yönüyle "
+        },
+        {
+          "type": "text",
+          "text": "Esasicilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "le uyumlu kullanılabileceği gibi anlamlı öğrenme boyutuyla bilişselci bir köprü kurar; Buluş (Bruner) ve Araştırma–İnceleme (Dewey) ise doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "İlerlemecilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Yeniden Kurmacılık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " felsefelerinin sınıf içi uygulamasıdır."
+        }
+      ],
+      "text": "Sunuş stratejisi sistematik bilgi aktarımı yönüyle Esasicilikle uyumlu kullanılabileceği gibi anlamlı öğrenme boyutuyla bilişselci bir köprü kurar; Buluş (Bruner) ve Araştırma–İnceleme (Dewey) ise doğrudan İlerlemecilik ve Yeniden Kurmacılık felsefelerinin sınıf içi uygulamasıdır.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [ÖYT] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Komisyon KPSS Eğitim Bilimleri Konu Anlatımı / Öğretim İlke ve Yöntemleri (Pegem Akademi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "OIY.5 Öğretim İlke ve Stratejileri (A. Gurbetoğlu)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Öğretim Stratejileri (Hacettepe Üni.)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Öğretim Yöntemleri, Teknikleri, Stratejileri (Hacettepe Üni.)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [ÖYT] kaynakları: Komisyon KPSS Eğitim Bilimleri Konu Anlatımı / Öğretim İlke ve Yöntemleri (Pegem Akademi), OIY.5 Öğretim İlke ve Stratejileri (A. Gurbetoğlu), Öğretim Stratejileri (Hacettepe Üni.), Öğretim Yöntemleri, Teknikleri, Stratejileri (Hacettepe Üni.)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Pegem kaynağının önizleme sınırında kaldığı son 4 ilke ("
+        },
+        {
+          "type": "text",
+          "text": "Ekonomiklik, Bütünlük, Sosyallik, Bilgi ve Becerilerin Güvence Altına Alınması",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") temel tanımlarıyla özetlenmiş; metin olarak tam erişilen ilk 10 ilke, kavramsal hiyerarşi ve üç öğretim stratejisi derinlemesine işlenmiştir. Öğretim yöntemleri, teknikleri ve çağdaş modeller (Tam Öğrenme, PBL, Ters Yüz Sınıf) Ünite 4.2'de ele alınacaktır."
+        }
+      ],
+      "text": "Kapsam Notu: Pegem kaynağının önizleme sınırında kaldığı son 4 ilke (Ekonomiklik, Bütünlük, Sosyallik, Bilgi ve Becerilerin Güvence Altına Alınması) temel tanımlarıyla özetlenmiş; metin olarak tam erişilen ilk 10 ilke, kavramsal hiyerarşi ve üç öğretim stratejisi derinlemesine işlenmiştir. Öğretim yöntemleri, teknikleri ve çağdaş modeller (Tam Öğrenme, PBL, Ters Yüz Sınıf) Ünite 4.2'de ele alınacaktır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-4.1] Öğretim İlkeleri ve Öğretim Stratejileri.docx",
+    "title": "Öğretim İlkeleri ve Öğretim Stratejileri: Anlatmaktan Öğrenmeye Geçiş",
+    "wordCount": 2331,
+    "readingMinutes": 13,
+    "headingCount": 13,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-4-1-h-1",
+        "level": 2,
+        "text": "Anlatımın Netliği Yetmediğinde: Öğretim Kararlarının Mimarisi"
+      },
+      {
+        "id": "lesson-4-1-h-2",
+        "level": 2,
+        "text": "Öğretim İlkelerini Bağlamında Kurmak: Bilgiyi Zihne ve Hayata Taşımak"
+      },
+      {
+        "id": "lesson-4-1-h-3",
+        "level": 3,
+        "text": "Öğrenciye, Hedefe ve Yaşama Görelik"
+      },
+      {
+        "id": "lesson-4-1-h-4",
+        "level": 3,
+        "text": "Somuttan Soyuta, Bilinenden Bilinmeyene ve Açıklık"
+      },
+      {
+        "id": "lesson-4-1-h-5",
+        "level": 3,
+        "text": "Etkin Katılım, Güncellik ve Sürecin Güvencesi"
+      },
+      {
+        "id": "lesson-4-1-h-6",
+        "level": 2,
+        "text": "Aynı Konunun Üç Farklı Yolculuğu: \"Isının Maddeler Üzerindeki Genleşme Etkisi\""
+      },
+      {
+        "id": "lesson-4-1-h-7",
+        "level": 3,
+        "text": "Sunuş Yoluyla Öğretim (Ausubel) Akışı"
+      },
+      {
+        "id": "lesson-4-1-h-8",
+        "level": 3,
+        "text": "Buluş Yoluyla Öğretim (Bruner) Akışı"
+      },
+      {
+        "id": "lesson-4-1-h-9",
+        "level": 3,
+        "text": "Araştırma–İnceleme Yoluyla Öğretim (Dewey) Akışı"
+      },
+      {
+        "id": "lesson-4-1-h-10",
+        "level": 2,
+        "text": "Stratejilerin Sınırları ve Sınıf İçi Yanılgılar"
+      },
+      {
+        "id": "lesson-4-1-h-11",
+        "level": 3,
+        "text": "Sunuş Yolu ile Düz Anlatım Arasındaki İnce Çizgi"
+      },
+      {
+        "id": "lesson-4-1-h-12",
+        "level": 3,
+        "text": "Ön Bilgi, Zaman ve Kalabalık Sınıf Sınırlılıkları"
+      },
+      {
+        "id": "lesson-4-1-h-review",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-1-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Anlatımın Netliği Yetmediğinde: Öğretim Kararlarının Mimarisi"
+          }
+        ],
+        "text": "Anlatımın Netliği Yetmediğinde: Öğretim Kararlarının Mimarisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir öğretmen düşünün: Ders kitabındaki kavramları eksiksiz biçimde tahtaya yazmış, ses tonunu ayarlamış, tanımları hiçbir pürüz bırakmayacak açıklıkta kurmuş ve zil çaldığında dersi planladığı noktada bitirmiştir. Ancak ertesi gün öğrencilerden aynı kavramı yeni bir problem durumunda kullanmaları istendiğinde sınıf sessizliğe gömülür; tanımı kelime kelime tekrarlayan öğrenciler bile kavramı gerçek bir olaya uygulayamaz. Öğretmenin \"Her şeyi bu kadar net anlattım, neden yapamıyorlar?\" sorusu, öğretim sürecinin en temel yanılgısına işaret eder: "
+          },
+          {
+            "type": "text",
+            "text": "Anlatımın netliği, öğrenmenin gerçekleştiği anlamına gelmez.",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Tek yönlü bir aktarım düzeni içinde pasif bırakılan öğrenci, kısa sürede dersten sıkılır, yaratıcılığı körelir, yüksek düzeyli bilişsel öğrenme gerçekleştiremediği için ezbere yönelir ve bilgiyi yeni durumlara aktaramaz."
+          }
+        ],
+        "text": "Bir öğretmen düşünün: Ders kitabındaki kavramları eksiksiz biçimde tahtaya yazmış, ses tonunu ayarlamış, tanımları hiçbir pürüz bırakmayacak açıklıkta kurmuş ve zil çaldığında dersi planladığı noktada bitirmiştir. Ancak ertesi gün öğrencilerden aynı kavramı yeni bir problem durumunda kullanmaları istendiğinde sınıf sessizliğe gömülür; tanımı kelime kelime tekrarlayan öğrenciler bile kavramı gerçek bir olaya uygulayamaz. Öğretmenin \"Her şeyi bu kadar net anlattım, neden yapamıyorlar?\" sorusu, öğretim sürecinin en temel yanılgısına işaret eder: Anlatımın netliği, öğrenmenin gerçekleştiği anlamına gelmez. Tek yönlü bir aktarım düzeni içinde pasif bırakılan öğrenci, kısa sürede dersten sıkılır, yaratıcılığı körelir, yüksek düzeyli bilişsel öğrenme gerçekleştiremediği için ezbere yönelir ve bilgiyi yeni durumlara aktaramaz."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu tıkanıklığı aşmak, öğretmenin sınıf içinde attığı her adımı rastgele tercihler yerine tutarlı bir karar mimarisi üzerine kurmasını gerektirir. Eğitim bilimleri literatürü bu mimariyi genişten dara doğru beş basamakta örgütler: "
+          },
+          {
+            "type": "text",
+            "text": "Yaklaşım/Model, Strateji, Yöntem, Teknik ve Taktik.",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " En üst katmanda yer alan "
+          },
+          {
+            "type": "text",
+            "text": "yaklaşım veya model",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (örneğin yapılandırmacılık, tam öğrenme veya işbirliğine dayalı öğrenme), öğretimin temel felsefesini ve öğrenme kuramlarına dayalı genel bakış açısını çizer. Bu felsefi zeminin bir altında yer alan "
+          },
+          {
+            "type": "text",
+            "text": "öğretim stratejisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", amaçlara ulaşmak için dersin genel çerçevesini belirleyen, öğretmen ve öğrenci rollerini tanımlayan ve araç-gereç ile yöntem seçimine yön veren ana tasarımdır; sınıfta uygulanabilecek üç temel strateji vardır: "
+          },
+          {
+            "type": "text",
+            "text": "Sunuş",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Buluş",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Araştırma–İnceleme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Bu tıkanıklığı aşmak, öğretmenin sınıf içinde attığı her adımı rastgele tercihler yerine tutarlı bir karar mimarisi üzerine kurmasını gerektirir. Eğitim bilimleri literatürü bu mimariyi genişten dara doğru beş basamakta örgütler: Yaklaşım/Model, Strateji, Yöntem, Teknik ve Taktik. En üst katmanda yer alan yaklaşım veya model (örneğin yapılandırmacılık, tam öğrenme veya işbirliğine dayalı öğrenme), öğretimin temel felsefesini ve öğrenme kuramlarına dayalı genel bakış açısını çizer. Bu felsefi zeminin bir altında yer alan öğretim stratejisi, amaçlara ulaşmak için dersin genel çerçevesini belirleyen, öğretmen ve öğrenci rollerini tanımlayan ve araç-gereç ile yöntem seçimine yön veren ana tasarımdır; sınıfta uygulanabilecek üç temel strateji vardır: Sunuş, Buluş ve Araştırma–İnceleme."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Stratejinin altında ise seçilen bu genel rotaya uygun olarak bilinçli biçimde izlenen düzenli yollar, yani "
+          },
+          {
+            "type": "text",
+            "text": "öğretim yöntemleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma) yer alır. Bir öğretme yöntemini sınıf içinde somut olarak uygulamaya koyma biçimi "
+          },
+          {
+            "type": "text",
+            "text": "öğretim tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir; grupla uygulanan "
+          },
+          {
+            "type": "text",
+            "text": "beyin fırtınası, soru-cevap, altı şapka, istasyon, drama, brifing",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " veya "
+          },
+          {
+            "type": "text",
+            "text": "çalıştay",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "; bireysel yürütülen "
+          },
+          {
+            "type": "text",
+            "text": "programlı öğretim, bilgisayar destekli öğretim",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ya da "
+          },
+          {
+            "type": "text",
+            "text": "ev ödevleri",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "; sınıf dışına taşan "
+          },
+          {
+            "type": "text",
+            "text": "gezi, gözlem",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "proje",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " hep teknik düzeyinde şekillenir. En altta ise öğretmenin ders sırasında çevre koşullarına ve sınıfın anlık nabzına göre seçtiği, öğretmenden öğretmene değişebilen özel eylem planı olan "
+          },
+          {
+            "type": "text",
+            "text": "taktik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bulunur. Öğretmenin net anlattığı halde sonuç alamamasının nedeni, genellikle bu zincirin üst halkalarını (özellikle strateji ve bilimsel öğretim ilkelerini) kurmadan doğrudan anlatım tekniğine sığınmasıdır."
+          }
+        ],
+        "text": "Stratejinin altında ise seçilen bu genel rotaya uygun olarak bilinçli biçimde izlenen düzenli yollar, yani öğretim yöntemleri (anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma) yer alır. Bir öğretme yöntemini sınıf içinde somut olarak uygulamaya koyma biçimi öğretim tekniğidir; grupla uygulanan beyin fırtınası, soru-cevap, altı şapka, istasyon, drama, brifing veya çalıştay; bireysel yürütülen programlı öğretim, bilgisayar destekli öğretim ya da ev ödevleri; sınıf dışına taşan gezi, gözlem ve proje hep teknik düzeyinde şekillenir. En altta ise öğretmenin ders sırasında çevre koşullarına ve sınıfın anlık nabzına göre seçtiği, öğretmenden öğretmene değişebilen özel eylem planı olan taktik bulunur. Öğretmenin net anlattığı halde sonuç alamamasının nedeni, genellikle bu zincirin üst halkalarını (özellikle strateji ve bilimsel öğretim ilkelerini) kurmadan doğrudan anlatım tekniğine sığınmasıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-1-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretim İlkelerini Bağlamında Kurmak: Bilgiyi Zihne ve Hayata Taşımak"
+          }
+        ],
+        "text": "Öğretim İlkelerini Bağlamında Kurmak: Bilgiyi Zihne ve Hayata Taşımak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Strateji ve yöntem seçiminin keyfi bir deneme-yanılmaya dönüşmesini engelleyen temel dayanak "
+          },
+          {
+            "type": "text",
+            "text": "öğretim ilkeleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir. Doğruluğu bilimsel olarak kanıtlanmış, her yaş ve düzey için genel kabul görmüş bu ilkeler, içeriğin düzenlenmesinden dersin uygulanmasına ve değerlendirilmesine kadar tüm sürece yön verir."
+          }
+        ],
+        "text": "Strateji ve yöntem seçiminin keyfi bir deneme-yanılmaya dönüşmesini engelleyen temel dayanak öğretim ilkeleridir. Doğruluğu bilimsel olarak kanıtlanmış, her yaş ve düzey için genel kabul görmüş bu ilkeler, içeriğin düzenlenmesinden dersin uygulanmasına ve değerlendirilmesine kadar tüm sürece yön verir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenciye, Hedefe ve Yaşama Görelik"
+          }
+        ],
+        "text": "Öğrenciye, Hedefe ve Yaşama Görelik"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretim kararlarının ilk ölçütü, neyin kime öğretildiğidir. "
+          },
+          {
+            "type": "text",
+            "text": "Hedefe görelik (amaca uygunluk)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi, öğretim sürecinin kazanımın alanına —bilişsel, duyuşsal veya devinişsel— ve düzeyine uygun yöntemlerle yapılandırılmasını zorunlu kılar. Örneğin \"denge hareketleri yapar\" biçimindeki devinişsel bir kazanım için yalnızca sözlü anlatım kullanmak hedefle çelişir; bu kazanım "
+          },
+          {
+            "type": "text",
+            "text": "gösterip-yaptırma",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " yöntemini gerektirir. Benzer biçimde "
+          },
+          {
+            "type": "text",
+            "text": "öğrenciye görelik (çocuğa uygunluk)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi, öğrencinin gelişim düzeyini, hazırbulunuşluğunu, ilgi ve ihtiyaçlarını merkeze alır. Piaget'nin gelişim dönemleri açısından işlem öncesi evrede bulunan okul öncesi çocuklarına dört işlem problemleri vermek ya da onları dinleyici konumunda tutmak bu ilkeye aykırıdır; çünkü bu dönemdeki çocuklar dinleyerek değil, oyuna dayalı ve yaparak-yaşayarak etkinliklerle öğrenir."
+          }
+        ],
+        "text": "Öğretim kararlarının ilk ölçütü, neyin kime öğretildiğidir. Hedefe görelik (amaca uygunluk) ilkesi, öğretim sürecinin kazanımın alanına —bilişsel, duyuşsal veya devinişsel— ve düzeyine uygun yöntemlerle yapılandırılmasını zorunlu kılar. Örneğin \"denge hareketleri yapar\" biçimindeki devinişsel bir kazanım için yalnızca sözlü anlatım kullanmak hedefle çelişir; bu kazanım gösterip-yaptırma yöntemini gerektirir. Benzer biçimde öğrenciye görelik (çocuğa uygunluk) ilkesi, öğrencinin gelişim düzeyini, hazırbulunuşluğunu, ilgi ve ihtiyaçlarını merkeze alır. Piaget'nin gelişim dönemleri açısından işlem öncesi evrede bulunan okul öncesi çocuklarına dört işlem problemleri vermek ya da onları dinleyici konumunda tutmak bu ilkeye aykırıdır; çünkü bu dönemdeki çocuklar dinleyerek değil, oyuna dayalı ve yaparak-yaşayarak etkinliklerle öğrenir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenilenlerin sınıf duvarları içinde donup kalmasını önleyen ilke ise "
+          },
+          {
+            "type": "text",
+            "text": "yaşama yakınlık (hayatilik)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesidir. Okulda edinilen bilgi ve becerilerin gerçek yaşamla bağ kurması ve hayatta işe yaraması, dersin giriş aşamasındaki "
+          },
+          {
+            "type": "text",
+            "text": "güdüleme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " işleminin de temelidir; öğrenci konunun gerçek hayatta ne işe yarayacağını gördüğünde öğrenmeye yönelir. Toplama ve çıkarma işlemini öğrenen bir öğrenciye ailesiyle markete gidip alışveriş yapma, tutarı hesaplama, ödeme ve para üstü kontrolü yapma görevinin verilmesi, bilgiyi sınıf dışındaki yaşama bağlamanın doğrudan bir yoludur."
+          }
+        ],
+        "text": "Öğrenilenlerin sınıf duvarları içinde donup kalmasını önleyen ilke ise yaşama yakınlık (hayatilik) ilkesidir. Okulda edinilen bilgi ve becerilerin gerçek yaşamla bağ kurması ve hayatta işe yaraması, dersin giriş aşamasındaki güdüleme işleminin de temelidir; öğrenci konunun gerçek hayatta ne işe yarayacağını gördüğünde öğrenmeye yönelir. Toplama ve çıkarma işlemini öğrenen bir öğrenciye ailesiyle markete gidip alışveriş yapma, tutarı hesaplama, ödeme ve para üstü kontrolü yapma görevinin verilmesi, bilgiyi sınıf dışındaki yaşama bağlamanın doğrudan bir yoludur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Somuttan Soyuta, Bilinenden Bilinmeyene ve Açıklık"
+          }
+        ],
+        "text": "Somuttan Soyuta, Bilinenden Bilinmeyene ve Açıklık"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İnsan zihni soyut sembollere doğrudan değil, somut deneyimler üzerinden ulaşır. "
+          },
+          {
+            "type": "text",
+            "text": "Somuttan soyuta",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi, bilgilerin önce özellikle dokunma başta olmak üzere çok sayıda duyu organını harekete geçiren somut nesnelerle, ardından soyut kavramlarla öğretilmesini öngörür. Piaget'nin işlem öncesi ve somut işlemler dönemlerindeki öğrenciler için soyut kavramlar tek başına anlam taşımaz; bu nedenle birinci sınıfta toplama işlemi önce fındık, fasulye, sayı boncukları veya abaküs gibi somut araçlarla yaptırılıp ardından rakam sembollerine geçilir. Edgar Dale'in (1946/1969) "
+          },
+          {
+            "type": "text",
+            "text": "Yaşantı Konisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " de öğrenmeye katılan duyu organı sayısı arttıkça ve süreç somuttan soyuta, basitten karmaşığa düzenlendikçe öğrenmenin kalıcılığının desteklendiğini nitel bir çerçeve olarak ortaya koyar; Dale bu koniye hiçbir sayısal yüzde eklememiştir."
+          }
+        ],
+        "text": "İnsan zihni soyut sembollere doğrudan değil, somut deneyimler üzerinden ulaşır. Somuttan soyuta ilkesi, bilgilerin önce özellikle dokunma başta olmak üzere çok sayıda duyu organını harekete geçiren somut nesnelerle, ardından soyut kavramlarla öğretilmesini öngörür. Piaget'nin işlem öncesi ve somut işlemler dönemlerindeki öğrenciler için soyut kavramlar tek başına anlam taşımaz; bu nedenle birinci sınıfta toplama işlemi önce fındık, fasulye, sayı boncukları veya abaküs gibi somut araçlarla yaptırılıp ardından rakam sembollerine geçilir. Edgar Dale'in (1946/1969) Yaşantı Konisi de öğrenmeye katılan duyu organı sayısı arttıkça ve süreç somuttan soyuta, basitten karmaşığa düzenlendikçe öğrenmenin kalıcılığının desteklendiğini nitel bir çerçeve olarak ortaya koyar; Dale bu koniye hiçbir sayısal yüzde eklememiştir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu somutlaştırmayı zihinsel bir zemine oturtan ilke "
+          },
+          {
+            "type": "text",
+            "text": "bilinenden bilinmeyene",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesidir. Öğrencinin henüz bilmediği yeni ("
+          },
+          {
+            "type": "text",
+            "text": "hedef",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") kavramı anlamlandırabilmesi için zihnindeki mevcut ön bilgilerin ("
+          },
+          {
+            "type": "text",
+            "text": "kaynak kavramların",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") hatırlatılması ve ikisi arasında köprü kurulması gerekir. Mekân ve yaşantı düzleminde ise "
+          },
+          {
+            "type": "text",
+            "text": "yakından uzağa",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi devreye girer; \"Çevremizi Tanıyalım\" ünitesinde öğrencinin kendi köyünden başlayıp ilçe, il, bölge ve yurt sırasıyla ilerlemesi bu nedenledir. Öte yandan, öğretmenin kullandığı dil ve materyalin belirsizlikten arındırılmasını ifade eden "
+          },
+          {
+            "type": "text",
+            "text": "açıklık (alenilik)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi, sıklıkla somuttan soyuta ilkesiyle karıştırılır. Somuttan soyuta ilkesi bilişsel gelişim gereği nesneden sembole gidiş sırasını düzenlerken; açıklık ilkesi öğretmenin yalın ve anlaşılır bir dil kullanmasını ve anlatımı görme ve işitme başta olmak üzere (literatürde sıkça dolaşan “%75 görme / %13 işitme” gibi kesin yüzdeler evrensel ampirik verilere değil popüler aktarımlara dayanır) çoklu duyuya hitap eden sunum, resim ve sembol kartlarıyla desteklemesini ifade eder."
+          }
+        ],
+        "text": "Bu somutlaştırmayı zihinsel bir zemine oturtan ilke bilinenden bilinmeyene ilkesidir. Öğrencinin henüz bilmediği yeni (hedef) kavramı anlamlandırabilmesi için zihnindeki mevcut ön bilgilerin (kaynak kavramların) hatırlatılması ve ikisi arasında köprü kurulması gerekir. Mekân ve yaşantı düzleminde ise yakından uzağa ilkesi devreye girer; \"Çevremizi Tanıyalım\" ünitesinde öğrencinin kendi köyünden başlayıp ilçe, il, bölge ve yurt sırasıyla ilerlemesi bu nedenledir. Öte yandan, öğretmenin kullandığı dil ve materyalin belirsizlikten arındırılmasını ifade eden açıklık (alenilik) ilkesi, sıklıkla somuttan soyuta ilkesiyle karıştırılır. Somuttan soyuta ilkesi bilişsel gelişim gereği nesneden sembole gidiş sırasını düzenlerken; açıklık ilkesi öğretmenin yalın ve anlaşılır bir dil kullanmasını ve anlatımı görme ve işitme başta olmak üzere (literatürde sıkça dolaşan “%75 görme / %13 işitme” gibi kesin yüzdeler evrensel ampirik verilere değil popüler aktarımlara dayanır) çoklu duyuya hitap eden sunum, resim ve sembol kartlarıyla desteklemesini ifade eder."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etkin Katılım, Güncellik ve Sürecin Güvencesi"
+          }
+        ],
+        "text": "Etkin Katılım, Güncellik ve Sürecin Güvencesi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kalıcı öğrenme, öğrencinin bilgiyi pasif biçimde dinlemesiyle değil, sürece bizzat katılmasıyla oluşur. "
+          },
+          {
+            "type": "text",
+            "text": "Etkin katılım (aktivite/iş)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi, öğrencinin okuyan, yazan, soran, yapan ve değerlendiren konumda kendi öğrenme sorumluluğunu üstlenmesini gerektirir; Edgar Dale'in konisinde bu durum en kalıcı öğrenme basamağı olan "
+          },
+          {
+            "type": "text",
+            "text": "maksatlı yaşantılar",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (yaparak-yaşayarak öğrenme) ile karşılık bulur. Öğrencinin bu süreçte çaresizliğe düşmemesi için "
+          },
+          {
+            "type": "text",
+            "text": "kolaydan zora (basitten karmaşığa)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi izlenir; önce tek basamaklı, ardından elde gerektiren çok basamaklı işlemlere geçilmesi özgüveni besler ve "
+          },
+          {
+            "type": "text",
+            "text": "öğrenilmiş çaresizliği",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " önler."
+          }
+        ],
+        "text": "Kalıcı öğrenme, öğrencinin bilgiyi pasif biçimde dinlemesiyle değil, sürece bizzat katılmasıyla oluşur. Etkin katılım (aktivite/iş) ilkesi, öğrencinin okuyan, yazan, soran, yapan ve değerlendiren konumda kendi öğrenme sorumluluğunu üstlenmesini gerektirir; Edgar Dale'in konisinde bu durum en kalıcı öğrenme basamağı olan maksatlı yaşantılar (yaparak-yaşayarak öğrenme) ile karşılık bulur. Öğrencinin bu süreçte çaresizliğe düşmemesi için kolaydan zora (basitten karmaşığa) ilkesi izlenir; önce tek basamaklı, ardından elde gerektiren çok basamaklı işlemlere geçilmesi özgüveni besler ve öğrenilmiş çaresizliği önler."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınıfı güncel dünyaya açan "
+          },
+          {
+            "type": "text",
+            "text": "güncellik (aktüalite) ilkesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", o haftanın güncel gazete/medya haberlerini veya belirli gün ve haftaları ders konusuyla ilişkilendirir; bu yönüyle bilginin günlük hayattaki işlevselliğine odaklanan "
+          },
+          {
+            "type": "text",
+            "text": "hayatilik ilkesinden",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ayrılır. Bunların yanında öğretim tasarımını tamamlayan dört ilke daha vardır: "
+          },
+          {
+            "type": "text",
+            "text": "ekonomiklik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (en az zaman, emek ve maliyetle en yüksek verime ulaşmak), "
+          },
+          {
+            "type": "text",
+            "text": "bütünlük",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (öğrenciyi bilişsel, duyuşsal ve psikomotor boyutlarıyla bir bütün olarak geliştirmek), "
+          },
+          {
+            "type": "text",
+            "text": "sosyallik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (kurallara uyum ile bireysel özgürlük ve iş birliği dengesini kurmak) ve "
+          },
+          {
+            "type": "text",
+            "text": "bilgi ve becerilerin güvence altına alınması",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (tekrar, uygulama ve pekiştirmeyle öğrenmenin kalıcılığını ve transferini sağlamak)."
+          }
+        ],
+        "text": "Sınıfı güncel dünyaya açan güncellik (aktüalite) ilkesi, o haftanın güncel gazete/medya haberlerini veya belirli gün ve haftaları ders konusuyla ilişkilendirir; bu yönüyle bilginin günlük hayattaki işlevselliğine odaklanan hayatilik ilkesinden ayrılır. Bunların yanında öğretim tasarımını tamamlayan dört ilke daha vardır: ekonomiklik (en az zaman, emek ve maliyetle en yüksek verime ulaşmak), bütünlük (öğrenciyi bilişsel, duyuşsal ve psikomotor boyutlarıyla bir bütün olarak geliştirmek), sosyallik (kurallara uyum ile bireysel özgürlük ve iş birliği dengesini kurmak) ve bilgi ve becerilerin güvence altına alınması (tekrar, uygulama ve pekiştirmeyle öğrenmenin kalıcılığını ve transferini sağlamak)."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-1-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı Konunun Üç Farklı Yolculuğu: \"Isının Maddeler Üzerindeki Genleşme Etkisi\""
+          }
+        ],
+        "text": "Aynı Konunun Üç Farklı Yolculuğu: \"Isının Maddeler Üzerindeki Genleşme Etkisi\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretim ilkelerinin soyut bir liste olmaktan çıkıp nasıl canlı bir ders tasarımına dönüştüğünü görmek için aynı bir fen konusunu — "
+          },
+          {
+            "type": "text",
+            "text": "\"Isının Maddeler Üzerindeki Genleşme Etkisi\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " — üç temel öğretim stratejisiyle ayrı ayrı kurgulayalım."
+          }
+        ],
+        "text": "Öğretim ilkelerinin soyut bir liste olmaktan çıkıp nasıl canlı bir ders tasarımına dönüştüğünü görmek için aynı bir fen konusunu — \"Isının Maddeler Üzerindeki Genleşme Etkisi\" — üç temel öğretim stratejisiyle ayrı ayrı kurgulayalım."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sunuş Yoluyla Öğretim (Ausubel) Akışı"
+          }
+        ],
+        "text": "Sunuş Yoluyla Öğretim (Ausubel) Akışı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "David Ausubel'in geliştirdiği Sunuş yoluyla öğretim stratejisi, bilginin keşfetmekten çok organize edilmiş biçimde alınmasına ve ezber yerine "
+          },
+          {
+            "type": "text",
+            "text": "anlamlı öğrenmeye",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " dayanır. Tümdengelim (genelden özele) mantığıyla işleyen bu akışta öğretmen merkezdedir, ancak süreç öğrenciyle yoğun etkileşim içinde yürütülür."
+          }
+        ],
+        "text": "David Ausubel'in geliştirdiği Sunuş yoluyla öğretim stratejisi, bilginin keşfetmekten çok organize edilmiş biçimde alınmasına ve ezber yerine anlamlı öğrenmeye dayanır. Tümdengelim (genelden özele) mantığıyla işleyen bu akışta öğretmen merkezdedir, ancak süreç öğrenciyle yoğun etkileşim içinde yürütülür."
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Planlama ve Ön Düzenleyicilerin Sunulması (Giriş):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen dersin başında öğrencilere hedefleri bildirir; ardından "
+              },
+              {
+                "type": "text",
+                "text": "bilinenden bilinmeyene",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkesini işletmek üzere önceki üniteden kalan \"ısı\" ve \"sıcaklık\" kavramlarını tahtada şematik bir kavram haritasıyla hatırlatır. Bu kavram haritası, Ausubel'in "
+              },
+              {
+                "type": "text",
+                "text": "ön düzenleyici (advance organizer)",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " adını verdiği köprüdür. Konu öğrenciler için tamamen yeniyse temel özellikleri veren "
+              },
+              {
+                "type": "text",
+                "text": "açıklayıcı düzenleyici",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ", yeni gelen bilginin daha önceki bilinen durumlarla kıyaslanması gerekiyorsa "
+              },
+              {
+                "type": "text",
+                "text": "karşılaştırıcı düzenleyici",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " kullanılır. Bu aşama aynı zamanda "
+              },
+              {
+                "type": "text",
+                "text": "açıklık",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkesi gereği görsel bir şema üzerinden düşünceleri görünür kılar."
+              }
+            ],
+            "text": "Planlama ve Ön Düzenleyicilerin Sunulması (Giriş): Öğretmen dersin başında öğrencilere hedefleri bildirir; ardından bilinenden bilinmeyene ilkesini işletmek üzere önceki üniteden kalan \"ısı\" ve \"sıcaklık\" kavramlarını tahtada şematik bir kavram haritasıyla hatırlatır. Bu kavram haritası, Ausubel'in ön düzenleyici (advance organizer) adını verdiği köprüdür. Konu öğrenciler için tamamen yeniyse temel özellikleri veren açıklayıcı düzenleyici, yeni gelen bilginin daha önceki bilinen durumlarla kıyaslanması gerekiyorsa karşılaştırıcı düzenleyici kullanılır. Bu aşama aynı zamanda açıklık ilkesi gereği görsel bir şema üzerinden düşünceleri görünür kılar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Genel İlkenin ve Kavramların Sunulması (Gelişme):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen genelden özele doğru ilerleyerek önce ana ilkeyi tanımlar: "
+              },
+              {
+                "type": "text",
+                "text": "\"Maddeler ısındıkça genleşir.\"",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " Ardından bu ilkeyi alt kavramlarla açarak ısının maddelerin hacmi üzerindeki etkisini sistemli biçimde açıklar. Burada "
+              },
+              {
+                "type": "text",
+                "text": "ekonomiklik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkesi devreye girer; temel ilke kısa sürede, düzenli ve hiyerarşik bir yapıyla kurulur."
+              }
+            ],
+            "text": "Genel İlkenin ve Kavramların Sunulması (Gelişme): Öğretmen genelden özele doğru ilerleyerek önce ana ilkeyi tanımlar: \"Maddeler ısındıkça genleşir.\" Ardından bu ilkeyi alt kavramlarla açarak ısının maddelerin hacmi üzerindeki etkisini sistemli biçimde açıklar. Burada ekonomiklik ilkesi devreye girer; temel ilke kısa sürede, düzenli ve hiyerarşik bir yapıyla kurulur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bol Örnek, Zıt Örnek ve Öğrenci Üretimi:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen ilkeyi soyut bırakmaz; tren rayları arasındaki boşlukları, elektrik tellerindeki sarkmaları ve termometreyi görsel materyallerle ("
+              },
+              {
+                "type": "text",
+                "text": "açıklık",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "yaşama yakınlık",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkeleri) açıklar. Ardından genleşmenin gerçekleşmediği veya tersi yönündeki olumsuz/zıt örnekleri karşılaştırır ve öğrencilere kendi çevrelerinden örnekler buldurur. Böylece "
+              },
+              {
+                "type": "text",
+                "text": "etkin katılım",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " yalnızca dinlemeyle sınırlı kalmaz."
+              }
+            ],
+            "text": "Bol Örnek, Zıt Örnek ve Öğrenci Üretimi: Öğretmen ilkeyi soyut bırakmaz; tren rayları arasındaki boşlukları, elektrik tellerindeki sarkmaları ve termometreyi görsel materyallerle (açıklık ve yaşama yakınlık ilkeleri) açıklar. Ardından genleşmenin gerçekleşmediği veya tersi yönündeki olumsuz/zıt örnekleri karşılaştırır ve öğrencilere kendi çevrelerinden örnekler buldurur. Böylece etkin katılım yalnızca dinlemeyle sınırlı kalmaz.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Soru-Cevap ve Özetleme (Sonuç):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen ses tonu, jest ve mimiklerini canlı tutarak göz temasıyla tüm sınıfı sürece katar; önemli noktaları soru-cevap tekniğiyle öğrencilere özetletir ve "
+              },
+              {
+                "type": "text",
+                "text": "bilgi ve becerilerin güvence altına alınması",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkesini gerçekleştirir."
+              }
+            ],
+            "text": "Soru-Cevap ve Özetleme (Sonuç): Öğretmen ses tonu, jest ve mimiklerini canlı tutarak göz temasıyla tüm sınıfı sürece katar; önemli noktaları soru-cevap tekniğiyle öğrencilere özetletir ve bilgi ve becerilerin güvence altına alınması ilkesini gerçekleştirir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Buluş Yoluyla Öğretim (Bruner) Akışı"
+          }
+        ],
+        "text": "Buluş Yoluyla Öğretim (Bruner) Akışı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Jerome Bruner ve Piaget'nin öncülüğünü yaptığı Buluş (Keşfederek/Sezgisel Öğrenme) stratejisinde akıl yürütme yönü tersine döner: "
+          },
+          {
+            "type": "text",
+            "text": "Tümevarım (özelden genele)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Öğretmen kuralı asla başta söylemez; öğrenciyi bir \"bilim insanı\" gibi merak, başarma güdüsü ve birlikte çalışma isteğiyle harekete geçirerek ilkeyi kendisinin bulmasını sağlar."
+          }
+        ],
+        "text": "Jerome Bruner ve Piaget'nin öncülüğünü yaptığı Buluş (Keşfederek/Sezgisel Öğrenme) stratejisinde akıl yürütme yönü tersine döner: Tümevarım (özelden genele). Öğretmen kuralı asla başta söylemez; öğrenciyi bir \"bilim insanı\" gibi merak, başarma güdüsü ve birlikte çalışma isteğiyle harekete geçirerek ilkeyi kendisinin bulmasını sağlar."
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlk Örneği Sunma ve Tanımlama:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen dersin başında hiçbir tanım vermeden sınıfa bir metal küre ve o kürenin tam içinden geçebildiği bir metal halka getirir. Oda sıcaklığındaki küreyi halkadan geçirir ("
+              },
+              {
+                "type": "text",
+                "text": "somuttan soyuta",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "öğrenciye görelik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkeleri). Öğrenciler gözlemledikleri durumu kendi sözleriyle tanımlarlar."
+              }
+            ],
+            "text": "İlk Örneği Sunma ve Tanımlama: Öğretmen dersin başında hiçbir tanım vermeden sınıfa bir metal küre ve o kürenin tam içinden geçebildiği bir metal halka getirir. Oda sıcaklığındaki küreyi halkadan geçirir (somuttan soyuta ve öğrenciye görelik ilkeleri). Öğrenciler gözlemledikleri durumu kendi sözleriyle tanımlarlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ek Örnekler ve Zıt Örneklerin (Örnek Olmayanların) Sunulması:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen metal küreyi ısıtır ve tekrar halkadan geçirmeye çalışır; küre artık halkadan geçmemektedir. Ardından küreyi soğutur ve tekrar geçirir; küre yeniden geçer. Burada öğretmen özellikle "
+              },
+              {
+                "type": "text",
+                "text": "örnek olan ve örnek olmayan",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (zıt) durumları art arda sunar. Öğrenciler "
+              },
+              {
+                "type": "text",
+                "text": "etkin katılım",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkesi doğrultusunda gözlemlerini karşılaştırır ve önceki durumla bağ kurarlar."
+              }
+            ],
+            "text": "Ek Örnekler ve Zıt Örneklerin (Örnek Olmayanların) Sunulması: Öğretmen metal küreyi ısıtır ve tekrar halkadan geçirmeye çalışır; küre artık halkadan geçmemektedir. Ardından küreyi soğutur ve tekrar geçirir; küre yeniden geçer. Burada öğretmen özellikle örnek olan ve örnek olmayan (zıt) durumları art arda sunar. Öğrenciler etkin katılım ilkesi doğrultusunda gözlemlerini karşılaştırır ve önceki durumla bağ kurarlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Özellikleri Karşılaştırma ve İlişki Kurma:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen hazır cevap vermeden yönlendirici sorular sorar: "
+              },
+              {
+                "type": "text",
+                "text": "\"Küreye ne uyguladığımızda halkadan geçemedi? Küre değişti mi, yoksa yalnızca ısısı mı değişti?\"",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenciler "
+              },
+              {
+                "type": "text",
+                "text": "basitten karmaşığa",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilerleyen bu ipuçlarıyla örneklerin ortak özelliklerini ayıklar, ısı ile genleşme arasındaki ilişkiyi sezer ve "
+              },
+              {
+                "type": "text",
+                "text": "bütünlük",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " içinde zihinsel yapılarını yeniden örgütlerler."
+              }
+            ],
+            "text": "Özellikleri Karşılaştırma ve İlişki Kurma: Öğretmen hazır cevap vermeden yönlendirici sorular sorar: \"Küreye ne uyguladığımızda halkadan geçemedi? Küre değişti mi, yoksa yalnızca ısısı mı değişti?\" Öğrenciler basitten karmaşığa ilerleyen bu ipuçlarıyla örneklerin ortak özelliklerini ayıklar, ısı ile genleşme arasındaki ilişkiyi sezer ve bütünlük içinde zihinsel yapılarını yeniden örgütlerler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlkeye ve Genellemeye Ulaşma:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenciler tartışma ve soru-cevap yoluyla "
+              },
+              {
+                "type": "text",
+                "text": "\"Isınan maddeler genleşir\"",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " genellemesini kendi cümleleriyle formüle ederler. Kendi çabasıyla ulaşılan bu ilke, Dale'in vurguladığı doğrudan yaşantı temeline dayandığı için bilginin transferini ve zihinde tutulmasını kolaylaştırır."
+              }
+            ],
+            "text": "İlkeye ve Genellemeye Ulaşma: Öğrenciler tartışma ve soru-cevap yoluyla \"Isınan maddeler genleşir\" genellemesini kendi cümleleriyle formüle ederler. Kendi çabasıyla ulaşılan bu ilke, Dale'in vurguladığı doğrudan yaşantı temeline dayandığı için bilginin transferini ve zihinde tutulmasını kolaylaştırır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırma–İnceleme Yoluyla Öğretim (Dewey) Akışı"
+          }
+        ],
+        "text": "Araştırma–İnceleme Yoluyla Öğretim (Dewey) Akışı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "John Dewey'nin (1910/1933) yansıtıcı düşünme adımlarından beslenen Araştırma–İnceleme stratejisi, öğrenciye en yüksek düzeyde özerklik tanır ve hem "
+          },
+          {
+            "type": "text",
+            "text": "tümevarımı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hem "
+          },
+          {
+            "type": "text",
+            "text": "tümdengelimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bilimsel problem çözme döngüsü içinde birleştirir. Hedef düzeyi artık yalnızca bilme veya kavrama değil; uygulama, çözümleme (analiz), değerlendirme ve yaratmadır (orijinal Bloom’da sentez)."
+          }
+        ],
+        "text": "John Dewey'nin (1910/1933) yansıtıcı düşünme adımlarından beslenen Araştırma–İnceleme stratejisi, öğrenciye en yüksek düzeyde özerklik tanır ve hem tümevarımı hem tümdengelimi bilimsel problem çözme döngüsü içinde birleştirir. Hedef düzeyi artık yalnızca bilme veya kavrama değil; uygulama, çözümleme (analiz), değerlendirme ve yaratmadır (orijinal Bloom’da sentez)."
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Problemi Hissetme ve Tanımlama:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen kural ya da hazır deney düzeneği getirmek yerine sınıfı gerçek bir yaşam sorusuyla karşılaştırır ("
+              },
+              {
+                "type": "text",
+                "text": "yaşama yakınlık",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "yakından uzağa",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkeleri): "
+              },
+              {
+                "type": "text",
+                "text": "\"Yaz aylarında köprü ek yerlerinde neden boşluk bırakılır ve hangi malzeme en az genleşir?\"",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenciler problemi hisseder ve sınırlarını tanımlarlar."
+              }
+            ],
+            "text": "Problemi Hissetme ve Tanımlama: Öğretmen kural ya da hazır deney düzeneği getirmek yerine sınıfı gerçek bir yaşam sorusuyla karşılaştırır (yaşama yakınlık ve yakından uzağa ilkeleri): \"Yaz aylarında köprü ek yerlerinde neden boşluk bırakılır ve hangi malzeme en az genleşir?\" Öğrenciler problemi hisseder ve sınırlarını tanımlarlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Denencelerin (Hipotezlerin) Kurulması:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenciler küçük gruplar halinde önceki bilgilerini ("
+              },
+              {
+                "type": "text",
+                "text": "bilinenden bilinmeyene",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") kullanarak olası çözümler ve denenceler üretirler; örneğin farklı metallerin aynı ısıda farklı miktarlarda genleşeceğini öngörürler ("
+              },
+              {
+                "type": "text",
+                "text": "sosyallik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "etkin katılım",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilkeleri)."
+              }
+            ],
+            "text": "Denencelerin (Hipotezlerin) Kurulması: Öğrenciler küçük gruplar halinde önceki bilgilerini (bilinenden bilinmeyene) kullanarak olası çözümler ve denenceler üretirler; örneğin farklı metallerin aynı ısıda farklı miktarlarda genleşeceğini öngörürler (sosyallik ve etkin katılım ilkeleri).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Verilerin Toplanması:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Sınıf içi ve gerekirse sınıf dışı çalışma kapsamında öğrenciler deney tasarlar, farklı metallerle deney verisi toplar, gözlem ve ölçümlerini kaydederler ("
+              },
+              {
+                "type": "text",
+                "text": "somuttan soyuta",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "hedefe görelik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " — bilimsel araştırma becerisi için deney ve problem çözme yöntemi)."
+              }
+            ],
+            "text": "Verilerin Toplanması: Sınıf içi ve gerekirse sınıf dışı çalışma kapsamında öğrenciler deney tasarlar, farklı metallerle deney verisi toplar, gözlem ve ölçümlerini kaydederler (somuttan soyuta ve hedefe görelik — bilimsel araştırma becerisi için deney ve problem çözme yöntemi).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Verilerin Analizi ve Denencelerin Sınanması:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenciler topladıkları verileri analiz ederek kurdukları denenceleri doğrular veya çürütürler; elde ettikleri sonucu köprü ek yerleri problemine geri bağlayarak savunurlar. Öğretmen bu süreçte bilgi aktaran değil, yöntem ve bilimsel akıl yürütme konusunda yol gösteren bir danışmandır."
+              }
+            ],
+            "text": "Verilerin Analizi ve Denencelerin Sınanması: Öğrenciler topladıkları verileri analiz ederek kurdukları denenceleri doğrular veya çürütürler; elde ettikleri sonucu köprü ek yerleri problemine geri bağlayarak savunurlar. Öğretmen bu süreçte bilgi aktaran değil, yöntem ve bilimsel akıl yürütme konusunda yol gösteren bir danışmandır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sonuca Ulaşma ve Genelleme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Doğrulanan bulgular raporlanır, diğer durumlara genellenir ve yeni bir araştırma sorusuna zemin oluşturur."
+              }
+            ],
+            "text": "Sonuca Ulaşma ve Genelleme: Doğrulanan bulgular raporlanır, diğer durumlara genellenir ve yeni bir araştırma sorusuna zemin oluşturur.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-1-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Stratejilerin Sınırları ve Sınıf İçi Yanılgılar"
+          }
+        ],
+        "text": "Stratejilerin Sınırları ve Sınıf İçi Yanılgılar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretim stratejilerinin hiçbiri mutlak anlamda \"en iyi\" değildir; her biri belirli hedefler için güçlü, belirli koşullar altında ise kırılgandır. Eğitim uygulamalarında en sık karşılaşılan sorun, bu stratejilerin felsefesini kavramadan yüzeysel biçimlerini taklit etmektir."
+          }
+        ],
+        "text": "Öğretim stratejilerinin hiçbiri mutlak anlamda \"en iyi\" değildir; her biri belirli hedefler için güçlü, belirli koşullar altında ise kırılgandır. Eğitim uygulamalarında en sık karşılaşılan sorun, bu stratejilerin felsefesini kavramadan yüzeysel biçimlerini taklit etmektir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sunuş Yolu ile Düz Anlatım Arasındaki İnce Çizgi"
+          }
+        ],
+        "text": "Sunuş Yolu ile Düz Anlatım Arasındaki İnce Çizgi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim ortamlarında en yaygın yanılgı, Ausubel'in Sunuş yoluyla öğretim stratejisini tek yönlü, monoton ve ezberci "
+          },
+          {
+            "type": "text",
+            "text": "düz anlatım yöntemiyle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " eş tutmaktır. Ders öğrenme yöntemleri incelendiğinde, anlatım yönteminin aşırı ve tek başına kullanılmasının öğrenciyi pasif alıcı konumuna ittiği, kısa sürede sıkılmaya yol açtığı, yaratıcılığı köreltip dar görüşlülüğe ve ezbere sevk ettiği açıkça görülür. Oysa Ausubel'in savunduğu Sunuş stratejisi "
+          },
+          {
+            "type": "text",
+            "text": "anlamlı öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " üzerine kuruludur. Bir dersin Sunuş stratejisi sayılabilmesi için öğretmenin yalnızca konuşması yetmez; öğrencinin mevcut bilgi birikimini ortaya çıkaran "
+          },
+          {
+            "type": "text",
+            "text": "ön düzenleyiciler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve kavram haritaları kullanması, bol olumlu ve olumsuz örnek sunması, görsel şemalarla çoklu duyuyu harekete geçirmesi ve baştan sona öğretmen–öğrenci arasında "
+          },
+          {
+            "type": "text",
+            "text": "yoğun bir etkileşim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (soru-cevap ve tartışma) yürütmesi şarttır. Ön düzenleyicilerin kurulmadığı, bütünün gösterilmediği ve öğrencinin soru sormasına alan açılmadığı bir ders, Sunuş stratejisi değil, yalnızca verimsiz bir düz anlatımdır."
+          }
+        ],
+        "text": "Eğitim ortamlarında en yaygın yanılgı, Ausubel'in Sunuş yoluyla öğretim stratejisini tek yönlü, monoton ve ezberci düz anlatım yöntemiyle eş tutmaktır. Ders öğrenme yöntemleri incelendiğinde, anlatım yönteminin aşırı ve tek başına kullanılmasının öğrenciyi pasif alıcı konumuna ittiği, kısa sürede sıkılmaya yol açtığı, yaratıcılığı köreltip dar görüşlülüğe ve ezbere sevk ettiği açıkça görülür. Oysa Ausubel'in savunduğu Sunuş stratejisi anlamlı öğrenme üzerine kuruludur. Bir dersin Sunuş stratejisi sayılabilmesi için öğretmenin yalnızca konuşması yetmez; öğrencinin mevcut bilgi birikimini ortaya çıkaran ön düzenleyiciler ve kavram haritaları kullanması, bol olumlu ve olumsuz örnek sunması, görsel şemalarla çoklu duyuyu harekete geçirmesi ve baştan sona öğretmen–öğrenci arasında yoğun bir etkileşim (soru-cevap ve tartışma) yürütmesi şarttır. Ön düzenleyicilerin kurulmadığı, bütünün gösterilmediği ve öğrencinin soru sormasına alan açılmadığı bir ders, Sunuş stratejisi değil, yalnızca verimsiz bir düz anlatımdır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Benzer bir kavramsal kayma Buluş stratejisinde de yaşanır. Öğrencinin hiçbir rehberlik ve planlama olmadan, kendi başına bırakılarak bir şeyi tesadüfen bulmaya çalışması "
+          },
+          {
+            "type": "text",
+            "text": "yapılandırılmamış (doğal) buluş",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "tur ve sınıf içi zamanı hızla tüketir. Buna karşılık Bruner'in sınıf için önerdiği "
+          },
+          {
+            "type": "text",
+            "text": "yapılandırılmış (rehberli) buluş",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "ta öğretmen kazanımı, verileri, örnekleri ve zıt örnekleri önceden titizlikle planlar; sorularla öğrencinin analiz etmesine rehberlik eder."
+          }
+        ],
+        "text": "Benzer bir kavramsal kayma Buluş stratejisinde de yaşanır. Öğrencinin hiçbir rehberlik ve planlama olmadan, kendi başına bırakılarak bir şeyi tesadüfen bulmaya çalışması yapılandırılmamış (doğal) buluştur ve sınıf içi zamanı hızla tüketir. Buna karşılık Bruner'in sınıf için önerdiği yapılandırılmış (rehberli) buluşta öğretmen kazanımı, verileri, örnekleri ve zıt örnekleri önceden titizlikle planlar; sorularla öğrencinin analiz etmesine rehberlik eder."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-1-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ön Bilgi, Zaman ve Kalabalık Sınıf Sınırlılıkları"
+          }
+        ],
+        "text": "Ön Bilgi, Zaman ve Kalabalık Sınıf Sınırlılıkları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Strateji seçimi yalnızca pedagojik bir ideal değil, aynı zamanda gerçek sınıf koşullarının ve hedeflenen düzeyin bir sonucudur. "
+          },
+          {
+            "type": "text",
+            "text": "Sunuş stratejisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", kısa sürede çok ve yoğun bilgi kazandırması, zaman ve maliyet açısından "
+          },
+          {
+            "type": "text",
+            "text": "ekonomik",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " olması ve kalabalık sınıflarda uygulanabilmesi bakımından önemli bir avantaja sahiptir; ancak ağırlıklı olarak bilişsel alanda "
+          },
+          {
+            "type": "text",
+            "text": "bilgi ve kavrama",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyinde, özellikle ders veya ünite girişlerinde temel kavramlar kurulurken etkilidir ve uygulama/yaratma basamaklarında tek başına yetersiz kalır."
+          }
+        ],
+        "text": "Strateji seçimi yalnızca pedagojik bir ideal değil, aynı zamanda gerçek sınıf koşullarının ve hedeflenen düzeyin bir sonucudur. Sunuş stratejisi, kısa sürede çok ve yoğun bilgi kazandırması, zaman ve maliyet açısından ekonomik olması ve kalabalık sınıflarda uygulanabilmesi bakımından önemli bir avantaja sahiptir; ancak ağırlıklı olarak bilişsel alanda bilgi ve kavrama düzeyinde, özellikle ders veya ünite girişlerinde temel kavramlar kurulurken etkilidir ve uygulama/yaratma basamaklarında tek başına yetersiz kalır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Buluş stratejisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bilişsel alanda "
+          },
+          {
+            "type": "text",
+            "text": "kavrama, uygulama, analiz ve değerlendirme ve yaratma (orijinalde sentez)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", duyuşsal alanda "
+          },
+          {
+            "type": "text",
+            "text": "örgütleme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", psikomotor alanda ise "
+          },
+          {
+            "type": "text",
+            "text": "duruma uydurma",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyindeki hedefleri destekleyip kalıcı öğrenme sağlasa da ciddi yapısal sınırlılıklar taşır: Her konunun öğretimine uygun değildir, çok zaman alır ve fazla araç-gereç gerektirdiğinde maliyeti yükseltir. Üstelik öğrencilerin örneklerden örüntü çıkarabilmesi için belirli bir "
+          },
+          {
+            "type": "text",
+            "text": "ön bilgi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " birikimine sahip olması gerekir; ön bilgisi zayıf sınıflarda deneme-yanılma bilişsel yükü artırır. Kalabalık sınıflarda öğretmen her öğrenciye yeterince rehberlik sağlayamaz ve eğer öğrenci sürecin sonunda beklenen ilkeye ulaşamazsa güdülenmesi ve başarma duygusu olumsuz etkilenir."
+          }
+        ],
+        "text": "Buluş stratejisi bilişsel alanda kavrama, uygulama, analiz ve değerlendirme ve yaratma (orijinalde sentez), duyuşsal alanda örgütleme, psikomotor alanda ise duruma uydurma düzeyindeki hedefleri destekleyip kalıcı öğrenme sağlasa da ciddi yapısal sınırlılıklar taşır: Her konunun öğretimine uygun değildir, çok zaman alır ve fazla araç-gereç gerektirdiğinde maliyeti yükseltir. Üstelik öğrencilerin örneklerden örüntü çıkarabilmesi için belirli bir ön bilgi birikimine sahip olması gerekir; ön bilgisi zayıf sınıflarda deneme-yanılma bilişsel yükü artırır. Kalabalık sınıflarda öğretmen her öğrenciye yeterince rehberlik sağlayamaz ve eğer öğrenci sürecin sonunda beklenen ilkeye ulaşamazsa güdülenmesi ve başarma duygusu olumsuz etkilenir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırma–İnceleme stratejisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise bilişsel alanda "
+          },
+          {
+            "type": "text",
+            "text": "uygulama, analiz, değerlendirme ve yaratma (orijinalde sentez)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " düzeylerinde bağımsız ve bilimsel düşünme becerilerini en üst düzeyde geliştirmesine karşın, zaman, kaynak ve öğretmen donanımı açısından "
+          },
+          {
+            "type": "text",
+            "text": "en maliyetli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " stratejidir. Öğrencilerin yüksek bir hazırbulunuşluk ve temel kavram bilgisiyle derse gelmesini gerektirir; temel kavramların henüz oluşmadığı ve sınıf mevcudunun çok yüksek olduğu ortamlarda sağlıklı biçimde yürütülmesi oldukça güçtür. Bu nedenle nitelikli bir öğretim tasarımı, tek bir stratejiye saplanmak yerine ünitenin girişinde temel kavramları "
+          },
+          {
+            "type": "text",
+            "text": "Sunuş",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile anlamlı biçimde kurup, ilke ve genellemeleri "
+          },
+          {
+            "type": "text",
+            "text": "Buluş",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile keşfettirmeyi, ardından kazanılan bu bilgiyi "
+          },
+          {
+            "type": "text",
+            "text": "Araştırma–İnceleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " problemleriyle gerçek yaşama transfer etmeyi bilen dengeli bir karar sürecidir."
+          }
+        ],
+        "text": "Araştırma–İnceleme stratejisi ise bilişsel alanda uygulama, analiz, değerlendirme ve yaratma (orijinalde sentez) düzeylerinde bağımsız ve bilimsel düşünme becerilerini en üst düzeyde geliştirmesine karşın, zaman, kaynak ve öğretmen donanımı açısından en maliyetli stratejidir. Öğrencilerin yüksek bir hazırbulunuşluk ve temel kavram bilgisiyle derse gelmesini gerektirir; temel kavramların henüz oluşmadığı ve sınıf mevcudunun çok yüksek olduğu ortamlarda sağlıklı biçimde yürütülmesi oldukça güçtür. Bu nedenle nitelikli bir öğretim tasarımı, tek bir stratejiye saplanmak yerine ünitenin girişinde temel kavramları Sunuş ile anlamlı biçimde kurup, ilke ve genellemeleri Buluş ile keşfettirmeyi, ardından kazanılan bu bilgiyi Araştırma–İnceleme problemleriyle gerçek yaşama transfer etmeyi bilen dengeli bir karar sürecidir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-1-h-review",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Karar Hiyerarşisi (Genişten Dara): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yaklaşım/Model → Strateji (3 tane) → Yöntem (ana yol) → Teknik (sınıf içi uygulama) → Taktik (anlık eylem)."
+              }
+            ],
+            "text": "Karar Hiyerarşisi (Genişten Dara): Yaklaşım/Model → Strateji (3 tane) → Yöntem (ana yol) → Teknik (sınıf içi uygulama) → Taktik (anlık eylem).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sunuş vs. Düz Anlatım: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sunuş (Ausubel) ezber değil anlamlı öğrenmedir; ön düzenleyici, zıt örnek ve yoğun soru-cevap etkileşimi zorunludur."
+              }
+            ],
+            "text": "Sunuş vs. Düz Anlatım: Sunuş (Ausubel) ezber değil anlamlı öğrenmedir; ön düzenleyici, zıt örnek ve yoğun soru-cevap etkileşimi zorunludur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Buluş vs. Araştırma–İnceleme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Buluş (Bruner) öğretmenin bildiği ilkeyi örnek/zıt örnekle tümevarımla keşfetmedir; Araştırma–İnceleme (Dewey) gerçek problemi bilimsel adımlarla çözmedir."
+              }
+            ],
+            "text": "Buluş vs. Araştırma–İnceleme: Buluş (Bruner) öğretmenin bildiği ilkeyi örnek/zıt örnekle tümevarımla keşfetmedir; Araştırma–İnceleme (Dewey) gerçek problemi bilimsel adımlarla çözmedir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Somuttan Soyuta vs. Açıklık: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Somuttan soyuta = nesneden sembole bilişsel sıra; Açıklık = yalın dil ve çoklu duyu desteği (görme/işitme)."
+              }
+            ],
+            "text": "Somuttan Soyuta vs. Açıklık: Somuttan soyuta = nesneden sembole bilişsel sıra; Açıklık = yalın dil ve çoklu duyu desteği (görme/işitme).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hayatilik vs. Aktüalite: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hayatilik = günlük yaşamda işe yararlık; Aktüalite = güncel haber, olay ve belirli gün-haftaların derse taşınması."
+              }
+            ],
+            "text": "Hayatilik vs. Aktüalite: Hayatilik = günlük yaşamda işe yararlık; Aktüalite = güncel haber, olay ve belirli gün-haftaların derse taşınması.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dale Yaşantı Konisi Uyarısı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Dale (1946/1969) nitel bir somuttan soyuta modelidir; “%75 görme / %13 işitme” veya “%10 oku / %90 yap” gibi yüzdeler ampirik veri değildir."
+              }
+            ],
+            "text": "Dale Yaşantı Konisi Uyarısı: Dale (1946/1969) nitel bir somuttan soyuta modelidir; “%75 görme / %13 işitme” veya “%10 oku / %90 yap” gibi yüzdeler ampirik veri değildir.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

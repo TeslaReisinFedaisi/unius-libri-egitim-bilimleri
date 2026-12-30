@@ -1,0 +1,4001 @@
+{
+  "id": "7.1",
+  "slug": "7-1",
+  "domainId": "7",
+  "sourceFile": "[MODÜL-7.1] Örgüt Kuramları ve Liderlik Modelleri.docx",
+  "fullTitle": "Ünite 7.1: Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 7.1: Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri"
+    }
+  ],
+  "title": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+  "shortTitle": "Örgüt Kuramları ve Liderlik Modelleri",
+  "coreQuestion": "\"Eğitim kurumları ve çalışanlar hangi kuramlarla yönetilir?\"",
+  "matrixTheorists": "Taylor, Fayol (14 ilke, PODCC), Weber (bürokrasi), Gulick & Urwick (POSDCORB), Mayo (Hawthorne), McGregor (X/Y), Katz & Kahn (Açık Sistem); Liderlik (4I, Öğretimsel)",
+  "matrixCriticalConcepts": "Taylor (operasyonel) vs. Fayol (tepe yönetim); klasik (\"insansız örgüt\") vs. insan ilişkileri (\"örgütsüz insan\"); etkileşimci vs. dönüşümcü; yönetsel vs. öğretimsel liderlik.",
+  "summaryExcerpt": "Bu ünite, eğitim kurumlarının ve okul yönetiminin kuramsal temelini oluşturan örgüt kuramlarını (Klasik, İnsan İlişkileri, Davranışçı ve Sistem Yaklaşımları) ile okul yöneticisinin etkileme biçimini açıklayan liderlik modellerini (Özellik, Davranışsal, Durumsal, Etkileşimci,…",
+  "wordCount": 1298,
+  "readingMinutes": 7,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 13,
+  "distinctionCount": 4,
+  "scenarioCount": 2,
+  "relatedUnitIds": [
+    "2.2",
+    "2.3",
+    "6.1",
+    "7.2",
+    "7.3"
+  ],
+  "sections": [
+    {
+      "id": "7-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, eğitim kurumlarının ve okul yönetiminin kuramsal temelini oluşturan "
+            },
+            {
+              "type": "text",
+              "text": "örgüt kuramlarını",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Klasik, İnsan İlişkileri, Davranışçı ve Sistem Yaklaşımları) ile okul yöneticisinin etkileme biçimini açıklayan "
+            },
+            {
+              "type": "text",
+              "text": "liderlik modellerini",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Özellik, Davranışsal, Durumsal, Etkileşimci, Dönüşümcü ve Öğretimsel Liderlik) karşılaştırmalı olarak inceler. \"Okul bir makine gibi mi yoksa çevresiyle etkileşen canlı bir sosyal sistem mi yönetilmelidir?\" sorusuna verilen tarihsel yanıtları ortaya koyarak, Ünite 7.2'deki okul kültürü/iklimi ve çatışma yönetimi konularına doğrudan zemin hazırlar."
+            }
+          ],
+          "text": "Bu ünite, eğitim kurumlarının ve okul yönetiminin kuramsal temelini oluşturan örgüt kuramlarını (Klasik, İnsan İlişkileri, Davranışçı ve Sistem Yaklaşımları) ile okul yöneticisinin etkileme biçimini açıklayan liderlik modellerini (Özellik, Davranışsal, Durumsal, Etkileşimci, Dönüşümcü ve Öğretimsel Liderlik) karşılaştırmalı olarak inceler. \"Okul bir makine gibi mi yoksa çevresiyle etkileşen canlı bir sosyal sistem mi yönetilmelidir?\" sorusuna verilen tarihsel yanıtları ortaya koyarak, Ünite 7.2'deki okul kültürü/iklimi ve çatışma yönetimi konularına doğrudan zemin hazırlar."
+        }
+      ]
+    },
+    {
+      "id": "7-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bilimsel Yönetim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Scientific Management",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Taylor):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İşin ve işçinin zaman-hareket analizleriyle bilimsel olarak incelenip verimliliğin en üst düzeye çıkarılmasını hedefleyen, \"insan-makine\" ("
+            },
+            {
+              "type": "text",
+              "text": "man-as-machine",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") metaforuna dayalı klasik yaklaşımdır."
+            }
+          ],
+          "text": "Bilimsel Yönetim (Scientific Management – Taylor): İşin ve işçinin zaman-hareket analizleriyle bilimsel olarak incelenip verimliliğin en üst düzeye çıkarılmasını hedefleyen, \"insan-makine\" (man-as-machine) metaforuna dayalı klasik yaklaşımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yönetim Süreci / Evrensel İlkeler (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Administrative Management",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Fayol):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tepe yöneticisinin işlevlerine odaklanan, her tür örgüte uygulanabilen "
+            },
+            {
+              "type": "text",
+              "text": "Planlama, Örgütleme, Yöneltme, Eşgüdümleme, Kontrol",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (PODCC) süreçleri ile 14 yönetim ilkesini tanımlayan yaklaşımdır."
+            }
+          ],
+          "text": "Yönetim Süreci / Evrensel İlkeler (Administrative Management – Fayol): Tepe yöneticisinin işlevlerine odaklanan, her tür örgüte uygulanabilen Planlama, Örgütleme, Yöneltme, Eşgüdümleme, Kontrol (PODCC) süreçleri ile 14 yönetim ilkesini tanımlayan yaklaşımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "POSDCORB (Gulick & Urwick, 1937):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Taylor, Fayol ve Weber sentezinden doğan, yöneticinin temel 7 işlevini özetleyen kısaltmadır: "
+            },
+            {
+              "type": "text",
+              "text": "Planlama, Örgütleme, Kadrolama, Yöneltme, Eşgüdümleme, Raporlama ve Bütçeleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "POSDCORB (Gulick & Urwick, 1937): Taylor, Fayol ve Weber sentezinden doğan, yöneticinin temel 7 işlevini özetleyen kısaltmadır: Planlama, Örgütleme, Kadrolama, Yöneltme, Eşgüdümleme, Raporlama ve Bütçeleme."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bürokrasi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bureaucracy",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Max Weber):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Keyfiliği ve duygusallığı azaltıp adalet, öngörülebilirlik ve rasyonellik sağlamak amacıyla uzmanlaşmış iş bölümü, net hiyerarşi, yazılı kurallar, nesnel/kişisel olmayan ilişkiler ve teknik liyakate dayalı örgüt yapısıdır."
+            }
+          ],
+          "text": "Bürokrasi (Bureaucracy – Max Weber): Keyfiliği ve duygusallığı azaltıp adalet, öngörülebilirlik ve rasyonellik sağlamak amacıyla uzmanlaşmış iş bölümü, net hiyerarşi, yazılı kurallar, nesnel/kişisel olmayan ilişkiler ve teknik liyakate dayalı örgüt yapısıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hawthorne Çalışmaları (Hawthorne Studies – Western Electric / Elton Mayo, 1924–1932): Fiziksel koşullardan (ışık, gürültü) ziyade "
+            },
+            {
+              "type": "text",
+              "text": "informal grup dinamikleri, sosyal normlar, iletişim ve takdirin",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " verimliliği belirlediğini ortaya koyarak İnsan İlişkileri yaklaşımını başlatan araştırmalardır."
+            }
+          ],
+          "text": "Hawthorne Çalışmaları (Hawthorne Studies – Western Electric / Elton Mayo, 1924–1932): Fiziksel koşullardan (ışık, gürültü) ziyade informal grup dinamikleri, sosyal normlar, iletişim ve takdirin verimliliği belirlediğini ortaya koyarak İnsan İlişkileri yaklaşımını başlatan araştırmalardır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "X ve Y Kuramları (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Theory X & Theory Y",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – McGregor):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yöneticinin insan doğasına ilişkin varsayımlarını iki uçta toplar: "
+            },
+            {
+              "type": "text",
+              "text": "X Kuramı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " çalışanı işten kaçan, dıştan denetim bekleyen biri görürken; "
+            },
+            {
+              "type": "text",
+              "text": "Y Kuramı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " iyimser, dinamik, sorumluluk alan ve bireysel ihtiyaçlarla örgütsel hedefleri bütünleştiren yaklaşımı ifade eder."
+            }
+          ],
+          "text": "X ve Y Kuramları (Theory X & Theory Y – McGregor): Yöneticinin insan doğasına ilişkin varsayımlarını iki uçta toplar: X Kuramı çalışanı işten kaçan, dıştan denetim bekleyen biri görürken; Y Kuramı iyimser, dinamik, sorumluluk alan ve bireysel ihtiyaçlarla örgütsel hedefleri bütünleştiren yaklaşımı ifade eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Açık Sistem (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Open System",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Bertalanffy; Katz & Kahn, 1966/1978):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Çevresinden enerji/girdi ("
+            },
+            {
+              "type": "text",
+              "text": "input",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") alan, bunları süreçten ("
+            },
+            {
+              "type": "text",
+              "text": "throughput",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") geçirip çıktıya ("
+            },
+            {
+              "type": "text",
+              "text": "output",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") dönüştüren ve dönüt ("
+            },
+            {
+              "type": "text",
+              "text": "feedback",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") yoluyla dinamik dengesini ("
+            },
+            {
+              "type": "text",
+              "text": "dynamic equilibrium",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") koruyan örgüt yapısıdır."
+            }
+          ],
+          "text": "Açık Sistem (Open System – Bertalanffy; Katz & Kahn, 1966/1978): Çevresinden enerji/girdi (input) alan, bunları süreçten (throughput) geçirip çıktıya (output) dönüştüren ve dönüt (feedback) yoluyla dinamik dengesini (dynamic equilibrium) koruyan örgüt yapısıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Özellikler Kuramı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Trait Theory",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Stogdill, 1940'lar):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Etkili liderleri diğerlerinden ayıran enerji, dürüstlük, uzmanlık, zekâ ve özgüven gibi kişisel niteliklere odaklanır ("
+            },
+            {
+              "type": "text",
+              "text": "Büyük Adam Kuramı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "'ndan farklı olarak bazı özelliklerin eğitimle geliştirilebileceğini kabul eder)."
+            }
+          ],
+          "text": "Özellikler Kuramı (Trait Theory – Stogdill, 1940'lar): Etkili liderleri diğerlerinden ayıran enerji, dürüstlük, uzmanlık, zekâ ve özgüven gibi kişisel niteliklere odaklanır (Büyük Adam Kuramı'ndan farklı olarak bazı özelliklerin eğitimle geliştirilebileceğini kabul eder)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Davranışsal Liderlik Kuramı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Behavioral Theory",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Ohio State, Michigan; Blake & Mouton):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Liderin "
+            },
+            {
+              "type": "text",
+              "text": "kim olduğundan",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " çok "
+            },
+            {
+              "type": "text",
+              "text": "ne yaptığına",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " odaklanır; iki temel boyut tanımlar: "
+            },
+            {
+              "type": "text",
+              "text": "görev/yapıyı harekete geçirme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "initiating structure / task-oriented",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "insan/bireyi önemseme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "consideration / people-oriented",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Davranışsal Liderlik Kuramı (Behavioral Theory – Ohio State, Michigan; Blake & Mouton): Liderin kim olduğundan çok ne yaptığına odaklanır; iki temel boyut tanımlar: görev/yapıyı harekete geçirme (initiating structure / task-oriented) ve insan/bireyi önemseme (consideration / people-oriented)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Durumsal Liderlik (Situational Leadership – Hersey & Blanchard): Tek bir \"en iyi\" liderlik tarzı olmadığını; liderin izleyicinin "
+            },
+            {
+              "type": "text",
+              "text": "yetkinlik ve bağlılık (hazırbulunuşluk)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " düzeyine göre "
+            },
+            {
+              "type": "text",
+              "text": "yönlendirme (directing), koçluk (coaching), destekleme (supporting)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " veya "
+            },
+            {
+              "type": "text",
+              "text": "yetki devretme (delegating)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " stillerini uyarlaması gerektiğini savunur."
+            }
+          ],
+          "text": "Durumsal Liderlik (Situational Leadership – Hersey & Blanchard): Tek bir \"en iyi\" liderlik tarzı olmadığını; liderin izleyicinin yetkinlik ve bağlılık (hazırbulunuşluk) düzeyine göre yönlendirme (directing), koçluk (coaching), destekleme (supporting) veya yetki devretme (delegating) stillerini uyarlaması gerektiğini savunur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Etkileşimci Liderlik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Transactional Leadership",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Lider ve izleyici arasındaki ilişkiyi ödül-ceza değiş tokuşuna ("
+            },
+            {
+              "type": "text",
+              "text": "koşullu ödül – contingent reward",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve standart sapmalarında müdahale etmeye ("
+            },
+            {
+              "type": "text",
+              "text": "istisnalarla yönetim – Management by Exception, aktif/pasif",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") dayandıran yaklaşımdır."
+            }
+          ],
+          "text": "Etkileşimci Liderlik (Transactional Leadership): Lider ve izleyici arasındaki ilişkiyi ödül-ceza değiş tokuşuna (koşullu ödül – contingent reward) ve standart sapmalarında müdahale etmeye (istisnalarla yönetim – Management by Exception, aktif/pasif) dayandıran yaklaşımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dönüşümcü Liderlik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Transformational Leadership",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Burns, 1978; Bass, 1985):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İzleyicilerin ortak bir vizyon etrafında değer, etik ve içsel güdülenmesini yükselterek beklenenin üzerinde performans ve örgütsel yenilik üreten liderliktir. Dört boyutu ("
+            },
+            {
+              "type": "text",
+              "text": "4I",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "): "
+            },
+            {
+              "type": "text",
+              "text": "İdealize Etki (Idealized Influence), İlham Verici Güdüleme (Inspirational Motivation), Entelektüel Uyarım (Intellectual Stimulation)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Bireyselleştirilmiş İlgi (Individualized Consideration)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Dönüşümcü Liderlik (Transformational Leadership – Burns, 1978; Bass, 1985): İzleyicilerin ortak bir vizyon etrafında değer, etik ve içsel güdülenmesini yükselterek beklenenin üzerinde performans ve örgütsel yenilik üreten liderliktir. Dört boyutu (4I): İdealize Etki (Idealized Influence), İlham Verici Güdüleme (Inspirational Motivation), Entelektüel Uyarım (Intellectual Stimulation) ve Bireyselleştirilmiş İlgi (Individualized Consideration)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretimsel Liderlik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Instructional Leadership",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okul müdürünün yalnızca idari/bina işleriyle ilgilenen bir yönetici olmaktan çıkıp "
+            },
+            {
+              "type": "text",
+              "text": "öğretimin niteliğini artırmaya, öğrenme kültürü kurmaya ve orta kademe liderleri (zümre/bölüm başkanları) desteklemeye",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " odaklanmasıdır."
+            }
+          ],
+          "text": "Öğretimsel Liderlik (Instructional Leadership): Okul müdürünün yalnızca idari/bina işleriyle ilgilenen bir yönetici olmaktan çıkıp öğretimin niteliğini artırmaya, öğrenme kültürü kurmaya ve orta kademe liderleri (zümre/bölüm başkanları) desteklemeye odaklanmasıdır."
+        }
+      ]
+    },
+    {
+      "id": "7-1-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Örgüt ve Yönetim Kuramlarının Evrimi",
+              "bold": true
+            }
+          ],
+          "text": "A. Örgüt ve Yönetim Kuramlarının Evrimi"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yaklaşım / Dönem",
+                  "bold": true
+                }
+              ],
+              "text": "Yaklaşım / Dönem"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öncüler",
+                  "bold": true
+                }
+              ],
+              "text": "Öncüler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Odak & Metafor",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Odak & Metafor"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul Yönetimine Yansıması",
+                  "bold": true
+                }
+              ],
+              "text": "Okul Yönetimine Yansıması"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınırlılık / Eleştiri",
+                  "bold": true
+                }
+              ],
+              "text": "Sınırlılık / Eleştiri"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Klasik Yönetim (1920–30)",
+                    "bold": true
+                  }
+                ],
+                "text": "Klasik Yönetim (1920–30)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "F. Taylor, H. Fayol, M. Weber, L. Gulick & L. Urwick"
+                  }
+                ],
+                "text": "F. Taylor, H. Fayol, M. Weber, L. Gulick & L. Urwick"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Görev, süreç, yapı ve verimlilik (\"İnsansız örgüt\" / makine metaforu)."
+                  }
+                ],
+                "text": "Görev, süreç, yapı ve verimlilik (\"İnsansız örgüt\" / makine metaforu)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İş bölümü, liyakatle öğretmen seçimi, yazılı kurallar, açık hiyerarşi, "
+                  },
+                  {
+                    "type": "text",
+                    "text": "POSDCORB",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve Fayol'un 14 ilkesi."
+                  }
+                ],
+                "text": "İş bölümü, liyakatle öğretmen seçimi, yazılı kurallar, açık hiyerarşi, POSDCORB ve Fayol'un 14 ilkesi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Psikolojik ve sosyal etkenleri, informal grupları ihmal etmesi; katı ve mekanik davranış üretmesi."
+                  }
+                ],
+                "text": "Psikolojik ve sosyal etkenleri, informal grupları ihmal etmesi; katı ve mekanik davranış üretmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İnsan İlişkileri (1930–50)",
+                    "bold": true
+                  }
+                ],
+                "text": "İnsan İlişkileri (1930–50)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "M. P. Follett, E. Mayo "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Hawthorne)",
+                    "italic": true
+                  }
+                ],
+                "text": "M. P. Follett, E. Mayo (Hawthorne)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İnsan, informal grup, iletişim, özerklik ve aidiyet (\"Örgütsüz insan\" vurgusu)."
+                  }
+                ],
+                "text": "İnsan, informal grup, iletişim, özerklik ve aidiyet (\"Örgütsüz insan\" vurgusu)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmenlerin kararlara katılımı, çatışmayı normal/zenginleştirici görme (Follett), destekleyici çalışma iklimi."
+                  }
+                ],
+                "text": "Öğretmenlerin kararlara katılımı, çatışmayı normal/zenginleştirici görme (Follett), destekleyici çalışma iklimi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Formal yapıyı ve örgütsel hedefleri geri plana atabilmesi; \"dostça davranarak manipülasyon\" eleştirisi."
+                  }
+                ],
+                "text": "Formal yapıyı ve örgütsel hedefleri geri plana atabilmesi; \"dostça davranarak manipülasyon\" eleştirisi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Davranışçı & Sistem Yaklaşımı (1960–günümüz)",
+                    "bold": true
+                  }
+                ],
+                "text": "Davranışçı & Sistem Yaklaşımı (1960–günümüz)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "C. Barnard, H. Simon, D. McGregor, L. von Bertalanffy, D. Katz & R. Kahn"
+                  }
+                ],
+                "text": "C. Barnard, H. Simon, D. McGregor, L. von Bertalanffy, D. Katz & R. Kahn"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Formal ve informal örgüt dengesi; karar verme; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "açık sistem",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve çevreyle etkileşim."
+                  }
+                ],
+                "text": "Formal ve informal örgüt dengesi; karar verme; açık sistem ve çevreyle etkileşim."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Okulun alt sistemleri (akademik, idari, rehberlik vb.) birbirini etkiler; bir alt sistemdeki arıza tüm okulu etkiler."
+                  }
+                ],
+                "text": "Okulun alt sistemleri (akademik, idari, rehberlik vb.) birbirini etkiler; bir alt sistemdeki arıza tüm okulu etkiler."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok fazla değişken içerdiği için tek nedenli pratik çözümler arayan uygulayıcılara karmaşık gelmesi."
+                  }
+                ],
+                "text": "Çok fazla değişken içerdiği için tek nedenli pratik çözümler arayan uygulayıcılara karmaşık gelmesi."
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 5
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Liderlik Kuramlarının Karşılaştırması",
+              "bold": true
+            }
+          ],
+          "text": "B. Liderlik Kuramlarının Karşılaştırması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kuram / Model",
+                  "bold": true
+                }
+              ],
+              "text": "Kuram / Model"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Varsayım",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Varsayım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ayırt Edici Boyut / Mekanizma",
+                  "bold": true
+                }
+              ],
+              "text": "Ayırt Edici Boyut / Mekanizma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Güçlü Yön / Sınırlılık",
+                  "bold": true
+                }
+              ],
+              "text": "Güçlü Yön / Sınırlılık"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Özellikler Kuramı",
+                    "bold": true
+                  }
+                ],
+                "text": "Özellikler Kuramı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Etkili lider belirli kişisel niteliklere sahiptir."
+                  }
+                ],
+                "text": "Etkili lider belirli kişisel niteliklere sahiptir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Enerji, dürüstlük, zekâ, uzmanlık, özgüven."
+                  }
+                ],
+                "text": "Enerji, dürüstlük, zekâ, uzmanlık, özgüven."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Lider seçimi/potansiyel tanımada yararlı; ancak "
+                  },
+                  {
+                    "type": "text",
+                    "text": "izleyicileri ve durumu yok sayar",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", evrensel özellik listesi yoktur."
+                  }
+                ],
+                "text": "Lider seçimi/potansiyel tanımada yararlı; ancak izleyicileri ve durumu yok sayar, evrensel özellik listesi yoktur."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Davranışsal Kuram",
+                    "bold": true
+                  }
+                ],
+                "text": "Davranışsal Kuram"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Lider doğulmaz, eğitimle olunur; davranışlar gözlenebilir."
+                  }
+                ],
+                "text": "Lider doğulmaz, eğitimle olunur; davranışlar gözlenebilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Görev odaklılık vs. İnsan odaklılık ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "Managerial Grid",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")."
+                  }
+                ],
+                "text": "Görev odaklılık vs. İnsan odaklılık (Managerial Grid)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Liderlik eğitimine olanak tanır; ancak durumsal/çevresel değişkenleri yeterince kapsamaz."
+                  }
+                ],
+                "text": "Liderlik eğitimine olanak tanır; ancak durumsal/çevresel değişkenleri yeterince kapsamaz."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Durumsal Liderlik",
+                    "bold": true
+                  }
+                ],
+                "text": "Durumsal Liderlik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En iyi liderlik tarzı bağlama ve izleyiciye göre değişir."
+                  }
+                ],
+                "text": "En iyi liderlik tarzı bağlama ve izleyiciye göre değişir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yönlendirme, Koçluk, Destekleme, Yetki Devretme",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Yönlendirme, Koçluk, Destekleme, Yetki Devretme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Esnektir ve bireysel farklılıklara duyarlıdır; liderin sürekli durum değerlendirmesi yapmasını gerektirir."
+                  }
+                ],
+                "text": "Esnektir ve bireysel farklılıklara duyarlıdır; liderin sürekli durum değerlendirmesi yapmasını gerektirir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Etkileşimci (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Transactional",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Etkileşimci (Transactional)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Lider–izleyici ilişkisi karşılıklı alışverişe dayanır."
+                  }
+                ],
+                "text": "Lider–izleyici ilişkisi karşılıklı alışverişe dayanır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Koşullu ödül",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "İstisnalarla yönetim (aktif/pasif)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Koşullu ödül ve İstisnalarla yönetim (aktif/pasif)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Krizlerde, rutin işlerde ve net kurallarda etkilidir; ancak "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yaratıcılığı ve uzun vadeli bağlılığı sınırlayabilir",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Krizlerde, rutin işlerde ve net kurallarda etkilidir; ancak yaratıcılığı ve uzun vadeli bağlılığı sınırlayabilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dönüşümcü (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Transformational",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Dönüşümcü (Transformational)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Lider ortak vizyonla izleyiciyi dönüştürür ve geliştirir."
+                  }
+                ],
+                "text": "Lider ortak vizyonla izleyiciyi dönüştürür ve geliştirir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "4I:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " İdealize etki, ilham verici güdüleme, entelektüel uyarım, bireyselleştirilmiş ilgi."
+                  }
+                ],
+                "text": "4I: İdealize etki, ilham verici güdüleme, entelektüel uyarım, bireyselleştirilmiş ilgi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Güven, yenilik ve yüksek bağlılık üretir; ancak "
+                  },
+                  {
+                    "type": "text",
+                    "text": "\"kahraman liderlik\"",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve elitizm/kontrol aracı olma eleştirisi alır."
+                  }
+                ],
+                "text": "Güven, yenilik ve yüksek bağlılık üretir; ancak \"kahraman liderlik\" ve elitizm/kontrol aracı olma eleştirisi alır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretimsel (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Instructional",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Öğretimsel (Instructional)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Okul müdürünün asıl işi öğretme-öğrenmeyi geliştirmektir."
+                  }
+                ],
+                "text": "Okul müdürünün asıl işi öğretme-öğrenmeyi geliştirmektir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Program geliştirme, öğretim kalitesi, öğrenme kültürü ve zümre başkanlarıyla iş birliği."
+                  }
+                ],
+                "text": "Program geliştirme, öğretim kalitesi, öğrenme kültürü ve zümre başkanlarıyla iş birliği."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci başarısına en doğrudan etki eden okul liderliğidir; yoğun bürokratik iş yükü uygulama süresini daraltır."
+                  }
+                ],
+                "text": "Öğrenci başarısına en doğrudan etki eden okul liderliğidir; yoğun bürokratik iş yükü uygulama süresini daraltır."
+              }
+            ]
+          ],
+          "rowCount": 6,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "id": "7-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bilimsel Yönetim (Taylor) vs. Yönetim Süreci (Fayol):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de klasik yaklaşımdır. "
+            },
+            {
+              "type": "text",
+              "text": "Taylor",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "operasyonel düzeye (işçi/öğretmen ve tekil görevin verimliliğine)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " odaklanırken; "
+            },
+            {
+              "type": "text",
+              "text": "Fayol",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "tepe yönetime ve örgütün bütününü yöneten evrensel ilkelere",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (14 ilke ve PODCC) odaklanır."
+            }
+          ],
+          "text": "Bilimsel Yönetim (Taylor) vs. Yönetim Süreci (Fayol): İkisi de klasik yaklaşımdır. Taylor operasyonel düzeye (işçi/öğretmen ve tekil görevin verimliliğine) odaklanırken; Fayol tepe yönetime ve örgütün bütününü yöneten evrensel ilkelere (14 ilke ve PODCC) odaklanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Klasik Yaklaşım vs. İnsan İlişkileri Yaklaşımı:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Literatürde sıkça "
+            },
+            {
+              "type": "text",
+              "text": "Klasik = \"insansız örgüt\"",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (görev ve yapı odaklı), "
+            },
+            {
+              "type": "text",
+              "text": "İnsan İlişkileri = \"örgütsüz insan\"",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (informal grup ve duygu odaklı) olarak özetlenir; "
+            },
+            {
+              "type": "text",
+              "text": "Davranışçı/Sistem",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımı bu iki ucu bütünleştirir."
+            }
+          ],
+          "text": "Klasik Yaklaşım vs. İnsan İlişkileri Yaklaşımı: Literatürde sıkça Klasik = \"insansız örgüt\" (görev ve yapı odaklı), İnsan İlişkileri = \"örgütsüz insan\" (informal grup ve duygu odaklı) olarak özetlenir; Davranışçı/Sistem yaklaşımı bu iki ucu bütünleştirir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Etkileşimci Liderlik vs. Dönüşümcü Liderlik:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Etkileşimci lider",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", mevcut düzen içinde ödül-ceza ve net performans ölçütleriyle "
+            },
+            {
+              "type": "text",
+              "text": "kısa vadeli verimliliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yönetir (ör. maaş/not karşılığı görev). "
+            },
+            {
+              "type": "text",
+              "text": "Dönüşümcü lider",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise değer, etik ve vizyon yoluyla çalışanların "
+            },
+            {
+              "type": "text",
+              "text": "içsel bağlılığını, yenilikçiliğini ve uzun vadeli kapasitesini",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " dönüştürür."
+            }
+          ],
+          "text": "Etkileşimci Liderlik vs. Dönüşümcü Liderlik: Etkileşimci lider, mevcut düzen içinde ödül-ceza ve net performans ölçütleriyle kısa vadeli verimliliği yönetir (ör. maaş/not karşılığı görev). Dönüşümcü lider ise değer, etik ve vizyon yoluyla çalışanların içsel bağlılığını, yenilikçiliğini ve uzun vadeli kapasitesini dönüştürür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yönetsel (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Managerial",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") Liderlik vs. Öğretimsel (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Instructional",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") Liderlik:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Yönetsel liderlik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (1960–70'ler; Bush, 2011) hiyerarşi içinde dışarıdan gelen yönergeleri uygulamaya ve bina/evrak düzenine odaklanır. "
+            },
+            {
+              "type": "text",
+              "text": "Öğretimsel liderlik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (1980'ler sonrası) ise okulun öğrenme hedeflerini, öğretim niteliğini ve öğrenci çıktısını merkeze alır."
+            }
+          ],
+          "text": "Yönetsel (Managerial) Liderlik vs. Öğretimsel (Instructional) Liderlik: Yönetsel liderlik (1960–70'ler; Bush, 2011) hiyerarşi içinde dışarıdan gelen yönergeleri uygulamaya ve bina/evrak düzenine odaklanır. Öğretimsel liderlik (1980'ler sonrası) ise okulun öğrenme hedeflerini, öğretim niteliğini ve öğrenci çıktısını merkeze alır."
+        }
+      ]
+    },
+    {
+      "id": "7-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Aynı Okul Sorununa 3 Örgüt Kuramı Perspektifi — Öğretmen Devamsızlığı ve Düşük Verim):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Klasik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yönetici denetimi sıkılaştırır, imza çizelgesi ve yazılı disiplin kurallarını uygular. "
+            },
+            {
+              "type": "text",
+              "text": "İnsan İlişkileri",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yöneticisi öğretmenlerle birebir görüşür, aidiyet ve informal grup normlarını iyileştirerek motivasyon arar. "
+            },
+            {
+              "type": "text",
+              "text": "Sistem",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yöneticisi ise sorunu tek bir nedene bağlamaz; ders programı yükü, okul iklimi, rehberlik desteği ve çevre koşullarının birbirini nasıl etkilediğini bütüncül inceler."
+            }
+          ],
+          "text": "Senaryo 1 (Aynı Okul Sorununa 3 Örgüt Kuramı Perspektifi — Öğretmen Devamsızlığı ve Düşük Verim): Klasik yönetici denetimi sıkılaştırır, imza çizelgesi ve yazılı disiplin kurallarını uygular. İnsan İlişkileri yöneticisi öğretmenlerle birebir görüşür, aidiyet ve informal grup normlarını iyileştirerek motivasyon arar. Sistem yöneticisi ise sorunu tek bir nedene bağlamaz; ders programı yükü, okul iklimi, rehberlik desteği ve çevre koşullarının birbirini nasıl etkilediğini bütüncül inceler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Durumsal + Dönüşümcü Okul Müdürü):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Mesleğe yeni başlamış, deneyimi düşük bir öğretmene net yönergeler ve yakın rehberlik sunan ("
+            },
+            {
+              "type": "text",
+              "text": "yönlendirme/koçluk",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), deneyimli ve yüksek bağlılıklı zümre başkanına ise yeni bir STEM projesi için geniş özerklik tanıyan ("
+            },
+            {
+              "type": "text",
+              "text": "yetki devretme + entelektüel uyarım",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") okul müdürü hem "
+            },
+            {
+              "type": "text",
+              "text": "durumsal",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " hem "
+            },
+            {
+              "type": "text",
+              "text": "dönüşümcü",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " liderlik ilkelerini birlikte işletir."
+            }
+          ],
+          "text": "Senaryo 2 (Durumsal + Dönüşümcü Okul Müdürü): Mesleğe yeni başlamış, deneyimi düşük bir öğretmene net yönergeler ve yakın rehberlik sunan (yönlendirme/koçluk), deneyimli ve yüksek bağlılıklı zümre başkanına ise yeni bir STEM projesi için geniş özerklik tanıyan (yetki devretme + entelektüel uyarım) okul müdürü hem durumsal hem dönüşümcü liderlik ilkelerini birlikte işletir."
+        }
+      ]
+    },
+    {
+      "id": "7-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Etkileşimci liderlikteki koşullu ödül ve aktif/pasif müdahale doğrudan Skinner'ın "
+            },
+            {
+              "type": "text",
+              "text": "pekiştirme/ceza",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkelerine (Ünite 2.2); dönüşümcü liderlikteki bireyselleştirilmiş ilgi ve entelektüel uyarım ise "
+            },
+            {
+              "type": "text",
+              "text": "Öz-Belirleme Kuramı (SDT)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "'ndaki özerklik, yetkinlik ve ilişkililik ihtiyaçlarına (Ünite 2.3) dayanır."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Etkileşimci liderlikteki koşullu ödül ve aktif/pasif müdahale doğrudan Skinner'ın pekiştirme/ceza ilkelerine (Ünite 2.2); dönüşümcü liderlikteki bireyselleştirilmiş ilgi ve entelektüel uyarım ise Öz-Belirleme Kuramı (SDT)'ndaki özerklik, yetkinlik ve ilişkililik ihtiyaçlarına (Ünite 2.3) dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Rehberlik ve Sınıf Yönetimi (Modül 6):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Durumsal liderlik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "davranışsal kuramın",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " görev–insan dengesi, Ünite 6.1'deki bütünsel sınıf yönetimi modeliyle; Follett'in çatışmayı \"normal ve zenginleştirici\" görme yaklaşımı ise yapıcı çatışma yönetimiyle örtüşür."
+            }
+          ],
+          "text": "Rehberlik ve Sınıf Yönetimi (Modül 6): Durumsal liderlik ve davranışsal kuramın görev–insan dengesi, Ünite 6.1'deki bütünsel sınıf yönetimi modeliyle; Follett'in çatışmayı \"normal ve zenginleştirici\" görme yaklaşımı ise yapıcı çatışma yönetimiyle örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Türk Eğitim Sistemi ve Mevzuat (Ünite 7.3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Merkeziyetçi eğitim sistemlerinde okul müdürünün rolü sıklıkla "
+            },
+            {
+              "type": "text",
+              "text": "yönetsel (managerial)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " liderliğe sıkışma riski taşırken, çağdaş eğitim politikaları müdürleri "
+            },
+            {
+              "type": "text",
+              "text": "öğretimsel ve dönüşümcü",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " liderliğe yöneltmektedir."
+            }
+          ],
+          "text": "Türk Eğitim Sistemi ve Mevzuat (Ünite 7.3): Merkeziyetçi eğitim sistemlerinde okul müdürünün rolü sıklıkla yönetsel (managerial) liderliğe sıkışma riski taşırken, çağdaş eğitim politikaları müdürleri öğretimsel ve dönüşümcü liderliğe yöneltmektedir."
+        }
+      ]
+    },
+    {
+      "id": "7-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [YÖNETİM] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Unit One: Introduction to Educational Management (nti)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Contextualizing Fayol's 14 Principles in Managing School Systems (ERIC)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Development of Administrative Theory (Lunenburg & Ornstein, 2000)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Systems Perspectives in Organization and Management Research (Preprints)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Application of Human Relations Elements by Secondary School Principals",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Evolution of Leadership Theories (HU-Journals)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "School Leadership Models (EdUHK)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "How Principals' Instructional Leadership Impacts Schools' Middle Leadership (Shaked)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Unit 7: Transformational Leadership in Educational Management (eGyanKosh)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "A Review of Leadership Theories, Principles and Styles",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [YÖNETİM] kaynakları: Unit One: Introduction to Educational Management (nti), Contextualizing Fayol's 14 Principles in Managing School Systems (ERIC), Development of Administrative Theory (Lunenburg & Ornstein, 2000), Systems Perspectives in Organization and Management Research (Preprints), Application of Human Relations Elements by Secondary School Principals, Evolution of Leadership Theories (HU-Journals), School Leadership Models (EdUHK), How Principals' Instructional Leadership Impacts Schools' Middle Leadership (Shaked), Unit 7: Transformational Leadership in Educational Management (eGyanKosh), A Review of Leadership Theories, Principles and Styles."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okul kültürü, okul iklimi, örgütsel iletişim ve çatışma yönetimi Ünite 7.2'de; Türk Eğitim Sistemi, MEB teşkilat yapısı ve 1739 Sayılı Millî Eğitim Temel Kanunu ise Ünite 7.3'te derinlemesine ele alınacaktır."
+            }
+          ],
+          "text": "Kapsam Notu: Okul kültürü, okul iklimi, örgütsel iletişim ve çatışma yönetimi Ünite 7.2'de; Türk Eğitim Sistemi, MEB teşkilat yapısı ve 1739 Sayılı Millî Eğitim Temel Kanunu ise Ünite 7.3'te derinlemesine ele alınacaktır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "7.1-g-1",
+      "tr": "Bilimsel Yönetim",
+      "en": "Scientific Management – Taylor",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İşin ve işçinin zaman-hareket analizleriyle bilimsel olarak incelenip verimliliğin en üst düzeye çıkarılmasını hedefleyen, \"insan-makine\" ("
+        },
+        {
+          "type": "text",
+          "text": "man-as-machine",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") metaforuna dayalı klasik yaklaşımdır."
+        }
+      ],
+      "definitionText": "İşin ve işçinin zaman-hareket analizleriyle bilimsel olarak incelenip verimliliğin en üst düzeye çıkarılmasını hedefleyen, \"insan-makine\" (man-as-machine) metaforuna dayalı klasik yaklaşımdır.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "B"
+    },
+    {
+      "id": "7.1-g-2",
+      "tr": "Yönetim Süreci / Evrensel İlkeler",
+      "en": "Administrative Management – Fayol",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tepe yöneticisinin işlevlerine odaklanan, her tür örgüte uygulanabilen "
+        },
+        {
+          "type": "text",
+          "text": "Planlama, Örgütleme, Yöneltme, Eşgüdümleme, Kontrol",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (PODCC) süreçleri ile 14 yönetim ilkesini tanımlayan yaklaşımdır."
+        }
+      ],
+      "definitionText": "Tepe yöneticisinin işlevlerine odaklanan, her tür örgüte uygulanabilen Planlama, Örgütleme, Yöneltme, Eşgüdümleme, Kontrol (PODCC) süreçleri ile 14 yönetim ilkesini tanımlayan yaklaşımdır.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "Y"
+    },
+    {
+      "id": "7.1-g-3",
+      "tr": "POSDCORB",
+      "en": "Gulick & Urwick, 1937",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Taylor, Fayol ve Weber sentezinden doğan, yöneticinin temel 7 işlevini özetleyen kısaltmadır: "
+        },
+        {
+          "type": "text",
+          "text": "Planlama, Örgütleme, Kadrolama, Yöneltme, Eşgüdümleme, Raporlama ve Bütçeleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Taylor, Fayol ve Weber sentezinden doğan, yöneticinin temel 7 işlevini özetleyen kısaltmadır: Planlama, Örgütleme, Kadrolama, Yöneltme, Eşgüdümleme, Raporlama ve Bütçeleme.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "P"
+    },
+    {
+      "id": "7.1-g-4",
+      "tr": "Bürokrasi",
+      "en": "Bureaucracy – Max Weber",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Keyfiliği ve duygusallığı azaltıp adalet, öngörülebilirlik ve rasyonellik sağlamak amacıyla uzmanlaşmış iş bölümü, net hiyerarşi, yazılı kurallar, nesnel/kişisel olmayan ilişkiler ve teknik liyakate dayalı örgüt yapısıdır."
+        }
+      ],
+      "definitionText": "Keyfiliği ve duygusallığı azaltıp adalet, öngörülebilirlik ve rasyonellik sağlamak amacıyla uzmanlaşmış iş bölümü, net hiyerarşi, yazılı kurallar, nesnel/kişisel olmayan ilişkiler ve teknik liyakate dayalı örgüt yapısıdır.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "B"
+    },
+    {
+      "id": "7.1-g-5",
+      "tr": "Hawthorne Çalışmaları",
+      "en": "Hawthorne Studies – Western Electric / Elton Mayo, 1924–1932",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Fiziksel koşullardan (ışık, gürültü) ziyade "
+        },
+        {
+          "type": "text",
+          "text": "informal grup dinamikleri, sosyal normlar, iletişim ve takdirin",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " verimliliği belirlediğini ortaya koyarak İnsan İlişkileri yaklaşımını başlatan araştırmalardır."
+        }
+      ],
+      "definitionText": "Fiziksel koşullardan (ışık, gürültü) ziyade informal grup dinamikleri, sosyal normlar, iletişim ve takdirin verimliliği belirlediğini ortaya koyarak İnsan İlişkileri yaklaşımını başlatan araştırmalardır.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "H"
+    },
+    {
+      "id": "7.1-g-6",
+      "tr": "X ve Y Kuramları",
+      "en": "Theory X & Theory Y – McGregor",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yöneticinin insan doğasına ilişkin varsayımlarını iki uçta toplar: "
+        },
+        {
+          "type": "text",
+          "text": "X Kuramı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " çalışanı işten kaçan, dıştan denetim bekleyen biri görürken; "
+        },
+        {
+          "type": "text",
+          "text": "Y Kuramı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " iyimser, dinamik, sorumluluk alan ve bireysel ihtiyaçlarla örgütsel hedefleri bütünleştiren yaklaşımı ifade eder."
+        }
+      ],
+      "definitionText": "Yöneticinin insan doğasına ilişkin varsayımlarını iki uçta toplar: X Kuramı çalışanı işten kaçan, dıştan denetim bekleyen biri görürken; Y Kuramı iyimser, dinamik, sorumluluk alan ve bireysel ihtiyaçlarla örgütsel hedefleri bütünleştiren yaklaşımı ifade eder.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "X"
+    },
+    {
+      "id": "7.1-g-7",
+      "tr": "Açık Sistem",
+      "en": "Open System – Bertalanffy; Katz & Kahn, 1966/1978",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çevresinden enerji/girdi ("
+        },
+        {
+          "type": "text",
+          "text": "input",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") alan, bunları süreçten ("
+        },
+        {
+          "type": "text",
+          "text": "throughput",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") geçirip çıktıya ("
+        },
+        {
+          "type": "text",
+          "text": "output",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") dönüştüren ve dönüt ("
+        },
+        {
+          "type": "text",
+          "text": "feedback",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") yoluyla dinamik dengesini ("
+        },
+        {
+          "type": "text",
+          "text": "dynamic equilibrium",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") koruyan örgüt yapısıdır."
+        }
+      ],
+      "definitionText": "Çevresinden enerji/girdi (input) alan, bunları süreçten (throughput) geçirip çıktıya (output) dönüştüren ve dönüt (feedback) yoluyla dinamik dengesini (dynamic equilibrium) koruyan örgüt yapısıdır.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "A"
+    },
+    {
+      "id": "7.1-g-8",
+      "tr": "Özellikler Kuramı",
+      "en": "Trait Theory – Stogdill, 1940'lar",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Etkili liderleri diğerlerinden ayıran enerji, dürüstlük, uzmanlık, zekâ ve özgüven gibi kişisel niteliklere odaklanır ("
+        },
+        {
+          "type": "text",
+          "text": "Büyük Adam Kuramı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "'ndan farklı olarak bazı özelliklerin eğitimle geliştirilebileceğini kabul eder)."
+        }
+      ],
+      "definitionText": "Etkili liderleri diğerlerinden ayıran enerji, dürüstlük, uzmanlık, zekâ ve özgüven gibi kişisel niteliklere odaklanır (Büyük Adam Kuramı'ndan farklı olarak bazı özelliklerin eğitimle geliştirilebileceğini kabul eder).",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "Ö"
+    },
+    {
+      "id": "7.1-g-9",
+      "tr": "Davranışsal Liderlik Kuramı",
+      "en": "Behavioral Theory – Ohio State, Michigan; Blake & Mouton",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Liderin "
+        },
+        {
+          "type": "text",
+          "text": "kim olduğundan",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " çok "
+        },
+        {
+          "type": "text",
+          "text": "ne yaptığına",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " odaklanır; iki temel boyut tanımlar: "
+        },
+        {
+          "type": "text",
+          "text": "görev/yapıyı harekete geçirme (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "initiating structure / task-oriented",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "insan/bireyi önemseme (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "consideration / people-oriented",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Liderin kim olduğundan çok ne yaptığına odaklanır; iki temel boyut tanımlar: görev/yapıyı harekete geçirme (initiating structure / task-oriented) ve insan/bireyi önemseme (consideration / people-oriented).",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "D"
+    },
+    {
+      "id": "7.1-g-10",
+      "tr": "Durumsal Liderlik",
+      "en": "Situational Leadership",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tek bir \"en iyi\" liderlik tarzı olmadığını; liderin izleyicinin "
+        },
+        {
+          "type": "text",
+          "text": "yetkinlik ve bağlılık (hazırbulunuşluk)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " düzeyine göre "
+        },
+        {
+          "type": "text",
+          "text": "yönlendirme (directing), koçluk (coaching), destekleme (supporting)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " veya "
+        },
+        {
+          "type": "text",
+          "text": "yetki devretme (delegating)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " stillerini uyarlaması gerektiğini savunur."
+        }
+      ],
+      "definitionText": "Tek bir \"en iyi\" liderlik tarzı olmadığını; liderin izleyicinin yetkinlik ve bağlılık (hazırbulunuşluk) düzeyine göre yönlendirme (directing), koçluk (coaching), destekleme (supporting) veya yetki devretme (delegating) stillerini uyarlaması gerektiğini savunur.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "D"
+    },
+    {
+      "id": "7.1-g-11",
+      "tr": "Etkileşimci Liderlik",
+      "en": "Transactional Leadership",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Lider ve izleyici arasındaki ilişkiyi ödül-ceza değiş tokuşuna ("
+        },
+        {
+          "type": "text",
+          "text": "koşullu ödül – contingent reward",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve standart sapmalarında müdahale etmeye ("
+        },
+        {
+          "type": "text",
+          "text": "istisnalarla yönetim – Management by Exception, aktif/pasif",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") dayandıran yaklaşımdır."
+        }
+      ],
+      "definitionText": "Lider ve izleyici arasındaki ilişkiyi ödül-ceza değiş tokuşuna (koşullu ödül – contingent reward) ve standart sapmalarında müdahale etmeye (istisnalarla yönetim – Management by Exception, aktif/pasif) dayandıran yaklaşımdır.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "E"
+    },
+    {
+      "id": "7.1-g-12",
+      "tr": "Dönüşümcü Liderlik",
+      "en": "Transformational Leadership – Burns, 1978; Bass, 1985",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İzleyicilerin ortak bir vizyon etrafında değer, etik ve içsel güdülenmesini yükselterek beklenenin üzerinde performans ve örgütsel yenilik üreten liderliktir. Dört boyutu ("
+        },
+        {
+          "type": "text",
+          "text": "4I",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "): "
+        },
+        {
+          "type": "text",
+          "text": "İdealize Etki (Idealized Influence), İlham Verici Güdüleme (Inspirational Motivation), Entelektüel Uyarım (Intellectual Stimulation)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Bireyselleştirilmiş İlgi (Individualized Consideration)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "İzleyicilerin ortak bir vizyon etrafında değer, etik ve içsel güdülenmesini yükselterek beklenenin üzerinde performans ve örgütsel yenilik üreten liderliktir. Dört boyutu (4I): İdealize Etki (Idealized Influence), İlham Verici Güdüleme (Inspirational Motivation), Entelektüel Uyarım (Intellectual Stimulation) ve Bireyselleştirilmiş İlgi (Individualized Consideration).",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "D"
+    },
+    {
+      "id": "7.1-g-13",
+      "tr": "Öğretimsel Liderlik",
+      "en": "Instructional Leadership",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Okul müdürünün yalnızca idari/bina işleriyle ilgilenen bir yönetici olmaktan çıkıp "
+        },
+        {
+          "type": "text",
+          "text": "öğretimin niteliğini artırmaya, öğrenme kültürü kurmaya ve orta kademe liderleri (zümre/bölüm başkanları) desteklemeye",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " odaklanmasıdır."
+        }
+      ],
+      "definitionText": "Okul müdürünün yalnızca idari/bina işleriyle ilgilenen bir yönetici olmaktan çıkıp öğretimin niteliğini artırmaya, öğrenme kültürü kurmaya ve orta kademe liderleri (zümre/bölüm başkanları) desteklemeye odaklanmasıdır.",
+      "unitId": "7.1",
+      "unitTitle": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+      "domainId": "7",
+      "letter": "Ö"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Bilimsel Yönetim (Taylor) vs. Yönetim Süreci (Fayol)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de klasik yaklaşımdır. "
+        },
+        {
+          "type": "text",
+          "text": "Taylor",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "operasyonel düzeye (işçi/öğretmen ve tekil görevin verimliliğine)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " odaklanırken; "
+        },
+        {
+          "type": "text",
+          "text": "Fayol",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "tepe yönetime ve örgütün bütününü yöneten evrensel ilkelere",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (14 ilke ve PODCC) odaklanır."
+        }
+      ],
+      "text": "İkisi de klasik yaklaşımdır. Taylor operasyonel düzeye (işçi/öğretmen ve tekil görevin verimliliğine) odaklanırken; Fayol tepe yönetime ve örgütün bütününü yöneten evrensel ilkelere (14 ilke ve PODCC) odaklanır."
+    },
+    {
+      "label": "Klasik Yaklaşım vs. İnsan İlişkileri Yaklaşımı",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Literatürde sıkça "
+        },
+        {
+          "type": "text",
+          "text": "Klasik = \"insansız örgüt\"",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (görev ve yapı odaklı), "
+        },
+        {
+          "type": "text",
+          "text": "İnsan İlişkileri = \"örgütsüz insan\"",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (informal grup ve duygu odaklı) olarak özetlenir; "
+        },
+        {
+          "type": "text",
+          "text": "Davranışçı/Sistem",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımı bu iki ucu bütünleştirir."
+        }
+      ],
+      "text": "Literatürde sıkça Klasik = \"insansız örgüt\" (görev ve yapı odaklı), İnsan İlişkileri = \"örgütsüz insan\" (informal grup ve duygu odaklı) olarak özetlenir; Davranışçı/Sistem yaklaşımı bu iki ucu bütünleştirir."
+    },
+    {
+      "label": "Etkileşimci Liderlik vs. Dönüşümcü Liderlik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Etkileşimci lider",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", mevcut düzen içinde ödül-ceza ve net performans ölçütleriyle "
+        },
+        {
+          "type": "text",
+          "text": "kısa vadeli verimliliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " yönetir (ör. maaş/not karşılığı görev). "
+        },
+        {
+          "type": "text",
+          "text": "Dönüşümcü lider",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise değer, etik ve vizyon yoluyla çalışanların "
+        },
+        {
+          "type": "text",
+          "text": "içsel bağlılığını, yenilikçiliğini ve uzun vadeli kapasitesini",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " dönüştürür."
+        }
+      ],
+      "text": "Etkileşimci lider, mevcut düzen içinde ödül-ceza ve net performans ölçütleriyle kısa vadeli verimliliği yönetir (ör. maaş/not karşılığı görev). Dönüşümcü lider ise değer, etik ve vizyon yoluyla çalışanların içsel bağlılığını, yenilikçiliğini ve uzun vadeli kapasitesini dönüştürür."
+    },
+    {
+      "label": "Yönetsel (Managerial) Liderlik vs. Öğretimsel (Instructional) Liderlik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yönetsel liderlik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (1960–70'ler; Bush, 2011) hiyerarşi içinde dışarıdan gelen yönergeleri uygulamaya ve bina/evrak düzenine odaklanır. "
+        },
+        {
+          "type": "text",
+          "text": "Öğretimsel liderlik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (1980'ler sonrası) ise okulun öğrenme hedeflerini, öğretim niteliğini ve öğrenci çıktısını merkeze alır."
+        }
+      ],
+      "text": "Yönetsel liderlik (1960–70'ler; Bush, 2011) hiyerarşi içinde dışarıdan gelen yönergeleri uygulamaya ve bina/evrak düzenine odaklanır. Öğretimsel liderlik (1980'ler sonrası) ise okulun öğrenme hedeflerini, öğretim niteliğini ve öğrenci çıktısını merkeze alır."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Aynı Okul Sorununa 3 Örgüt Kuramı Perspektifi — Öğretmen Devamsızlığı ve Düşük Verim)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Klasik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yönetici denetimi sıkılaştırır, imza çizelgesi ve yazılı disiplin kurallarını uygular. "
+        },
+        {
+          "type": "text",
+          "text": "İnsan İlişkileri",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yöneticisi öğretmenlerle birebir görüşür, aidiyet ve informal grup normlarını iyileştirerek motivasyon arar. "
+        },
+        {
+          "type": "text",
+          "text": "Sistem",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yöneticisi ise sorunu tek bir nedene bağlamaz; ders programı yükü, okul iklimi, rehberlik desteği ve çevre koşullarının birbirini nasıl etkilediğini bütüncül inceler."
+        }
+      ],
+      "text": "Klasik yönetici denetimi sıkılaştırır, imza çizelgesi ve yazılı disiplin kurallarını uygular. İnsan İlişkileri yöneticisi öğretmenlerle birebir görüşür, aidiyet ve informal grup normlarını iyileştirerek motivasyon arar. Sistem yöneticisi ise sorunu tek bir nedene bağlamaz; ders programı yükü, okul iklimi, rehberlik desteği ve çevre koşullarının birbirini nasıl etkilediğini bütüncül inceler."
+    },
+    {
+      "label": "Senaryo 2 (Durumsal + Dönüşümcü Okul Müdürü)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mesleğe yeni başlamış, deneyimi düşük bir öğretmene net yönergeler ve yakın rehberlik sunan ("
+        },
+        {
+          "type": "text",
+          "text": "yönlendirme/koçluk",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), deneyimli ve yüksek bağlılıklı zümre başkanına ise yeni bir STEM projesi için geniş özerklik tanıyan ("
+        },
+        {
+          "type": "text",
+          "text": "yetki devretme + entelektüel uyarım",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") okul müdürü hem "
+        },
+        {
+          "type": "text",
+          "text": "durumsal",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " hem "
+        },
+        {
+          "type": "text",
+          "text": "dönüşümcü",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " liderlik ilkelerini birlikte işletir."
+        }
+      ],
+      "text": "Mesleğe yeni başlamış, deneyimi düşük bir öğretmene net yönergeler ve yakın rehberlik sunan (yönlendirme/koçluk), deneyimli ve yüksek bağlılıklı zümre başkanına ise yeni bir STEM projesi için geniş özerklik tanıyan (yetki devretme + entelektüel uyarım) okul müdürü hem durumsal hem dönüşümcü liderlik ilkelerini birlikte işletir."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Etkileşimci liderlikteki koşullu ödül ve aktif/pasif müdahale doğrudan Skinner'ın "
+        },
+        {
+          "type": "text",
+          "text": "pekiştirme/ceza",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkelerine (Ünite 2.2); dönüşümcü liderlikteki bireyselleştirilmiş ilgi ve entelektüel uyarım ise "
+        },
+        {
+          "type": "text",
+          "text": "Öz-Belirleme Kuramı (SDT)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "'ndaki özerklik, yetkinlik ve ilişkililik ihtiyaçlarına (Ünite 2.3) dayanır."
+        }
+      ],
+      "text": "Etkileşimci liderlikteki koşullu ödül ve aktif/pasif müdahale doğrudan Skinner'ın pekiştirme/ceza ilkelerine (Ünite 2.2); dönüşümcü liderlikteki bireyselleştirilmiş ilgi ve entelektüel uyarım ise Öz-Belirleme Kuramı (SDT)'ndaki özerklik, yetkinlik ve ilişkililik ihtiyaçlarına (Ünite 2.3) dayanır.",
+      "linkedUnitIds": [
+        "2.2",
+        "2.3"
+      ]
+    },
+    {
+      "label": "Rehberlik ve Sınıf Yönetimi (Modül 6)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Durumsal liderlik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "davranışsal kuramın",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " görev–insan dengesi, Ünite 6.1'deki bütünsel sınıf yönetimi modeliyle; Follett'in çatışmayı \"normal ve zenginleştirici\" görme yaklaşımı ise yapıcı çatışma yönetimiyle örtüşür."
+        }
+      ],
+      "text": "Durumsal liderlik ve davranışsal kuramın görev–insan dengesi, Ünite 6.1'deki bütünsel sınıf yönetimi modeliyle; Follett'in çatışmayı \"normal ve zenginleştirici\" görme yaklaşımı ise yapıcı çatışma yönetimiyle örtüşür.",
+      "linkedUnitIds": [
+        "6.1"
+      ]
+    },
+    {
+      "label": "Türk Eğitim Sistemi ve Mevzuat (Ünite 7.3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Merkeziyetçi eğitim sistemlerinde okul müdürünün rolü sıklıkla "
+        },
+        {
+          "type": "text",
+          "text": "yönetsel (managerial)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " liderliğe sıkışma riski taşırken, çağdaş eğitim politikaları müdürleri "
+        },
+        {
+          "type": "text",
+          "text": "öğretimsel ve dönüşümcü",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " liderliğe yöneltmektedir."
+        }
+      ],
+      "text": "Merkeziyetçi eğitim sistemlerinde okul müdürünün rolü sıklıkla yönetsel (managerial) liderliğe sıkışma riski taşırken, çağdaş eğitim politikaları müdürleri öğretimsel ve dönüşümcü liderliğe yöneltmektedir.",
+      "linkedUnitIds": [
+        "7.3"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [YÖNETİM] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Unit One: Introduction to Educational Management (nti)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Contextualizing Fayol's 14 Principles in Managing School Systems (ERIC)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Development of Administrative Theory (Lunenburg & Ornstein, 2000)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Systems Perspectives in Organization and Management Research (Preprints)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Application of Human Relations Elements by Secondary School Principals",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Evolution of Leadership Theories (HU-Journals)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "School Leadership Models (EdUHK)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "How Principals' Instructional Leadership Impacts Schools' Middle Leadership (Shaked)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Unit 7: Transformational Leadership in Educational Management (eGyanKosh)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "A Review of Leadership Theories, Principles and Styles",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [YÖNETİM] kaynakları: Unit One: Introduction to Educational Management (nti), Contextualizing Fayol's 14 Principles in Managing School Systems (ERIC), Development of Administrative Theory (Lunenburg & Ornstein, 2000), Systems Perspectives in Organization and Management Research (Preprints), Application of Human Relations Elements by Secondary School Principals, Evolution of Leadership Theories (HU-Journals), School Leadership Models (EdUHK), How Principals' Instructional Leadership Impacts Schools' Middle Leadership (Shaked), Unit 7: Transformational Leadership in Educational Management (eGyanKosh), A Review of Leadership Theories, Principles and Styles."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Okul kültürü, okul iklimi, örgütsel iletişim ve çatışma yönetimi Ünite 7.2'de; Türk Eğitim Sistemi, MEB teşkilat yapısı ve 1739 Sayılı Millî Eğitim Temel Kanunu ise Ünite 7.3'te derinlemesine ele alınacaktır."
+        }
+      ],
+      "text": "Kapsam Notu: Okul kültürü, okul iklimi, örgütsel iletişim ve çatışma yönetimi Ünite 7.2'de; Türk Eğitim Sistemi, MEB teşkilat yapısı ve 1739 Sayılı Millî Eğitim Temel Kanunu ise Ünite 7.3'te derinlemesine ele alınacaktır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-7.1] Örgüt Kuramları ve Liderlik Modelleri.docx",
+    "title": "Okul Bir Makine midir, Canlı Bir Sistem mi? Örgüt Kuramları ve Liderlik Modelleri",
+    "wordCount": 3408,
+    "readingMinutes": 17,
+    "headingCount": 15,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-7-1-h-1",
+        "level": 2,
+        "text": "Sessizleşen Öğretmenler Odası: Bir Okul Kriziyle Başlamak"
+      },
+      {
+        "id": "lesson-7-1-h-2",
+        "level": 2,
+        "text": "Aynı Krize Üç Farklı Mercek: Örgüt Kuramlarıyla Teşhis"
+      },
+      {
+        "id": "lesson-7-1-h-3",
+        "level": 3,
+        "text": "Klasik Mercek: Taylor, Fayol, Weber ve POSDCORB'un Düzen Arayışı"
+      },
+      {
+        "id": "lesson-7-1-h-4",
+        "level": 3,
+        "text": "İnsan İlişkileri Merceği: Follett ve Hawthorne'un Sosyal Keşfi"
+      },
+      {
+        "id": "lesson-7-1-h-5",
+        "level": 3,
+        "text": "Davranışçı Sentez ve Açık Sistem Merceği: Çevre, Girdi ve Dönüt"
+      },
+      {
+        "id": "lesson-7-1-h-6",
+        "level": 2,
+        "text": "Teşhisten Eyleme: Dört Liderlik Modelinin Okul Müdüründeki Karşılığı"
+      },
+      {
+        "id": "lesson-7-1-h-7",
+        "level": 3,
+        "text": "Etkileşimci Müdür: Koşullu Ödül ve İstisnalarla Yönetim"
+      },
+      {
+        "id": "lesson-7-1-h-8",
+        "level": 3,
+        "text": "Dönüşümcü Müdür: 4I Boyutuyla Ortak Vizyon İnşası"
+      },
+      {
+        "id": "lesson-7-1-h-9",
+        "level": 3,
+        "text": "Durumsal Müdür: Hazırbulunuşluğa Göre Esneyen Yönetim"
+      },
+      {
+        "id": "lesson-7-1-h-10",
+        "level": 3,
+        "text": "Öğretimsel Müdür: İdari Evraktan Öğrenme Kültürüne"
+      },
+      {
+        "id": "lesson-7-1-h-11",
+        "level": 2,
+        "text": "Kuramların Eleştirel Hesaplaşması: Gerilimler, Ayrımlar ve Tuzaklar"
+      },
+      {
+        "id": "lesson-7-1-h-12",
+        "level": 3,
+        "text": "\"İnsansız Örgüt\" ile \"Örgütsüz İnsan\" Arasındaki Sarkaç"
+      },
+      {
+        "id": "lesson-7-1-h-13",
+        "level": 3,
+        "text": "Yönetsel Liderlik ile Öğretimsel Liderlik Ayrımı"
+      },
+      {
+        "id": "lesson-7-1-h-14",
+        "level": 3,
+        "text": "Dönüşümcü Liderliğin \"Kahraman Lider\" Tuzağı ve İdeolojik Riskleri"
+      },
+      {
+        "id": "lesson-7-1-h-15",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-1-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sessizleşen Öğretmenler Odası: Bir Okul Kriziyle Başlamak"
+          }
+        ],
+        "text": "Sessizleşen Öğretmenler Odası: Bir Okul Kriziyle Başlamak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir eğitim öğretim yılının ikinci dönemine girilirken, büyükçe bir lisede müdür yardımcısının masasına her hafta biraz daha kabaran rapor kâğıtları birikmeye başlar. Zümre toplantıları kısa ve isteksiz geçmekte, ders zilinden dakikalar sonra sınıfa giren öğretmenlerin sayısı artmakta, okulun sosyal ve akademik projelerinde gönüllü görev alacak kimse neredeyse bulunmamaktadır. Öğretmenler odasındaki paylaşım iklimi yerini sessiz bir geri çekilmeye bırakmış; herkes yalnızca ders saatini doldurup okuldan ayrılır olmuştur."
+          }
+        ],
+        "text": "Bir eğitim öğretim yılının ikinci dönemine girilirken, büyükçe bir lisede müdür yardımcısının masasına her hafta biraz daha kabaran rapor kâğıtları birikmeye başlar. Zümre toplantıları kısa ve isteksiz geçmekte, ders zilinden dakikalar sonra sınıfa giren öğretmenlerin sayısı artmakta, okulun sosyal ve akademik projelerinde gönüllü görev alacak kimse neredeyse bulunmamaktadır. Öğretmenler odasındaki paylaşım iklimi yerini sessiz bir geri çekilmeye bırakmış; herkes yalnızca ders saatini doldurup okuldan ayrılır olmuştur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yeni atanan okul müdürü bu tabloyla karşılaştığında, elinde ilk bakışta üç farklı tepki seçeneği görünür. İlk seçenek, derhal bir disiplin toplantısı yapıp imza çizelgelerini sıkılaştırmak, nöbet ve ders giriş saatlerini katı biçimde denetlemek ve görev aksatanlar hakkında tutanak tutmaktır. İkinci seçenek, kuralları bir kenara bırakıp öğretmenlerle tek tek kahve içmek, onları dinlemek, dertleşmek ve moral geceleri düzenleyerek kırılan gönülleri onarmaya çalışmaktır. Üçüncü seçenek ise ne yalnızca evrak denetimine sığınmak ne de sorunu bireysel küskünlüklere indirgemektir; ders programlarındaki adaletsiz dağılımdan okul dışı baskılara, iletişim kopukluğundan yönetim tarzına kadar okulun tüm dişlilerini birlikte incelemektir."
+          }
+        ],
+        "text": "Yeni atanan okul müdürü bu tabloyla karşılaştığında, elinde ilk bakışta üç farklı tepki seçeneği görünür. İlk seçenek, derhal bir disiplin toplantısı yapıp imza çizelgelerini sıkılaştırmak, nöbet ve ders giriş saatlerini katı biçimde denetlemek ve görev aksatanlar hakkında tutanak tutmaktır. İkinci seçenek, kuralları bir kenara bırakıp öğretmenlerle tek tek kahve içmek, onları dinlemek, dertleşmek ve moral geceleri düzenleyerek kırılan gönülleri onarmaya çalışmaktır. Üçüncü seçenek ise ne yalnızca evrak denetimine sığınmak ne de sorunu bireysel küskünlüklere indirgemektir; ders programlarındaki adaletsiz dağılımdan okul dışı baskılara, iletişim kopukluğundan yönetim tarzına kadar okulun tüm dişlilerini birlikte incelemektir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul müdürünün bu üç yoldan hangisini seçeceği, aslında sıradan bir yönetim tekniği tercihi değildir. Bu karar, yöneticinin zihnindeki şu temel soruya verdiği yanıtla doğrudan ilgilidir: Okul, parçaları saat gibi işlemesi gereken mekanik bir düzenek midir, yoksa insan ilişkilerinden ve çevresinden sürekli etkilenen canlı bir sosyal sistem midir? Belirli ortak amaçları gerçekleştirmek üzere insan, kaynak ve yetki ilişkilerini düzenleyen toplumsal yapıya örgüt; bu yapıların nasıl işlediğini ve yönetildiğini açıklayan kavramsal çerçevelere ise örgüt kuramı denir. Eğitim yönetimi alanındaki örgüt kuramları ve liderlik modelleri, tam da bu soruya verilen tarihsel yanıtların birikiminden doğar. Her yönetici, farkında olsa da olmasa da bu kuramlardan birinin gözlüğünü takarak okulunu teşhis eder ve liderlik tarzını buna göre kurar."
+          }
+        ],
+        "text": "Okul müdürünün bu üç yoldan hangisini seçeceği, aslında sıradan bir yönetim tekniği tercihi değildir. Bu karar, yöneticinin zihnindeki şu temel soruya verdiği yanıtla doğrudan ilgilidir: Okul, parçaları saat gibi işlemesi gereken mekanik bir düzenek midir, yoksa insan ilişkilerinden ve çevresinden sürekli etkilenen canlı bir sosyal sistem midir? Belirli ortak amaçları gerçekleştirmek üzere insan, kaynak ve yetki ilişkilerini düzenleyen toplumsal yapıya örgüt; bu yapıların nasıl işlediğini ve yönetildiğini açıklayan kavramsal çerçevelere ise örgüt kuramı denir. Eğitim yönetimi alanındaki örgüt kuramları ve liderlik modelleri, tam da bu soruya verilen tarihsel yanıtların birikiminden doğar. Her yönetici, farkında olsa da olmasa da bu kuramlardan birinin gözlüğünü takarak okulunu teşhis eder ve liderlik tarzını buna göre kurar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-1-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı Krize Üç Farklı Mercek: Örgüt Kuramlarıyla Teşhis"
+          }
+        ],
+        "text": "Aynı Krize Üç Farklı Mercek: Örgüt Kuramlarıyla Teşhis"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmen devamsızlığının ve düşük motivasyonun arttığı bu okul vakasını anlamak için, yönetim düşüncesinin tarihsel olarak geliştirdiği üç büyük merceği sırayla okulun üzerine tutmak gerekir. Her mercek aynı binaya, aynı öğretmenlere ve aynı soruna bakar; ancak her biri bambaşka bir neden görür ve bambaşka bir teşhis koyar."
+          }
+        ],
+        "text": "Öğretmen devamsızlığının ve düşük motivasyonun arttığı bu okul vakasını anlamak için, yönetim düşüncesinin tarihsel olarak geliştirdiği üç büyük merceği sırayla okulun üzerine tutmak gerekir. Her mercek aynı binaya, aynı öğretmenlere ve aynı soruna bakar; ancak her biri bambaşka bir neden görür ve bambaşka bir teşhis koyar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Klasik Mercek: Taylor, Fayol, Weber ve POSDCORB'un Düzen Arayışı"
+          }
+        ],
+        "text": "Klasik Mercek: Taylor, Fayol, Weber ve POSDCORB'un Düzen Arayışı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yirminci yüzyılın başlarında sanayileşmenin karmaşıklaşmasıyla doğan klasik örgüt düşüncesi, okula ya da fabrikaya ilk baktığında görevlerin netliğini, yetki çizgilerini ve verimliliği arar. Bu geleneğin ilk büyük ismi Frederick Winslow Taylor, işçi ve ustabaşılık deneyimlerinden yola çıkarak geliştirdiği Bilimsel Yönetim (1911) yaklaşımında \"insan-makine\" ("
+          },
+          {
+            "type": "text",
+            "text": "man-as-machine",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") metaforunu merkeze almıştır. Taylor, kronometreye dayalı zaman ve hareket incelemeleriyle her işin en hızlı ve en verimli yapılma biçimini bilimsel olarak saptamayı, çalışanları ise ekonomik ödül ve ceza (\"havuç ve sopa\") mekanizmasıyla yönlendirmeyi savunmuştur. Onun perspektifinden bakıldığında çalışanlar, fizyolojik sınırları olan ve sürekli yönlendirilmeye ihtiyaç duyan varlıklardır; yönetimin görevi nitelikli personeli seçmek, eğitmek, yakından denetlemek ve performansa dayalı ücretlendirmeyle verimliliği artırmaktır."
+          }
+        ],
+        "text": "Yirminci yüzyılın başlarında sanayileşmenin karmaşıklaşmasıyla doğan klasik örgüt düşüncesi, okula ya da fabrikaya ilk baktığında görevlerin netliğini, yetki çizgilerini ve verimliliği arar. Bu geleneğin ilk büyük ismi Frederick Winslow Taylor, işçi ve ustabaşılık deneyimlerinden yola çıkarak geliştirdiği Bilimsel Yönetim (1911) yaklaşımında \"insan-makine\" (man-as-machine) metaforunu merkeze almıştır. Taylor, kronometreye dayalı zaman ve hareket incelemeleriyle her işin en hızlı ve en verimli yapılma biçimini bilimsel olarak saptamayı, çalışanları ise ekonomik ödül ve ceza (\"havuç ve sopa\") mekanizmasıyla yönlendirmeyi savunmuştur. Onun perspektifinden bakıldığında çalışanlar, fizyolojik sınırları olan ve sürekli yönlendirilmeye ihtiyaç duyan varlıklardır; yönetimin görevi nitelikli personeli seçmek, eğitmek, yakından denetlemek ve performansa dayalı ücretlendirmeyle verimliliği artırmaktır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı dönemde Fransız maden mühendisi Henri Fayol, Taylor gibi tekil işçi ve operasyon düzeyine değil, tepe yöneticisinin örgütün bütününü nasıl yöneteceğine odaklanmıştır. Yönetim Süreci ya da Evrensel İlkeler (1916) yaklaşımı olarak bilinen bu çerçevede Fayol, ister sanayi ister eğitim kurumu olsun her örgütün beş temel süreçle yönetildiğini öne sürer: Planlama, Örgütleme, Yöneltme, Eşgüdümleme ve Kontrol (PODCC). Bu döngünün sağlıklı işlemesi için Fayol; iş bölümü, yetki ve sorumluluk denkliği, disiplin, emir-komuta birliği, yönetim birliği, bireysel çıkarların genel çıkarlara tabi kılınması, adil ücret, merkezîleşme, hiyerarşi zinciri, düzen, hakkaniyet, personelin görevde kalıcılığı, inisiyatif ve birlik ruhu ("
+          },
+          {
+            "type": "text",
+            "text": "esprit de corps",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") olmak üzere on dört evrensel ilke tanımlamıştır."
+          }
+        ],
+        "text": "Aynı dönemde Fransız maden mühendisi Henri Fayol, Taylor gibi tekil işçi ve operasyon düzeyine değil, tepe yöneticisinin örgütün bütününü nasıl yöneteceğine odaklanmıştır. Yönetim Süreci ya da Evrensel İlkeler (1916) yaklaşımı olarak bilinen bu çerçevede Fayol, ister sanayi ister eğitim kurumu olsun her örgütün beş temel süreçle yönetildiğini öne sürer: Planlama, Örgütleme, Yöneltme, Eşgüdümleme ve Kontrol (PODCC). Bu döngünün sağlıklı işlemesi için Fayol; iş bölümü, yetki ve sorumluluk denkliği, disiplin, emir-komuta birliği, yönetim birliği, bireysel çıkarların genel çıkarlara tabi kılınması, adil ücret, merkezîleşme, hiyerarşi zinciri, düzen, hakkaniyet, personelin görevde kalıcılığı, inisiyatif ve birlik ruhu (esprit de corps) olmak üzere on dört evrensel ilke tanımlamıştır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Alman sosyolog Max Weber ise yönetimin otoriter yöneticilerin keyfi kaprislerine ve geleneksel sınıf imtiyazlarına göre işlediği bir dönemde, daha adil, tarafsız, öngörülebilir ve rasyonel bir yapı kurma umuduyla Bürokrasi modelini önermiştir. Weber'e göre ideal bir bürokrasi; işlevsel uzmanlaşmaya dayalı iş bölümü, açık bir yetki hiyerarşisi, karar ve davranışları düzenleyen yazılı kurallar, çalışanların hem hizmet alanlara hem birbirlerine karşı kişisel olmayan nesnel tutumu, standart işlem prosedürleri ve teknik yeterliğe dayalı seçme-yükselme ilkeleri üzerine kuruludur. Böylece duygusal ve keyfi sürtüşmeler en aza indirilir. Luther Gulick ve Lyndall Urwick ise Taylor, Fayol ve Weber'in görüşlerini sentezleyerek bir tepe yöneticisinin günlük işlerini özetleyen meşhur POSDCORB (1937) formülünü geliştirmiştir: Planlama ("
+          },
+          {
+            "type": "text",
+            "text": "Planning",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), Örgütleme ("
+          },
+          {
+            "type": "text",
+            "text": "Organizing",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), Kadrolama ("
+          },
+          {
+            "type": "text",
+            "text": "Staffing",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), Yöneltme ("
+          },
+          {
+            "type": "text",
+            "text": "Directing",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), Eşgüdümleme ("
+          },
+          {
+            "type": "text",
+            "text": "Coordinating",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), Raporlama ("
+          },
+          {
+            "type": "text",
+            "text": "Reporting",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ve Bütçeleme ("
+          },
+          {
+            "type": "text",
+            "text": "Budgeting",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")."
+          }
+        ],
+        "text": "Alman sosyolog Max Weber ise yönetimin otoriter yöneticilerin keyfi kaprislerine ve geleneksel sınıf imtiyazlarına göre işlediği bir dönemde, daha adil, tarafsız, öngörülebilir ve rasyonel bir yapı kurma umuduyla Bürokrasi modelini önermiştir. Weber'e göre ideal bir bürokrasi; işlevsel uzmanlaşmaya dayalı iş bölümü, açık bir yetki hiyerarşisi, karar ve davranışları düzenleyen yazılı kurallar, çalışanların hem hizmet alanlara hem birbirlerine karşı kişisel olmayan nesnel tutumu, standart işlem prosedürleri ve teknik yeterliğe dayalı seçme-yükselme ilkeleri üzerine kuruludur. Böylece duygusal ve keyfi sürtüşmeler en aza indirilir. Luther Gulick ve Lyndall Urwick ise Taylor, Fayol ve Weber'in görüşlerini sentezleyerek bir tepe yöneticisinin günlük işlerini özetleyen meşhur POSDCORB (1937) formülünü geliştirmiştir: Planlama (Planning), Örgütleme (Organizing), Kadrolama (Staffing), Yöneltme (Directing), Eşgüdümleme (Coordinating), Raporlama (Reporting) ve Bütçeleme (Budgeting)."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu klasik merceği devamsızlık ve isteksizlik yaşayan okulumuza çevirdiğimizde ortaya çıkan teşhis son derece nettir: Klasik bir yöneticiye göre öğretmenler odasındaki çözülmenin nedeni, kuralların gevşemesi, yetki ve sorumluluk sınırlarının bulanıklaşması, ders ve nöbet dağıtımındaki iş bölümünün bozulması ve kontrol mekanizmasının işlememesidir. Örneğin bazı öğretmenlerin diğerlerinden daha ağır ders yükü alması Fayol'un hakkaniyet ve iş bölümü ilkesini zedelemiş olabilir; ya da okulda kimin kime hesap vereceği belli olmadığı için emir-komuta birliği sarsılmıştır. Dolayısıyla klasik teşhis, sorunu insanın psikolojik dünyasında değil, bozulmuş olan yapısal düzende ve gevşeyen denetimde arar; çözümü de yazılı kuralları netleştirmekte, imza ve denetim çizelgelerini sıkılaştırmakta, POSDCORB işlevlerini aksaksız işletmekte bulur."
+          }
+        ],
+        "text": "Bu klasik merceği devamsızlık ve isteksizlik yaşayan okulumuza çevirdiğimizde ortaya çıkan teşhis son derece nettir: Klasik bir yöneticiye göre öğretmenler odasındaki çözülmenin nedeni, kuralların gevşemesi, yetki ve sorumluluk sınırlarının bulanıklaşması, ders ve nöbet dağıtımındaki iş bölümünün bozulması ve kontrol mekanizmasının işlememesidir. Örneğin bazı öğretmenlerin diğerlerinden daha ağır ders yükü alması Fayol'un hakkaniyet ve iş bölümü ilkesini zedelemiş olabilir; ya da okulda kimin kime hesap vereceği belli olmadığı için emir-komuta birliği sarsılmıştır. Dolayısıyla klasik teşhis, sorunu insanın psikolojik dünyasında değil, bozulmuş olan yapısal düzende ve gevşeyen denetimde arar; çözümü de yazılı kuralları netleştirmekte, imza ve denetim çizelgelerini sıkılaştırmakta, POSDCORB işlevlerini aksaksız işletmekte bulur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İnsan İlişkileri Merceği: Follett ve Hawthorne'un Sosyal Keşfi"
+          }
+        ],
+        "text": "İnsan İlişkileri Merceği: Follett ve Hawthorne'un Sosyal Keşfi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Klasik yaklaşımın işleri ve kuralları saat gibi düzenlediği fabrikalarda bile verimlilik krizlerinin ve devamsızlıkların sürmesi, 1930'lu yıllarda yönetim düşüncesinde köklü bir kırılmaya yol açmıştır. Bu yeni akımın felsefi öncülerinden Mary Parker Follett, tüm örgütlerdeki temel meselenin dinamik ve uyumlu insan ilişkileri kurmak ve sürdürmek olduğunu savunmuştur. Follett, klasiklerin bastırılması gereken bir arıza gibi gördüğü çatışmayı dahi, sosyal açıdan değerli farklılıkların herkesin yararına zenginleştiği doğal bir süreç olarak yorumlamıştır."
+          }
+        ],
+        "text": "Klasik yaklaşımın işleri ve kuralları saat gibi düzenlediği fabrikalarda bile verimlilik krizlerinin ve devamsızlıkların sürmesi, 1930'lu yıllarda yönetim düşüncesinde köklü bir kırılmaya yol açmıştır. Bu yeni akımın felsefi öncülerinden Mary Parker Follett, tüm örgütlerdeki temel meselenin dinamik ve uyumlu insan ilişkileri kurmak ve sürdürmek olduğunu savunmuştur. Follett, klasiklerin bastırılması gereken bir arıza gibi gördüğü çatışmayı dahi, sosyal açıdan değerli farklılıkların herkesin yararına zenginleştiği doğal bir süreç olarak yorumlamıştır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak İnsan İlişkileri yaklaşımının asıl büyük kırılması, 1924–1932 yılları arasında Chicago'daki Western Electric şirketinin Hawthorne tesislerinde yürütülen ve özellikle 1927 sonrasında Elton Mayo ve arkadaşlarının öncülüğünde derinleşen Hawthorne araştırmalarıyla gerçekleşmiştir (1924–1927 aydınlatma deneyleriyle başlayıp Röle Montaj Odası, 20 bini aşkın görüşme ve Banka Kablolama Odası gözlemleriyle sürmüştür). Araştırmacılar başlangıçta ışık, gürültü ve sıcaklık gibi fiziksel çalışma koşullarının verimlilik üzerindeki etkisini ölçmek istemişlerdi; fakat yirmi bini aşkın çalışanla yapılan görüşme ve gözlemler beklenmedik bir gerçeği ortaya çıkardı."
+          }
+        ],
+        "text": "Ancak İnsan İlişkileri yaklaşımının asıl büyük kırılması, 1924–1932 yılları arasında Chicago'daki Western Electric şirketinin Hawthorne tesislerinde yürütülen ve özellikle 1927 sonrasında Elton Mayo ve arkadaşlarının öncülüğünde derinleşen Hawthorne araştırmalarıyla gerçekleşmiştir (1924–1927 aydınlatma deneyleriyle başlayıp Röle Montaj Odası, 20 bini aşkın görüşme ve Banka Kablolama Odası gözlemleriyle sürmüştür). Araştırmacılar başlangıçta ışık, gürültü ve sıcaklık gibi fiziksel çalışma koşullarının verimlilik üzerindeki etkisini ölçmek istemişlerdi; fakat yirmi bini aşkın çalışanla yapılan görüşme ve gözlemler beklenmedik bir gerçeği ortaya çıkardı."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Işık düzeyi artırılsa da azaltılsa da çalışma gruplarının verimliliği yükseliyordu; bireylerin gözlemlendiklerini ve önemsendiklerini hissetmeleriyle davranışlarının olumlu değişmesi literatüre Hawthorne etkisi olarak geçmiştir. Mayo'nun bu şaşırtıcı tablodan çıkardığı sonuç şuydu: İşyerinde üretimi ve işten kaçma (devamsızlık) davranışını belirleyen asıl güç fiziksel koşullar veya yalnızca ücret değil, çalışanların kendi aralarında kurduğu informal grup dinamikleri, sosyal normlar, iletişim olanakları, takdir edilme ve yöneticinin destekleyici tutumuydu. Mayo'nun ifadesiyle devamsızlık ve işgücü devri gibi sorunlar, kurumların çalışanlar arasında kendiliğinden iş birliğini ve takım ruhunu nasıl sağlayacağını henüz öğrenememiş olmasından kaynaklanıyordu."
+          }
+        ],
+        "text": "Işık düzeyi artırılsa da azaltılsa da çalışma gruplarının verimliliği yükseliyordu; bireylerin gözlemlendiklerini ve önemsendiklerini hissetmeleriyle davranışlarının olumlu değişmesi literatüre Hawthorne etkisi olarak geçmiştir. Mayo'nun bu şaşırtıcı tablodan çıkardığı sonuç şuydu: İşyerinde üretimi ve işten kaçma (devamsızlık) davranışını belirleyen asıl güç fiziksel koşullar veya yalnızca ücret değil, çalışanların kendi aralarında kurduğu informal grup dinamikleri, sosyal normlar, iletişim olanakları, takdir edilme ve yöneticinin destekleyici tutumuydu. Mayo'nun ifadesiyle devamsızlık ve işgücü devri gibi sorunlar, kurumların çalışanlar arasında kendiliğinden iş birliğini ve takım ruhunu nasıl sağlayacağını henüz öğrenememiş olmasından kaynaklanıyordu."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İnsan İlişkileri merceğini okulumuza çevirdiğimizde, az önceki klasik teşhis tepetaklak olur. Bu merceğe göre öğretmenlerin derse geç girmesi, rapor alması veya projelerden uzak durması, kuralların yetersizliğinden değil, tam tersine öğretmenlerin yalnızca ders anlatan teknik araçlar gibi görülmesinden kaynaklanmaktadır. Öğretmenler okul kararlarına katılamamakta, emekleri takdir edilmemekte, yöneticilerle aralarında açık ve çift yönlü bir iletişim kanalı bulunmamaktadır. Bu nedenle öğretmenler odasında informal bir savunma ve sessiz geri çekilme normu oluşmuştur. İnsan İlişkileri yaklaşımı açısından bu okulda iyileştirilmesi gereken ilk şey imza çizelgesi değil, öğretmenlerin mesleki saygınlığı, özerkliği, aidiyet duygusu ve karar süreçlerine katılımıdır."
+          }
+        ],
+        "text": "İnsan İlişkileri merceğini okulumuza çevirdiğimizde, az önceki klasik teşhis tepetaklak olur. Bu merceğe göre öğretmenlerin derse geç girmesi, rapor alması veya projelerden uzak durması, kuralların yetersizliğinden değil, tam tersine öğretmenlerin yalnızca ders anlatan teknik araçlar gibi görülmesinden kaynaklanmaktadır. Öğretmenler okul kararlarına katılamamakta, emekleri takdir edilmemekte, yöneticilerle aralarında açık ve çift yönlü bir iletişim kanalı bulunmamaktadır. Bu nedenle öğretmenler odasında informal bir savunma ve sessiz geri çekilme normu oluşmuştur. İnsan İlişkileri yaklaşımı açısından bu okulda iyileştirilmesi gereken ilk şey imza çizelgesi değil, öğretmenlerin mesleki saygınlığı, özerkliği, aidiyet duygusu ve karar süreçlerine katılımıdır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Davranışçı Sentez ve Açık Sistem Merceği: Çevre, Girdi ve Dönüt"
+          }
+        ],
+        "text": "Davranışçı Sentez ve Açık Sistem Merceği: Çevre, Girdi ve Dönüt"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Klasiklerin yapı vurgusu ile İnsan İlişkilerinin duygu ve grup vurgusunu daha bilimsel ve bütüncül bir zeminde buluşturma çabası, 1960'lardan itibaren Davranışçı Yaklaşımı ve Sistem Kuramını doğurmuştur. Bu geçişte Chester Barnard, örgütleri formal ve informal boyutları bir arada barındıran iş birliği ve iletişim sistemleri olarak tanımlarken; Herbert Simon, yönetimi rasyonel bir karar verme süreci ve bireylerin verdikleriyle aldıklarını dengeledikleri bir değiş-tokuş ("
+          },
+          {
+            "type": "text",
+            "text": "exchange",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") sistemi olarak incelemiştir."
+          }
+        ],
+        "text": "Klasiklerin yapı vurgusu ile İnsan İlişkilerinin duygu ve grup vurgusunu daha bilimsel ve bütüncül bir zeminde buluşturma çabası, 1960'lardan itibaren Davranışçı Yaklaşımı ve Sistem Kuramını doğurmuştur. Bu geçişte Chester Barnard, örgütleri formal ve informal boyutları bir arada barındıran iş birliği ve iletişim sistemleri olarak tanımlarken; Herbert Simon, yönetimi rasyonel bir karar verme süreci ve bireylerin verdikleriyle aldıklarını dengeledikleri bir değiş-tokuş (exchange) sistemi olarak incelemiştir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Getzels ve Guba'nın sosyal sistem modeli de ayrıca bireyin kendi kişilik ve ihtiyaçları (idiografik boyut) ile kurumun resmi rol beklentileri (nomotetik boyut) arasındaki sürekli etkileşime dikkat çekmiştir. Douglas McGregor ise yöneticinin davranışını belirleyen gizli varsayımları X Kuramı ve Y Kuramı olarak iki uçta formüle etmiştir: X Kuramı çalışanı doğası gereği işten kaçan, sorumluluk almak istemeyen ve dıştan denetlenmesi gereken biri sayarken; Y Kuramı insanın uygun koşullar sağlandığında işten zevk alan, öz-denetim kurabilen ve bireysel hedeflerini örgütsel amaçlarla bütünleştirebilen bir varlık olduğunu kabul eder."
+          }
+        ],
+        "text": "Getzels ve Guba'nın sosyal sistem modeli de ayrıca bireyin kendi kişilik ve ihtiyaçları (idiografik boyut) ile kurumun resmi rol beklentileri (nomotetik boyut) arasındaki sürekli etkileşime dikkat çekmiştir. Douglas McGregor ise yöneticinin davranışını belirleyen gizli varsayımları X Kuramı ve Y Kuramı olarak iki uçta formüle etmiştir: X Kuramı çalışanı doğası gereği işten kaçan, sorumluluk almak istemeyen ve dıştan denetlenmesi gereken biri sayarken; Y Kuramı insanın uygun koşullar sağlandığında işten zevk alan, öz-denetim kurabilen ve bireysel hedeflerini örgütsel amaçlarla bütünleştirebilen bir varlık olduğunu kabul eder."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu davranışçı birikim, biyolog Ludwig von Bertalanffy'nin Genel Sistem Kuramı ve ardından Daniel Katz ile Robert Kahn'ın örgütlere uyarladığı Açık Sistem Kuramı ile tam bir yapısal çerçeveye kavuşmuştur. Katz ve Kahn'a göre okul gibi bir örgüt, çevresinden yalıtılmış kapalı bir kutu değildir; dış çevreden sürekli enerji ve kaynak alan bir girdiyi ("
+          },
+          {
+            "type": "text",
+            "text": "input",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), iç süreçlerden ("
+          },
+          {
+            "type": "text",
+            "text": "throughput",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") geçirerek mezunlar, bilgi ve değerler gibi çıktılara ("
+          },
+          {
+            "type": "text",
+            "text": "output",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") dönüştüren ve çevreden aldığı dönüt ("
+          },
+          {
+            "type": "text",
+            "text": "feedback",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") yoluyla kendini uyarlayarak dinamik dengesini ("
+          },
+          {
+            "type": "text",
+            "text": "dynamic equilibrium",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") koruyan açık bir sistemdir."
+          }
+        ],
+        "text": "Bu davranışçı birikim, biyolog Ludwig von Bertalanffy'nin Genel Sistem Kuramı ve ardından Daniel Katz ile Robert Kahn'ın örgütlere uyarladığı Açık Sistem Kuramı ile tam bir yapısal çerçeveye kavuşmuştur. Katz ve Kahn'a göre okul gibi bir örgüt, çevresinden yalıtılmış kapalı bir kutu değildir; dış çevreden sürekli enerji ve kaynak alan bir girdiyi (input), iç süreçlerden (throughput) geçirerek mezunlar, bilgi ve değerler gibi çıktılara (output) dönüştüren ve çevreden aldığı dönüt (feedback) yoluyla kendini uyarlayarak dinamik dengesini (dynamic equilibrium) koruyan açık bir sistemdir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İngiltere'deki Tavistock Enstitüsü araştırmacılarının (Trist ve Bamforth) kömür madenlerinde gösterdiği sosyoteknik sistem ilkesi de benzer biçimde, bir kurumdaki teknik alt sistem ile sosyal alt sistemin birbirinden ayrılamayacağını ve birinde yapılan değişikliğin mutlaka diğerinde yankılanacağını ortaya koymuştur. Ayrıca sistem düşüncesinde aynı sonuca farklı yollardan ulaşılabileceğini anlatan eş-sonuçluluk ("
+          },
+          {
+            "type": "text",
+            "text": "equifinality",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ilkesi ve doğrusal olmayan geri bildirim döngüleri (başarının başarıyı ya da başarısızlığın daha büyük bir başarısızlığı beslemesi) öne çıkar."
+          }
+        ],
+        "text": "İngiltere'deki Tavistock Enstitüsü araştırmacılarının (Trist ve Bamforth) kömür madenlerinde gösterdiği sosyoteknik sistem ilkesi de benzer biçimde, bir kurumdaki teknik alt sistem ile sosyal alt sistemin birbirinden ayrılamayacağını ve birinde yapılan değişikliğin mutlaka diğerinde yankılanacağını ortaya koymuştur. Ayrıca sistem düşüncesinde aynı sonuca farklı yollardan ulaşılabileceğini anlatan eş-sonuçluluk (equifinality) ilkesi ve doğrusal olmayan geri bildirim döngüleri (başarının başarıyı ya da başarısızlığın daha büyük bir başarısızlığı beslemesi) öne çıkar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Açık Sistem merceğiyle vakamıza baktığımızda, ne \"yalnızca disiplin\" ne de \"yalnızca sohbet\" tek başına anlamlı kalır. Sistem yöneticisi okulun alt sistemlerinin (akademik zümreler, rehberlik servisi, idari birim, veli çevresi) birbirine bağlı olduğunu görür. Öğretmen devamsızlığı tek bir nedenden doğan izole bir arıza değildir: belki çevreden gelen yüksek sınav baskısı, okul içi ders yükü dağılımındaki teknik aksaklıklarla birleşmiş; rehberlik desteğinin yetersiz kalması sınıf içi tükenmişliği artırmış; yönetimin öğretmenlerden gelen dönütleri kapalı tutması ise bu olumsuz geri bildirim döngüsünü büyüterek okulun dinamik dengesini bozmuştur. Bu mercekte çözüm, tekil bir yaptırım değil, okulun tüm alt sistemleri arasındaki bilgi, yetki ve destek akışını yeniden dengelemektir."
+          }
+        ],
+        "text": "Açık Sistem merceğiyle vakamıza baktığımızda, ne \"yalnızca disiplin\" ne de \"yalnızca sohbet\" tek başına anlamlı kalır. Sistem yöneticisi okulun alt sistemlerinin (akademik zümreler, rehberlik servisi, idari birim, veli çevresi) birbirine bağlı olduğunu görür. Öğretmen devamsızlığı tek bir nedenden doğan izole bir arıza değildir: belki çevreden gelen yüksek sınav baskısı, okul içi ders yükü dağılımındaki teknik aksaklıklarla birleşmiş; rehberlik desteğinin yetersiz kalması sınıf içi tükenmişliği artırmış; yönetimin öğretmenlerden gelen dönütleri kapalı tutması ise bu olumsuz geri bildirim döngüsünü büyüterek okulun dinamik dengesini bozmuştur. Bu mercekte çözüm, tekil bir yaptırım değil, okulun tüm alt sistemleri arasındaki bilgi, yetki ve destek akışını yeniden dengelemektir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-1-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Teşhisten Eyleme: Dört Liderlik Modelinin Okul Müdüründeki Karşılığı"
+          }
+        ],
+        "text": "Teşhisten Eyleme: Dört Liderlik Modelinin Okul Müdüründeki Karşılığı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Örgüt kuramları okulun nasıl bir yapı olduğunu teşhis etmemizi sağlar; ancak teşhisi sınıf ve okul pratiğine dönüştürecek olan aktör okul yöneticisinin liderlik biçimidir. Liderlik araştırmalarının ilk dönemlerinde Büyük Adam Kuramı ve Stogdill'in öncülük ettiği Özellikler Kuramı, etkili liderleri diğerlerinden ayıran dürüstlük, enerji, zekâ, özgüven ve uzmanlık gibi kişisel nitelikleri listelemeye çalışmış; ardından Ohio State, Michigan ve Blake ile Mouton çalışmaları, liderin kim olduğundan çok ne yaptığına bakarak Davranışsal Kuram çerçevesinde \"görev/yapıyı harekete geçirme\" ve \"insanı/ilişkiyi önemseme\" boyutlarını tanımlamıştır. Ancak araştırmacılar tek bir özellik listesinin veya her koşula uyan sabit bir davranış kalıbının gerçek okul sorunlarını çözmeye yetmediğini gördükçe, odak lider, izleyici ve bağlam arasındaki dinamik etkileşime kaymıştır. Şimdi devamsızlık ve düşük motivasyon krizindeki okulumuzun müdür koltuğuna dört farklı çağdaş liderlik modelini oturtalım ve her birinin pazartesi sabahı atacağı somut adımları izleyelim."
+          }
+        ],
+        "text": "Örgüt kuramları okulun nasıl bir yapı olduğunu teşhis etmemizi sağlar; ancak teşhisi sınıf ve okul pratiğine dönüştürecek olan aktör okul yöneticisinin liderlik biçimidir. Liderlik araştırmalarının ilk dönemlerinde Büyük Adam Kuramı ve Stogdill'in öncülük ettiği Özellikler Kuramı, etkili liderleri diğerlerinden ayıran dürüstlük, enerji, zekâ, özgüven ve uzmanlık gibi kişisel nitelikleri listelemeye çalışmış; ardından Ohio State, Michigan ve Blake ile Mouton çalışmaları, liderin kim olduğundan çok ne yaptığına bakarak Davranışsal Kuram çerçevesinde \"görev/yapıyı harekete geçirme\" ve \"insanı/ilişkiyi önemseme\" boyutlarını tanımlamıştır. Ancak araştırmacılar tek bir özellik listesinin veya her koşula uyan sabit bir davranış kalıbının gerçek okul sorunlarını çözmeye yetmediğini gördükçe, odak lider, izleyici ve bağlam arasındaki dinamik etkileşime kaymıştır. Şimdi devamsızlık ve düşük motivasyon krizindeki okulumuzun müdür koltuğuna dört farklı çağdaş liderlik modelini oturtalım ve her birinin pazartesi sabahı atacağı somut adımları izleyelim."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etkileşimci Müdür: Koşullu Ödül ve İstisnalarla Yönetim"
+          }
+        ],
+        "text": "Etkileşimci Müdür: Koşullu Ödül ve İstisnalarla Yönetim"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etkileşimci ("
+          },
+          {
+            "type": "text",
+            "text": "transactional",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") liderlik, müdür ile öğretmenler arasındaki ilişkiyi açık ve yapılandırılmış bir karşılıklı alışveriş ("
+          },
+          {
+            "type": "text",
+            "text": "exchange",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") zemini üzerine kurar. Bu modeli benimseyen okul müdürü, krizin ortasında önce belirsizliği ortadan kaldırmaya yönelir. Zümre ve bireysel görev tanımlarını netleştirir, hedefleri ölçülebilir kılar ve iki temel mekanizmayı devreye sokar: koşullu ödül ("
+          },
+          {
+            "type": "text",
+            "text": "contingent reward",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ve istisnalarla yönetim ("
+          },
+          {
+            "type": "text",
+            "text": "management by exception",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "). Koşullu ödül kapsamında, yıl boyunca ders devamlılığını koruyan, proje yürüten veya ek sorumluluk üstlenen öğretmenlere takdir belgesi, öncelikli ders programı tercihi ya da mesleki gelişim destekleri gibi somut karşılıklar vaat edilir."
+          }
+        ],
+        "text": "Etkileşimci (transactional) liderlik, müdür ile öğretmenler arasındaki ilişkiyi açık ve yapılandırılmış bir karşılıklı alışveriş (exchange) zemini üzerine kurar. Bu modeli benimseyen okul müdürü, krizin ortasında önce belirsizliği ortadan kaldırmaya yönelir. Zümre ve bireysel görev tanımlarını netleştirir, hedefleri ölçülebilir kılar ve iki temel mekanizmayı devreye sokar: koşullu ödül (contingent reward) ve istisnalarla yönetim (management by exception). Koşullu ödül kapsamında, yıl boyunca ders devamlılığını koruyan, proje yürüten veya ek sorumluluk üstlenen öğretmenlere takdir belgesi, öncelikli ders programı tercihi ya da mesleki gelişim destekleri gibi somut karşılıklar vaat edilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İstisnalarla yönetim ise standartlardan sapma olmadığı sürece işleyişe dokunmayan, yalnızca performans belirlenen ölçütün altına düştüğünde devreye giren bir yaklaşımdır. Müdür bunu aktif biçimde sürekli devamsızlık kayıtlarını izleyip erken uyarı ve düzeltici önlem alarak uygulayabileceği gibi, pasif biçimde ancak sorun şikâyete veya krize dönüştüğünde disiplin yaptırımı uygulayarak da işletebilir. Bu yaklaşım, kuralların ve rutinlerin dağıldığı bir okulda kısa vadede düzen ve öngörülebilirlik sağlar; ancak yalnızca dışsal ödül ve yaptırım alışverişine dayandığı için öğretmenlerin yaratıcılığını ve derin kurumsal bağlılığını beslemekte yetersiz kalır."
+          }
+        ],
+        "text": "İstisnalarla yönetim ise standartlardan sapma olmadığı sürece işleyişe dokunmayan, yalnızca performans belirlenen ölçütün altına düştüğünde devreye giren bir yaklaşımdır. Müdür bunu aktif biçimde sürekli devamsızlık kayıtlarını izleyip erken uyarı ve düzeltici önlem alarak uygulayabileceği gibi, pasif biçimde ancak sorun şikâyete veya krize dönüştüğünde disiplin yaptırımı uygulayarak da işletebilir. Bu yaklaşım, kuralların ve rutinlerin dağıldığı bir okulda kısa vadede düzen ve öngörülebilirlik sağlar; ancak yalnızca dışsal ödül ve yaptırım alışverişine dayandığı için öğretmenlerin yaratıcılığını ve derin kurumsal bağlılığını beslemekte yetersiz kalır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dönüşümcü Müdür: 4I Boyutuyla Ortak Vizyon İnşası"
+          }
+        ],
+        "text": "Dönüşümcü Müdür: 4I Boyutuyla Ortak Vizyon İnşası"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "James McGregor Burns (1978) tarafından temellendirilen ve Bernard Bass (1985) tarafından geliştirilen Dönüşümcü ("
+          },
+          {
+            "type": "text",
+            "text": "transformational",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") liderlik, lider ile izleyici arasındaki ilişkiyi basit bir al-ver dengesinin ötesine taşıyarak ortak bir vizyon, değer ve etik zemin üzerinde her iki tarafın da güdülenmesini ve ahlaki düzeyini yükseltmeyi amaçlar. Vakamızdaki okul müdürü bu modeli uyguladığında, öğretmenlerin yalnızca görevlerini yapmalarını değil, yaptıkları işin anlamına yeniden inanmalarını hedefler ve Bass'ın tanımladığı dört boyutu ("
+          },
+          {
+            "type": "text",
+            "text": "4I",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") eşzamanlı olarak harekete geçirir."
+          }
+        ],
+        "text": "James McGregor Burns (1978) tarafından temellendirilen ve Bernard Bass (1985) tarafından geliştirilen Dönüşümcü (transformational) liderlik, lider ile izleyici arasındaki ilişkiyi basit bir al-ver dengesinin ötesine taşıyarak ortak bir vizyon, değer ve etik zemin üzerinde her iki tarafın da güdülenmesini ve ahlaki düzeyini yükseltmeyi amaçlar. Vakamızdaki okul müdürü bu modeli uyguladığında, öğretmenlerin yalnızca görevlerini yapmalarını değil, yaptıkları işin anlamına yeniden inanmalarını hedefler ve Bass'ın tanımladığı dört boyutu (4I) eşzamanlı olarak harekete geçirir."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İdealize Etki (Idealized Influence): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Müdür \"söylediğini yapan\" etik bir rol model olarak öne çıkar; kendi konforundan önce kurum yararını gözetir ve tutarlı davranışlarıyla öğretmenlerin güven ve saygısını kazanır."
+              }
+            ],
+            "text": "İdealize Etki (Idealized Influence): Müdür \"söylediğini yapan\" etik bir rol model olarak öne çıkar; kendi konforundan önce kurum yararını gözetir ve tutarlı davranışlarıyla öğretmenlerin güven ve saygısını kazanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlham Verici Güdüleme (Inspirational Motivation): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Evrak ve raporların gölgesindeki okula yeniden anlamlı bir gelecek vizyonu sunar; yüksek ama ulaşılabilir hedefler etrafında ortak bir coşku yaratır."
+              }
+            ],
+            "text": "İlham Verici Güdüleme (Inspirational Motivation): Evrak ve raporların gölgesindeki okula yeniden anlamlı bir gelecek vizyonu sunar; yüksek ama ulaşılabilir hedefler etrafında ortak bir coşku yaratır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Entelektüel Uyarım (Intellectual Stimulation): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kronik devamsızlık ve yorgunluk sorununa eski alışkanlıklarla yaklaşmak yerine, öğretmenleri mevcut kalıpları sorgulamaya ve araştırmaya dayalı yaratıcı sınıf çözümleri üretmeye davet eder."
+              }
+            ],
+            "text": "Entelektüel Uyarım (Intellectual Stimulation): Kronik devamsızlık ve yorgunluk sorununa eski alışkanlıklarla yaklaşmak yerine, öğretmenleri mevcut kalıpları sorgulamaya ve araştırmaya dayalı yaratıcı sınıf çözümleri üretmeye davet eder.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bireyselleştirilmiş İlgi (Individualized Consideration): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretmenleri tek tip bir kalabalık olarak görmez; her birinin mesleki gelişim ihtiyacını ve güçlü yanlarını ayrı bir birey olarak gözeterek mentorluk ve gelişim alanı sunar."
+              }
+            ],
+            "text": "Bireyselleştirilmiş İlgi (Individualized Consideration): Öğretmenleri tek tip bir kalabalık olarak görmez; her birinin mesleki gelişim ihtiyacını ve güçlü yanlarını ayrı bir birey olarak gözeterek mentorluk ve gelişim alanı sunar.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Durumsal Müdür: Hazırbulunuşluğa Göre Esneyen Yönetim"
+          }
+        ],
+        "text": "Durumsal Müdür: Hazırbulunuşluğa Göre Esneyen Yönetim"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hersey ve Blanchard'ın geliştirdiği Durumsal Liderlik modeline göre her durumda geçerli tek bir \"en iyi\" liderlik tarzı yoktur; etkili okul müdürü, karşısındaki öğretmenin belirli bir görevdeki "
+          },
+          {
+            "type": "text",
+            "text": "yetkinlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "bağlılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (hazırbulunuşluk) düzeyine göre kendi davranış stilini esnetebilen yöneticidir. Vakamızdaki okulda tüm öğretmenlerin aynı nedenle motivasyonunu kaybetmediğini varsayalım. Durumsal bir müdür, tüm öğretmenler odasına aynı konuşmayı yapmak yerine stratejisini dört farklı stile göre farklılaştırır."
+          }
+        ],
+        "text": "Hersey ve Blanchard'ın geliştirdiği Durumsal Liderlik modeline göre her durumda geçerli tek bir \"en iyi\" liderlik tarzı yoktur; etkili okul müdürü, karşısındaki öğretmenin belirli bir görevdeki yetkinlik ve bağlılık (hazırbulunuşluk) düzeyine göre kendi davranış stilini esnetebilen yöneticidir. Vakamızdaki okulda tüm öğretmenlerin aynı nedenle motivasyonunu kaybetmediğini varsayalım. Durumsal bir müdür, tüm öğretmenler odasına aynı konuşmayı yapmak yerine stratejisini dört farklı stile göre farklılaştırır."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yönlendirme (Directing): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yetkinliği düşük ama öğrenmeye hevesli yeni öğretmene net beklentiler ve adım adım yönergeler sunar."
+              }
+            ],
+            "text": "Yönlendirme (Directing): Yetkinliği düşük ama öğrenmeye hevesli yeni öğretmene net beklentiler ve adım adım yönergeler sunar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Koçluk (Coaching): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Temel becerileri edinmiş ancak ilk zorluklarda hevesi kırılmış öğretmene hem teknik geri bildirim hem duygusal cesaretlendirme sağlar."
+              }
+            ],
+            "text": "Koçluk (Coaching): Temel becerileri edinmiş ancak ilk zorluklarda hevesi kırılmış öğretmene hem teknik geri bildirim hem duygusal cesaretlendirme sağlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Destekleme (Supporting): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yeterli mesleki bilgiye sahip fakat okul iklimi nedeniyle isteği veya özgüveni zedelenmiş deneyimli öğretmeni talimatlara boğmadan kararlara ortak eder."
+              }
+            ],
+            "text": "Destekleme (Supporting): Yeterli mesleki bilgiye sahip fakat okul iklimi nedeniyle isteği veya özgüveni zedelenmiş deneyimli öğretmeni talimatlara boğmadan kararlara ortak eder.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yetki Devretme (Delegating): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hem yetkin hem de bağlılığı yüksek kıdemli zümre başkanına yeni bir öğrenme projesini yönetmesi için tam alan ve özerklik tanır."
+              }
+            ],
+            "text": "Yetki Devretme (Delegating): Hem yetkin hem de bağlılığı yüksek kıdemli zümre başkanına yeni bir öğrenme projesini yönetmesi için tam alan ve özerklik tanır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretimsel Müdür: İdari Evraktan Öğrenme Kültürüne"
+          }
+        ],
+        "text": "Öğretimsel Müdür: İdari Evraktan Öğrenme Kültürüne"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tarihsel olarak okul müdürlerinden beklenen görevler; bina bakımını denetlemek, öğrenci güvenliğini sağlamak, servis çizelgelerini düzenlemek ve üst makamlardan gelen genelgeleri uygulamaktan ibaretti. Ancak 1980'lerden itibaren güçlenen Öğretimsel Liderlik ("
+          },
+          {
+            "type": "text",
+            "text": "Instructional Leadership",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") modeli, müdürün asıl ve en etkili işinin bürokratik evrak yönetimi değil, okuldaki öğretme ve öğrenme niteliğini doğrudan geliştirmek olduğunu savunur. Öğretimsel liderlik odaklı bir okul müdürü, vakamızdaki öğretmenlerin neden tükendiğini anlamak için doğrudan sınıflara ve öğretim süreçlerine bakar: öğretmenler müfredat baskısı altında yalnız mı bırakılmıştır, materyal veya ölçme-değerlendirme desteğinden yoksun mudurlar?"
+          }
+        ],
+        "text": "Tarihsel olarak okul müdürlerinden beklenen görevler; bina bakımını denetlemek, öğrenci güvenliğini sağlamak, servis çizelgelerini düzenlemek ve üst makamlardan gelen genelgeleri uygulamaktan ibaretti. Ancak 1980'lerden itibaren güçlenen Öğretimsel Liderlik (Instructional Leadership) modeli, müdürün asıl ve en etkili işinin bürokratik evrak yönetimi değil, okuldaki öğretme ve öğrenme niteliğini doğrudan geliştirmek olduğunu savunur. Öğretimsel liderlik odaklı bir okul müdürü, vakamızdaki öğretmenlerin neden tükendiğini anlamak için doğrudan sınıflara ve öğretim süreçlerine bakar: öğretmenler müfredat baskısı altında yalnız mı bırakılmıştır, materyal veya ölçme-değerlendirme desteğinden yoksun mudurlar?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu müdür, zamanının büyük kısmını idari işlere gömmek yerine ders programlarını öğrenme kültürüne göre yeniden düzenler, öğretimsel kaynakları sınıfların ihtiyaçlarına yönlendirir ve sürekli mesleki gelişim fırsatları kurar. Ancak Haim Shaked ve çağdaş araştırmacıların vurguladığı üzere, tek bir müdürün tüm akademik branşlarda uzmanlaşması ve her öğretmene tek başına rehberlik etmesi mümkün değildir. Bu nedenle çağdaş öğretimsel lider müdür, bu rolü tekeline almaz; okuldaki "
+          },
+          {
+            "type": "text",
+            "text": "orta kademe liderleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (zümre ve bölüm başkanlarını) gerçek birer öğretimsel lider olarak yetiştirir ve yetkilendirir. Zümre başkanlarının öğretmenlere yeni öğretim stratejileri ve kaynaklar sunmasını, müfredatı birlikte tasarlamalarını, sınıf içi uygulamalar için mentorluk yapmalarını ve öğrenci gelişimini ortaklaşa değerlendirmelerini bekler. Böylece müdür hem kendi üzerindeki yoğun yönetsel yükü hafifletir hem de öğretmenler odasını yeniden canlı bir öğrenme topluluğuna dönüştürür."
+          }
+        ],
+        "text": "Bu müdür, zamanının büyük kısmını idari işlere gömmek yerine ders programlarını öğrenme kültürüne göre yeniden düzenler, öğretimsel kaynakları sınıfların ihtiyaçlarına yönlendirir ve sürekli mesleki gelişim fırsatları kurar. Ancak Haim Shaked ve çağdaş araştırmacıların vurguladığı üzere, tek bir müdürün tüm akademik branşlarda uzmanlaşması ve her öğretmene tek başına rehberlik etmesi mümkün değildir. Bu nedenle çağdaş öğretimsel lider müdür, bu rolü tekeline almaz; okuldaki orta kademe liderleri (zümre ve bölüm başkanlarını) gerçek birer öğretimsel lider olarak yetiştirir ve yetkilendirir. Zümre başkanlarının öğretmenlere yeni öğretim stratejileri ve kaynaklar sunmasını, müfredatı birlikte tasarlamalarını, sınıf içi uygulamalar için mentorluk yapmalarını ve öğrenci gelişimini ortaklaşa değerlendirmelerini bekler. Böylece müdür hem kendi üzerindeki yoğun yönetsel yükü hafifletir hem de öğretmenler odasını yeniden canlı bir öğrenme topluluğuna dönüştürür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu dört modelin aynı okul krizine verdiği yanıtlar karşılaştırıldığında ortaya belirgin bir stratejik ayrım çıkar: Etkileşimci müdür ödül ve kural netliğiyle hızlı ama dışsal bir düzen kurarken, Dönüşümcü müdür ortak bir vizyon ve etik örneklikle içsel bağlılığı yeniden inşa eder; Durumsal müdür her öğretmenin yetkinlik ve bağlılık düzeyine göre esneyerek bireysel tıkanıklıkları açarken, Öğretimsel müdür doğrudan sınıf içi öğretimi ve zümre iş birliğini merkeze alarak mesleki tatmini canlandırır."
+          }
+        ],
+        "text": "Bu dört modelin aynı okul krizine verdiği yanıtlar karşılaştırıldığında ortaya belirgin bir stratejik ayrım çıkar: Etkileşimci müdür ödül ve kural netliğiyle hızlı ama dışsal bir düzen kurarken, Dönüşümcü müdür ortak bir vizyon ve etik örneklikle içsel bağlılığı yeniden inşa eder; Durumsal müdür her öğretmenin yetkinlik ve bağlılık düzeyine göre esneyerek bireysel tıkanıklıkları açarken, Öğretimsel müdür doğrudan sınıf içi öğretimi ve zümre iş birliğini merkeze alarak mesleki tatmini canlandırır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-1-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kuramların Eleştirel Hesaplaşması: Gerilimler, Ayrımlar ve Tuzaklar"
+          }
+        ],
+        "text": "Kuramların Eleştirel Hesaplaşması: Gerilimler, Ayrımlar ve Tuzaklar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Örgüt kuramlarını ve liderlik modellerini tek tek tanımak kadar, bunların birbirine yönelttiği eleştirileri, aralarındaki ince sınırları ve uygulamada doğurabileceği tuzakları görmek de kritik önem taşır. Hiçbir kuram kendi başına kusursuz bir reçete sunmaz; her biri bir sorunu çözerken başka bir kör nokta üretme riski taşır."
+          }
+        ],
+        "text": "Örgüt kuramlarını ve liderlik modellerini tek tek tanımak kadar, bunların birbirine yönelttiği eleştirileri, aralarındaki ince sınırları ve uygulamada doğurabileceği tuzakları görmek de kritik önem taşır. Hiçbir kuram kendi başına kusursuz bir reçete sunmaz; her biri bir sorunu çözerken başka bir kör nokta üretme riski taşır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"İnsansız Örgüt\" ile \"Örgütsüz İnsan\" Arasındaki Sarkaç"
+          }
+        ],
+        "text": "\"İnsansız Örgüt\" ile \"Örgütsüz İnsan\" Arasındaki Sarkaç"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yönetim düşüncesinin ilk iki büyük akımı arasındaki gerilim, alanyazında çarpıcı bir karşıtlıkla özetlenir: Klasik yaklaşım "
+          },
+          {
+            "type": "text",
+            "text": "\"insansız örgüt\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", İnsan İlişkileri yaklaşımı ise "
+          },
+          {
+            "type": "text",
+            "text": "\"örgütsüz insan\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " üretme eğilimindedir. Taylor, Fayol ve Weber'in kurduğu klasik çerçeve, örgütü verimli, rasyonel ve keyfilikten uzak tutma iddiasındayken insanın psikolojik gereksinimlerini, informal grup bağlarını ve duygu dünyasını neredeyse tamamen paranteze alır; insanı bir makinenin değiştirilebilir dişlisine indirgeyerek mekanik davranışlara ve yabancılaşmaya yol açar. Üstelik Taylor'ın tekil işçi düzeyine, Fayol'un ise tepe yönetime odaklanan katı uygulamaları öğretmen özerkliğini daraltabilir. Nitekim Fayol'un ilkeleri üzerine yapılan güncel değerlendirmeler bile bu ilkelerin katı merkeziyetçi yapılarda değil, ancak yerel inisiyatif ve adem-i merkeziyetçi esneklikle birleştiğinde anlamlı kalabildiğini göstermektedir."
+          }
+        ],
+        "text": "Yönetim düşüncesinin ilk iki büyük akımı arasındaki gerilim, alanyazında çarpıcı bir karşıtlıkla özetlenir: Klasik yaklaşım \"insansız örgüt\", İnsan İlişkileri yaklaşımı ise \"örgütsüz insan\" üretme eğilimindedir. Taylor, Fayol ve Weber'in kurduğu klasik çerçeve, örgütü verimli, rasyonel ve keyfilikten uzak tutma iddiasındayken insanın psikolojik gereksinimlerini, informal grup bağlarını ve duygu dünyasını neredeyse tamamen paranteze alır; insanı bir makinenin değiştirilebilir dişlisine indirgeyerek mekanik davranışlara ve yabancılaşmaya yol açar. Üstelik Taylor'ın tekil işçi düzeyine, Fayol'un ise tepe yönetime odaklanan katı uygulamaları öğretmen özerkliğini daraltabilir. Nitekim Fayol'un ilkeleri üzerine yapılan güncel değerlendirmeler bile bu ilkelerin katı merkeziyetçi yapılarda değil, ancak yerel inisiyatif ve adem-i merkeziyetçi esneklikle birleştiğinde anlamlı kalabildiğini göstermektedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Buna tepki olarak doğan İnsan İlişkileri yaklaşımı ise sarkacı tam karşı uca savurma riski taşır. Çalışanların sosyal ihtiyaçlarına, iletişime ve grup uyumuna aşırı odaklanırken, kurumun formal yapısını, hesap verebilirliği ve temel eğitim hedeflerini geri plana itebilir. Daha da önemlisi, eleştirmenlerin dikkat çektiği üzere İnsan İlişkileri yaklaşımı zamanla gerçek bir demokratik katılımdan ziyade, yöneticilerin çalışanları \"dostça davranarak manipüle ettiği\" yumuşak bir ikna tekniğine dönüşme tehlikesi barındırır."
+          }
+        ],
+        "text": "Buna tepki olarak doğan İnsan İlişkileri yaklaşımı ise sarkacı tam karşı uca savurma riski taşır. Çalışanların sosyal ihtiyaçlarına, iletişime ve grup uyumuna aşırı odaklanırken, kurumun formal yapısını, hesap verebilirliği ve temel eğitim hedeflerini geri plana itebilir. Daha da önemlisi, eleştirmenlerin dikkat çektiği üzere İnsan İlişkileri yaklaşımı zamanla gerçek bir demokratik katılımdan ziyade, yöneticilerin çalışanları \"dostça davranarak manipüle ettiği\" yumuşak bir ikna tekniğine dönüşme tehlikesi barındırır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Davranışçı ve Açık Sistem yaklaşımları bu iki ucu bütünleştirmeye çalışsa da sistem perspektifinin kendisi de eleştiriden muaf değildir: Çok fazla değişkeni aynı anda ele aldığı için pratik çözüm arayan yöneticilere karmaşık görünebilir ve daha derinde, örgütü mutlaka \"uyum ve denge içinde tutulması gereken bir bütün\" olarak tanımlayan sistem dili, yöneticileri sistemin meşru koruyucuları konumuna yerleştirirken, çalışanların haklı itirazlarını veya çatışmaları \"sistem dengesini bozan işlevsizlikler\" olarak damgalama ve teknik uzmanlık jargonuyla öğretmen deneyimini marjinalleştirme riski taşır."
+          }
+        ],
+        "text": "Davranışçı ve Açık Sistem yaklaşımları bu iki ucu bütünleştirmeye çalışsa da sistem perspektifinin kendisi de eleştiriden muaf değildir: Çok fazla değişkeni aynı anda ele aldığı için pratik çözüm arayan yöneticilere karmaşık görünebilir ve daha derinde, örgütü mutlaka \"uyum ve denge içinde tutulması gereken bir bütün\" olarak tanımlayan sistem dili, yöneticileri sistemin meşru koruyucuları konumuna yerleştirirken, çalışanların haklı itirazlarını veya çatışmaları \"sistem dengesini bozan işlevsizlikler\" olarak damgalama ve teknik uzmanlık jargonuyla öğretmen deneyimini marjinalleştirme riski taşır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yönetsel Liderlik ile Öğretimsel Liderlik Ayrımı"
+          }
+        ],
+        "text": "Yönetsel Liderlik ile Öğretimsel Liderlik Ayrımı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul liderliği tartışmalarında sıklıkla birbirine karşıt kutuplar gibi sunulan bir diğer ikili, "
+          },
+          {
+            "type": "text",
+            "text": "yönetsel (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "managerial",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") liderlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "öğretimsel (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "instructional",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") liderlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "tir. Yönetsel liderlik, hiyerarşik yapı içinde dışarıdan veya üst makamlardan gelen yönergeleri uygulamaya, bütçeyi, bina düzenini, güvenliği ve günlük işleyişi aksatmadan sürdürmeye odaklanır. Öğretimsel liderlik ise okulun yönünü ve amacını öğretim kalitesine ve öğrenci başarısına sabitler. Özellikle merkeziyetçi eğitim sistemlerinde okul müdürleri, yerel inisiyatif alanlarının dar olması nedeniyle ister istemez yönetsel liderlik rolüne sıkışabilmektedir."
+          }
+        ],
+        "text": "Okul liderliği tartışmalarında sıklıkla birbirine karşıt kutuplar gibi sunulan bir diğer ikili, yönetsel (managerial) liderlik ile öğretimsel (instructional) liderliktir. Yönetsel liderlik, hiyerarşik yapı içinde dışarıdan veya üst makamlardan gelen yönergeleri uygulamaya, bütçeyi, bina düzenini, güvenliği ve günlük işleyişi aksatmadan sürdürmeye odaklanır. Öğretimsel liderlik ise okulun yönünü ve amacını öğretim kalitesine ve öğrenci başarısına sabitler. Özellikle merkeziyetçi eğitim sistemlerinde okul müdürleri, yerel inisiyatif alanlarının dar olması nedeniyle ister istemez yönetsel liderlik rolüne sıkışabilmektedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak Tony Bush'un (2011) isabetle uyardığı gibi, yönetsel liderliği \"teknokratik ve sınırlı\" diyerek tamamen dışlamak büyük bir hatadır. Başarılı bir okul için değer ve vizyon temelli liderlik ne kadar gerekliyse, o vizyonun sahada somut olarak uygulanmasını sağlayan güçlü bir yönetim de o kadar vazgeçilmezdir. Bush'un formülasyonuyla, "
+          },
+          {
+            "type": "text",
+            "text": "vizyonsuz yönetim \"yönetselcilik\" (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "managerialism",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") üretip okulu ruhsuz bir evrak kurumuna çevirirken; etkili bir yönetim ve uygulama olmadan kurulan vizyon da yalnızca hayal kırıklığına yol açar.",
+            "bold": true
+          }
+        ],
+        "text": "Ancak Tony Bush'un (2011) isabetle uyardığı gibi, yönetsel liderliği \"teknokratik ve sınırlı\" diyerek tamamen dışlamak büyük bir hatadır. Başarılı bir okul için değer ve vizyon temelli liderlik ne kadar gerekliyse, o vizyonun sahada somut olarak uygulanmasını sağlayan güçlü bir yönetim de o kadar vazgeçilmezdir. Bush'un formülasyonuyla, vizyonsuz yönetim \"yönetselcilik\" (managerialism) üretip okulu ruhsuz bir evrak kurumuna çevirirken; etkili bir yönetim ve uygulama olmadan kurulan vizyon da yalnızca hayal kırıklığına yol açar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öte yandan öğretimsel liderlik modelinin kendisi de zamanla iki önemli zayıflığı nedeniyle eleştirilmiş ve güncellenmiştir. İlk olarak model başlangıçta \"öğretme\" eylemine aşırı odaklanıp \"öğrenme\" sürecini yeterince merkeze almadığı için eleştirilmiş ve zamanla "
+          },
+          {
+            "type": "text",
+            "text": "\"öğrenme için liderlik\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "leadership for learning",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") anlayışına doğru evrilmiştir. İkinci olarak ise yalnızca tek başına okul müdürünün \"ne yapılacağını\" belirleyen yönlendirici bir figür olarak görülmesinin yetersizliği anlaşılmış; bu durum "
+          },
+          {
+            "type": "text",
+            "text": "dağıtılmış öğretimsel liderlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve öğretmen liderliği yaklaşımlarının önünü açmıştır."
+          }
+        ],
+        "text": "Öte yandan öğretimsel liderlik modelinin kendisi de zamanla iki önemli zayıflığı nedeniyle eleştirilmiş ve güncellenmiştir. İlk olarak model başlangıçta \"öğretme\" eylemine aşırı odaklanıp \"öğrenme\" sürecini yeterince merkeze almadığı için eleştirilmiş ve zamanla \"öğrenme için liderlik\" (leadership for learning) anlayışına doğru evrilmiştir. İkinci olarak ise yalnızca tek başına okul müdürünün \"ne yapılacağını\" belirleyen yönlendirici bir figür olarak görülmesinin yetersizliği anlaşılmış; bu durum dağıtılmış öğretimsel liderlik ve öğretmen liderliği yaklaşımlarının önünü açmıştır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-1-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dönüşümcü Liderliğin \"Kahraman Lider\" Tuzağı ve İdeolojik Riskleri"
+          }
+        ],
+        "text": "Dönüşümcü Liderliğin \"Kahraman Lider\" Tuzağı ve İdeolojik Riskleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çağdaş eğitim yönetimi literatüründe büyük bir popülarite kazanan Dönüşümcü Liderlik de ciddi kuramsal ve pratik eleştirilerle karşı karşıyadır. Peter Northouse ve alan araştırmacılarının özetlediği üzere, dönüşümcü liderlik kavramı net bir kavramsal sınırdan yoksun olmakla, ölçümünde tek bir araca (Çok Faktörlü Liderlik Anketi – MLQ) aşırı yaslanmakla ve aslında liderin kişilik özelliklerine odaklanan eski Özellikler Kuramına geri dönmekle eleştirilir. Fakat okul yönetimi açısından çok daha yakıcı iki eleştiri vardır."
+          }
+        ],
+        "text": "Çağdaş eğitim yönetimi literatüründe büyük bir popülarite kazanan Dönüşümcü Liderlik de ciddi kuramsal ve pratik eleştirilerle karşı karşıyadır. Peter Northouse ve alan araştırmacılarının özetlediği üzere, dönüşümcü liderlik kavramı net bir kavramsal sınırdan yoksun olmakla, ölçümünde tek bir araca (Çok Faktörlü Liderlik Anketi – MLQ) aşırı yaslanmakla ve aslında liderin kişilik özelliklerine odaklanan eski Özellikler Kuramına geri dönmekle eleştirilir. Fakat okul yönetimi açısından çok daha yakıcı iki eleştiri vardır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Birincisi, dönüşümcü liderliğin "
+          },
+          {
+            "type": "text",
+            "text": "\"kahraman liderlik\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "heroic leadership",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") mitini besleyen elitist ve antidemokratik bir yapıya kayma riskidir. Tüm dönüşümün merkezine karizmatik, vizyon sahibi tek bir lideri yerleştirmek, örgütteki öğretmenlerin ve diğer paydaşların kendi sesini, kolektif aklını ve yapısal güç dengelerini gölgede bırakabilir. İkincisi ise özellikle Kenneth Leithwood ve Tony Bush çizgisindeki çalışmaların altını çizdiği politik-ideolojik risktir: Dönüşümcü liderlik dili, okulda gerçekten tabandan gelen özgür bir vizyon yaratmak yerine, liderin kendi belirlediği amaçlara öğretmenleri uymaya zorlayan "
+          },
+          {
+            "type": "text",
+            "text": "ince bir manipülasyon ve kontrol aracına",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " dönüşebilir. Dahası, merkeziyetçi sistemlerde \"dönüşüm\" ve \"ortak vizyon\" söylemi, okulun kendi özgün hedeflerini üretmek için değil, üst otoriteler tarafından belirlenmiş merkezi politikaları öğretmenlere benimsetip uygulatmak için bir ikna mekanizması olarak kullanılabilir."
+          }
+        ],
+        "text": "Birincisi, dönüşümcü liderliğin \"kahraman liderlik\" (heroic leadership) mitini besleyen elitist ve antidemokratik bir yapıya kayma riskidir. Tüm dönüşümün merkezine karizmatik, vizyon sahibi tek bir lideri yerleştirmek, örgütteki öğretmenlerin ve diğer paydaşların kendi sesini, kolektif aklını ve yapısal güç dengelerini gölgede bırakabilir. İkincisi ise özellikle Kenneth Leithwood ve Tony Bush çizgisindeki çalışmaların altını çizdiği politik-ideolojik risktir: Dönüşümcü liderlik dili, okulda gerçekten tabandan gelen özgür bir vizyon yaratmak yerine, liderin kendi belirlediği amaçlara öğretmenleri uymaya zorlayan ince bir manipülasyon ve kontrol aracına dönüşebilir. Dahası, merkeziyetçi sistemlerde \"dönüşüm\" ve \"ortak vizyon\" söylemi, okulun kendi özgün hedeflerini üretmek için değil, üst otoriteler tarafından belirlenmiş merkezi politikaları öğretmenlere benimsetip uygulatmak için bir ikna mekanizması olarak kullanılabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sonuç olarak, hiçbir tekil örgüt kuramı ya da liderlik modeli modern bir okulun karmaşık gerçekliğini tek başına çözmeye yetmez. Klasiklerin düzen ve netlik ihtiyacını, İnsan İlişkilerinin güven ve iletişim zeminini, Açık Sistemin çevre ve dönüt duyarlılığını; Etkileşimci modelin öngörülebilirliğini, Durumsal liderliğin esnekliğini, Öğretimsel liderliğin sınıf odağını ve Dönüşümcü liderliğin vizyoner enerjisini tek bir \"kahraman liderin\" omuzlarına yığmak yerine, yetkiyi öğretmenlere ve zümrelere dağıtan, etik ve bağlama duyarlı bir sentez kurmak gerekir."
+          }
+        ],
+        "text": "Sonuç olarak, hiçbir tekil örgüt kuramı ya da liderlik modeli modern bir okulun karmaşık gerçekliğini tek başına çözmeye yetmez. Klasiklerin düzen ve netlik ihtiyacını, İnsan İlişkilerinin güven ve iletişim zeminini, Açık Sistemin çevre ve dönüt duyarlılığını; Etkileşimci modelin öngörülebilirliğini, Durumsal liderliğin esnekliğini, Öğretimsel liderliğin sınıf odağını ve Dönüşümcü liderliğin vizyoner enerjisini tek bir \"kahraman liderin\" omuzlarına yığmak yerine, yetkiyi öğretmenlere ve zümrelere dağıtan, etik ve bağlama duyarlı bir sentez kurmak gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-1-h-15",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Taylor (1911) vs. Fayol (1916): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İkisi de klasik yaklaşımdır. Taylor alt/operasyonel düzeyde tekil görevin verimliliğine; Fayol tepe yönetime, 5 sürece (PODCC) ve 14 evrensel ilkeye odaklanır."
+              }
+            ],
+            "text": "Taylor (1911) vs. Fayol (1916): İkisi de klasik yaklaşımdır. Taylor alt/operasyonel düzeyde tekil görevin verimliliğine; Fayol tepe yönetime, 5 sürece (PODCC) ve 14 evrensel ilkeye odaklanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Klasik vs. İnsan İlişkileri: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sınavda klasik yaklaşım “insansız örgüt” (yapı, kural, liyakat), İnsan İlişkileri ise “örgütsüz insan” (informal grup, iletişim, aidiyet) olarak ayırt edilir."
+              }
+            ],
+            "text": "Klasik vs. İnsan İlişkileri: Sınavda klasik yaklaşım “insansız örgüt” (yapı, kural, liyakat), İnsan İlişkileri ise “örgütsüz insan” (informal grup, iletişim, aidiyet) olarak ayırt edilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hawthorne Etkisi (1924–1932): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Fiziksel koşullardan (ışık) bağımsız olarak çalışanların gözlemlendiklerini ve önemsendiklerini hissetmeleriyle verimliliğin artmasıdır."
+              }
+            ],
+            "text": "Hawthorne Etkisi (1924–1932): Fiziksel koşullardan (ışık) bağımsız olarak çalışanların gözlemlendiklerini ve önemsendiklerini hissetmeleriyle verimliliğin artmasıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "X Kuramı vs. Y Kuramı (McGregor): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "X çalışanı işten kaçan ve dış denetim bekleyen sayarken; Y sorumluluk alan, öz-denetim kurabilen ve işten doyum sağlayan varlık olarak görür."
+              }
+            ],
+            "text": "X Kuramı vs. Y Kuramı (McGregor): X çalışanı işten kaçan ve dış denetim bekleyen sayarken; Y sorumluluk alan, öz-denetim kurabilen ve işten doyum sağlayan varlık olarak görür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Etkileşimci vs. Dönüşümcü (4I) Liderlik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Etkileşimci ödül-ceza alışverişi ve istisnalarla yönetimle kısa vadeli düzen kurar; Dönüşümcü vizyon, etik örneklik ve entelektüel uyarımla içsel bağlılık yaratır."
+              }
+            ],
+            "text": "Etkileşimci vs. Dönüşümcü (4I) Liderlik: Etkileşimci ödül-ceza alışverişi ve istisnalarla yönetimle kısa vadeli düzen kurar; Dönüşümcü vizyon, etik örneklik ve entelektüel uyarımla içsel bağlılık yaratır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yönetsel vs. Öğretimsel Liderlik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yönetsel liderlik bina, evrak ve hiyerarşik yönerge uyumuna; Öğretimsel liderlik doğrudan öğrenme kültürüne, sınıf içi öğretime ve zümre liderliğine odaklanır."
+              }
+            ],
+            "text": "Yönetsel vs. Öğretimsel Liderlik: Yönetsel liderlik bina, evrak ve hiyerarşik yönerge uyumuna; Öğretimsel liderlik doğrudan öğrenme kültürüne, sınıf içi öğretime ve zümre liderliğine odaklanır.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

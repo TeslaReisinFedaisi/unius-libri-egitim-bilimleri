@@ -1,0 +1,4146 @@
+{
+  "id": "8.1",
+  "slug": "8-1",
+  "domainId": "8",
+  "sourceFile": "[MODÜL-8.1] Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı.docx",
+  "fullTitle": "Ünite 8.1: Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 8.1: Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı"
+    }
+  ],
+  "title": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+  "shortTitle": "Teknoloji Entegrasyonu ve Çoklu Ortam Kuramı",
+  "coreQuestion": "\"Teknoloji pedagoji ve bilişsel mimariyle nasıl birleşir?\"",
+  "matrixTheorists": "TPACK (Mishra & Koehler), SAMR (Puentedura), PICRAT (Kimmons vd.), ASSURE (Heinich vd.), CTML (Mayer)",
+  "matrixCriticalConcepts": "SAMR (\"sen ne yaptın?\") vs. PICRAT (\"öğrencin ne yaptı?\" – 3×3 matris); Creative = bilgi ürünü (artifact); dışsal yük (5 ilke) vs. asıl işleme yönetimi (3 ilke).",
+  "summaryExcerpt": "Bu ünite, dijital teknolojilerin eğitim ortamına yalnızca bir araç olarak değil, pedagojik ve bilişsel bir tasarım bileşeni olarak nasıl bütünleştirileceğini inceler. Öğretmenin sahip olması gereken bilgi türlerini tanımlayan TPACK çerçevesinden, teknolojinin görevi ve öğrenci…",
+  "wordCount": 1000,
+  "readingMinutes": 5,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 7,
+  "distinctionCount": 3,
+  "scenarioCount": 5,
+  "relatedUnitIds": [
+    "2.3",
+    "3.2",
+    "4.3",
+    "8.2"
+  ],
+  "sections": [
+    {
+      "id": "8-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, dijital teknolojilerin eğitim ortamına yalnızca bir araç olarak değil, "
+            },
+            {
+              "type": "text",
+              "text": "pedagojik ve bilişsel bir tasarım bileşeni",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " olarak nasıl bütünleştirileceğini inceler. Öğretmenin sahip olması gereken bilgi türlerini tanımlayan "
+            },
+            {
+              "type": "text",
+              "text": "TPACK",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " çerçevesinden, teknolojinin görevi ve öğrenci rolünü nasıl dönüştürdüğünü değerlendiren "
+            },
+            {
+              "type": "text",
+              "text": "SAMR",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "PICRAT",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " modellerine; ders içi medya entegrasyonu sağlayan "
+            },
+            {
+              "type": "text",
+              "text": "ASSURE",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " modelinden, çalışma belleği sınırlarına dayalı "
+            },
+            {
+              "type": "text",
+              "text": "Çoklu Ortam Öğrenme Kuramı'na (CTML – Richard Mayer)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " uzanan bütüncül bir tasarım dili kurar."
+            }
+          ],
+          "text": "Bu ünite, dijital teknolojilerin eğitim ortamına yalnızca bir araç olarak değil, pedagojik ve bilişsel bir tasarım bileşeni olarak nasıl bütünleştirileceğini inceler. Öğretmenin sahip olması gereken bilgi türlerini tanımlayan TPACK çerçevesinden, teknolojinin görevi ve öğrenci rolünü nasıl dönüştürdüğünü değerlendiren SAMR ve PICRAT modellerine; ders içi medya entegrasyonu sağlayan ASSURE modelinden, çalışma belleği sınırlarına dayalı Çoklu Ortam Öğrenme Kuramı'na (CTML – Richard Mayer) uzanan bütüncül bir tasarım dili kurar."
+        }
+      ]
+    },
+    {
+      "id": "8-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "TPACK (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Technological Pedagogical Content Knowledge",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Mishra ve Koehler (2006) tarafından geliştirilen; Teknoloji Bilgisi (TK), Pedagoji Bilgisi (PK) ve Alan Bilgisi (CK) ile bunların kesişimlerinden oluşan "
+            },
+            {
+              "type": "text",
+              "text": "7 bölgeli",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " öğretmen bilgi çerçevesidir."
+            }
+          ],
+          "text": "TPACK (Technological Pedagogical Content Knowledge): Mishra ve Koehler (2006) tarafından geliştirilen; Teknoloji Bilgisi (TK), Pedagoji Bilgisi (PK) ve Alan Bilgisi (CK) ile bunların kesişimlerinden oluşan 7 bölgeli öğretmen bilgi çerçevesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "SAMR Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Substitution, Augmentation, Modification, Redefinition",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ruben Puentedura (2006; 2010'larda yaygınlaşmıştır) tarafından oluşturulan; teknolojinin öğrenme görevini "
+            },
+            {
+              "type": "text",
+              "text": "yerine koyma (S)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "zenginleştirme (A)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (iyileştirme düzeyi) ile "
+            },
+            {
+              "type": "text",
+              "text": "değiştirme (M)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "yeniden tanımlama (R)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (dönüşüm düzeyi) şeklinde 4 basamakta inceleyen modeldir."
+            }
+          ],
+          "text": "SAMR Modeli (Substitution, Augmentation, Modification, Redefinition): Ruben Puentedura (2006; 2010'larda yaygınlaşmıştır) tarafından oluşturulan; teknolojinin öğrenme görevini yerine koyma (S) ve zenginleştirme (A) (iyileştirme düzeyi) ile değiştirme (M) ve yeniden tanımlama (R) (dönüşüm düzeyi) şeklinde 4 basamakta inceleyen modeldir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PICRAT Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Passive, Interactive, Creative / Replacement, Amplification, Transformation",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kimmons, Graham ve West (2020) tarafından geliştirilen; "
+            },
+            {
+              "type": "text",
+              "text": "PIC",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ekseninde öğrencinin teknolojiyle ilişkisini ("
+            },
+            {
+              "type": "text",
+              "text": "Pasif, Etkileşimli, Yaratıcı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), RAT ekseninde (Hughes, Thomas & Scharber, 2006) teknolojinin öğretmen pratiğine etkisini ("
+            },
+            {
+              "type": "text",
+              "text": "Yerine Koyma, Güçlendirme, Dönüştürme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") eşleştiren "
+            },
+            {
+              "type": "text",
+              "text": "3×3'lük yansıtıcı matris",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " modelidir."
+            }
+          ],
+          "text": "PICRAT Modeli (Passive, Interactive, Creative / Replacement, Amplification, Transformation): Kimmons, Graham ve West (2020) tarafından geliştirilen; PIC ekseninde öğrencinin teknolojiyle ilişkisini (Pasif, Etkileşimli, Yaratıcı), RAT ekseninde (Hughes, Thomas & Scharber, 2006) teknolojinin öğretmen pratiğine etkisini (Yerine Koyma, Güçlendirme, Dönüştürme) eşleştiren 3×3'lük yansıtıcı matris modelidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "ASSURE Modeli:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Heinich, Molenda, Russell ve Smaldino tarafından Gagné'nin 9 Öğretim Durumu'ndan beslenerek geliştirilen, teknoloji ve medyanın derse sistematik entegrasyonunu sağlayan 6 adımlı öğretim tasarımı modelidir ("
+            },
+            {
+              "type": "text",
+              "text": "Analyze learners, State objectives, Select methods/media, Utilize media, Require learner participation, Evaluate and revise",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "ASSURE Modeli: Heinich, Molenda, Russell ve Smaldino tarafından Gagné'nin 9 Öğretim Durumu'ndan beslenerek geliştirilen, teknoloji ve medyanın derse sistematik entegrasyonunu sağlayan 6 adımlı öğretim tasarımı modelidir (Analyze learners, State objectives, Select methods/media, Utilize media, Require learner participation, Evaluate and revise)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Çoklu Ortam Öğrenme Kuramı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Cognitive Theory of Multimedia Learning – CTML",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", Mayer):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Paivio'nun "
+            },
+            {
+              "type": "text",
+              "text": "İkili Kodlama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve Sweller'ın "
+            },
+            {
+              "type": "text",
+              "text": "Bilişsel Yük",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kuramlarını birleştirerek, insanların yalnızca sözcüklerden ziyade "
+            },
+            {
+              "type": "text",
+              "text": "sözcükler ve grafiklerden birlikte",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " daha derin öğrendiğini savunan ampirik ilkeler bütünüdür."
+            }
+          ],
+          "text": "Çoklu Ortam Öğrenme Kuramı (Cognitive Theory of Multimedia Learning – CTML, Mayer): Paivio'nun İkili Kodlama ve Sweller'ın Bilişsel Yük kuramlarını birleştirerek, insanların yalnızca sözcüklerden ziyade sözcükler ve grafiklerden birlikte daha derin öğrendiğini savunan ampirik ilkeler bütünüdür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dışsal İşlemeyi Azaltma İlkeleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Reducing Extraneous Processing",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Çalışma belleğini yoran gereksiz yükü düşürmek için Mayer'in tanımladığı 5 ilkedir: "
+            },
+            {
+              "type": "text",
+              "text": "Tutarlılık (Coherence), Gereksizlik (Redundancy), İşaretleme (Signaling), Uzamsal Yakınlık (Spatial Contiguity)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Zamansal Yakınlık (Temporal Contiguity)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Dışsal İşlemeyi Azaltma İlkeleri (Reducing Extraneous Processing): Çalışma belleğini yoran gereksiz yükü düşürmek için Mayer'in tanımladığı 5 ilkedir: Tutarlılık (Coherence), Gereksizlik (Redundancy), İşaretleme (Signaling), Uzamsal Yakınlık (Spatial Contiguity) ve Zamansal Yakınlık (Temporal Contiguity)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Asıl İşlemeyi Yönetme İlkeleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Managing Essential Processing",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Karmaşık içeriğin çalışma belleğini aşmasını önleyen 3 ilkedir: "
+            },
+            {
+              "type": "text",
+              "text": "Parçalama (Segmenting), Ön Eğitim (Pre-training)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Biçim/Kanal (Modality)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Asıl İşlemeyi Yönetme İlkeleri (Managing Essential Processing): Karmaşık içeriğin çalışma belleğini aşmasını önleyen 3 ilkedir: Parçalama (Segmenting), Ön Eğitim (Pre-training) ve Biçim/Kanal (Modality)."
+        }
+      ]
+    },
+    {
+      "id": "8-1-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Teknoloji Entegrasyonu Modellerinin Karşılaştırılması",
+              "bold": true
+            }
+          ],
+          "text": "A. Teknoloji Entegrasyonu Modellerinin Karşılaştırılması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Model & Öncüler",
+                  "bold": true
+                }
+              ],
+              "text": "Model & Öncüler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yapı & Odak Noktası",
+                  "bold": true
+                }
+              ],
+              "text": "Yapı & Odak Noktası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Basamaklar / Eksenler",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Basamaklar / Eksenler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Güçlü Yön / Sınırlılık",
+                  "bold": true
+                }
+              ],
+              "text": "Güçlü Yön / Sınırlılık"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "TPACK",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Mishra & Koehler, 2006)",
+                    "italic": true
+                  }
+                ],
+                "text": "TPACK (Mishra & Koehler, 2006)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "3 çember, 7 bölge:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Öğretmenin sahip olması gereken "
+                  },
+                  {
+                    "type": "text",
+                    "text": "bilgi yapısına",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " odaklanır."
+                  }
+                ],
+                "text": "3 çember, 7 bölge: Öğretmenin sahip olması gereken bilgi yapısına odaklanır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "TK, PK, CK, TPK, TCK, PCK ve merkezde "
+                  },
+                  {
+                    "type": "text",
+                    "text": "TPACK",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "TK, PK, CK, TPK, TCK, PCK ve merkezde TPACK."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen yetiştirme ve araştırma için güçlüdür; ancak doğrudan günlük ders planı değerlendirmede soyut kalabilir."
+                  }
+                ],
+                "text": "Öğretmen yetiştirme ve araştırma için güçlüdür; ancak doğrudan günlük ders planı değerlendirmede soyut kalabilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "SAMR (Puentedura, 2006/2010)"
+                  }
+                ],
+                "text": "SAMR (Puentedura, 2006/2010)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "4 basamaklı merdiven:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Teknolojinin "
+                  },
+                  {
+                    "type": "text",
+                    "text": "görevde",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " yarattığı değişime odaklanır."
+                  }
+                ],
+                "text": "4 basamaklı merdiven: Teknolojinin görevde yarattığı değişime odaklanır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İyileştirme: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Substitution, Augmentation",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Dönüşüm: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Modification, Redefinition",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "İyileştirme: Substitution, Augmentation Dönüşüm: Modification, Redefinition."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Teknoloji göreve ne katıyor?\" sorusunu popülerleştirmiştir; ancak "
+                  },
+                  {
+                    "type": "text",
+                    "text": "öğrenci rolünü ölçmez",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve A–M ile M–R sınırları tartışmalıdır."
+                  }
+                ],
+                "text": "\"Teknoloji göreve ne katıyor?\" sorusunu popülerleştirmiştir; ancak öğrenci rolünü ölçmez ve A–M ile M–R sınırları tartışmalıdır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "PICRAT",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Kimmons, Graham & West, 2020)",
+                    "italic": true
+                  }
+                ],
+                "text": "PICRAT (Kimmons, Graham & West, 2020)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "3×3'lük 2 boyutlu matris:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Hem "
+                  },
+                  {
+                    "type": "text",
+                    "text": "öğrenciyi (PIC)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " hem "
+                  },
+                  {
+                    "type": "text",
+                    "text": "öğretmen pratiğini (RAT)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " değerlendirir."
+                  }
+                ],
+                "text": "3×3'lük 2 boyutlu matris: Hem öğrenciyi (PIC) hem öğretmen pratiğini (RAT) değerlendirir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "PIC:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Passive, Interactive, Creative "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(bilgi ürünü oluşturma)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "RAT:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Replace, Amplify, Transform."
+                  }
+                ],
+                "text": "PIC: Passive, Interactive, Creative (bilgi ürünü oluşturma) RAT: Replace, Amplify, Transform."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "SAMR'daki A ve M'yi "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Amplify",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " altında birleştirerek belirsizliği azaltır; sol alttaki (PR) uygulamaları \"başarısızlık\" olarak yargılamaz, yansıtıcı araç sunar."
+                  }
+                ],
+                "text": "SAMR'daki A ve M'yi Amplify altında birleştirerek belirsizliği azaltır; sol alttaki (PR) uygulamaları \"başarısızlık\" olarak yargılamaz, yansıtıcı araç sunar."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "ASSURE",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Heinich vd.)",
+                    "italic": true
+                  }
+                ],
+                "text": "ASSURE (Heinich vd.)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6 adımlı ders tasarım döngüsü:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Medya ve teknolojinin derse entegrasyon planıdır."
+                  }
+                ],
+                "text": "6 adımlı ders tasarım döngüsü: Medya ve teknolojinin derse entegrasyon planıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "A (Öğrenci analizi) → S (Hedefler) → S (Yöntem/medya seçimi) → U (Kullanma) → R (Katılım) → E (Değerlendirme/revizyon)."
+                  }
+                ],
+                "text": "A (Öğrenci analizi) → S (Hedefler) → S (Yöntem/medya seçimi) → U (Kullanma) → R (Katılım) → E (Değerlendirme/revizyon)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gagné'nin 9 durumuyla uyumludur ve sınıf içi uygulamaya doğrudan rehberlik eder."
+                  }
+                ],
+                "text": "Gagné'nin 9 durumuyla uyumludur ve sınıf içi uygulamaya doğrudan rehberlik eder."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Mayer'in Çoklu Ortam Öğrenme İlkeleri (CTML)",
+              "bold": true
+            }
+          ],
+          "text": "B. Mayer'in Çoklu Ortam Öğrenme İlkeleri (CTML)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Stratejik Hedef",
+                  "bold": true
+                }
+              ],
+              "text": "Stratejik Hedef"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İlke (TR / EN)",
+                  "bold": true
+                }
+              ],
+              "text": "İlke (TR / EN)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tasarım Kuralı",
+                  "bold": true
+                }
+              ],
+              "text": "Tasarım Kuralı"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Dışsal İşlemeyi Azaltma",
+                    "bold": true
+                  }
+                ],
+                "text": "1. Dışsal İşlemeyi Azaltma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tutarlılık (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Coherence",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Tutarlılık (Coherence)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlgisiz grafik, animasyon ve süsleyici detayları çıkar."
+                  }
+                ],
+                "text": "İlgisiz grafik, animasyon ve süsleyici detayları çıkar."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Dışsal İşlemeyi Azaltma",
+                    "bold": true
+                  }
+                ],
+                "text": "1. Dışsal İşlemeyi Azaltma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gereksizlik (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Redundancy",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Gereksizlik (Redundancy)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Grafik + sesli anlatım varsa aynı metni ekrana yazma (iki sözel akışı çakıştırma)."
+                  }
+                ],
+                "text": "Grafik + sesli anlatım varsa aynı metni ekrana yazma (iki sözel akışı çakıştırma)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Dışsal İşlemeyi Azaltma",
+                    "bold": true
+                  }
+                ],
+                "text": "1. Dışsal İşlemeyi Azaltma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İşaretleme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Signaling",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "İşaretleme (Signaling)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başlık, vurgu ve görsel ipuçlarıyla önemli bilgiyi öne çıkar."
+                  }
+                ],
+                "text": "Başlık, vurgu ve görsel ipuçlarıyla önemli bilgiyi öne çıkar."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Dışsal İşlemeyi Azaltma",
+                    "bold": true
+                  }
+                ],
+                "text": "1. Dışsal İşlemeyi Azaltma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uzamsal & Zamansal Yakınlık",
+                    "bold": true
+                  }
+                ],
+                "text": "Uzamsal & Zamansal Yakınlık"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlgili metin ve görseli yan yana; animasyon ve sesli anlatımı "
+                  },
+                  {
+                    "type": "text",
+                    "text": "eş zamanlı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " sun."
+                  }
+                ],
+                "text": "İlgili metin ve görseli yan yana; animasyon ve sesli anlatımı eş zamanlı sun."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2. Asıl İşlemeyi Yönetme",
+                    "bold": true
+                  }
+                ],
+                "text": "2. Asıl İşlemeyi Yönetme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Parçalama (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Segmenting",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Parçalama (Segmenting)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İçeriği tek blok yerine öğrencinin hızında ilerleyen anlamlı parçalara böl."
+                  }
+                ],
+                "text": "İçeriği tek blok yerine öğrencinin hızında ilerleyen anlamlı parçalara böl."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2. Asıl İşlemeyi Yönetme",
+                    "bold": true
+                  }
+                ],
+                "text": "2. Asıl İşlemeyi Yönetme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ön Eğitim (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Pre-training",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Ön Eğitim (Pre-training)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Karmaşık sürece geçmeden temel kavramların ad ve özelliklerini öğret."
+                  }
+                ],
+                "text": "Karmaşık sürece geçmeden temel kavramların ad ve özelliklerini öğret."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2. Asıl İşlemeyi Yönetme",
+                    "bold": true
+                  }
+                ],
+                "text": "2. Asıl İşlemeyi Yönetme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Biçim / Kanal (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Modality",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Biçim / Kanal (Modality)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Görsel materyali yazılı metinle değil "
+                  },
+                  {
+                    "type": "text",
+                    "text": "sesli anlatımla",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " destekle (görsel ve sözel kanalları dengele)."
+                  }
+                ],
+                "text": "Görsel materyali yazılı metinle değil sesli anlatımla destekle (görsel ve sözel kanalları dengele)."
+              }
+            ]
+          ],
+          "rowCount": 7,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "8-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "SAMR vs. PICRAT:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " SAMR tek boyutlu bir merdivendir ve yalnızca "
+            },
+            {
+              "type": "text",
+              "text": "göreve",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " bakar (öğretmen tahtada etkileyici bir "
+            },
+            {
+              "type": "text",
+              "text": "Redefinition",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " gösterisi yaparken öğrenciler pasif izleyebilir). PICRAT ise iki boyutludur: "
+            },
+            {
+              "type": "text",
+              "text": "SAMR \"Sen ne yaptın?\" sorusunu, PICRAT \"Öğrencilerin ne yaptı?\" sorusunu yanıtlar.",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ayrıca PICRAT'ta sol alttaki "
+            },
+            {
+              "type": "text",
+              "text": "PR (Pasif–Yerine Koyma)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (örn. kısa bir YouTube videosu izletme) kötü ders demek değildir; amaç her dersin buna sıkışmamasıdır."
+            }
+          ],
+          "text": "SAMR vs. PICRAT: SAMR tek boyutlu bir merdivendir ve yalnızca göreve bakar (öğretmen tahtada etkileyici bir Redefinition gösterisi yaparken öğrenciler pasif izleyebilir). PICRAT ise iki boyutludur: SAMR \"Sen ne yaptın?\" sorusunu, PICRAT \"Öğrencilerin ne yaptı?\" sorusunu yanıtlar. Ayrıca PICRAT'ta sol alttaki PR (Pasif–Yerine Koyma) (örn. kısa bir YouTube videosu izletme) kötü ders demek değildir; amaç her dersin buna sıkışmamasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PICRAT'ta \"Yaratıcı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Creative",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")\":",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Buradaki yaratıcılık sanatsal yetenek değil, yapılandırmacılık ("
+            },
+            {
+              "type": "text",
+              "text": "constructionism",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") anlamında öğrencinin teknolojiyle "
+            },
+            {
+              "type": "text",
+              "text": "bilgi ürünü (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "artifact",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " oluşturmasıdır."
+            }
+          ],
+          "text": "PICRAT'ta \"Yaratıcı (Creative)\": Buradaki yaratıcılık sanatsal yetenek değil, yapılandırmacılık (constructionism) anlamında öğrencinin teknolojiyle bilgi ürünü (artifact) oluşturmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gereksizlik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Redundancy",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") vs. Biçim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Modality",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Biçim",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkesi yazılı metin yerine sesli anlatım kullanarak görsel kanalı rahatlatmayı önerir; "
+            },
+            {
+              "type": "text",
+              "text": "Gereksizlik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkesi ise hem sesli anlatım hem aynı yazılı metnin birlikte verilmesinin çalışma belleğini tıkadığını vurgular."
+            }
+          ],
+          "text": "Gereksizlik (Redundancy) vs. Biçim (Modality): Biçim ilkesi yazılı metin yerine sesli anlatım kullanarak görsel kanalı rahatlatmayı önerir; Gereksizlik ilkesi ise hem sesli anlatım hem aynı yazılı metnin birlikte verilmesinin çalışma belleğini tıkadığını vurgular."
+        }
+      ]
+    },
+    {
+      "id": "8-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Aynı Fen Raporu Görevinin SAMR ve PICRAT Okuması):",
+              "bold": true
+            }
+          ],
+          "text": "Senaryo 1 (Aynı Fen Raporu Görevinin SAMR ve PICRAT Okuması):"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kâğıt yerine Word'de yazma:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " SAMR "
+            },
+            {
+              "type": "text",
+              "text": "Substitution",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", PICRAT "
+            },
+            {
+              "type": "text",
+              "text": "CR",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Yaratıcı–Yerine Koyma)."
+            }
+          ],
+          "text": "Kâğıt yerine Word'de yazma: SAMR Substitution, PICRAT CR (Yaratıcı–Yerine Koyma)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Telefondan deney fotoğrafı ekleyip yazım denetimi kullanma:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " SAMR'da A mı M mi tartışılırken, PICRAT doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "CA",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Yaratıcı–Güçlendirme) der."
+            }
+          ],
+          "text": "Telefondan deney fotoğrafı ekleyip yazım denetimi kullanma: SAMR'da A mı M mi tartışılırken, PICRAT doğrudan CA (Yaratıcı–Güçlendirme) der."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İki farklı okulun canlı veri birleştirip ortak dijital rapor yayımlaması:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " SAMR'da M mi R mi tartışılırken, PICRAT net biçimde "
+            },
+            {
+              "type": "text",
+              "text": "CT",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Yaratıcı–Dönüştürme) der."
+            }
+          ],
+          "text": "İki farklı okulun canlı veri birleştirip ortak dijital rapor yayımlaması: SAMR'da M mi R mi tartışılırken, PICRAT net biçimde CT (Yaratıcı–Dönüştürme) der."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Mayer İlkeleriyle Etkileşimli Video Tasarımı):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen bir animasyon videosu hazırlarken ekrandaki şemanın aynısını altyazı/paragraf olarak yazmaz ("
+            },
+            {
+              "type": "text",
+              "text": "Gereksizlik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "), sadece sesli anlatım ekler ("
+            },
+            {
+              "type": "text",
+              "text": "Biçim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "); animasyonu 3 dakikalık parçalara böler ("
+            },
+            {
+              "type": "text",
+              "text": "Parçalama",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ") ve videonun başında 3 ana terimi kısaca tanıtır ("
+            },
+            {
+              "type": "text",
+              "text": "Ön Eğitim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Senaryo 2 (Mayer İlkeleriyle Etkileşimli Video Tasarımı): Öğretmen bir animasyon videosu hazırlarken ekrandaki şemanın aynısını altyazı/paragraf olarak yazmaz (Gereksizlik), sadece sesli anlatım ekler (Biçim); animasyonu 3 dakikalık parçalara böler (Parçalama) ve videonun başında 3 ana terimi kısaca tanıtır (Ön Eğitim)."
+        }
+      ]
+    },
+    {
+      "id": "8-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Mayer'in CTML ilkeleri doğrudan Ünite 2.3'teki "
+            },
+            {
+              "type": "text",
+              "text": "Baddeley çalışma belleği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Paivio İkili Kodlama",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Sweller Bilişsel Yük Kuramı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "'nın çoklu ortam tasarımına uyarlanmış halidir."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Mayer'in CTML ilkeleri doğrudan Ünite 2.3'teki Baddeley çalışma belleği, Paivio İkili Kodlama ve Sweller Bilişsel Yük Kuramı'nın çoklu ortam tasarımına uyarlanmış halidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " PICRAT'ın "
+            },
+            {
+              "type": "text",
+              "text": "PIC",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ekseni, Ünite 3.2'deki "
+            },
+            {
+              "type": "text",
+              "text": "Bloom Taksonomisi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile paraleldir ("
+            },
+            {
+              "type": "text",
+              "text": "Pasif → Hatırlama/Anlama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Etkileşimli → Uygulama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Yaratıcı → Üst düzey analiz/yaratma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): PICRAT'ın PIC ekseni, Ünite 3.2'deki Bloom Taksonomisi ile paraleldir (Pasif → Hatırlama/Anlama, Etkileşimli → Uygulama, Yaratıcı → Üst düzey analiz/yaratma)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Tasarımı (Modül 4):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "ASSURE",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " modeli, Ünite 4.3'teki "
+            },
+            {
+              "type": "text",
+              "text": "Gagné'nin 9 Öğretim Durumu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "ADDIE",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " mantığını doğrudan medya/teknoloji entegrasyonuna uyarlar."
+            }
+          ],
+          "text": "Öğretim Tasarımı (Modül 4): ASSURE modeli, Ünite 4.3'teki Gagné'nin 9 Öğretim Durumu ve ADDIE mantığını doğrudan medya/teknoloji entegrasyonuna uyarlar."
+        }
+      ]
+    },
+    {
+      "id": "8-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+            }
+          ],
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PICRAT vs SAMR: The Key Differences, and Which to Use When",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " & "
+            },
+            {
+              "type": "text",
+              "text": "Technology integration models compared: SAMR, TPACK, PICRAT",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (A. Perryer)"
+            }
+          ],
+          "text": "PICRAT vs SAMR: The Key Differences, and Which to Use When & Technology integration models compared: SAMR, TPACK, PICRAT (A. Perryer)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PICRAT",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " & "
+            },
+            {
+              "type": "text",
+              "text": "The PICRAT Model for Technology Integration in Teacher Preparation (CITE Journal)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Kimmons, Graham & West, 2020)"
+            }
+          ],
+          "text": "PICRAT & The PICRAT Model for Technology Integration in Teacher Preparation (CITE Journal) (Kimmons, Graham & West, 2020)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A Framework for Technology Integration in Education (SAMR)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " & "
+            },
+            {
+              "type": "text",
+              "text": "Integration of TPACK and SAMR Models",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Puentedura 4 basamağı, GeoGebra örneği)"
+            }
+          ],
+          "text": "A Framework for Technology Integration in Education (SAMR) & Integration of TPACK and SAMR Models (Puentedura 4 basamağı, GeoGebra örneği)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Instructional Design – ASSURE",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Heinich vd. 6 adımlı model ve Gagné bağlantısı)"
+            }
+          ],
+          "text": "Instructional Design – ASSURE (Heinich vd. 6 adımlı model ve Gagné bağlantısı)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Cognitive Theory of Multimedia Learning (Harvard University)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Waxman & Goldie; Mayer 2009)"
+            }
+          ],
+          "text": "Cognitive Theory of Multimedia Learning (Harvard University) (Waxman & Goldie; Mayer 2009)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Uzaktan/harmanlanmış eğitim (CoI, Moore Transaksiyonel Uzaklık) ve öğrenme analitikleri Ünite 8.2'de; Creswell bilimsel araştırma desenleri ise Ünite 8.3'te derinlemesine ele alınacaktır."
+            }
+          ],
+          "text": "Kapsam Notu: Uzaktan/harmanlanmış eğitim (CoI, Moore Transaksiyonel Uzaklık) ve öğrenme analitikleri Ünite 8.2'de; Creswell bilimsel araştırma desenleri ise Ünite 8.3'te derinlemesine ele alınacaktır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "8.1-g-1",
+      "tr": "TPACK",
+      "en": "Technological Pedagogical Content Knowledge",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Mishra ve Koehler (2006) tarafından geliştirilen; Teknoloji Bilgisi (TK), Pedagoji Bilgisi (PK) ve Alan Bilgisi (CK) ile bunların kesişimlerinden oluşan "
+        },
+        {
+          "type": "text",
+          "text": "7 bölgeli",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " öğretmen bilgi çerçevesidir."
+        }
+      ],
+      "definitionText": "Mishra ve Koehler (2006) tarafından geliştirilen; Teknoloji Bilgisi (TK), Pedagoji Bilgisi (PK) ve Alan Bilgisi (CK) ile bunların kesişimlerinden oluşan 7 bölgeli öğretmen bilgi çerçevesidir.",
+      "unitId": "8.1",
+      "unitTitle": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+      "domainId": "8",
+      "letter": "T"
+    },
+    {
+      "id": "8.1-g-2",
+      "tr": "SAMR Modeli",
+      "en": "Substitution, Augmentation, Modification, Redefinition",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ruben Puentedura (2006; 2010'larda yaygınlaşmıştır) tarafından oluşturulan; teknolojinin öğrenme görevini "
+        },
+        {
+          "type": "text",
+          "text": "yerine koyma (S)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "zenginleştirme (A)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (iyileştirme düzeyi) ile "
+        },
+        {
+          "type": "text",
+          "text": "değiştirme (M)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "yeniden tanımlama (R)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (dönüşüm düzeyi) şeklinde 4 basamakta inceleyen modeldir."
+        }
+      ],
+      "definitionText": "Ruben Puentedura (2006; 2010'larda yaygınlaşmıştır) tarafından oluşturulan; teknolojinin öğrenme görevini yerine koyma (S) ve zenginleştirme (A) (iyileştirme düzeyi) ile değiştirme (M) ve yeniden tanımlama (R) (dönüşüm düzeyi) şeklinde 4 basamakta inceleyen modeldir.",
+      "unitId": "8.1",
+      "unitTitle": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+      "domainId": "8",
+      "letter": "S"
+    },
+    {
+      "id": "8.1-g-3",
+      "tr": "PICRAT Modeli",
+      "en": "Passive, Interactive, Creative / Replacement, Amplification, Transformation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Kimmons, Graham ve West (2020) tarafından geliştirilen; "
+        },
+        {
+          "type": "text",
+          "text": "PIC",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ekseninde öğrencinin teknolojiyle ilişkisini ("
+        },
+        {
+          "type": "text",
+          "text": "Pasif, Etkileşimli, Yaratıcı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), RAT ekseninde (Hughes, Thomas & Scharber, 2006) teknolojinin öğretmen pratiğine etkisini ("
+        },
+        {
+          "type": "text",
+          "text": "Yerine Koyma, Güçlendirme, Dönüştürme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") eşleştiren "
+        },
+        {
+          "type": "text",
+          "text": "3×3'lük yansıtıcı matris",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " modelidir."
+        }
+      ],
+      "definitionText": "Kimmons, Graham ve West (2020) tarafından geliştirilen; PIC ekseninde öğrencinin teknolojiyle ilişkisini (Pasif, Etkileşimli, Yaratıcı), RAT ekseninde (Hughes, Thomas & Scharber, 2006) teknolojinin öğretmen pratiğine etkisini (Yerine Koyma, Güçlendirme, Dönüştürme) eşleştiren 3×3'lük yansıtıcı matris modelidir.",
+      "unitId": "8.1",
+      "unitTitle": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+      "domainId": "8",
+      "letter": "P"
+    },
+    {
+      "id": "8.1-g-4",
+      "tr": "ASSURE Modeli",
+      "en": "",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Heinich, Molenda, Russell ve Smaldino tarafından Gagné'nin 9 Öğretim Durumu'ndan beslenerek geliştirilen, teknoloji ve medyanın derse sistematik entegrasyonunu sağlayan 6 adımlı öğretim tasarımı modelidir ("
+        },
+        {
+          "type": "text",
+          "text": "Analyze learners, State objectives, Select methods/media, Utilize media, Require learner participation, Evaluate and revise",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Heinich, Molenda, Russell ve Smaldino tarafından Gagné'nin 9 Öğretim Durumu'ndan beslenerek geliştirilen, teknoloji ve medyanın derse sistematik entegrasyonunu sağlayan 6 adımlı öğretim tasarımı modelidir (Analyze learners, State objectives, Select methods/media, Utilize media, Require learner participation, Evaluate and revise).",
+      "unitId": "8.1",
+      "unitTitle": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+      "domainId": "8",
+      "letter": "A"
+    },
+    {
+      "id": "8.1-g-5",
+      "tr": "Çoklu Ortam Öğrenme Kuramı",
+      "en": "Cognitive Theory of Multimedia Learning – CTML, Mayer",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Paivio'nun "
+        },
+        {
+          "type": "text",
+          "text": "İkili Kodlama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve Sweller'ın "
+        },
+        {
+          "type": "text",
+          "text": "Bilişsel Yük",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " kuramlarını birleştirerek, insanların yalnızca sözcüklerden ziyade "
+        },
+        {
+          "type": "text",
+          "text": "sözcükler ve grafiklerden birlikte",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " daha derin öğrendiğini savunan ampirik ilkeler bütünüdür."
+        }
+      ],
+      "definitionText": "Paivio'nun İkili Kodlama ve Sweller'ın Bilişsel Yük kuramlarını birleştirerek, insanların yalnızca sözcüklerden ziyade sözcükler ve grafiklerden birlikte daha derin öğrendiğini savunan ampirik ilkeler bütünüdür.",
+      "unitId": "8.1",
+      "unitTitle": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+      "domainId": "8",
+      "letter": "Ç"
+    },
+    {
+      "id": "8.1-g-6",
+      "tr": "Dışsal İşlemeyi Azaltma İlkeleri",
+      "en": "Reducing Extraneous Processing",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çalışma belleğini yoran gereksiz yükü düşürmek için Mayer'in tanımladığı 5 ilkedir: "
+        },
+        {
+          "type": "text",
+          "text": "Tutarlılık (Coherence), Gereksizlik (Redundancy), İşaretleme (Signaling), Uzamsal Yakınlık (Spatial Contiguity)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Zamansal Yakınlık (Temporal Contiguity)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Çalışma belleğini yoran gereksiz yükü düşürmek için Mayer'in tanımladığı 5 ilkedir: Tutarlılık (Coherence), Gereksizlik (Redundancy), İşaretleme (Signaling), Uzamsal Yakınlık (Spatial Contiguity) ve Zamansal Yakınlık (Temporal Contiguity).",
+      "unitId": "8.1",
+      "unitTitle": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+      "domainId": "8",
+      "letter": "D"
+    },
+    {
+      "id": "8.1-g-7",
+      "tr": "Asıl İşlemeyi Yönetme İlkeleri",
+      "en": "Managing Essential Processing",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Karmaşık içeriğin çalışma belleğini aşmasını önleyen 3 ilkedir: "
+        },
+        {
+          "type": "text",
+          "text": "Parçalama (Segmenting), Ön Eğitim (Pre-training)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Biçim/Kanal (Modality)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Karmaşık içeriğin çalışma belleğini aşmasını önleyen 3 ilkedir: Parçalama (Segmenting), Ön Eğitim (Pre-training) ve Biçim/Kanal (Modality).",
+      "unitId": "8.1",
+      "unitTitle": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+      "domainId": "8",
+      "letter": "A"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "SAMR vs. PICRAT",
+      "runs": [
+        {
+          "type": "text",
+          "text": "SAMR tek boyutlu bir merdivendir ve yalnızca "
+        },
+        {
+          "type": "text",
+          "text": "göreve",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " bakar (öğretmen tahtada etkileyici bir "
+        },
+        {
+          "type": "text",
+          "text": "Redefinition",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " gösterisi yaparken öğrenciler pasif izleyebilir). PICRAT ise iki boyutludur: "
+        },
+        {
+          "type": "text",
+          "text": "SAMR \"Sen ne yaptın?\" sorusunu, PICRAT \"Öğrencilerin ne yaptı?\" sorusunu yanıtlar.",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Ayrıca PICRAT'ta sol alttaki "
+        },
+        {
+          "type": "text",
+          "text": "PR (Pasif–Yerine Koyma)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (örn. kısa bir YouTube videosu izletme) kötü ders demek değildir; amaç her dersin buna sıkışmamasıdır."
+        }
+      ],
+      "text": "SAMR tek boyutlu bir merdivendir ve yalnızca göreve bakar (öğretmen tahtada etkileyici bir Redefinition gösterisi yaparken öğrenciler pasif izleyebilir). PICRAT ise iki boyutludur: SAMR \"Sen ne yaptın?\" sorusunu, PICRAT \"Öğrencilerin ne yaptı?\" sorusunu yanıtlar. Ayrıca PICRAT'ta sol alttaki PR (Pasif–Yerine Koyma) (örn. kısa bir YouTube videosu izletme) kötü ders demek değildir; amaç her dersin buna sıkışmamasıdır."
+    },
+    {
+      "label": "PICRAT'ta \"Yaratıcı (Creative)\"",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Buradaki yaratıcılık sanatsal yetenek değil, yapılandırmacılık ("
+        },
+        {
+          "type": "text",
+          "text": "constructionism",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") anlamında öğrencinin teknolojiyle "
+        },
+        {
+          "type": "text",
+          "text": "bilgi ürünü (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "artifact",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " oluşturmasıdır."
+        }
+      ],
+      "text": "Buradaki yaratıcılık sanatsal yetenek değil, yapılandırmacılık (constructionism) anlamında öğrencinin teknolojiyle bilgi ürünü (artifact) oluşturmasıdır."
+    },
+    {
+      "label": "Gereksizlik (Redundancy) vs. Biçim (Modality)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Biçim",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkesi yazılı metin yerine sesli anlatım kullanarak görsel kanalı rahatlatmayı önerir; "
+        },
+        {
+          "type": "text",
+          "text": "Gereksizlik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkesi ise hem sesli anlatım hem aynı yazılı metnin birlikte verilmesinin çalışma belleğini tıkadığını vurgular."
+        }
+      ],
+      "text": "Biçim ilkesi yazılı metin yerine sesli anlatım kullanarak görsel kanalı rahatlatmayı önerir; Gereksizlik ilkesi ise hem sesli anlatım hem aynı yazılı metnin birlikte verilmesinin çalışma belleğini tıkadığını vurgular."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Aynı Fen Raporu Görevinin SAMR ve PICRAT Okuması)",
+      "runs": [],
+      "text": ""
+    },
+    {
+      "label": "Kâğıt yerine Word'de yazma",
+      "runs": [
+        {
+          "type": "text",
+          "text": "SAMR "
+        },
+        {
+          "type": "text",
+          "text": "Substitution",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", PICRAT "
+        },
+        {
+          "type": "text",
+          "text": "CR",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (Yaratıcı–Yerine Koyma)."
+        }
+      ],
+      "text": "SAMR Substitution, PICRAT CR (Yaratıcı–Yerine Koyma)."
+    },
+    {
+      "label": "Telefondan deney fotoğrafı ekleyip yazım denetimi kullanma",
+      "runs": [
+        {
+          "type": "text",
+          "text": "SAMR'da A mı M mi tartışılırken, PICRAT doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "CA",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (Yaratıcı–Güçlendirme) der."
+        }
+      ],
+      "text": "SAMR'da A mı M mi tartışılırken, PICRAT doğrudan CA (Yaratıcı–Güçlendirme) der."
+    },
+    {
+      "label": "İki farklı okulun canlı veri birleştirip ortak dijital rapor yayımlaması",
+      "runs": [
+        {
+          "type": "text",
+          "text": "SAMR'da M mi R mi tartışılırken, PICRAT net biçimde "
+        },
+        {
+          "type": "text",
+          "text": "CT",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (Yaratıcı–Dönüştürme) der."
+        }
+      ],
+      "text": "SAMR'da M mi R mi tartışılırken, PICRAT net biçimde CT (Yaratıcı–Dönüştürme) der."
+    },
+    {
+      "label": "Senaryo 2 (Mayer İlkeleriyle Etkileşimli Video Tasarımı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen bir animasyon videosu hazırlarken ekrandaki şemanın aynısını altyazı/paragraf olarak yazmaz ("
+        },
+        {
+          "type": "text",
+          "text": "Gereksizlik",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "), sadece sesli anlatım ekler ("
+        },
+        {
+          "type": "text",
+          "text": "Biçim",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "); animasyonu 3 dakikalık parçalara böler ("
+        },
+        {
+          "type": "text",
+          "text": "Parçalama",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") ve videonun başında 3 ana terimi kısaca tanıtır ("
+        },
+        {
+          "type": "text",
+          "text": "Ön Eğitim",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "text": "Öğretmen bir animasyon videosu hazırlarken ekrandaki şemanın aynısını altyazı/paragraf olarak yazmaz (Gereksizlik), sadece sesli anlatım ekler (Biçim); animasyonu 3 dakikalık parçalara böler (Parçalama) ve videonun başında 3 ana terimi kısaca tanıtır (Ön Eğitim)."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mayer'in CTML ilkeleri doğrudan Ünite 2.3'teki "
+        },
+        {
+          "type": "text",
+          "text": "Baddeley çalışma belleği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Paivio İkili Kodlama",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Sweller Bilişsel Yük Kuramı",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "'nın çoklu ortam tasarımına uyarlanmış halidir."
+        }
+      ],
+      "text": "Mayer'in CTML ilkeleri doğrudan Ünite 2.3'teki Baddeley çalışma belleği, Paivio İkili Kodlama ve Sweller Bilişsel Yük Kuramı'nın çoklu ortam tasarımına uyarlanmış halidir.",
+      "linkedUnitIds": [
+        "2.3"
+      ]
+    },
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "PICRAT'ın "
+        },
+        {
+          "type": "text",
+          "text": "PIC",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ekseni, Ünite 3.2'deki "
+        },
+        {
+          "type": "text",
+          "text": "Bloom Taksonomisi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile paraleldir ("
+        },
+        {
+          "type": "text",
+          "text": "Pasif → Hatırlama/Anlama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Etkileşimli → Uygulama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Yaratıcı → Üst düzey analiz/yaratma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "text": "PICRAT'ın PIC ekseni, Ünite 3.2'deki Bloom Taksonomisi ile paraleldir (Pasif → Hatırlama/Anlama, Etkileşimli → Uygulama, Yaratıcı → Üst düzey analiz/yaratma).",
+      "linkedUnitIds": [
+        "3.2"
+      ]
+    },
+    {
+      "label": "Öğretim Tasarımı (Modül 4)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "ASSURE",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " modeli, Ünite 4.3'teki "
+        },
+        {
+          "type": "text",
+          "text": "Gagné'nin 9 Öğretim Durumu",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "ADDIE",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " mantığını doğrudan medya/teknoloji entegrasyonuna uyarlar."
+        }
+      ],
+      "text": "ASSURE modeli, Ünite 4.3'teki Gagné'nin 9 Öğretim Durumu ve ADDIE mantığını doğrudan medya/teknoloji entegrasyonuna uyarlar.",
+      "linkedUnitIds": [
+        "4.3"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+        }
+      ],
+      "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "PICRAT vs SAMR: The Key Differences, and Which to Use When",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " & "
+        },
+        {
+          "type": "text",
+          "text": "Technology integration models compared: SAMR, TPACK, PICRAT",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (A. Perryer)"
+        }
+      ],
+      "text": "PICRAT vs SAMR: The Key Differences, and Which to Use When & Technology integration models compared: SAMR, TPACK, PICRAT (A. Perryer)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "PICRAT",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " & "
+        },
+        {
+          "type": "text",
+          "text": "The PICRAT Model for Technology Integration in Teacher Preparation (CITE Journal)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Kimmons, Graham & West, 2020)"
+        }
+      ],
+      "text": "PICRAT & The PICRAT Model for Technology Integration in Teacher Preparation (CITE Journal) (Kimmons, Graham & West, 2020)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "A Framework for Technology Integration in Education (SAMR)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " & "
+        },
+        {
+          "type": "text",
+          "text": "Integration of TPACK and SAMR Models",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Puentedura 4 basamağı, GeoGebra örneği)"
+        }
+      ],
+      "text": "A Framework for Technology Integration in Education (SAMR) & Integration of TPACK and SAMR Models (Puentedura 4 basamağı, GeoGebra örneği)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Instructional Design – ASSURE",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Heinich vd. 6 adımlı model ve Gagné bağlantısı)"
+        }
+      ],
+      "text": "Instructional Design – ASSURE (Heinich vd. 6 adımlı model ve Gagné bağlantısı)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Cognitive Theory of Multimedia Learning (Harvard University)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Waxman & Goldie; Mayer 2009)"
+        }
+      ],
+      "text": "Cognitive Theory of Multimedia Learning (Harvard University) (Waxman & Goldie; Mayer 2009)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Uzaktan/harmanlanmış eğitim (CoI, Moore Transaksiyonel Uzaklık) ve öğrenme analitikleri Ünite 8.2'de; Creswell bilimsel araştırma desenleri ise Ünite 8.3'te derinlemesine ele alınacaktır."
+        }
+      ],
+      "text": "Kapsam Notu: Uzaktan/harmanlanmış eğitim (CoI, Moore Transaksiyonel Uzaklık) ve öğrenme analitikleri Ünite 8.2'de; Creswell bilimsel araştırma desenleri ise Ünite 8.3'te derinlemesine ele alınacaktır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-8.1] Teknoloji Entegrasyonu ve Çoklu Ortam Öğrenme Kuramı.docx",
+    "title": "Akıllı Tahtadan Bilişsel Tasarıma: Teknoloji Entegrasyonu ve Çoklu Ortam Öğrenme Kuramı",
+    "wordCount": 2716,
+    "readingMinutes": 14,
+    "headingCount": 11,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-8-1-h-1",
+        "level": 2,
+        "text": "Pahalı Donanım, Değişmeyen Öğrenme: Teknosentrizm Yanılgısı"
+      },
+      {
+        "id": "lesson-8-1-h-2",
+        "level": 2,
+        "text": "Bir Etkinliğin Anatomisi: PR'den CT'ye, Yerine Koymadan Yeniden Tanımlamaya"
+      },
+      {
+        "id": "lesson-8-1-h-3",
+        "level": 3,
+        "text": "Etkinlik Tasarımının Zeminini Kurmak: TPACK ve ASSURE"
+      },
+      {
+        "id": "lesson-8-1-h-4",
+        "level": 3,
+        "text": "Adım Adım Dönüşüm: Fen Raporu Görevinde PICRAT ve SAMR Yolculuğu"
+      },
+      {
+        "id": "lesson-8-1-h-5",
+        "level": 2,
+        "text": "Çoklu Ortamda Zihin Yükünü Yönetmek: Bir Ders Videosunun Revizyonu"
+      },
+      {
+        "id": "lesson-8-1-h-6",
+        "level": 3,
+        "text": "Öncesi: Çalışma Belleğini Boğan Bir Video Tasarımı"
+      },
+      {
+        "id": "lesson-8-1-h-7",
+        "level": 3,
+        "text": "Sonrası: Dışsal Yükü Azaltan ve Asıl İşlemeyi Yöneten Revizyon"
+      },
+      {
+        "id": "lesson-8-1-h-8",
+        "level": 2,
+        "text": "Modellerin Gölge Alanları: Öğrenci Rolü, Çift Kanal ve Tasarım Sınırları"
+      },
+      {
+        "id": "lesson-8-1-h-9",
+        "level": 3,
+        "text": "\"Sen Ne Yaptın?\" vs. \"Öğrenciler Ne Yaptı?\": SAMR ve PICRAT Hesaplaşması"
+      },
+      {
+        "id": "lesson-8-1-h-10",
+        "level": 3,
+        "text": "Biçim İlkesi mi, Gereksizlik İlkesi mi? Çoklu Ortam Tasarımının İnce Çizgisi"
+      },
+      {
+        "id": "lesson-8-1-h-11",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-1-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pahalı Donanım, Değişmeyen Öğrenme: Teknosentrizm Yanılgısı"
+          }
+        ],
+        "text": "Pahalı Donanım, Değişmeyen Öğrenme: Teknosentrizm Yanılgısı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir okulun bütün sınıflarına son model akıllı tahtalar kurulduğunu, her öğrenciye birer tablet dağıtıldığını ve hızlı internet altyapısının tamamlandığını düşünün. Aradan bir öğretim yılı geçer; ancak dönem sonu değerlendirmelerinde öğrencilerin kavramsal anlama düzeylerinde, problem çözme becerilerinde ya da derse olan zihinsel katılımlarında kayda değer bir sıçrama görülmez. Sınıf gözlemlerinde ortaya çıkan tablo tanıdıktır: Öğretmenler kara tahta yerine akıllı tahtada slayt göstermekte, öğrenciler ise kâğıt defter yerine tablet ekranından aynı ders notlarını ya da uzun videoları pasif biçimde izlemektedir."
+          }
+        ],
+        "text": "Bir okulun bütün sınıflarına son model akıllı tahtalar kurulduğunu, her öğrenciye birer tablet dağıtıldığını ve hızlı internet altyapısının tamamlandığını düşünün. Aradan bir öğretim yılı geçer; ancak dönem sonu değerlendirmelerinde öğrencilerin kavramsal anlama düzeylerinde, problem çözme becerilerinde ya da derse olan zihinsel katılımlarında kayda değer bir sıçrama görülmez. Sınıf gözlemlerinde ortaya çıkan tablo tanıdıktır: Öğretmenler kara tahta yerine akıllı tahtada slayt göstermekte, öğrenciler ise kâğıt defter yerine tablet ekranından aynı ders notlarını ya da uzun videoları pasif biçimde izlemektedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu hayal kırıklığının kökünde eğitim teknolojileri alanının en yaygın tuzağı olan teknosentrik düşünce (teknolojiyi pedagojik amaçtan bağımsız, kendi başına çözüm sanma yanılgısı) yatar. Seymour Papert'in yıllar önce uyardığı üzere teknoloji, eğitimin kendi başına bir amacı değil, yalnızca pedagojik bir amaca hizmet eden bir aracıdır. Öğrenme ortamına yeni bir cihaz sokmak, öğrenme tasarımını kendiliğinden iyileştirmez. Larry Cuban'ın sınıf içi teknoloji kullanımına dair tespitlerinin işaret ettiği gibi, öğretmenler yeni araçları çoğu zaman mevcut alışkanlıklarını değiştirmeden, yalnızca geleneksel anlatımı dijital bir ekrana taşıyarak öğrencileri yine pasif alıcı konumunda bırakma eğilimindedir."
+          }
+        ],
+        "text": "Bu hayal kırıklığının kökünde eğitim teknolojileri alanının en yaygın tuzağı olan teknosentrik düşünce (teknolojiyi pedagojik amaçtan bağımsız, kendi başına çözüm sanma yanılgısı) yatar. Seymour Papert'in yıllar önce uyardığı üzere teknoloji, eğitimin kendi başına bir amacı değil, yalnızca pedagojik bir amaca hizmet eden bir aracıdır. Öğrenme ortamına yeni bir cihaz sokmak, öğrenme tasarımını kendiliğinden iyileştirmez. Larry Cuban'ın sınıf içi teknoloji kullanımına dair tespitlerinin işaret ettiği gibi, öğretmenler yeni araçları çoğu zaman mevcut alışkanlıklarını değiştirmeden, yalnızca geleneksel anlatımı dijital bir ekrana taşıyarak öğrencileri yine pasif alıcı konumunda bırakma eğilimindedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Burada belirleyici olan kavram "
+          },
+          {
+            "type": "text",
+            "text": "sağlayıcılık (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "affordance",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kavramıdır. Bir dijital aracın sınıfta ne üreteceği, yalnızca o yazılımın ya da cihazın teknik özelliklerine değil, öğretmenin ve öğrencinin kapasitesi ile o araca yüklenen pedagojik niyete bağlıdır. Teknoloji seçimi biçimi belirlememeli; tersine "
+          },
+          {
+            "type": "text",
+            "text": "pedagojik amaç",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", teknolojik aracın nasıl kullanılacağını yönlendirmelidir. Bu nedenle bir okulun ya da öğretmenin sorması gereken ilk soru \"Hangi teknolojik aracı satın almalıyız?\" değil, \"Bu teknoloji öğrencinin zihinsel işleme sürecinde ve sınıf içi rolünde gerçekten neyi değiştiriyor?\" sorusudur. İşte teknoloji entegrasyonu modelleri ve Çoklu Ortam Öğrenme Kuramı, tam olarak bu soruyu rastgele deneme-yanılmalardan kurtarıp sistematik bir tasarım diline kavuşturmak için doğmuştur."
+          }
+        ],
+        "text": "Burada belirleyici olan kavram sağlayıcılık (affordance) kavramıdır. Bir dijital aracın sınıfta ne üreteceği, yalnızca o yazılımın ya da cihazın teknik özelliklerine değil, öğretmenin ve öğrencinin kapasitesi ile o araca yüklenen pedagojik niyete bağlıdır. Teknoloji seçimi biçimi belirlememeli; tersine pedagojik amaç, teknolojik aracın nasıl kullanılacağını yönlendirmelidir. Bu nedenle bir okulun ya da öğretmenin sorması gereken ilk soru \"Hangi teknolojik aracı satın almalıyız?\" değil, \"Bu teknoloji öğrencinin zihinsel işleme sürecinde ve sınıf içi rolünde gerçekten neyi değiştiriyor?\" sorusudur. İşte teknoloji entegrasyonu modelleri ve Çoklu Ortam Öğrenme Kuramı, tam olarak bu soruyu rastgele deneme-yanılmalardan kurtarıp sistematik bir tasarım diline kavuşturmak için doğmuştur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-1-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir Etkinliğin Anatomisi: PR'den CT'ye, Yerine Koymadan Yeniden Tanımlamaya"
+          }
+        ],
+        "text": "Bir Etkinliğin Anatomisi: PR'den CT'ye, Yerine Koymadan Yeniden Tanımlamaya"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınıftaki dijital araçları yalnızca pahalı birer vitrin olmaktan çıkarıp anlamlı birer öğrenme aracına dönüştürmek, öğretmenin hem sahip olması gereken bilgi türlerini hem de dersi planlama döngüsünü yeniden kurmasını gerektirir. Bu dönüşümü soyut tanımlar yerine tek bir sınıf etkinliğinin —örneğin bir "
+          },
+          {
+            "type": "text",
+            "text": "Fen Bilimleri dersi deney ve gözlem raporu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " görevinin— geçirdiği evrim üzerinden izlemek çok daha öğreticidir."
+          }
+        ],
+        "text": "Sınıftaki dijital araçları yalnızca pahalı birer vitrin olmaktan çıkarıp anlamlı birer öğrenme aracına dönüştürmek, öğretmenin hem sahip olması gereken bilgi türlerini hem de dersi planlama döngüsünü yeniden kurmasını gerektirir. Bu dönüşümü soyut tanımlar yerine tek bir sınıf etkinliğinin —örneğin bir Fen Bilimleri dersi deney ve gözlem raporu görevinin— geçirdiği evrim üzerinden izlemek çok daha öğreticidir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-1-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etkinlik Tasarımının Zeminini Kurmak: TPACK ve ASSURE"
+          }
+        ],
+        "text": "Etkinlik Tasarımının Zeminini Kurmak: TPACK ve ASSURE"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir öğretmen teknolojiyi derse dahil etmeden önce üç temel bilgi alanını zihninde buluşturmak zorundadır. Punya Mishra ve Matthew Koehler'in 2006 yılında geliştirdiği "
+          },
+          {
+            "type": "text",
+            "text": "TPACK (Teknolojik Pedagojik Alan Bilgisi)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " çerçevesi, öğretmenin yalnızca alanını bilmesini ("
+          },
+          {
+            "type": "text",
+            "text": "Alan Bilgisi – CK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "), yalnızca nasıl öğreteceğini bilmesini ("
+          },
+          {
+            "type": "text",
+            "text": "Pedagoji Bilgisi – PK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") veya yalnızca cihaz kullanabilmesini ("
+          },
+          {
+            "type": "text",
+            "text": "Teknoloji Bilgisi – TK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") yeterli görmez. Asıl ustalık, bu üç çemberin kesişimiyle ortaya çıkan yedi bölgenin merkezindeki "
+          },
+          {
+            "type": "text",
+            "text": "TPACK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " noktasında oluşur."
+          }
+        ],
+        "text": "Bir öğretmen teknolojiyi derse dahil etmeden önce üç temel bilgi alanını zihninde buluşturmak zorundadır. Punya Mishra ve Matthew Koehler'in 2006 yılında geliştirdiği TPACK (Teknolojik Pedagojik Alan Bilgisi) çerçevesi, öğretmenin yalnızca alanını bilmesini (Alan Bilgisi – CK), yalnızca nasıl öğreteceğini bilmesini (Pedagoji Bilgisi – PK) veya yalnızca cihaz kullanabilmesini (Teknoloji Bilgisi – TK) yeterli görmez. Asıl ustalık, bu üç çemberin kesişimiyle ortaya çıkan yedi bölgenin merkezindeki TPACK noktasında oluşur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmen önce belirli bir konunun nasıl öğretileceğini ("
+          },
+          {
+            "type": "text",
+            "text": "PCK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "), teknolojinin o disiplindeki bilgiyi nasıl temsil edip dönüştürdüğünü ("
+          },
+          {
+            "type": "text",
+            "text": "TCK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", örneğin matematikte GeoGebra'nın bir fonksiyonu görselleştirmesi gibi) ve teknolojinin genel öğretim stratejilerini nasıl desteklediğini ("
+          },
+          {
+            "type": "text",
+            "text": "TPK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") kavramalıdır. Mishra ve Koehler'in vurguladığı üzere her teknoloji entegrasyonu bağlamsal olarak kendine özgü, çözümü kolay olmayan kesin ve tek tip bir çözümü olmayan, bağlama bağımlı karmaşık bir tasarım problemidir (wicked problem); bu nedenle genel bir yazılım bilgisi tek başına yeterli olmaz, bilginin mutlaka alana özgü pedagojiyle birleşmesi gerekir."
+          }
+        ],
+        "text": "Öğretmen önce belirli bir konunun nasıl öğretileceğini (PCK), teknolojinin o disiplindeki bilgiyi nasıl temsil edip dönüştürdüğünü (TCK, örneğin matematikte GeoGebra'nın bir fonksiyonu görselleştirmesi gibi) ve teknolojinin genel öğretim stratejilerini nasıl desteklediğini (TPK) kavramalıdır. Mishra ve Koehler'in vurguladığı üzere her teknoloji entegrasyonu bağlamsal olarak kendine özgü, çözümü kolay olmayan kesin ve tek tip bir çözümü olmayan, bağlama bağımlı karmaşık bir tasarım problemidir (wicked problem); bu nedenle genel bir yazılım bilgisi tek başına yeterli olmaz, bilginin mutlaka alana özgü pedagojiyle birleşmesi gerekir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmen TPACK bilgi zeminini günlük ders planına dökerken Robert Gagné'nin Öğretimin Dokuz Durumu'ndan beslenen ve Heinich, Molenda, Russell ile Smaldino tarafından geliştirilen "
+          },
+          {
+            "type": "text",
+            "text": "ASSURE modelinin",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " altı adımlı döngüsünü izler:"
+          }
+        ],
+        "text": "Öğretmen TPACK bilgi zeminini günlük ders planına dökerken Robert Gagné'nin Öğretimin Dokuz Durumu'ndan beslenen ve Heinich, Molenda, Russell ile Smaldino tarafından geliştirilen ASSURE modelinin altı adımlı döngüsünü izler:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "A — Analyze learners (Öğrenci Analizi): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ön bilgiler, giriş yeterlikleri ve öğrenme özellikleri belirlenir."
+              }
+            ],
+            "text": "A — Analyze learners (Öğrenci Analizi): Ön bilgiler, giriş yeterlikleri ve öğrenme özellikleri belirlenir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "S — State objectives (Hedefleri Yazma): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "ABCD formülüyle (Hedef kitle, Davranış, Koşul, Ölçüt) öğrenme çıktıları netleştirilir."
+              }
+            ],
+            "text": "S — State objectives (Hedefleri Yazma): ABCD formülüyle (Hedef kitle, Davranış, Koşul, Ölçüt) öğrenme çıktıları netleştirilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "S — Select methods, media and materials: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hedeflerle öğrenci profilini buluşturan yöntem, medya ve materyal seçilir."
+              }
+            ],
+            "text": "S — Select methods, media and materials: Hedeflerle öğrenci profilini buluşturan yöntem, medya ve materyal seçilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "U — Utilize technology, media and materials: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Materyal önizlenir, sınıf ortamı hazırlanır ve etkin biçimde kullanılır."
+              }
+            ],
+            "text": "U — Utilize technology, media and materials: Materyal önizlenir, sınıf ortamı hazırlanır ve etkin biçimde kullanılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "R — Require learner participation (Katılım): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenci pasif tüketici bırakılmaz; pratik yapıp dönüt alması zorunlu kılınır."
+              }
+            ],
+            "text": "R — Require learner participation (Katılım): Öğrenci pasif tüketici bırakılmaz; pratik yapıp dönüt alması zorunlu kılınır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "E — Evaluate and revise (Değerlendirme ve Revizyon): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Süreç ve öğrenci ürünleri üzerinden tasarım sürekli iyileştirilir."
+              }
+            ],
+            "text": "E — Evaluate and revise (Değerlendirme ve Revizyon): Süreç ve öğrenci ürünleri üzerinden tasarım sürekli iyileştirilir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-1-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Adım Adım Dönüşüm: Fen Raporu Görevinde PICRAT ve SAMR Yolculuğu"
+          }
+        ],
+        "text": "Adım Adım Dönüşüm: Fen Raporu Görevinde PICRAT ve SAMR Yolculuğu"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TPACK ile zihinsel hazırlığını yapan ve ASSURE ile ders akışını planlayan bir öğretmenin, sınıf içi etkinliği nasıl dönüştürdüğünü iki farklı mercekten —Ruben Puentedura'nın dört basamaklı "
+          },
+          {
+            "type": "text",
+            "text": "SAMR",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " merdiveninden ve Kimmons, Graham ile West'in (2020) "
+          },
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " matrisinden— aynı anda izleyebiliriz. SAMR modeli teknolojiyi görev düzeyinde "
+          },
+          {
+            "type": "text",
+            "text": "Yerine Koyma (Substitution)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Zenginleştirme (Augmentation)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Değiştirme (Modification)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Yeniden Tanımlama (Redefinition)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " olarak dört basamakta incelerken; PICRAT modeli bir eksende öğrencinin rolünü ("
+          },
+          {
+            "type": "text",
+            "text": "PIC:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Pasif, Etkileşimli, Yaratıcı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), diğer eksende ise Joan Hughes, Ruth Thomas ve Cassandra Scharber'ın (2006) çerçevesinden aldığı öğretmen pratiği etkisini ("
+          },
+          {
+            "type": "text",
+            "text": "RAT:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Yerine Koyma, Güçlendirme, Dönüştürme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") eşleştiren dokuz hücreli yansıtıcı bir matris kurar. Üstelik PICRAT'ın öğrenci rolü ekseni, Bloom Taksonomisi'nin bilişsel basamaklarıyla da paralel ilerler: Pasif düzey hatırlama ve anlamaya, Etkileşimli düzey uygulamaya, Yaratıcı düzey ise üst düzey analiz ve yaratmaya karşılık gelir."
+          }
+        ],
+        "text": "TPACK ile zihinsel hazırlığını yapan ve ASSURE ile ders akışını planlayan bir öğretmenin, sınıf içi etkinliği nasıl dönüştürdüğünü iki farklı mercekten —Ruben Puentedura'nın dört basamaklı SAMR merdiveninden ve Kimmons, Graham ile West'in (2020) PICRAT matrisinden— aynı anda izleyebiliriz. SAMR modeli teknolojiyi görev düzeyinde Yerine Koyma (Substitution), Zenginleştirme (Augmentation), Değiştirme (Modification) ve Yeniden Tanımlama (Redefinition) olarak dört basamakta incelerken; PICRAT modeli bir eksende öğrencinin rolünü (PIC: Pasif, Etkileşimli, Yaratıcı), diğer eksende ise Joan Hughes, Ruth Thomas ve Cassandra Scharber'ın (2006) çerçevesinden aldığı öğretmen pratiği etkisini (RAT: Yerine Koyma, Güçlendirme, Dönüştürme) eşleştiren dokuz hücreli yansıtıcı bir matris kurar. Üstelik PICRAT'ın öğrenci rolü ekseni, Bloom Taksonomisi'nin bilişsel basamaklarıyla da paralel ilerler: Pasif düzey hatırlama ve anlamaya, Etkileşimli düzey uygulamaya, Yaratıcı düzey ise üst düzey analiz ve yaratmaya karşılık gelir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İlk aşamada öğretmen, fen dersindeki deney konusuyla ilgili kısa bir anlatım videosu açıp öğrencilere izlettiğinde ve ardından dijital bir metni ekrandan okuttuğunda, öğrenci yalnızca alıcı konumundadır. Burada öğretmen kara tahta ya da basılı kitabın yerine ekranı koymuştur; dolayısıyla "
+          },
+          {
+            "type": "text",
+            "text": "SAMR",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " merdiveninde en alt basamak olan "
+          },
+          {
+            "type": "text",
+            "text": "Yerine Koyma (S)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gerçekleşir. "
+          },
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " matrisi açısından ise öğrenci "
+          },
+          {
+            "type": "text",
+            "text": "Pasif (P)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğretmen pratiği ise "
+          },
+          {
+            "type": "text",
+            "text": "Yerine Koyma (R)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyindedir; yani etkinlik "
+          },
+          {
+            "type": "text",
+            "text": "PR",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hücresindedir."
+          }
+        ],
+        "text": "İlk aşamada öğretmen, fen dersindeki deney konusuyla ilgili kısa bir anlatım videosu açıp öğrencilere izlettiğinde ve ardından dijital bir metni ekrandan okuttuğunda, öğrenci yalnızca alıcı konumundadır. Burada öğretmen kara tahta ya da basılı kitabın yerine ekranı koymuştur; dolayısıyla SAMR merdiveninde en alt basamak olan Yerine Koyma (S) gerçekleşir. PICRAT matrisi açısından ise öğrenci Pasif (P), öğretmen pratiği ise Yerine Koyma (R) düzeyindedir; yani etkinlik PR hücresindedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci aşamada öğretmen etkinliği öğrencinin doğrudan araçla temas ettiği bir düzeye taşır. Öğrenciler artık yalnızca izlemez; tabletlerindeki etkileşimli bir simülasyon üzerinden değişkenleri değiştirip anlık grafik tepkilerini gözlemler ya da bilgisayarlı uyarlanabilir bir dijital alıştırma üzerinden kendilerini test eder. Bu adımda teknoloji, basılı bir çalışma kâğıdının ötesine geçerek anlık geri bildirim ve manipülasyon olanağı sunar; böylece SAMR'da "
+          },
+          {
+            "type": "text",
+            "text": "Zenginleştirme (A)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " basamağına çıkılır. "
+          },
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " matrisinde ise öğrenci içerikle aktif biçimde etkileşime girdiği ve mevcut öğrenme pratiği güçlendiği için "
+          },
+          {
+            "type": "text",
+            "text": "IA (Etkileşimli–Güçlendirme)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hücresine ulaşılır."
+          }
+        ],
+        "text": "İkinci aşamada öğretmen etkinliği öğrencinin doğrudan araçla temas ettiği bir düzeye taşır. Öğrenciler artık yalnızca izlemez; tabletlerindeki etkileşimli bir simülasyon üzerinden değişkenleri değiştirip anlık grafik tepkilerini gözlemler ya da bilgisayarlı uyarlanabilir bir dijital alıştırma üzerinden kendilerini test eder. Bu adımda teknoloji, basılı bir çalışma kâğıdının ötesine geçerek anlık geri bildirim ve manipülasyon olanağı sunar; böylece SAMR'da Zenginleştirme (A) basamağına çıkılır. PICRAT matrisinde ise öğrenci içerikle aktif biçimde etkileşime girdiği ve mevcut öğrenme pratiği güçlendiği için IA (Etkileşimli–Güçlendirme) hücresine ulaşılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü aşamada odak, tüketen ya da yalnızca simülasyon kurcalayan öğrenciden, bilgi ürünü ("
+          },
+          {
+            "type": "text",
+            "text": "artifact",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") üreten öğrenciye kayar. Burada kullanılan \"yaratıcı\" kavramı, sanatsal bir yeteneği değil, Seymour Papert ve Idit Harel'in "
+          },
+          {
+            "type": "text",
+            "text": "constructionism",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşımında tanımladığı anlamda öğrenenin teknoloji aracılığıyla somut bir bilgi ürünü ortaya koymasını ifade eder. Örneğin öğrenciler deney raporlarını kâğıt kalem yerine bir kelime işlemcide (Word) yazdığında görev "
+          },
+          {
+            "type": "text",
+            "text": "SAMR",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " açısından hâlâ "
+          },
+          {
+            "type": "text",
+            "text": "Yerine Koyma (S)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyindedir; ancak öğrenci kendi ürününü inşa ettiği için "
+          },
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bunu "
+          },
+          {
+            "type": "text",
+            "text": "CR (Yaratıcı–Yerine Koyma)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak okur."
+          }
+        ],
+        "text": "Üçüncü aşamada odak, tüketen ya da yalnızca simülasyon kurcalayan öğrenciden, bilgi ürünü (artifact) üreten öğrenciye kayar. Burada kullanılan \"yaratıcı\" kavramı, sanatsal bir yeteneği değil, Seymour Papert ve Idit Harel'in constructionism yaklaşımında tanımladığı anlamda öğrenenin teknoloji aracılığıyla somut bir bilgi ürünü ortaya koymasını ifade eder. Örneğin öğrenciler deney raporlarını kâğıt kalem yerine bir kelime işlemcide (Word) yazdığında görev SAMR açısından hâlâ Yerine Koyma (S) düzeyindedir; ancak öğrenci kendi ürününü inşa ettiği için PICRAT bunu CR (Yaratıcı–Yerine Koyma) olarak okur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmen bu raporu bir adım öteye taşıyıp öğrencilerden telefon veya tabletleriyle çektikleri deney fotoğraflarını belgeye eklemelerini, yazım ve veri denetimi araçlarını kullanmalarını ve ortak dijital belge üzerinden birbirlerinin bulgularını yorumlamalarını istediğinde, "
+          },
+          {
+            "type": "text",
+            "text": "SAMR",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " merdiveninde "
+          },
+          {
+            "type": "text",
+            "text": "Zenginleştirme (A)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "Değiştirme (M)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasında bir geçiş yaşanır. "
+          },
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " matrisi ise daha net bir teşhis koyar: Öğrenci kendi bilgi ürününü inşa ettiği ve öğretmenin raporlama pratiği dijital araçlarla güçlendiği için etkinlik "
+          },
+          {
+            "type": "text",
+            "text": "CA (Yaratıcı–Güçlendirme)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyine yerleşir."
+          }
+        ],
+        "text": "Öğretmen bu raporu bir adım öteye taşıyıp öğrencilerden telefon veya tabletleriyle çektikleri deney fotoğraflarını belgeye eklemelerini, yazım ve veri denetimi araçlarını kullanmalarını ve ortak dijital belge üzerinden birbirlerinin bulgularını yorumlamalarını istediğinde, SAMR merdiveninde Zenginleştirme (A) ile Değiştirme (M) arasında bir geçiş yaşanır. PICRAT matrisi ise daha net bir teşhis koyar: Öğrenci kendi bilgi ürününü inşa ettiği ve öğretmenin raporlama pratiği dijital araçlarla güçlendiği için etkinlik CA (Yaratıcı–Güçlendirme) düzeyine yerleşir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dördüncü ve en ileri aşamada ise teknoloji, geleneksel bir sınıfta fiziksel olarak mümkün olmayan bir öğrenme deneyiminin kapısını açar. Aynı fen konusunu çalışan farklı okullardaki öğrenciler, kendi bölgelerinden topladıkları deney ve gözlem verilerini canlı bir ortak veri tabanında birleştirir, verileri birlikte analiz eder ve ortak bir dijital rapor yayımlar. Artık teknoloji yalnızca kâğıdın yerini alan ya da eski ödevi hızlandıran bir araç değildir; görevin kendisi teknoloji olmadan düşünülemeyecek biçimde baştan yaratılmıştır. Bu düzey SAMR'da en tepe basamak olan "
+          },
+          {
+            "type": "text",
+            "text": "Yeniden Tanımlama (R)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " matrisinde ise öğrencinin üretici olduğu ve pedagojik pratiğin kökten dönüştüğü sağ üst köşe olan "
+          },
+          {
+            "type": "text",
+            "text": "CT (Yaratıcı–Dönüştürme)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " noktasıdır."
+          }
+        ],
+        "text": "Dördüncü ve en ileri aşamada ise teknoloji, geleneksel bir sınıfta fiziksel olarak mümkün olmayan bir öğrenme deneyiminin kapısını açar. Aynı fen konusunu çalışan farklı okullardaki öğrenciler, kendi bölgelerinden topladıkları deney ve gözlem verilerini canlı bir ortak veri tabanında birleştirir, verileri birlikte analiz eder ve ortak bir dijital rapor yayımlar. Artık teknoloji yalnızca kâğıdın yerini alan ya da eski ödevi hızlandıran bir araç değildir; görevin kendisi teknoloji olmadan düşünülemeyecek biçimde baştan yaratılmıştır. Bu düzey SAMR'da en tepe basamak olan Yeniden Tanımlama (R), PICRAT matrisinde ise öğrencinin üretici olduğu ve pedagojik pratiğin kökten dönüştüğü sağ üst köşe olan CT (Yaratıcı–Dönüştürme) noktasıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-1-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çoklu Ortamda Zihin Yükünü Yönetmek: Bir Ders Videosunun Revizyonu"
+          }
+        ],
+        "text": "Çoklu Ortamda Zihin Yükünü Yönetmek: Bir Ders Videosunun Revizyonu"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Teknoloji entegrasyonunu PICRAT ve SAMR ile pedagojik açıdan dönüştürmek tek başına yetmez; öğrencinin önüne konulan dijital materyalin kendisi de insan zihninin işleme kapasitesine saygı duymak zorundadır. Richard Mayer'in "
+          },
+          {
+            "type": "text",
+            "text": "Çoklu Ortam Öğrenme Kuramı (CTML)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", Allan Paivio'nun İkili Kodlama Kuramı (bilginin sözel ve görsel olmak üzere iki ayrı kanalda işlendiği görüşü) ile John Sweller'ın Bilişsel Yük Kuramı'nı (öğrenme sırasında çalışma belleğinin sınırlı kapasitesini aşmama ilkesi) birleştirerek çok net bir temel ilke ortaya koyar: İnsanlar yalnızca yazılı ya da sözlü kelimelerden değil, "
+          },
+          {
+            "type": "text",
+            "text": "sözcükler ve grafiklerin birlikte",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uyum içinde sunulmasından daha derin öğrenir. Ancak çalışma belleğimiz hem kapasite hem de süre açısından son derece sınırlıdır; bilgiyi işleyecek yalnızca görsel-uzamsal ve işitsel-sözel iki temel kanalımız vardır. Bir ders videosunu \"öncesi ve sonrası\" biçiminde yeniden tasarlamak, bu bilişsel ilkelerin ekranda nasıl hayat bulduğunu açıkça gösterir."
+          }
+        ],
+        "text": "Teknoloji entegrasyonunu PICRAT ve SAMR ile pedagojik açıdan dönüştürmek tek başına yetmez; öğrencinin önüne konulan dijital materyalin kendisi de insan zihninin işleme kapasitesine saygı duymak zorundadır. Richard Mayer'in Çoklu Ortam Öğrenme Kuramı (CTML), Allan Paivio'nun İkili Kodlama Kuramı (bilginin sözel ve görsel olmak üzere iki ayrı kanalda işlendiği görüşü) ile John Sweller'ın Bilişsel Yük Kuramı'nı (öğrenme sırasında çalışma belleğinin sınırlı kapasitesini aşmama ilkesi) birleştirerek çok net bir temel ilke ortaya koyar: İnsanlar yalnızca yazılı ya da sözlü kelimelerden değil, sözcükler ve grafiklerin birlikte uyum içinde sunulmasından daha derin öğrenir. Ancak çalışma belleğimiz hem kapasite hem de süre açısından son derece sınırlıdır; bilgiyi işleyecek yalnızca görsel-uzamsal ve işitsel-sözel iki temel kanalımız vardır. Bir ders videosunu \"öncesi ve sonrası\" biçiminde yeniden tasarlamak, bu bilişsel ilkelerin ekranda nasıl hayat bulduğunu açıkça gösterir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-1-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öncesi: Çalışma Belleğini Boğan Bir Video Tasarımı"
+          }
+        ],
+        "text": "Öncesi: Çalışma Belleğini Boğan Bir Video Tasarımı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Biyoloji veya fen bilimleri dersinde kalbin, akciğerlerin ve vücudun geri kalanının kan dolaşımını anlatan tek parça, uzun bir eğitim videosu düşünün. Videonun "
+          },
+          {
+            "type": "text",
+            "text": "öncesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " versiyonunda tasarımcı \"zengin ve dikkat çekici\" bir içerik hazırladığını sanarak ekranı görsel ve işitsel uyaranlarla doldurmuştur. Ekranın bir köşesinde sürekli dönen üç boyutlu bir kalp ikonu ve arka planda hafif bir fon müziği çalmaktadır. Kalp ve damar şemasının yanında, anlatıcının seslendirdiği metnin birebir aynısı uzun bir paragraf halinde ekranda yazılıdır. Damarların isimleri ve açıklamaları şemanın üzerinde değil, slaydın en altındaki ayrı bir kutucukta numaralarla listelenmiştir. Videonun başında henüz hiçbir temel kavram (örneğin kulakçık, karıncık veya oksijenli kan ayrımı) tanıtılmadan doğrudan karmaşık dolaşım akışı hızlı bir animasyonla başlatılır ve animasyon bittikten saniyeler sonra anlatıcının sesi devreye girer. Üstelik öğrenci videoyu durdurup sindirecek mantıklı durak noktaları olmadan kesintisiz bir bilgi seline maruz kalır."
+          }
+        ],
+        "text": "Biyoloji veya fen bilimleri dersinde kalbin, akciğerlerin ve vücudun geri kalanının kan dolaşımını anlatan tek parça, uzun bir eğitim videosu düşünün. Videonun öncesi versiyonunda tasarımcı \"zengin ve dikkat çekici\" bir içerik hazırladığını sanarak ekranı görsel ve işitsel uyaranlarla doldurmuştur. Ekranın bir köşesinde sürekli dönen üç boyutlu bir kalp ikonu ve arka planda hafif bir fon müziği çalmaktadır. Kalp ve damar şemasının yanında, anlatıcının seslendirdiği metnin birebir aynısı uzun bir paragraf halinde ekranda yazılıdır. Damarların isimleri ve açıklamaları şemanın üzerinde değil, slaydın en altındaki ayrı bir kutucukta numaralarla listelenmiştir. Videonun başında henüz hiçbir temel kavram (örneğin kulakçık, karıncık veya oksijenli kan ayrımı) tanıtılmadan doğrudan karmaşık dolaşım akışı hızlı bir animasyonla başlatılır ve animasyon bittikten saniyeler sonra anlatıcının sesi devreye girer. Üstelik öğrenci videoyu durdurup sindirecek mantıklı durak noktaları olmadan kesintisiz bir bilgi seline maruz kalır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu video neden başarısız olur? Çünkü öğrencinin sınırlı çalışma belleği, asıl öğrenilmesi gereken kan dolaşımı şemasını zihninde inşa etmek yerine, dönen logoları süzmeye, alt kutucuktaki numaralarla üstteki şekli eşleştirmeye ve aynı anda hem sesli anlatımı dinleyip hem ekrandaki aynı metni okumaya çalışarak tükenir. Mayer'in deyimiyle öğretimle ilgisiz bu zihinsel çaba "
+          },
+          {
+            "type": "text",
+            "text": "dışsal işlemeyi (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "extraneous processing",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " şişirir ve anlamlı öğrenme için gereken alanı yok eder."
+          }
+        ],
+        "text": "Bu video neden başarısız olur? Çünkü öğrencinin sınırlı çalışma belleği, asıl öğrenilmesi gereken kan dolaşımı şemasını zihninde inşa etmek yerine, dönen logoları süzmeye, alt kutucuktaki numaralarla üstteki şekli eşleştirmeye ve aynı anda hem sesli anlatımı dinleyip hem ekrandaki aynı metni okumaya çalışarak tükenir. Mayer'in deyimiyle öğretimle ilgisiz bu zihinsel çaba dışsal işlemeyi (extraneous processing) şişirir ve anlamlı öğrenme için gereken alanı yok eder."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-1-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sonrası: Dışsal Yükü Azaltan ve Asıl İşlemeyi Yöneten Revizyon"
+          }
+        ],
+        "text": "Sonrası: Dışsal Yükü Azaltan ve Asıl İşlemeyi Yöneten Revizyon"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı dersi Mayer'in ampirik ilkeleriyle revize ettiğimizde, önce "
+          },
+          {
+            "type": "text",
+            "text": "dışsal işlemeyi azaltma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " stratejisine odaklanan beş somut müdahale uygularız. İlk olarak "
+          },
+          {
+            "type": "text",
+            "text": "Tutarlılık (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Coherence",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi gereği dönen süsleyici ikonları, ilgisiz fotoğrafları ve arka plan müziğini videodan tamamen çıkarırız; çünkü öğrenme hedefine hizmet etmeyen her uyaran çalışma belleğinden çalar. İkinci olarak "
+          },
+          {
+            "type": "text",
+            "text": "Gereksizlik (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Redundancy",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesini işletiriz: Ekranda zaten kan akışını gösteren bir şema ve bunu anlatan bir dış ses varken, anlatılanların aynısını ekrana yazılı metin olarak koymayı bırakırız. Chandler ve Sweller'ın (1991) kan dolaşımı diyagramı üzerine yaptığı klasik deneylerin de doğruladığı üzere, aynı bilgiyi hem ses/metin hem diyagram olarak gereksiz yere tekrarlamak öğrenmeyi artırmaz, aksine zihnin iki kaynağın aynı olduğunu fark etmek için fazladan çaba harcamasına yol açarak öğrenmeyi bozar."
+          }
+        ],
+        "text": "Aynı dersi Mayer'in ampirik ilkeleriyle revize ettiğimizde, önce dışsal işlemeyi azaltma stratejisine odaklanan beş somut müdahale uygularız. İlk olarak Tutarlılık (Coherence) ilkesi gereği dönen süsleyici ikonları, ilgisiz fotoğrafları ve arka plan müziğini videodan tamamen çıkarırız; çünkü öğrenme hedefine hizmet etmeyen her uyaran çalışma belleğinden çalar. İkinci olarak Gereksizlik (Redundancy) ilkesini işletiriz: Ekranda zaten kan akışını gösteren bir şema ve bunu anlatan bir dış ses varken, anlatılanların aynısını ekrana yazılı metin olarak koymayı bırakırız. Chandler ve Sweller'ın (1991) kan dolaşımı diyagramı üzerine yaptığı klasik deneylerin de doğruladığı üzere, aynı bilgiyi hem ses/metin hem diyagram olarak gereksiz yere tekrarlamak öğrenmeyi artırmaz, aksine zihnin iki kaynağın aynı olduğunu fark etmek için fazladan çaba harcamasına yol açarak öğrenmeyi bozar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü adımda "
+          },
+          {
+            "type": "text",
+            "text": "İşaretleme (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Signaling",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesini devreye sokarız; öğrencinin ekranda nereye bakması gerektiğini anlamak için enerji harcamaması adına, anlatıcı belirli bir damardan söz ederken şema üzerinde o bölgeyi hafifçe vurgular, net başlıklar ve ok işaretleri kullanırız. Dördüncü olarak "
+          },
+          {
+            "type": "text",
+            "text": "Uzamsal Yakınlık (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Spatial Contiguity",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi uyarınca, alttaki ayrı kutucukta duran damar isimlerini ve kısa etiketleri alıp doğrudan diyagramın üzerinde ilgili oldukları noktaların hemen yanına yerleştiririz; böylece göz sürekli ekranın iki ucu arasında gidip gelmek zorunda kalmaz. Beşinci adımda ise "
+          },
+          {
+            "type": "text",
+            "text": "Zamansal Yakınlık (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Temporal Contiguity",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesini sağlarız: Kanın akciğerlere gidişini gösteren animasyonla o süreci açıklayan sesli anlatımı art arda değil, tam olarak "
+          },
+          {
+            "type": "text",
+            "text": "eş zamanlı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sunarız ki çalışma belleğindeki kısa süreli izler birbirine bağlanabilsin."
+          }
+        ],
+        "text": "Üçüncü adımda İşaretleme (Signaling) ilkesini devreye sokarız; öğrencinin ekranda nereye bakması gerektiğini anlamak için enerji harcamaması adına, anlatıcı belirli bir damardan söz ederken şema üzerinde o bölgeyi hafifçe vurgular, net başlıklar ve ok işaretleri kullanırız. Dördüncü olarak Uzamsal Yakınlık (Spatial Contiguity) ilkesi uyarınca, alttaki ayrı kutucukta duran damar isimlerini ve kısa etiketleri alıp doğrudan diyagramın üzerinde ilgili oldukları noktaların hemen yanına yerleştiririz; böylece göz sürekli ekranın iki ucu arasında gidip gelmek zorunda kalmaz. Beşinci adımda ise Zamansal Yakınlık (Temporal Contiguity) ilkesini sağlarız: Kanın akciğerlere gidişini gösteren animasyonla o süreci açıklayan sesli anlatımı art arda değil, tam olarak eş zamanlı sunarız ki çalışma belleğindeki kısa süreli izler birbirine bağlanabilsin."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dışsal gürültüyü temizledikten sonra sıra, konunun kendi karmaşıklığından doğan yükü yönetmeye, yani Mayer'in "
+          },
+          {
+            "type": "text",
+            "text": "asıl işlemeyi yönetme (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "managing essential processing",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkelerine gelir. İlk olarak "
+          },
+          {
+            "type": "text",
+            "text": "Parçalama (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Segmenting",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesiyle uzun ve tek blok halindeki videoyu, öğrencinin kendi hızında ilerleyebileceği yaklaşık 3 dakikalık anlamlı bölümlere (örneğin küçük dolaşım, büyük dolaşım gibi) ayırırız."
+          }
+        ],
+        "text": "Dışsal gürültüyü temizledikten sonra sıra, konunun kendi karmaşıklığından doğan yükü yönetmeye, yani Mayer'in asıl işlemeyi yönetme (managing essential processing) ilkelerine gelir. İlk olarak Parçalama (Segmenting) ilkesiyle uzun ve tek blok halindeki videoyu, öğrencinin kendi hızında ilerleyebileceği yaklaşık 3 dakikalık anlamlı bölümlere (örneğin küçük dolaşım, büyük dolaşım gibi) ayırırız."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci olarak "
+          },
+          {
+            "type": "text",
+            "text": "Ön Eğitim (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Pre-training",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesiyle, karmaşık kan dolaşımı animasyonunu başlatmadan hemen önce kısa bir giriş bölümü ekleyip kulakçık, karıncık ve kapakçık gibi temel yapıların adını ve işlevini kısaca tanıtırız; böylece öğrenci asıl süreci izlerken bir yandan da terimlerin ne olduğunu çözmeye çalışmaz. Üçüncü ve kritik adım olarak "
+          },
+          {
+            "type": "text",
+            "text": "Biçim / Kanal (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Modality",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesini uygularız: Karmaşık dolaşım diyagramının yanına uzun yazılı açıklamalar koymak yerine, açıklamaları "
+          },
+          {
+            "type": "text",
+            "text": "sesli anlatım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak sunarız. Böylece öğrencinin görsel kanalı yalnızca diyagramı izlemeye odaklanırken, işitsel-sözel kanalı anlatımı işler; iki kanal birbirini tıkamadan uyum içinde çalışır."
+          }
+        ],
+        "text": "İkinci olarak Ön Eğitim (Pre-training) ilkesiyle, karmaşık kan dolaşımı animasyonunu başlatmadan hemen önce kısa bir giriş bölümü ekleyip kulakçık, karıncık ve kapakçık gibi temel yapıların adını ve işlevini kısaca tanıtırız; böylece öğrenci asıl süreci izlerken bir yandan da terimlerin ne olduğunu çözmeye çalışmaz. Üçüncü ve kritik adım olarak Biçim / Kanal (Modality) ilkesini uygularız: Karmaşık dolaşım diyagramının yanına uzun yazılı açıklamalar koymak yerine, açıklamaları sesli anlatım olarak sunarız. Böylece öğrencinin görsel kanalı yalnızca diyagramı izlemeye odaklanırken, işitsel-sözel kanalı anlatımı işler; iki kanal birbirini tıkamadan uyum içinde çalışır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-1-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Modellerin Gölge Alanları: Öğrenci Rolü, Çift Kanal ve Tasarım Sınırları"
+          }
+        ],
+        "text": "Modellerin Gölge Alanları: Öğrenci Rolü, Çift Kanal ve Tasarım Sınırları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Her kuramsal model gerçekliğin belirli bir boyutunu aydınlatırken başka bir boyutunu gölgede bırakır. Eğitim teknolojileri ve çoklu ortam tasarımında ustalaşmak, bu modelleri reçete gibi ezberlemekten değil, onların kör noktalarını ve aralarındaki ince kavramsal ayrımları eleştirel biçimde tartabilmekten geçer."
+          }
+        ],
+        "text": "Her kuramsal model gerçekliğin belirli bir boyutunu aydınlatırken başka bir boyutunu gölgede bırakır. Eğitim teknolojileri ve çoklu ortam tasarımında ustalaşmak, bu modelleri reçete gibi ezberlemekten değil, onların kör noktalarını ve aralarındaki ince kavramsal ayrımları eleştirel biçimde tartabilmekten geçer."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-1-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Sen Ne Yaptın?\" vs. \"Öğrenciler Ne Yaptı?\": SAMR ve PICRAT Hesaplaşması"
+          }
+        ],
+        "text": "\"Sen Ne Yaptın?\" vs. \"Öğrenciler Ne Yaptı?\": SAMR ve PICRAT Hesaplaşması"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "SAMR modeli uzun yıllar boyunca öğretmenlere \"Teknoloji burada gerçekten işe yarıyor mu?\" sorusunu sordurması bakımından büyük katkı sağlamıştır. Ancak alan yazınındaki kapsamlı eleştirilerin —örneğin Kimmons, Graham ve West'in (2020) ile Perryer'ın değerlendirmelerinin— ortaya koyduğu üzere SAMR'ın üç ciddi yapısal zaafı vardır. İlk olarak SAMR tek boyutlu bir merdivendir ve odağı "
+          },
+          {
+            "type": "text",
+            "text": "görev ile öğretmen pratiği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " üzerindedir; öğrencinin o esnada zihinsel olarak ne yaptığını doğrudan ölçmez. Bir öğretmen sınıftaki akıllı tahtada başka bir kıtadaki bilim insanıyla canlı bağlantı kurarak kâğıt-kalemle yapılamayacak bir "
+          },
+          {
+            "type": "text",
+            "text": "Redefinition",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gösterisi sergilerken, sırasındaki öğrenciler o yayını kollarını kavuşturmuş "
+          },
+          {
+            "type": "text",
+            "text": "pasif",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " biçimde izliyor olabilir. Bu nedenle "
+          },
+          {
+            "type": "text",
+            "text": "SAMR \"Sen ne yaptın?\" sorusunu yanıtlar; PICRAT ise \"Öğrencilerin ne yaptı?\" sorusunu merkeze alır.",
+            "bold": true
+          }
+        ],
+        "text": "SAMR modeli uzun yıllar boyunca öğretmenlere \"Teknoloji burada gerçekten işe yarıyor mu?\" sorusunu sordurması bakımından büyük katkı sağlamıştır. Ancak alan yazınındaki kapsamlı eleştirilerin —örneğin Kimmons, Graham ve West'in (2020) ile Perryer'ın değerlendirmelerinin— ortaya koyduğu üzere SAMR'ın üç ciddi yapısal zaafı vardır. İlk olarak SAMR tek boyutlu bir merdivendir ve odağı görev ile öğretmen pratiği üzerindedir; öğrencinin o esnada zihinsel olarak ne yaptığını doğrudan ölçmez. Bir öğretmen sınıftaki akıllı tahtada başka bir kıtadaki bilim insanıyla canlı bağlantı kurarak kâğıt-kalemle yapılamayacak bir Redefinition gösterisi sergilerken, sırasındaki öğrenciler o yayını kollarını kavuşturmuş pasif biçimde izliyor olabilir. Bu nedenle SAMR \"Sen ne yaptın?\" sorusunu yanıtlar; PICRAT ise \"Öğrencilerin ne yaptı?\" sorusunu merkeze alır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci olarak SAMR'ın dört basamağı arasındaki sınırlar, özellikle de "
+          },
+          {
+            "type": "text",
+            "text": "Zenginleştirme (A)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "Değiştirme (M)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " arasındaki çizgi uygulamada son derece bulanıktır. Zümre toplantılarında paylaşımlı bir dijital belgenin A mı yoksa M mi olduğu üzerine bitmeyen tartışmalar yaşanabilir. PICRAT, Hughes'un "
+          },
+          {
+            "type": "text",
+            "text": "Güçlendirme (Amplify)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " kategorisini koruyarak SAMR'daki A ve M basamaklarını tek bir çatı altında toplar ve bu yapay sınır tartışmasını büyük ölçüde çözer. Üçüncü olarak SAMR örtük biçimde \"en tepe basamak olan R her zaman en iyisidir\" algısı yaratırken, PICRAT sol alt köşedeki "
+          },
+          {
+            "type": "text",
+            "text": "PR (Pasif–Yerine Koyma)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hücrelerini otomatik bir başarısızlık olarak damgalamaz. Kısa ve vurucu bir video izletmek pedagojik olarak tamamen meşru ve gerekli olabilir; PICRAT'ın yansıtıcı uyarısı, tek bir etkinliği yargılamak değil, öğretmenin bütün bir dönem boyunca derslerinin yalnızca sol alt köşeye sıkışıp sıkışmadığını fark etmesini sağlamaktır."
+          }
+        ],
+        "text": "İkinci olarak SAMR'ın dört basamağı arasındaki sınırlar, özellikle de Zenginleştirme (A) ile Değiştirme (M) arasındaki çizgi uygulamada son derece bulanıktır. Zümre toplantılarında paylaşımlı bir dijital belgenin A mı yoksa M mi olduğu üzerine bitmeyen tartışmalar yaşanabilir. PICRAT, Hughes'un Güçlendirme (Amplify) kategorisini koruyarak SAMR'daki A ve M basamaklarını tek bir çatı altında toplar ve bu yapay sınır tartışmasını büyük ölçüde çözer. Üçüncü olarak SAMR örtük biçimde \"en tepe basamak olan R her zaman en iyisidir\" algısı yaratırken, PICRAT sol alt köşedeki PR (Pasif–Yerine Koyma) hücrelerini otomatik bir başarısızlık olarak damgalamaz. Kısa ve vurucu bir video izletmek pedagojik olarak tamamen meşru ve gerekli olabilir; PICRAT'ın yansıtıcı uyarısı, tek bir etkinliği yargılamak değil, öğretmenin bütün bir dönem boyunca derslerinin yalnızca sol alt köşeye sıkışıp sıkışmadığını fark etmesini sağlamaktır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Benzer bir sınırlılık tartışması "
+          },
+          {
+            "type": "text",
+            "text": "TPACK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " için de geçerlidir. TPACK, öğretmen yetiştirme ve akademik araştırmalar için son derece güçlü bir bilgi haritası sunsa da Kimmons ve arkadaşlarının işaret ettiği üzere yedi bölgenin sınırları uygulamada birbirine karışır (örneğin TPK ile TPACK arasındaki ayrımı ampirik olarak doğrulamak güçtür) ve model bir öğretmene \"Yarınki ders planını adım adım nasıl kurmalısın?\" sorusunda doğrudan pratik bir akış sunmaz. Bu yüzden kuramsal farkındalık için TPACK, günlük ders akışı için ASSURE ve yansıtıcı öz-değerlendirme için PICRAT birbirini tamamlayan araçlar olarak okunmalıdır."
+          }
+        ],
+        "text": "Benzer bir sınırlılık tartışması TPACK için de geçerlidir. TPACK, öğretmen yetiştirme ve akademik araştırmalar için son derece güçlü bir bilgi haritası sunsa da Kimmons ve arkadaşlarının işaret ettiği üzere yedi bölgenin sınırları uygulamada birbirine karışır (örneğin TPK ile TPACK arasındaki ayrımı ampirik olarak doğrulamak güçtür) ve model bir öğretmene \"Yarınki ders planını adım adım nasıl kurmalısın?\" sorusunda doğrudan pratik bir akış sunmaz. Bu yüzden kuramsal farkındalık için TPACK, günlük ders akışı için ASSURE ve yansıtıcı öz-değerlendirme için PICRAT birbirini tamamlayan araçlar olarak okunmalıdır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-1-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Biçim İlkesi mi, Gereksizlik İlkesi mi? Çoklu Ortam Tasarımının İnce Çizgisi"
+          }
+        ],
+        "text": "Biçim İlkesi mi, Gereksizlik İlkesi mi? Çoklu Ortam Tasarımının İnce Çizgisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mayer'in Çoklu Ortam Öğrenme Kuramı'nda en sık birbirine karıştırılan iki kural "
+          },
+          {
+            "type": "text",
+            "text": "Biçim (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Modality",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi ile "
+          },
+          {
+            "type": "text",
+            "text": "Gereksizlik (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Redundancy",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesidir; oysa ikisi çalışma belleğinin farklı bir tıkanıklık noktasına işaret eder. "
+          },
+          {
+            "type": "text",
+            "text": "Biçim ilkesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", görsel bir materyalin (örneğin bir diyagramın veya animasyonun) yanına yazılı açıklama metni koymak yerine "
+          },
+          {
+            "type": "text",
+            "text": "sesli anlatım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kullanmayı savunur. Buradaki sorun, görsel + yazılı metin sunulduğunda öğrencinin gözünün hem grafiği hem yazıyı okuyabilmek için aynı görsel kanala aşırı yüklenmesidir; seslendirme bu yükü işitsel kanala paylaştırarak görsel kanalı rahatlatır."
+          }
+        ],
+        "text": "Mayer'in Çoklu Ortam Öğrenme Kuramı'nda en sık birbirine karıştırılan iki kural Biçim (Modality) ilkesi ile Gereksizlik (Redundancy) ilkesidir; oysa ikisi çalışma belleğinin farklı bir tıkanıklık noktasına işaret eder. Biçim ilkesi, görsel bir materyalin (örneğin bir diyagramın veya animasyonun) yanına yazılı açıklama metni koymak yerine sesli anlatım kullanmayı savunur. Buradaki sorun, görsel + yazılı metin sunulduğunda öğrencinin gözünün hem grafiği hem yazıyı okuyabilmek için aynı görsel kanala aşırı yüklenmesidir; seslendirme bu yükü işitsel kanala paylaştırarak görsel kanalı rahatlatır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gereksizlik ilkesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise bir adım öteye geçip başka bir hatayı hedef alır: Tasarımcı \"Hem seslendireyim hem de aynısını ekrana yazayım ki daha iyi anlaşılsın\" dediğinde, görsel kanalda grafiğin yanında bir de yazılı metin belirir ve işitsel kanalda aynı metin okunur. Bu durumda öğrenci hem görsel kanalı metinle meşgul eder hem de iki ayrı sözel akışı (okuduğu metin ile duyduğu ses) zihninde eşleştirmeye çalışırken gereksiz bir bilişsel işlemeye girer. Kısacası "
+          },
+          {
+            "type": "text",
+            "text": "Biçim",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi \"yazı yerine ses kullan\" diyerek kanalları dengelerken, "
+          },
+          {
+            "type": "text",
+            "text": "Gereksizlik",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi \"ses varken aynı yazıyı ekrana koyma\" diyerek çift sözel çakışmayı yasaklar."
+          }
+        ],
+        "text": "Gereksizlik ilkesi ise bir adım öteye geçip başka bir hatayı hedef alır: Tasarımcı \"Hem seslendireyim hem de aynısını ekrana yazayım ki daha iyi anlaşılsın\" dediğinde, görsel kanalda grafiğin yanında bir de yazılı metin belirir ve işitsel kanalda aynı metin okunur. Bu durumda öğrenci hem görsel kanalı metinle meşgul eder hem de iki ayrı sözel akışı (okuduğu metin ile duyduğu ses) zihninde eşleştirmeye çalışırken gereksiz bir bilişsel işlemeye girer. Kısacası Biçim ilkesi \"yazı yerine ses kullan\" diyerek kanalları dengelerken, Gereksizlik ilkesi \"ses varken aynı yazıyı ekrana koyma\" diyerek çift sözel çakışmayı yasaklar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Son olarak, çoklu ortam ilkelerinin mutlak ve her öğrenci için aynı şiddette geçerli olduğu yanılgısına düşmemek gerekir. Mayer'in "
+          },
+          {
+            "type": "text",
+            "text": "Bireysel Farklılıklar ",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "İlkesi'nin ve Bilişsel Yük Kuramı'nın ortaya koyduğu gibi, iyi tasarlanmış çoklu ortam düzenlemelerinin öğrenme üzerindeki olumlu etkisi "
+          },
+          {
+            "type": "text",
+            "text": "düşük ön bilgiye sahip öğrenenlerde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " çok daha belirgindir; uzmanlık düzeyi yüksek öğrenciler zihinlerindeki mevcut şemalar sayesinde kötü tasarlanmış materyalleri bile telafi edebilirken, gereksiz açıklamalar veya yoğun rehberlik uzmanlarda tam tersine bilişsel yükü artırabilir; alanyazında bu duruma uzmanlık tersine dönüş etkisi (expertise reversal effect) denir. Dolayısıyla ister PICRAT ile dijital bir görev kurgulansın ister Mayer ilkeleriyle bir video revize edilsin, tasarımın nihai ölçütü aracın parlaklığı değil, öğrenenin ön bilgisi, rolü ve zihinsel kapasitesiyle kurduğu dengedir."
+          }
+        ],
+        "text": "Son olarak, çoklu ortam ilkelerinin mutlak ve her öğrenci için aynı şiddette geçerli olduğu yanılgısına düşmemek gerekir. Mayer'in Bireysel Farklılıklar İlkesi'nin ve Bilişsel Yük Kuramı'nın ortaya koyduğu gibi, iyi tasarlanmış çoklu ortam düzenlemelerinin öğrenme üzerindeki olumlu etkisi düşük ön bilgiye sahip öğrenenlerde çok daha belirgindir; uzmanlık düzeyi yüksek öğrenciler zihinlerindeki mevcut şemalar sayesinde kötü tasarlanmış materyalleri bile telafi edebilirken, gereksiz açıklamalar veya yoğun rehberlik uzmanlarda tam tersine bilişsel yükü artırabilir; alanyazında bu duruma uzmanlık tersine dönüş etkisi (expertise reversal effect) denir. Dolayısıyla ister PICRAT ile dijital bir görev kurgulansın ister Mayer ilkeleriyle bir video revize edilsin, tasarımın nihai ölçütü aracın parlaklığı değil, öğrenenin ön bilgisi, rolü ve zihinsel kapasitesiyle kurduğu dengedir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-1-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "SAMR (Puentedura, 2006/2010) vs. PICRAT (Kimmons vd., 2020): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "SAMR “Öğretmen görevi nasıl değiştirdi?” sorusuna; PICRAT ise hem öğrenci rolüne (Pasif/Etkileşimli/Yaratıcı) hem öğretmen pratiğine (Replace/Amplify/Transform — Hughes, Thomas & Scharber, 2006) bakar."
+              }
+            ],
+            "text": "SAMR (Puentedura, 2006/2010) vs. PICRAT (Kimmons vd., 2020): SAMR “Öğretmen görevi nasıl değiştirdi?” sorusuna; PICRAT ise hem öğrenci rolüne (Pasif/Etkileşimli/Yaratıcı) hem öğretmen pratiğine (Replace/Amplify/Transform — Hughes, Thomas & Scharber, 2006) bakar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "PICRAT’ta “Yaratıcı (Creative)” Anlamı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sanatsal yetenek değil, yapılandırmacılık (constructionism) anlamında öğrencinin teknolojiyle somut bilgi ürünü (artifact) inşa etmesidir."
+              }
+            ],
+            "text": "PICRAT’ta “Yaratıcı (Creative)” Anlamı: Sanatsal yetenek değil, yapılandırmacılık (constructionism) anlamında öğrencinin teknolojiyle somut bilgi ürünü (artifact) inşa etmesidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "PR (Pasif–Yerine Koyma) Kötü mü?: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hayır. Kısa bir konu videosu izletmek pedagojik olarak uygun olabilir; asıl uyarı bütün dönemin sol alt köşeye sıkışmasıdır."
+              }
+            ],
+            "text": "PR (Pasif–Yerine Koyma) Kötü mü?: Hayır. Kısa bir konu videosu izletmek pedagojik olarak uygun olabilir; asıl uyarı bütün dönemin sol alt köşeye sıkışmasıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dışsal Yükü Azaltma (5 İlke) vs. Asıl İşlemeyi Yönetme (3 İlke): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Dışsal (5): Tutarlılık, Gereksizlik, İşaretleme, Uzamsal Yakınlık, Zamansal Yakınlık. Asıl (3): Parçalama, Ön Eğitim, Biçim/Kanal."
+              }
+            ],
+            "text": "Dışsal Yükü Azaltma (5 İlke) vs. Asıl İşlemeyi Yönetme (3 İlke): Dışsal (5): Tutarlılık, Gereksizlik, İşaretleme, Uzamsal Yakınlık, Zamansal Yakınlık. Asıl (3): Parçalama, Ön Eğitim, Biçim/Kanal.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Biçim (Modality) vs. Gereksizlik (Redundancy): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Biçim “görselin yanına yazı yerine ses koy” der; Gereksizlik “ses varken aynı yazıyı ekrana koyma” diyerek çift sözel çakışmayı yasaklar."
+              }
+            ],
+            "text": "Biçim (Modality) vs. Gereksizlik (Redundancy): Biçim “görselin yanına yazı yerine ses koy” der; Gereksizlik “ses varken aynı yazıyı ekrana koyma” diyerek çift sözel çakışmayı yasaklar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uzmanlık Tersine Dönüş Etkisi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Düşük ön bilgili öğrencilere yardımcı olan ayrıntılı rehberlik ve açıklamalar, yüksek ön bilgili uzmanlarda tersine bilişsel yükü artırabilir."
+              }
+            ],
+            "text": "Uzmanlık Tersine Dönüş Etkisi: Düşük ön bilgili öğrencilere yardımcı olan ayrıntılı rehberlik ve açıklamalar, yüksek ön bilgili uzmanlarda tersine bilişsel yükü artırabilir.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

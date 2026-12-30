@@ -1,0 +1,3152 @@
+{
+  "id": "7.2",
+  "slug": "7-2",
+  "domainId": "7",
+  "sourceFile": "[MODÜL-7.2] Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi.docx",
+  "fullTitle": "Ünite 7.2: Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 7.2: Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi"
+    }
+  ],
+  "title": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+  "shortTitle": "Okul Kültürü, İklimi, İletişim ve Çatışma Yönetimi",
+  "coreQuestion": "\"Okulun sosyal dokusu ve çatışmaları nasıl yönetilir?\"",
+  "matrixTheorists": "Deal & Peterson, Halpin, Hoy & Miskel (4 iklim), Çelik (2009), İkili İlgi Kuramı (Blake & Mouton, Thomas, Rahim, Gümüşeli)",
+  "matrixCriticalConcepts": "Kültür (antropoloji, derin değerler) vs. iklim (sosyal psikoloji, algılanan hava); tümleştirme (kazan-kazan) vs. uzlaşma (orta yol); hükmetme → kültürle ters ilişki.",
+  "summaryExcerpt": "Bu ünite, okulları yalnızca bürokratik kurallarla işleyen formal yapılar olarak değil, insan ilişkilerinin merkezde olduğu canlı sosyal sistemler olarak ele alır. Okulun tarihsel ve değer temelli kimliğini oluşturan okul kültürü, bireylerin çalışma ortamına yönelik ortak…",
+  "wordCount": 999,
+  "readingMinutes": 5,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 7,
+  "distinctionCount": 4,
+  "scenarioCount": 2,
+  "relatedUnitIds": [
+    "3.1",
+    "6.1",
+    "6.2",
+    "7.1"
+  ],
+  "sections": [
+    {
+      "id": "7-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, okulları yalnızca bürokratik kurallarla işleyen formal yapılar olarak değil, insan ilişkilerinin merkezde olduğu canlı sosyal sistemler olarak ele alır. Okulun tarihsel ve değer temelli kimliğini oluşturan "
+            },
+            {
+              "type": "text",
+              "text": "okul kültürü",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", bireylerin çalışma ortamına yönelik ortak algısını yansıtan "
+            },
+            {
+              "type": "text",
+              "text": "okul iklimi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", bu iki yapıyı bir arada tutan "
+            },
+            {
+              "type": "text",
+              "text": "örgütsel iletişim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve farklılıkların yapıcı biçimde yönetilmesini sağlayan "
+            },
+            {
+              "type": "text",
+              "text": "çatışma yönetimi stratejileri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (İkili İlgi Kuramı) birbiriyle bağlantılı olarak incelenir."
+            }
+          ],
+          "text": "Bu ünite, okulları yalnızca bürokratik kurallarla işleyen formal yapılar olarak değil, insan ilişkilerinin merkezde olduğu canlı sosyal sistemler olarak ele alır. Okulun tarihsel ve değer temelli kimliğini oluşturan okul kültürü, bireylerin çalışma ortamına yönelik ortak algısını yansıtan okul iklimi, bu iki yapıyı bir arada tutan örgütsel iletişim ve farklılıkların yapıcı biçimde yönetilmesini sağlayan çatışma yönetimi stratejileri (İkili İlgi Kuramı) birbiriyle bağlantılı olarak incelenir."
+        }
+      ]
+    },
+    {
+      "id": "7-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Kültürü (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "School Culture",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okul paydaşlarının ortak değer, inanç, norm, varsayım, tarih ve görenekler etrafında oluşturduğu; örgüte kimliğini veren ve üyelerden beklenen davranışları yönlendiren temel yapıdır (Deal & Peterson; Erickson, 1987). Temelleri "
+            },
+            {
+              "type": "text",
+              "text": "antropolojiye",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " dayanır."
+            }
+          ],
+          "text": "Okul Kültürü (School Culture): Okul paydaşlarının ortak değer, inanç, norm, varsayım, tarih ve görenekler etrafında oluşturduğu; örgüte kimliğini veren ve üyelerden beklenen davranışları yönlendiren temel yapıdır (Deal & Peterson; Erickson, 1987). Temelleri antropolojiye dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul İklimi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "School Climate",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir okulu diğerlerinden ayıran ve okulda bulunan bireylerin davranışlarını etkileyen örgütsel ortamın genel atmosferi / \"okulun kişiliği\"dir (Halpin, 1966; Hoy & Miskel, 2010). Temelleri "
+            },
+            {
+              "type": "text",
+              "text": "sosyal psikolojiye",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " dayanır."
+            }
+          ],
+          "text": "Okul İklimi (School Climate): Bir okulu diğerlerinden ayıran ve okulda bulunan bireylerin davranışlarını etkileyen örgütsel ortamın genel atmosferi / \"okulun kişiliği\"dir (Halpin, 1966; Hoy & Miskel, 2010). Temelleri sosyal psikolojiye dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgütsel İletişim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Organizational Communication",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Örgütte yer alan bireylerin veya grupların kurumun ortak hedefleri doğrultusunda gerçekleştirdikleri duygu, düşünce, bilgi ve sembol alışverişidir (Tutar, 2009; Dökmen, 2019)."
+            }
+          ],
+          "text": "Örgütsel İletişim (Organizational Communication): Örgütte yer alan bireylerin veya grupların kurumun ortak hedefleri doğrultusunda gerçekleştirdikleri duygu, düşünce, bilgi ve sembol alışverişidir (Tutar, 2009; Dökmen, 2019)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İletişim Becerisi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Communication Skill",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireyin empati kurma, etkili dinleme ve kendini açık biçimde ifade etme gibi yeterlikler aracılığıyla sağlıklı ilişkiler kurmasını sağlayan öğrenilmiş davranışlar bütünüdür."
+            }
+          ],
+          "text": "İletişim Becerisi (Communication Skill): Bireyin empati kurma, etkili dinleme ve kendini açık biçimde ifade etme gibi yeterlikler aracılığıyla sağlıklı ilişkiler kurmasını sağlayan öğrenilmiş davranışlar bütünüdür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgütsel Sinizm (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Organizational Cynicism",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Çalışanların kuruma ve yöneticilere yönelik olumsuz, güvensiz ve alaycı tutumudur; okul müdürünün iletişim becerileri arttıkça sinizm anlamlı düzeyde azalır (Uzun & Ayık, 2016)."
+            }
+          ],
+          "text": "Örgütsel Sinizm (Organizational Cynicism): Çalışanların kuruma ve yöneticilere yönelik olumsuz, güvensiz ve alaycı tutumudur; okul müdürünün iletişim becerileri arttıkça sinizm anlamlı düzeyde azalır (Uzun & Ayık, 2016)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgütsel Çatışma (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Organizational Conflict",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Farklı duygu, algı, değer ve uzmanlık alanlarına sahip bireyler veya gruplar arasındaki anlaşmazlık ve uyuşmazlıklardır; insanın olduğu her yerde kaçınılmazdır ve iyi yönetildiğinde örgüte değişim/gelişim fırsatı sunar."
+            }
+          ],
+          "text": "Örgütsel Çatışma (Organizational Conflict): Farklı duygu, algı, değer ve uzmanlık alanlarına sahip bireyler veya gruplar arasındaki anlaşmazlık ve uyuşmazlıklardır; insanın olduğu her yerde kaçınılmazdır ve iyi yönetildiğinde örgüte değişim/gelişim fırsatı sunar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İkili İlgi Kuramı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Dual Concern Theory",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Blake ve Mouton (1964) tarafından temeli atılan, Thomas ve Kilmann (1974/1992) ile Rahim (1983/2000) tarafından geliştirilen; çatışma yönetimini karar vericinin "
+            },
+            {
+              "type": "text",
+              "text": "kendine ilgi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "başkalarına ilgi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " düzeylerinin kesişimine göre sınıflandıran kuramdır."
+            }
+          ],
+          "text": "İkili İlgi Kuramı (Dual Concern Theory): Blake ve Mouton (1964) tarafından temeli atılan, Thomas ve Kilmann (1974/1992) ile Rahim (1983/2000) tarafından geliştirilen; çatışma yönetimini karar vericinin kendine ilgi ve başkalarına ilgi düzeylerinin kesişimine göre sınıflandıran kuramdır."
+        }
+      ]
+    },
+    {
+      "id": "7-2-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar, Sınıflamalar ve Stratejiler Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar, Sınıflamalar ve Stratejiler Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Okul Kültürü vs. Okul İklimi",
+              "bold": true
+            }
+          ],
+          "text": "A. Okul Kültürü vs. Okul İklimi"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul Kültürü",
+                  "bold": true
+                }
+              ],
+              "text": "Okul Kültürü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul İklimi",
+                  "bold": true
+                }
+              ],
+              "text": "Okul İklimi"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Disipliner Köken",
+                    "bold": true
+                  }
+                ],
+                "text": "Disipliner Köken"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Antropoloji"
+                  }
+                ],
+                "text": "Antropoloji"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sosyal psikoloji"
+                  }
+                ],
+                "text": "Sosyal psikoloji"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Odak",
+                    "bold": true
+                  }
+                ],
+                "text": "Temel Odak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Örgütteki "
+                  },
+                  {
+                    "type": "text",
+                    "text": "normlar, varsayımlar, değerler, inançlar ve tarih",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "sosyal sistemin",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " özelliği)."
+                  }
+                ],
+                "text": "Örgütteki normlar, varsayımlar, değerler, inançlar ve tarih (sosyal sistemin özelliği)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Örgütteki bireylerin çalışma ortamına yönelik "
+                  },
+                  {
+                    "type": "text",
+                    "text": "algıları, tutumları ve duygusal atmosfer",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "bireylerin",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " özelliği)."
+                  }
+                ],
+                "text": "Örgütteki bireylerin çalışma ortamına yönelik algıları, tutumları ve duygusal atmosfer (bireylerin özelliği)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kapsam & Değişim",
+                    "bold": true
+                  }
+                ],
+                "text": "Kapsam & Değişim"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Daha derin, karmaşık ve uzun vadede değişen kimlik yapısı."
+                  }
+                ],
+                "text": "Daha derin, karmaşık ve uzun vadede değişen kimlik yapısı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kültürün gözlemlenebilir bir bileşeni/ürünü; \"birey için kişilik neyse okul için iklim odur.\""
+                  }
+                ],
+                "text": "Kültürün gözlemlenebilir bir bileşeni/ürünü; \"birey için kişilik neyse okul için iklim odur.\""
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başlıca Sınıflamalar",
+                    "bold": true
+                  }
+                ],
+                "text": "Başlıca Sınıflamalar"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çelik (2009):",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Başarısızlığı öne çıkaran, Başarıyı merkeze alan, İnsan kaynağını geliştiren, Savaş niteliği taşıyan.",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Şişman (2002):",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Girişimci, İşbirliğine dayalı, Yapılaştırılmış, Pazar merkezli.",
+                    "italic": true
+                  }
+                ],
+                "text": "Çelik (2009): Başarısızlığı öne çıkaran, Başarıyı merkeze alan, İnsan kaynağını geliştiren, Savaş niteliği taşıyan. Şişman (2002): Girişimci, İşbirliğine dayalı, Yapılaştırılmış, Pazar merkezli."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hoy & Miskel (2010):",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Açık, Bağımlı (Engaged), Çözülmüş, Kapalı.",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Haynes vd. (1993):",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Başarı motivasyonu, doğruluk, düzen/disiplin, veli katılımı, kaynak paylaşımı, öğrenci-öğretmen ilişkileri."
+                  }
+                ],
+                "text": "Hoy & Miskel (2010): Açık, Bağımlı (Engaged), Çözülmüş, Kapalı. Haynes vd. (1993): Başarı motivasyonu, doğruluk, düzen/disiplin, veli katılımı, kaynak paylaşımı, öğrenci-öğretmen ilişkileri."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Çatışma Yönetimi Stratejileri (Blake & Mouton; Thomas; Rahim; Gümüşeli)",
+              "bold": true
+            }
+          ],
+          "text": "B. Çatışma Yönetimi Stratejileri (Blake & Mouton; Thomas; Rahim; Gümüşeli)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Strateji",
+                  "bold": true
+                }
+              ],
+              "text": "Strateji"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kendine İlgi",
+                  "bold": true
+                }
+              ],
+              "text": "Kendine İlgi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Başkalarına İlgi",
+                  "bold": true
+                }
+              ],
+              "text": "Başkalarına İlgi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Mantık & Özellik",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Mantık & Özellik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul Kültürüne Etkisi",
+                  "bold": true
+                }
+              ],
+              "text": "Okul Kültürüne Etkisi"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tümleştirme / Bütünleştirme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Integrating",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Tümleştirme / Bütünleştirme (Integrating)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek"
+                  }
+                ],
+                "text": "Yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek"
+                  }
+                ],
+                "text": "Yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Problem çözme, iş birliği ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "kazan–kazan",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " mantığı; bilgiye açıklık."
+                  }
+                ],
+                "text": "Problem çözme, iş birliği ve kazan–kazan mantığı; bilgiye açıklık."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En olumlu etki:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Örgüt kültürü ve inanç/değerlerle yüksek pozitif ilişki (Özkara & Tunç)."
+                  }
+                ],
+                "text": "En olumlu etki: Örgüt kültürü ve inanç/değerlerle yüksek pozitif ilişki (Özkara & Tunç)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uzlaşma (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Compromising",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Uzlaşma (Compromising)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Orta"
+                  }
+                ],
+                "text": "Orta"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Orta"
+                  }
+                ],
+                "text": "Orta"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Karşılıklı taviz, paylaşım ve ortak onaylanan ara çözüm."
+                  }
+                ],
+                "text": "Karşılıklı taviz, paylaşım ve ortak onaylanan ara çözüm."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Olumlu katkı; kaçınmaya göre örgütsel konulara daha fazla ilgi içerir."
+                  }
+                ],
+                "text": "Olumlu katkı; kaçınmaya göre örgütsel konulara daha fazla ilgi içerir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ödün Verme / Uyma (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Obliging",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Ödün Verme / Uyma (Obliging)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük"
+                  }
+                ],
+                "text": "Düşük"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek"
+                  }
+                ],
+                "text": "Yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uyum sağlama, fedakârlık ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "kaybet–kazan",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " mantığı."
+                  }
+                ],
+                "text": "Uyum sağlama, fedakârlık ve kaybet–kazan mantığı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kısa vadede gerilimi düşürür; aşırı kullanımı kişinin beklentilerini bastırabilir."
+                  }
+                ],
+                "text": "Kısa vadede gerilimi düşürür; aşırı kullanımı kişinin beklentilerini bastırabilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hükmetme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Dominating",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Hükmetme (Dominating)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek"
+                  }
+                ],
+                "text": "Yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük"
+                  }
+                ],
+                "text": "Düşük"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Otorite, rekabet, kontrol odaklılık ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "kazan–kaybet",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " mantığı."
+                  }
+                ],
+                "text": "Otorite, rekabet, kontrol odaklılık ve kazan–kaybet mantığı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Olumsuz etki (ters ilişki):",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Otoriter davranış arttıkça okul kültürü zarar görür."
+                  }
+                ],
+                "text": "Olumsuz etki (ters ilişki): Otoriter davranış arttıkça okul kültürü zarar görür."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kaçınma (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Avoiding",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Kaçınma (Avoiding)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük"
+                  }
+                ],
+                "text": "Düşük"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük"
+                  }
+                ],
+                "text": "Düşük"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Geri çekilme, erteleme, sorunu görmezden gelme ve ilgisizlik."
+                  }
+                ],
+                "text": "Geri çekilme, erteleme, sorunu görmezden gelme ve ilgisizlik."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sorunu çözmez; birikerek okul kültürüne ve güvene zarar verir."
+                  }
+                ],
+                "text": "Sorunu çözmez; birikerek okul kültürüne ve güvene zarar verir."
+              }
+            ]
+          ],
+          "rowCount": 5,
+          "colCount": 5
+        }
+      ]
+    },
+    {
+      "id": "7-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Kültürü vs. Okul İklimi:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de okulun atmosferini betimler ve sıkça birbirinin yerine kullanılır; ancak "
+            },
+            {
+              "type": "text",
+              "text": "kültür",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " paylaşılan "
+            },
+            {
+              "type": "text",
+              "text": "değer, inanç ve varsayımları",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (derin yapı), "
+            },
+            {
+              "type": "text",
+              "text": "iklim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ise bu yapıya dair üyelerin "
+            },
+            {
+              "type": "text",
+              "text": "ortak algı ve duygusal deneyimini",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (\"hava/kişilik\") ifade eder."
+            }
+          ],
+          "text": "Okul Kültürü vs. Okul İklimi: İkisi de okulun atmosferini betimler ve sıkça birbirinin yerine kullanılır; ancak kültür paylaşılan değer, inanç ve varsayımları (derin yapı), iklim ise bu yapıya dair üyelerin ortak algı ve duygusal deneyimini (\"hava/kişilik\") ifade eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Geleneksel vs. Çağdaş Çatışma Anlayışı:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Geleneksel yaklaşım çatışmayı tamamen önlenmesi veya bastırılması gereken olumsuz bir durum sayarken; çağdaş yaklaşım çatışmayı kaçınılmaz bir iletişim yolu ve "
+            },
+            {
+              "type": "text",
+              "text": "iyi yönetildiğinde örgütsel gelişim fırsatı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " olarak görür."
+            }
+          ],
+          "text": "Geleneksel vs. Çağdaş Çatışma Anlayışı: Geleneksel yaklaşım çatışmayı tamamen önlenmesi veya bastırılması gereken olumsuz bir durum sayarken; çağdaş yaklaşım çatışmayı kaçınılmaz bir iletişim yolu ve iyi yönetildiğinde örgütsel gelişim fırsatı olarak görür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tümleştirme vs. Uzlaşma:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Tümleştirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "de iki taraf da ihtiyaçlarını tam karşılayan yaratıcı bir "
+            },
+            {
+              "type": "text",
+              "text": "kazan–kazan",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " çözümü üretir; "
+            },
+            {
+              "type": "text",
+              "text": "uzlaşma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "da ise iki taraf da kendi beklentisinden kısmen vazgeçerek orta noktada buluşur."
+            }
+          ],
+          "text": "Tümleştirme vs. Uzlaşma: Tümleştirmede iki taraf da ihtiyaçlarını tam karşılayan yaratıcı bir kazan–kazan çözümü üretir; uzlaşmada ise iki taraf da kendi beklentisinden kısmen vazgeçerek orta noktada buluşur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İlkokul vs. Ortaokul Çatışma Algısı (Özkara & Tunç):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Mersin'de 622 öğretmenle yapılan araştırmada ilkokul öğretmenleri yöneticilerin "
+            },
+            {
+              "type": "text",
+              "text": "bütünleştirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " stratejisini daha fazla, ortaokul öğretmenleri ise "
+            },
+            {
+              "type": "text",
+              "text": "hükmetme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " stratejisini daha fazla kullandığını belirtmiştir."
+            }
+          ],
+          "text": "İlkokul vs. Ortaokul Çatışma Algısı (Özkara & Tunç): Mersin'de 622 öğretmenle yapılan araştırmada ilkokul öğretmenleri yöneticilerin bütünleştirme stratejisini daha fazla, ortaokul öğretmenleri ise hükmetme stratejisini daha fazla kullandığını belirtmiştir."
+        }
+      ]
+    },
+    {
+      "id": "7-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Açık İletişim ve Olumlu Okul İklimi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir okul müdürü yeni dönem ders programını öğretmenlere dayatmak yerine açık ve şeffaf toplantılarla görüş alır, geri bildirim kanallarını açık tutar ve öğretmenler arası sosyal etkinlikleri teşvik eder. Bu yaklaşım örgütsel sinizmi düşürür, aidiyet ve iş doyumunu artırır, okul içi şiddet/saldırganlık eğilimini azaltmaya katkı sunar."
+            }
+          ],
+          "text": "Senaryo 1 (Açık İletişim ve Olumlu Okul İklimi): Bir okul müdürü yeni dönem ders programını öğretmenlere dayatmak yerine açık ve şeffaf toplantılarla görüş alır, geri bildirim kanallarını açık tutar ve öğretmenler arası sosyal etkinlikleri teşvik eder. Bu yaklaşım örgütsel sinizmi düşürür, aidiyet ve iş doyumunu artırır, okul içi şiddet/saldırganlık eğilimini azaltmaya katkı sunar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Zümreler Arası Kaynak Çatışması):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İki zümre laboratuvar saatlerini aynı anda kullanmak istediğinde; müdürün \"Benim dediğim saatte kullanılacak\" demesi "
+            },
+            {
+              "type": "text",
+              "text": "hükmetme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", sorunu görmezden gelip programı ertelemesi "
+            },
+            {
+              "type": "text",
+              "text": "kaçınma",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", iki zümreye de haftanın yarısını vermesi "
+            },
+            {
+              "type": "text",
+              "text": "uzlaşma",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", ders içeriklerine göre dönüşümlü/ortak deney planı geliştirerek iki zümrenin de ihtiyacını tam karşılaması "
+            },
+            {
+              "type": "text",
+              "text": "tümleştirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "dir."
+            }
+          ],
+          "text": "Senaryo 2 (Zümreler Arası Kaynak Çatışması): İki zümre laboratuvar saatlerini aynı anda kullanmak istediğinde; müdürün \"Benim dediğim saatte kullanılacak\" demesi hükmetme, sorunu görmezden gelip programı ertelemesi kaçınma, iki zümreye de haftanın yarısını vermesi uzlaşma, ders içeriklerine göre dönüşümlü/ortak deney planı geliştirerek iki zümrenin de ihtiyacını tam karşılaması tümleştirmedir."
+        }
+      ]
+    },
+    {
+      "id": "7-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgüt ve Liderlik Kuramları (Ünite 7.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "İnsan İlişkileri",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımı (Mayo, Follett) ve "
+            },
+            {
+              "type": "text",
+              "text": "Dönüşümcü Liderlik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", doğrudan açık okul iklimini, katılımcı iletişimi ve tümleştirme stratejisini besler. "
+            },
+            {
+              "type": "text",
+              "text": "Klasik/Bürokratik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve katı "
+            },
+            {
+              "type": "text",
+              "text": "Etkileşimci",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımlar ise aşırıya kaçtığında hükmetme stratejisi ve kapalı iklim riski doğurur."
+            }
+          ],
+          "text": "Örgüt ve Liderlik Kuramları (Ünite 7.1): İnsan İlişkileri yaklaşımı (Mayo, Follett) ve Dönüşümcü Liderlik, doğrudan açık okul iklimini, katılımcı iletişimi ve tümleştirme stratejisini besler. Klasik/Bürokratik ve katı Etkileşimci yaklaşımlar ise aşırıya kaçtığında hükmetme stratejisi ve kapalı iklim riski doğurur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sınıf Yönetimi ve Rehberlik (Modül 6):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Olumlu okul iklimi, öğrencilerin akademik başarısı kadar "
+            },
+            {
+              "type": "text",
+              "text": "şiddetin ve zorbalığın azalması",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " üzerinde etkilidir (Acarbay, 2006; Güçkıran, 2008). Müdürün iletişim becerileri (empati, aktif dinleme) Ünite 6.2'deki Rogersçı terapötik koşulların kurumsal karşılığıdır."
+            }
+          ],
+          "text": "Sınıf Yönetimi ve Rehberlik (Modül 6): Olumlu okul iklimi, öğrencilerin akademik başarısı kadar şiddetin ve zorbalığın azalması üzerinde etkilidir (Acarbay, 2006; Güçkıran, 2008). Müdürün iletişim becerileri (empati, aktif dinleme) Ünite 6.2'deki Rogersçı terapötik koşulların kurumsal karşılığıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okul kültürü, yazılı olmayan normlar ve gelenekler aracılığıyla doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "örtük programı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Ünite 3.1) üretir."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): Okul kültürü, yazılı olmayan normlar ve gelenekler aracılığıyla doğrudan örtük programı (Ünite 3.1) üretir."
+        }
+      ]
+    },
+    {
+      "id": "7-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+            }
+          ],
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okullardaki Örgüt Kültürü ve Örgüt İklimi İlişkisine Dair İlişkisel Araştırmaların Değerlendirilmesi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Ş. Uysal: Deal & Peterson, Erickson, Halpin, Hoy & Miskel 4 iklim tipi, okul iklimi–şiddet ilişkisi)"
+            }
+          ],
+          "text": "Okullardaki Örgüt Kültürü ve Örgüt İklimi İlişkisine Dair İlişkisel Araştırmaların Değerlendirilmesi (Ş. Uysal: Deal & Peterson, Erickson, Halpin, Hoy & Miskel 4 iklim tipi, okul iklimi–şiddet ilişkisi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Örgütlerinde Örgüt Kültürüne Yönelik Lisansüstü Tezlerin İncelenmesi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (DergiPark: kültür–iklim disipliner ayrımı, antropoloji vs. sosyal psikoloji, güçlü okul kültürü çıktıları)"
+            }
+          ],
+          "text": "Eğitim Örgütlerinde Örgüt Kültürüne Yönelik Lisansüstü Tezlerin İncelenmesi (DergiPark: kültür–iklim disipliner ayrımı, antropoloji vs. sosyal psikoloji, güçlü okul kültürü çıktıları)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Systematic Investigation of Organizational Culture and Climate Studies",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (DergiPark: içerik analizi ve iklim/kültürün liderlik, zorbalık, başarı ve bağlılıkla ilişkisi)"
+            }
+          ],
+          "text": "Systematic Investigation of Organizational Culture and Climate Studies (DergiPark: içerik analizi ve iklim/kültürün liderlik, zorbalık, başarı ve bağlılıkla ilişkisi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Müdürlerinin İletişim Becerileri ile Okul İklimi ve Okul Kültürü Arasındaki İlişki",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (AVESİS: Çelik 2009 okul kültürü sınıflaması, Uzun & Ayık örgütsel sinizm, Casiadi iletişim-çatışma ilişkisi)"
+            }
+          ],
+          "text": "Okul Müdürlerinin İletişim Becerileri ile Okul İklimi ve Okul Kültürü Arasındaki İlişki (AVESİS: Çelik 2009 okul kültürü sınıflaması, Uzun & Ayık örgütsel sinizm, Casiadi iletişim-çatışma ilişkisi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Örgütlerinde İletişim Sürecinin Yönetici Yetkinlikleri Bağlamında İncelenmesi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (DergiPark: Akıncı \"kurum kültürü iletişimdir\", alt kültürler ve yönetici yetkinlikleri)"
+            }
+          ],
+          "text": "Eğitim Örgütlerinde İletişim Sürecinin Yönetici Yetkinlikleri Bağlamında İncelenmesi (DergiPark: Akıncı \"kurum kültürü iletişimdir\", alt kültürler ve yönetici yetkinlikleri)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Müdürlerinin İletişim Becerilerini İnceleyen Lisansüstü Çalışmaların Analizi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Socrates Journal: iletişim becerilerinin motivasyon, tükenmişlik ve performansla ilişkisi)"
+            }
+          ],
+          "text": "Okul Müdürlerinin İletişim Becerilerini İnceleyen Lisansüstü Çalışmaların Analizi (Socrates Journal: iletişim becerilerinin motivasyon, tükenmişlik ve performansla ilişkisi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Yöneticilerinin Çatışma Yönetim Stratejileri ile Okul Kültürü Arasındaki İlişki",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Özkara & Tunç: İkili İlgi Kuramı, Rahim/Thomas/Blake & Mouton 5 strateji, hükmetme–kültür ters ilişkisi ve kademe bulguları)"
+            }
+          ],
+          "text": "Okul Yöneticilerinin Çatışma Yönetim Stratejileri ile Okul Kültürü Arasındaki İlişki (Özkara & Tunç: İkili İlgi Kuramı, Rahim/Thomas/Blake & Mouton 5 strateji, hükmetme–kültür ters ilişkisi ve kademe bulguları)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Kurumlarında Örgütsel Çatışma Yönetimi Sürecinin Oluşturulması",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (SADAB: çatışmanın kaçınılmazlığı ve okul müdürünün rolü)"
+            }
+          ],
+          "text": "Eğitim Kurumlarında Örgütsel Çatışma Yönetimi Sürecinin Oluşturulması (SADAB: çatışmanın kaçınılmazlığı ve okul müdürünün rolü)"
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "7.2-g-1",
+      "tr": "Okul Kültürü",
+      "en": "School Culture",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Okul paydaşlarının ortak değer, inanç, norm, varsayım, tarih ve görenekler etrafında oluşturduğu; örgüte kimliğini veren ve üyelerden beklenen davranışları yönlendiren temel yapıdır (Deal & Peterson; Erickson, 1987). Temelleri "
+        },
+        {
+          "type": "text",
+          "text": "antropolojiye",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " dayanır."
+        }
+      ],
+      "definitionText": "Okul paydaşlarının ortak değer, inanç, norm, varsayım, tarih ve görenekler etrafında oluşturduğu; örgüte kimliğini veren ve üyelerden beklenen davranışları yönlendiren temel yapıdır (Deal & Peterson; Erickson, 1987). Temelleri antropolojiye dayanır.",
+      "unitId": "7.2",
+      "unitTitle": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+      "domainId": "7",
+      "letter": "O"
+    },
+    {
+      "id": "7.2-g-2",
+      "tr": "Okul İklimi",
+      "en": "School Climate",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir okulu diğerlerinden ayıran ve okulda bulunan bireylerin davranışlarını etkileyen örgütsel ortamın genel atmosferi / \"okulun kişiliği\"dir (Halpin, 1966; Hoy & Miskel, 2010). Temelleri "
+        },
+        {
+          "type": "text",
+          "text": "sosyal psikolojiye",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " dayanır."
+        }
+      ],
+      "definitionText": "Bir okulu diğerlerinden ayıran ve okulda bulunan bireylerin davranışlarını etkileyen örgütsel ortamın genel atmosferi / \"okulun kişiliği\"dir (Halpin, 1966; Hoy & Miskel, 2010). Temelleri sosyal psikolojiye dayanır.",
+      "unitId": "7.2",
+      "unitTitle": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+      "domainId": "7",
+      "letter": "O"
+    },
+    {
+      "id": "7.2-g-3",
+      "tr": "Örgütsel İletişim",
+      "en": "Organizational Communication",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Örgütte yer alan bireylerin veya grupların kurumun ortak hedefleri doğrultusunda gerçekleştirdikleri duygu, düşünce, bilgi ve sembol alışverişidir (Tutar, 2009; Dökmen, 2019)."
+        }
+      ],
+      "definitionText": "Örgütte yer alan bireylerin veya grupların kurumun ortak hedefleri doğrultusunda gerçekleştirdikleri duygu, düşünce, bilgi ve sembol alışverişidir (Tutar, 2009; Dökmen, 2019).",
+      "unitId": "7.2",
+      "unitTitle": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+      "domainId": "7",
+      "letter": "Ö"
+    },
+    {
+      "id": "7.2-g-4",
+      "tr": "İletişim Becerisi",
+      "en": "Communication Skill",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin empati kurma, etkili dinleme ve kendini açık biçimde ifade etme gibi yeterlikler aracılığıyla sağlıklı ilişkiler kurmasını sağlayan öğrenilmiş davranışlar bütünüdür."
+        }
+      ],
+      "definitionText": "Bireyin empati kurma, etkili dinleme ve kendini açık biçimde ifade etme gibi yeterlikler aracılığıyla sağlıklı ilişkiler kurmasını sağlayan öğrenilmiş davranışlar bütünüdür.",
+      "unitId": "7.2",
+      "unitTitle": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+      "domainId": "7",
+      "letter": "İ"
+    },
+    {
+      "id": "7.2-g-5",
+      "tr": "Örgütsel Sinizm",
+      "en": "Organizational Cynicism",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çalışanların kuruma ve yöneticilere yönelik olumsuz, güvensiz ve alaycı tutumudur; okul müdürünün iletişim becerileri arttıkça sinizm anlamlı düzeyde azalır (Uzun & Ayık, 2016)."
+        }
+      ],
+      "definitionText": "Çalışanların kuruma ve yöneticilere yönelik olumsuz, güvensiz ve alaycı tutumudur; okul müdürünün iletişim becerileri arttıkça sinizm anlamlı düzeyde azalır (Uzun & Ayık, 2016).",
+      "unitId": "7.2",
+      "unitTitle": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+      "domainId": "7",
+      "letter": "Ö"
+    },
+    {
+      "id": "7.2-g-6",
+      "tr": "Örgütsel Çatışma",
+      "en": "Organizational Conflict",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Farklı duygu, algı, değer ve uzmanlık alanlarına sahip bireyler veya gruplar arasındaki anlaşmazlık ve uyuşmazlıklardır; insanın olduğu her yerde kaçınılmazdır ve iyi yönetildiğinde örgüte değişim/gelişim fırsatı sunar."
+        }
+      ],
+      "definitionText": "Farklı duygu, algı, değer ve uzmanlık alanlarına sahip bireyler veya gruplar arasındaki anlaşmazlık ve uyuşmazlıklardır; insanın olduğu her yerde kaçınılmazdır ve iyi yönetildiğinde örgüte değişim/gelişim fırsatı sunar.",
+      "unitId": "7.2",
+      "unitTitle": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+      "domainId": "7",
+      "letter": "Ö"
+    },
+    {
+      "id": "7.2-g-7",
+      "tr": "İkili İlgi Kuramı",
+      "en": "Dual Concern Theory",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Blake ve Mouton (1964) tarafından temeli atılan, Thomas ve Kilmann (1974/1992) ile Rahim (1983/2000) tarafından geliştirilen; çatışma yönetimini karar vericinin "
+        },
+        {
+          "type": "text",
+          "text": "kendine ilgi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "başkalarına ilgi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " düzeylerinin kesişimine göre sınıflandıran kuramdır."
+        }
+      ],
+      "definitionText": "Blake ve Mouton (1964) tarafından temeli atılan, Thomas ve Kilmann (1974/1992) ile Rahim (1983/2000) tarafından geliştirilen; çatışma yönetimini karar vericinin kendine ilgi ve başkalarına ilgi düzeylerinin kesişimine göre sınıflandıran kuramdır.",
+      "unitId": "7.2",
+      "unitTitle": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+      "domainId": "7",
+      "letter": "İ"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Okul Kültürü vs. Okul İklimi",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de okulun atmosferini betimler ve sıkça birbirinin yerine kullanılır; ancak "
+        },
+        {
+          "type": "text",
+          "text": "kültür",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " paylaşılan "
+        },
+        {
+          "type": "text",
+          "text": "değer, inanç ve varsayımları",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (derin yapı), "
+        },
+        {
+          "type": "text",
+          "text": "iklim",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ise bu yapıya dair üyelerin "
+        },
+        {
+          "type": "text",
+          "text": "ortak algı ve duygusal deneyimini",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (\"hava/kişilik\") ifade eder."
+        }
+      ],
+      "text": "İkisi de okulun atmosferini betimler ve sıkça birbirinin yerine kullanılır; ancak kültür paylaşılan değer, inanç ve varsayımları (derin yapı), iklim ise bu yapıya dair üyelerin ortak algı ve duygusal deneyimini (\"hava/kişilik\") ifade eder."
+    },
+    {
+      "label": "Geleneksel vs. Çağdaş Çatışma Anlayışı",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Geleneksel yaklaşım çatışmayı tamamen önlenmesi veya bastırılması gereken olumsuz bir durum sayarken; çağdaş yaklaşım çatışmayı kaçınılmaz bir iletişim yolu ve "
+        },
+        {
+          "type": "text",
+          "text": "iyi yönetildiğinde örgütsel gelişim fırsatı",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " olarak görür."
+        }
+      ],
+      "text": "Geleneksel yaklaşım çatışmayı tamamen önlenmesi veya bastırılması gereken olumsuz bir durum sayarken; çağdaş yaklaşım çatışmayı kaçınılmaz bir iletişim yolu ve iyi yönetildiğinde örgütsel gelişim fırsatı olarak görür."
+    },
+    {
+      "label": "Tümleştirme vs. Uzlaşma",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tümleştirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "de iki taraf da ihtiyaçlarını tam karşılayan yaratıcı bir "
+        },
+        {
+          "type": "text",
+          "text": "kazan–kazan",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " çözümü üretir; "
+        },
+        {
+          "type": "text",
+          "text": "uzlaşma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "da ise iki taraf da kendi beklentisinden kısmen vazgeçerek orta noktada buluşur."
+        }
+      ],
+      "text": "Tümleştirmede iki taraf da ihtiyaçlarını tam karşılayan yaratıcı bir kazan–kazan çözümü üretir; uzlaşmada ise iki taraf da kendi beklentisinden kısmen vazgeçerek orta noktada buluşur."
+    },
+    {
+      "label": "İlkokul vs. Ortaokul Çatışma Algısı (Özkara & Tunç)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mersin'de 622 öğretmenle yapılan araştırmada ilkokul öğretmenleri yöneticilerin "
+        },
+        {
+          "type": "text",
+          "text": "bütünleştirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " stratejisini daha fazla, ortaokul öğretmenleri ise "
+        },
+        {
+          "type": "text",
+          "text": "hükmetme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " stratejisini daha fazla kullandığını belirtmiştir."
+        }
+      ],
+      "text": "Mersin'de 622 öğretmenle yapılan araştırmada ilkokul öğretmenleri yöneticilerin bütünleştirme stratejisini daha fazla, ortaokul öğretmenleri ise hükmetme stratejisini daha fazla kullandığını belirtmiştir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Açık İletişim ve Olumlu Okul İklimi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir okul müdürü yeni dönem ders programını öğretmenlere dayatmak yerine açık ve şeffaf toplantılarla görüş alır, geri bildirim kanallarını açık tutar ve öğretmenler arası sosyal etkinlikleri teşvik eder. Bu yaklaşım örgütsel sinizmi düşürür, aidiyet ve iş doyumunu artırır, okul içi şiddet/saldırganlık eğilimini azaltmaya katkı sunar."
+        }
+      ],
+      "text": "Bir okul müdürü yeni dönem ders programını öğretmenlere dayatmak yerine açık ve şeffaf toplantılarla görüş alır, geri bildirim kanallarını açık tutar ve öğretmenler arası sosyal etkinlikleri teşvik eder. Bu yaklaşım örgütsel sinizmi düşürür, aidiyet ve iş doyumunu artırır, okul içi şiddet/saldırganlık eğilimini azaltmaya katkı sunar."
+    },
+    {
+      "label": "Senaryo 2 (Zümreler Arası Kaynak Çatışması)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İki zümre laboratuvar saatlerini aynı anda kullanmak istediğinde; müdürün \"Benim dediğim saatte kullanılacak\" demesi "
+        },
+        {
+          "type": "text",
+          "text": "hükmetme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", sorunu görmezden gelip programı ertelemesi "
+        },
+        {
+          "type": "text",
+          "text": "kaçınma",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", iki zümreye de haftanın yarısını vermesi "
+        },
+        {
+          "type": "text",
+          "text": "uzlaşma",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", ders içeriklerine göre dönüşümlü/ortak deney planı geliştirerek iki zümrenin de ihtiyacını tam karşılaması "
+        },
+        {
+          "type": "text",
+          "text": "tümleştirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "dir."
+        }
+      ],
+      "text": "İki zümre laboratuvar saatlerini aynı anda kullanmak istediğinde; müdürün \"Benim dediğim saatte kullanılacak\" demesi hükmetme, sorunu görmezden gelip programı ertelemesi kaçınma, iki zümreye de haftanın yarısını vermesi uzlaşma, ders içeriklerine göre dönüşümlü/ortak deney planı geliştirerek iki zümrenin de ihtiyacını tam karşılaması tümleştirmedir."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Örgüt ve Liderlik Kuramları (Ünite 7.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İnsan İlişkileri",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımı (Mayo, Follett) ve "
+        },
+        {
+          "type": "text",
+          "text": "Dönüşümcü Liderlik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", doğrudan açık okul iklimini, katılımcı iletişimi ve tümleştirme stratejisini besler. "
+        },
+        {
+          "type": "text",
+          "text": "Klasik/Bürokratik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve katı "
+        },
+        {
+          "type": "text",
+          "text": "Etkileşimci",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımlar ise aşırıya kaçtığında hükmetme stratejisi ve kapalı iklim riski doğurur."
+        }
+      ],
+      "text": "İnsan İlişkileri yaklaşımı (Mayo, Follett) ve Dönüşümcü Liderlik, doğrudan açık okul iklimini, katılımcı iletişimi ve tümleştirme stratejisini besler. Klasik/Bürokratik ve katı Etkileşimci yaklaşımlar ise aşırıya kaçtığında hükmetme stratejisi ve kapalı iklim riski doğurur.",
+      "linkedUnitIds": [
+        "7.1"
+      ]
+    },
+    {
+      "label": "Sınıf Yönetimi ve Rehberlik (Modül 6)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Olumlu okul iklimi, öğrencilerin akademik başarısı kadar "
+        },
+        {
+          "type": "text",
+          "text": "şiddetin ve zorbalığın azalması",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " üzerinde etkilidir (Acarbay, 2006; Güçkıran, 2008). Müdürün iletişim becerileri (empati, aktif dinleme) Ünite 6.2'deki Rogersçı terapötik koşulların kurumsal karşılığıdır."
+        }
+      ],
+      "text": "Olumlu okul iklimi, öğrencilerin akademik başarısı kadar şiddetin ve zorbalığın azalması üzerinde etkilidir (Acarbay, 2006; Güçkıran, 2008). Müdürün iletişim becerileri (empati, aktif dinleme) Ünite 6.2'deki Rogersçı terapötik koşulların kurumsal karşılığıdır.",
+      "linkedUnitIds": [
+        "6.2"
+      ]
+    },
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Okul kültürü, yazılı olmayan normlar ve gelenekler aracılığıyla doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "örtük programı",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (Ünite 3.1) üretir."
+        }
+      ],
+      "text": "Okul kültürü, yazılı olmayan normlar ve gelenekler aracılığıyla doğrudan örtük programı (Ünite 3.1) üretir.",
+      "linkedUnitIds": [
+        "3.1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+        }
+      ],
+      "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Okullardaki Örgüt Kültürü ve Örgüt İklimi İlişkisine Dair İlişkisel Araştırmaların Değerlendirilmesi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Ş. Uysal: Deal & Peterson, Erickson, Halpin, Hoy & Miskel 4 iklim tipi, okul iklimi–şiddet ilişkisi)"
+        }
+      ],
+      "text": "Okullardaki Örgüt Kültürü ve Örgüt İklimi İlişkisine Dair İlişkisel Araştırmaların Değerlendirilmesi (Ş. Uysal: Deal & Peterson, Erickson, Halpin, Hoy & Miskel 4 iklim tipi, okul iklimi–şiddet ilişkisi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim Örgütlerinde Örgüt Kültürüne Yönelik Lisansüstü Tezlerin İncelenmesi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (DergiPark: kültür–iklim disipliner ayrımı, antropoloji vs. sosyal psikoloji, güçlü okul kültürü çıktıları)"
+        }
+      ],
+      "text": "Eğitim Örgütlerinde Örgüt Kültürüne Yönelik Lisansüstü Tezlerin İncelenmesi (DergiPark: kültür–iklim disipliner ayrımı, antropoloji vs. sosyal psikoloji, güçlü okul kültürü çıktıları)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Systematic Investigation of Organizational Culture and Climate Studies",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (DergiPark: içerik analizi ve iklim/kültürün liderlik, zorbalık, başarı ve bağlılıkla ilişkisi)"
+        }
+      ],
+      "text": "Systematic Investigation of Organizational Culture and Climate Studies (DergiPark: içerik analizi ve iklim/kültürün liderlik, zorbalık, başarı ve bağlılıkla ilişkisi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Okul Müdürlerinin İletişim Becerileri ile Okul İklimi ve Okul Kültürü Arasındaki İlişki",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (AVESİS: Çelik 2009 okul kültürü sınıflaması, Uzun & Ayık örgütsel sinizm, Casiadi iletişim-çatışma ilişkisi)"
+        }
+      ],
+      "text": "Okul Müdürlerinin İletişim Becerileri ile Okul İklimi ve Okul Kültürü Arasındaki İlişki (AVESİS: Çelik 2009 okul kültürü sınıflaması, Uzun & Ayık örgütsel sinizm, Casiadi iletişim-çatışma ilişkisi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim Örgütlerinde İletişim Sürecinin Yönetici Yetkinlikleri Bağlamında İncelenmesi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (DergiPark: Akıncı \"kurum kültürü iletişimdir\", alt kültürler ve yönetici yetkinlikleri)"
+        }
+      ],
+      "text": "Eğitim Örgütlerinde İletişim Sürecinin Yönetici Yetkinlikleri Bağlamında İncelenmesi (DergiPark: Akıncı \"kurum kültürü iletişimdir\", alt kültürler ve yönetici yetkinlikleri)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Okul Müdürlerinin İletişim Becerilerini İnceleyen Lisansüstü Çalışmaların Analizi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Socrates Journal: iletişim becerilerinin motivasyon, tükenmişlik ve performansla ilişkisi)"
+        }
+      ],
+      "text": "Okul Müdürlerinin İletişim Becerilerini İnceleyen Lisansüstü Çalışmaların Analizi (Socrates Journal: iletişim becerilerinin motivasyon, tükenmişlik ve performansla ilişkisi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Okul Yöneticilerinin Çatışma Yönetim Stratejileri ile Okul Kültürü Arasındaki İlişki",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Özkara & Tunç: İkili İlgi Kuramı, Rahim/Thomas/Blake & Mouton 5 strateji, hükmetme–kültür ters ilişkisi ve kademe bulguları)"
+        }
+      ],
+      "text": "Okul Yöneticilerinin Çatışma Yönetim Stratejileri ile Okul Kültürü Arasındaki İlişki (Özkara & Tunç: İkili İlgi Kuramı, Rahim/Thomas/Blake & Mouton 5 strateji, hükmetme–kültür ters ilişkisi ve kademe bulguları)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim Kurumlarında Örgütsel Çatışma Yönetimi Sürecinin Oluşturulması",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (SADAB: çatışmanın kaçınılmazlığı ve okul müdürünün rolü)"
+        }
+      ],
+      "text": "Eğitim Kurumlarında Örgütsel Çatışma Yönetimi Sürecinin Oluşturulması (SADAB: çatışmanın kaçınılmazlığı ve okul müdürünün rolü)"
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-7.2] Okul Kültürü, İklimi, Örgütsel İletişim ve Çatışma Yönetimi.docx",
+    "title": "Aynı Yönetmelik, Bambaşka İki Okul: Okul Kültürü, İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+    "wordCount": 2544,
+    "readingMinutes": 13,
+    "headingCount": 12,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-7-2-h-1",
+        "level": 2,
+        "text": "Aynı Yönetmelikle Yönetilen İki Okulun Kapısından Girince Neden Bambaşka Bir \"Hava\" Hissedilir?"
+      },
+      {
+        "id": "lesson-7-2-h-2",
+        "level": 2,
+        "text": "Görünmeyen Mimarinin Üç Ayağı: Okul Kültürü, Okul İklimi ve Örgütsel İletişim"
+      },
+      {
+        "id": "lesson-7-2-h-3",
+        "level": 3,
+        "text": "Okul Kültürü: Antropolojinin Işığında Derin Değerler, Tarih ve Semboller"
+      },
+      {
+        "id": "lesson-7-2-h-4",
+        "level": 3,
+        "text": "Okul İklimi: Sosyal Psikolojinin Merceğinde Algılanan Atmosfer"
+      },
+      {
+        "id": "lesson-7-2-h-5",
+        "level": 3,
+        "text": "Örgütsel İletişimin Örgütsel Sinizm ve Okul Şiddetine Etkisi"
+      },
+      {
+        "id": "lesson-7-2-h-6",
+        "level": 2,
+        "text": "Zümreler Arası Bir Kaynak Çatışmasını İkili İlgi Kuramı'yla Çözümlemek"
+      },
+      {
+        "id": "lesson-7-2-h-7",
+        "level": 3,
+        "text": "Gerçekçi Bir Vaka: Ortak Laboratuvar ve Seçmeli Ders Saatleri Krizi"
+      },
+      {
+        "id": "lesson-7-2-h-8",
+        "level": 2,
+        "text": "Kavramsal İncelikler ve Eleştirel Tartışmalar"
+      },
+      {
+        "id": "lesson-7-2-h-9",
+        "level": 3,
+        "text": "Kültür ve İklim Neden Aynı Şey Değildir?"
+      },
+      {
+        "id": "lesson-7-2-h-10",
+        "level": 3,
+        "text": "Tümleştirme ve Uzlaşma Arasındaki İnce Çizgi"
+      },
+      {
+        "id": "lesson-7-2-h-11",
+        "level": 3,
+        "text": "Hükmetme Stratejisinin Okul Kültürüyle Ters İlişkisi"
+      },
+      {
+        "id": "lesson-7-2-h-12",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-2-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı Yönetmelikle Yönetilen İki Okulun Kapısından Girince Neden Bambaşka Bir \"Hava\" Hissedilir?"
+          }
+        ],
+        "text": "Aynı Yönetmelikle Yönetilen İki Okulun Kapısından Girince Neden Bambaşka Bir \"Hava\" Hissedilir?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İki devlet okulu düşünün. İkisi de aynı bakanlığa bağlıdır, aynı eğitim mevzuatıyla yönetilir, aynı haftalık ders çizelgelerini uygular ve öğretmenleri benzer atama süreçlerinden geçerek göreve başlar. Kâğıt üzerinde birbirinin neredeyse kopyası olan bu iki binanın kapısından içeri adım attığınızda ise bambaşka bir dünyayla karşılaşırsınız. Birinci okulda koridorlar canlıdır ama gergin değildir; öğretmenler yeni meslektaşla materyal paylaşır, öğrenciler güvenle iletişim kurar ve sorunlara birlikte çözüm üretilir. İkinci okulda ise duvarlarda aynı yönetmelik maddeleri asılı olmasına rağmen koridorlara soğuk bir sessizlik hâkimdir; öğretmenler odası küçük gruplara bölünmüştür, yönetimden gelen her duyuru şüpheyle karşılanır ve en küçük bir ders programı değişikliği bile haftalarca süren küskünlüklere yol açar."
+          }
+        ],
+        "text": "İki devlet okulu düşünün. İkisi de aynı bakanlığa bağlıdır, aynı eğitim mevzuatıyla yönetilir, aynı haftalık ders çizelgelerini uygular ve öğretmenleri benzer atama süreçlerinden geçerek göreve başlar. Kâğıt üzerinde birbirinin neredeyse kopyası olan bu iki binanın kapısından içeri adım attığınızda ise bambaşka bir dünyayla karşılaşırsınız. Birinci okulda koridorlar canlıdır ama gergin değildir; öğretmenler yeni meslektaşla materyal paylaşır, öğrenciler güvenle iletişim kurar ve sorunlara birlikte çözüm üretilir. İkinci okulda ise duvarlarda aynı yönetmelik maddeleri asılı olmasına rağmen koridorlara soğuk bir sessizlik hâkimdir; öğretmenler odası küçük gruplara bölünmüştür, yönetimden gelen her duyuru şüpheyle karşılanır ve en küçük bir ders programı değişikliği bile haftalarca süren küskünlüklere yol açar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı kuralların geçerli olduğu iki kurum arasındaki bu keskin atmosfer farkını tek başına mevzuatla, fiziksel bina imkânlarıyla ya da ders saatleriyle açıklamak mümkün değildir. Çünkü okullar yalnızca bürokratik kurallarla işleyen formal mekanizmalar değil; insan ilişkilerinin yoğun biçimde yaşandığı, örgütsel etkileşimin merkezde yer aldığı, gevşek yapılanmış (alt birimleri belirli bir özerklikle işleyen ve katı biçimde birbirine kilitlenmeyen) canlı sosyal sistemlerdir."
+          }
+        ],
+        "text": "Aynı kuralların geçerli olduğu iki kurum arasındaki bu keskin atmosfer farkını tek başına mevzuatla, fiziksel bina imkânlarıyla ya da ders saatleriyle açıklamak mümkün değildir. Çünkü okullar yalnızca bürokratik kurallarla işleyen formal mekanizmalar değil; insan ilişkilerinin yoğun biçimde yaşandığı, örgütsel etkileşimin merkezde yer aldığı, gevşek yapılanmış (alt birimleri belirli bir özerklikle işleyen ve katı biçimde birbirine kilitlenmeyen) canlı sosyal sistemlerdir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hoy ve Miskel'in vurguladığı gibi örgütsel davranış, sadece resmî beklentilerin veya bireysel ihtiyaçların mekanik bir sonucu değildir; okula adım atan her öğretmen, öğrenci ve yönetici kendi değerlerini, inançlarını, ihtiyaçlarını ve amaçlarını da beraberinde getirir. İşte bu insan dokusunun zamanla birikerek ürettiği görünmez mimariyi anlayabilmek için dört temel kavramı birlikte okumak gerekir: okulun derin kimliğini oluşturan "
+          },
+          {
+            "type": "text",
+            "text": "okul kültürü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", üyelerin bu ortamı nasıl deneyimlediğini yansıtan "
+          },
+          {
+            "type": "text",
+            "text": "okul iklimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bu yapıyı birbirine bağlayan "
+          },
+          {
+            "type": "text",
+            "text": "örgütsel iletişim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve farklılıkların kaçınılmaz olarak ürettiği gerilimleri dönüştüren "
+          },
+          {
+            "type": "text",
+            "text": "çatışma yönetimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Hoy ve Miskel'in vurguladığı gibi örgütsel davranış, sadece resmî beklentilerin veya bireysel ihtiyaçların mekanik bir sonucu değildir; okula adım atan her öğretmen, öğrenci ve yönetici kendi değerlerini, inançlarını, ihtiyaçlarını ve amaçlarını da beraberinde getirir. İşte bu insan dokusunun zamanla birikerek ürettiği görünmez mimariyi anlayabilmek için dört temel kavramı birlikte okumak gerekir: okulun derin kimliğini oluşturan okul kültürü, üyelerin bu ortamı nasıl deneyimlediğini yansıtan okul iklimi, bu yapıyı birbirine bağlayan örgütsel iletişim ve farklılıkların kaçınılmaz olarak ürettiği gerilimleri dönüştüren çatışma yönetimi."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-2-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Görünmeyen Mimarinin Üç Ayağı: Okul Kültürü, Okul İklimi ve Örgütsel İletişim"
+          }
+        ],
+        "text": "Görünmeyen Mimarinin Üç Ayağı: Okul Kültürü, Okul İklimi ve Örgütsel İletişim"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir okulun kapısından girildiğinde hissedilen o \"hava\", tek katmanlı bir olgu değildir; tarihsel olarak birikmiş derin kabullerle günlük algıların ve kurulan iletişim dilinin sürekli etkileşimi sonucunda ortaya çıkar."
+          }
+        ],
+        "text": "Bir okulun kapısından girildiğinde hissedilen o \"hava\", tek katmanlı bir olgu değildir; tarihsel olarak birikmiş derin kabullerle günlük algıların ve kurulan iletişim dilinin sürekli etkileşimi sonucunda ortaya çıkar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-2-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul Kültürü: Antropolojinin Işığında Derin Değerler, Tarih ve Semboller"
+          }
+        ],
+        "text": "Okul Kültürü: Antropolojinin Işığında Derin Değerler, Tarih ve Semboller"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okulun yüzeyinin altındaki en derin katman "
+          },
+          {
+            "type": "text",
+            "text": "okul kültürü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dür. Sezgin ve Sönmez'in belirttiği üzere temelleri "
+          },
+          {
+            "type": "text",
+            "text": "antropolojiye",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " dayanan bu kavram, bir okulun yıllar içinde oluşturduğu ve artık sorgulanmadan doğru kabul ettiği anlam dünyasını ifade eder. Deal ve Peterson okul kültürünü okulun tarihi, oluşturulan değerler, inançlar ve görenekler olarak tanımlarken; Erickson onu örgüte kimliğini veren ve üyelerinden beklenen davranışları belirleyen ortak fikirler, varsayımlar, değerler ve inançlar bütünü biçiminde açıklar."
+          }
+        ],
+        "text": "Okulun yüzeyinin altındaki en derin katman okul kültürüdür. Sezgin ve Sönmez'in belirttiği üzere temelleri antropolojiye dayanan bu kavram, bir okulun yıllar içinde oluşturduğu ve artık sorgulanmadan doğru kabul ettiği anlam dünyasını ifade eder. Deal ve Peterson okul kültürünü okulun tarihi, oluşturulan değerler, inançlar ve görenekler olarak tanımlarken; Erickson onu örgüte kimliğini veren ve üyelerinden beklenen davranışları belirleyen ortak fikirler, varsayımlar, değerler ve inançlar bütünü biçiminde açıklar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Smircich ise örgüt kültürünü kurum içindeki insanları bir arada tutan \"sosyal yapıştırıcı\" olarak niteler; çünkü paylaşılan bu değerler yalnızca soyut ilkeler olarak kalmaz, okulun törenlerinde, seremonilerinde, ayinlerinde, anlatılan hikâyelerde, mitlerde, kurumun \"kahramanları\" sayılan rol modellerde, sembollerde ve günlük dilde somutlaşır. Edgar Schein'ın buzdağı benzetmesiyle de açıklanan bu yapı üç katmandan oluşur: yüzeyde gözlemlenebilen semboller, törenler ve fiziksel düzenler (yapay ürünler); onların altında benimsenen değerler ve normlar; en derinde ise sorgulanmadan doğru kabul edilen temel varsayımlar."
+          }
+        ],
+        "text": "Smircich ise örgüt kültürünü kurum içindeki insanları bir arada tutan \"sosyal yapıştırıcı\" olarak niteler; çünkü paylaşılan bu değerler yalnızca soyut ilkeler olarak kalmaz, okulun törenlerinde, seremonilerinde, ayinlerinde, anlatılan hikâyelerde, mitlerde, kurumun \"kahramanları\" sayılan rol modellerde, sembollerde ve günlük dilde somutlaşır. Edgar Schein'ın buzdağı benzetmesiyle de açıklanan bu yapı üç katmandan oluşur: yüzeyde gözlemlenebilen semboller, törenler ve fiziksel düzenler (yapay ürünler); onların altında benimsenen değerler ve normlar; en derinde ise sorgulanmadan doğru kabul edilen temel varsayımlar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etkili bir okul kültürünün oluşumu kendiliğinden gerçekleşmez; bu yapının şekillenmesinde okul yöneticisinin yalnızca kuralları uygulayan bir bürokrat değil, değerleri inşa eden ve sürdüren bir lider olması beklenir. Ayrıca kıdemli öğretmenlerin geçmiş deneyimleri yeni gelen üyelere bu yazılı olmayan normları aktarırken, velilerin beklentileri ve çevresel koşullar da bu çok katmanlı yapıyı besler. Alanyazında bu kültürel farklılıklar çeşitli biçimlerde sınıflandırılmıştır. Örneğin Şişman'ın aktardığı sınıflamada kültürler girişimci, iş birliğine dayalı, yapılaştırılmış ve pazar merkezli olarak ayrılırken; Çelik okul kültürünü başarısızlığı öne çıkaran, başarıyı merkeze alan, insan kaynağını geliştiren ve adeta bir savaş niteliği taşıyan kültürler şeklinde gruplar. Öğrenmeye uygun, güçlü bir okul kültürü kurulamadığında, yukarıdan ne kadar yeni program veya değişim önerisi getirilirse getirilsin okulun gerçek anlamda gelişmesi mümkün olmaz."
+          }
+        ],
+        "text": "Etkili bir okul kültürünün oluşumu kendiliğinden gerçekleşmez; bu yapının şekillenmesinde okul yöneticisinin yalnızca kuralları uygulayan bir bürokrat değil, değerleri inşa eden ve sürdüren bir lider olması beklenir. Ayrıca kıdemli öğretmenlerin geçmiş deneyimleri yeni gelen üyelere bu yazılı olmayan normları aktarırken, velilerin beklentileri ve çevresel koşullar da bu çok katmanlı yapıyı besler. Alanyazında bu kültürel farklılıklar çeşitli biçimlerde sınıflandırılmıştır. Örneğin Şişman'ın aktardığı sınıflamada kültürler girişimci, iş birliğine dayalı, yapılaştırılmış ve pazar merkezli olarak ayrılırken; Çelik okul kültürünü başarısızlığı öne çıkaran, başarıyı merkeze alan, insan kaynağını geliştiren ve adeta bir savaş niteliği taşıyan kültürler şeklinde gruplar. Öğrenmeye uygun, güçlü bir okul kültürü kurulamadığında, yukarıdan ne kadar yeni program veya değişim önerisi getirilirse getirilsin okulun gerçek anlamda gelişmesi mümkün olmaz."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-2-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul İklimi: Sosyal Psikolojinin Merceğinde Algılanan Atmosfer"
+          }
+        ],
+        "text": "Okul İklimi: Sosyal Psikolojinin Merceğinde Algılanan Atmosfer"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul kültürünün derin ve tarihsel katmanından gündelik deneyime doğru çıkıldığında "
+          },
+          {
+            "type": "text",
+            "text": "okul iklimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile karşılaşılır. Temelleri "
+          },
+          {
+            "type": "text",
+            "text": "sosyal psikolojiye",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " dayanan okul iklimi, Halpin'in ilk kez kavramsallaştırdığı üzere, araştırmacıların birkaç okulu ziyaret ettiklerinde duygular açısından birbirinden nasıl farklılaştığını fark etmelerini sağlayan \"okulun kişiliği\"dir. Hoy ve Miskel bu durumu çarpıcı bir benzetmeyle özetler: Birey için kişilik neyse, okul için de iklim odur. Basitçe ifade etmek gerekirse okul iklimi, öğretmenlerin, öğrencilerin ve yöneticilerin okulun genel çalışma çevresine ilişkin ortak algılarını, duygusal atmosferi ve bu algıların davranışlar üzerindeki yönlendirici etkisini ifade eder."
+          }
+        ],
+        "text": "Okul kültürünün derin ve tarihsel katmanından gündelik deneyime doğru çıkıldığında okul iklimi ile karşılaşılır. Temelleri sosyal psikolojiye dayanan okul iklimi, Halpin'in ilk kez kavramsallaştırdığı üzere, araştırmacıların birkaç okulu ziyaret ettiklerinde duygular açısından birbirinden nasıl farklılaştığını fark etmelerini sağlayan \"okulun kişiliği\"dir. Hoy ve Miskel bu durumu çarpıcı bir benzetmeyle özetler: Birey için kişilik neyse, okul için de iklim odur. Basitçe ifade etmek gerekirse okul iklimi, öğretmenlerin, öğrencilerin ve yöneticilerin okulun genel çalışma çevresine ilişkin ortak algılarını, duygusal atmosferi ve bu algıların davranışlar üzerindeki yönlendirici etkisini ifade eder."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırmacılar okul ikliminin çok boyutlu doğasını anlamak için farklı ölçütler geliştirmiştir. Haynes, Emmons ve Comer öğrencilerin görüşlerinden hareketle başarı motivasyonu, doğruluk, düzen ve disiplin, veli katılımı, kaynakların paylaşımı, öğrenci ilişkileri ve öğrenci–öğretmen ilişkileri olmak üzere yedi temel boyut tanımlar. Hoy ve Miskel ise okul yöneticileri ile öğretmenlerin etkileşim biçimine göre dört iklim tipi ayırt eder:"
+          }
+        ],
+        "text": "Araştırmacılar okul ikliminin çok boyutlu doğasını anlamak için farklı ölçütler geliştirmiştir. Haynes, Emmons ve Comer öğrencilerin görüşlerinden hareketle başarı motivasyonu, doğruluk, düzen ve disiplin, veli katılımı, kaynakların paylaşımı, öğrenci ilişkileri ve öğrenci–öğretmen ilişkileri olmak üzere yedi temel boyut tanımlar. Hoy ve Miskel ise okul yöneticileri ile öğretmenlerin etkileşim biçimine göre dört iklim tipi ayırt eder:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Açık iklim",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", yöneticilerin öğretmenlerin görüş ve eleştirilerine açık olduğu, görev dağılımında adil davrandığı, inisiyatif almayı desteklediği ve tüm paydaşlar arasında sıcak, güvene dayalı bir iş birliğinin hâkim olduğu atmosferdir."
+              }
+            ],
+            "text": "Açık iklim, yöneticilerin öğretmenlerin görüş ve eleştirilerine açık olduğu, görev dağılımında adil davrandığı, inisiyatif almayı desteklediği ve tüm paydaşlar arasında sıcak, güvene dayalı bir iş birliğinin hâkim olduğu atmosferdir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bağımlı (ilgili) iklim",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", yönetici ile öğretmenler arasında yakın ve destekleyici ilişkilerin bulunduğu, rekabet yerine yardımlaşmanın ve ortak hedefler için birlikte hareket etme anlayışının öne çıktığı ortamdır."
+              }
+            ],
+            "text": "Bağımlı (ilgili) iklim, yönetici ile öğretmenler arasında yakın ve destekleyici ilişkilerin bulunduğu, rekabet yerine yardımlaşmanın ve ortak hedefler için birlikte hareket etme anlayışının öne çıktığı ortamdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çözülmüş iklim",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", gruplar arasındaki eşgüdümün ve ortak bağın zayıfladığı, bireysel veya kopuk hareket etmenin belirginleştiği yapıdır."
+              }
+            ],
+            "text": "Çözülmüş iklim, gruplar arasındaki eşgüdümün ve ortak bağın zayıfladığı, bireysel veya kopuk hareket etmenin belirginleştiği yapıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kapalı iklim",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " ise iletişimin ve iş birliğinin sınırlandığı, empati düzeyinin düştüğü, adalet algısının zayıfladığı, taraflı tutumların gruplaşmalara yol açtığı katı ve otoriter bir ortamı yansıtır."
+              }
+            ],
+            "text": "Kapalı iklim ise iletişimin ve iş birliğinin sınırlandığı, empati düzeyinin düştüğü, adalet algısının zayıfladığı, taraflı tutumların gruplaşmalara yol açtığı katı ve otoriter bir ortamı yansıtır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-2-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Örgütsel İletişimin Örgütsel Sinizm ve Okul Şiddetine Etkisi"
+          }
+        ],
+        "text": "Örgütsel İletişimin Örgütsel Sinizm ve Okul Şiddetine Etkisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kültürün yaşamasını ve iklimin sağlığını belirleyen temel taşıyıcı "
+          },
+          {
+            "type": "text",
+            "text": "örgütsel iletişim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir. Tutar ve Dökmen'in çerçevesinde örgütsel iletişim, kurum içindeki birey ve grupların ortak hedefler doğrultusunda gerçekleştirdikleri duygu, düşünce, bilgi ve sembol alışverişidir. Akıncı'nın vurguladığı gibi kurum kültürü büyük ölçüde iletişimle var olur; Sünter ve arkadaşlarının belirttiği üzere okul içinde sağlıklı bir iletişim sistemi kurulamadığında paydaşların etkinlikleri birbirinden kopar ve okulun hedeflerine ulaşma olasılığı düşer. Burada yöneticinin sadece konuşan değil, sözel olmayan mesajları da okuyabilen, "
+          },
+          {
+            "type": "text",
+            "text": "empatik dinleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", geri bildirim verme, kendini açık ifade etme ve güven telkin etme yeterliklerine sahip olması belirleyicidir. Nitekim Şanlı, Altun ve Karaca'nın çalışması öğretmenlerin önemli bir kısmının ve öğrencilerin büyük çoğunluğunun müdürleriyle yeterli iletişim kuramadığını gösterirken; Memduhoğlu yöneticilerin empatik dinleme ve geri bildirim becerilerinin orta düzeyde kaldığını saptamıştır."
+          }
+        ],
+        "text": "Kültürün yaşamasını ve iklimin sağlığını belirleyen temel taşıyıcı örgütsel iletişimdir. Tutar ve Dökmen'in çerçevesinde örgütsel iletişim, kurum içindeki birey ve grupların ortak hedefler doğrultusunda gerçekleştirdikleri duygu, düşünce, bilgi ve sembol alışverişidir. Akıncı'nın vurguladığı gibi kurum kültürü büyük ölçüde iletişimle var olur; Sünter ve arkadaşlarının belirttiği üzere okul içinde sağlıklı bir iletişim sistemi kurulamadığında paydaşların etkinlikleri birbirinden kopar ve okulun hedeflerine ulaşma olasılığı düşer. Burada yöneticinin sadece konuşan değil, sözel olmayan mesajları da okuyabilen, empatik dinleme, geri bildirim verme, kendini açık ifade etme ve güven telkin etme yeterliklerine sahip olması belirleyicidir. Nitekim Şanlı, Altun ve Karaca'nın çalışması öğretmenlerin önemli bir kısmının ve öğrencilerin büyük çoğunluğunun müdürleriyle yeterli iletişim kuramadığını gösterirken; Memduhoğlu yöneticilerin empatik dinleme ve geri bildirim becerilerinin orta düzeyde kaldığını saptamıştır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İletişim kanalları kapandığında veya tek yönlü emirlere dönüştüğünde okulda iki ciddi patoloji tetiklenir: "
+          },
+          {
+            "type": "text",
+            "text": "örgütsel sinizm",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "okul şiddeti",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Örgütsel sinizm, çalışanların kuruma ve yöneticilere yönelik geliştirdiği olumsuz, güvensiz ve alaycı tutumu ifade eder. Uzun ve Ayık'ın araştırması bu bağı açıkça ortaya koyar: Okul müdürünün iletişim becerileri arttıkça öğretmenlerin örgütsel sinizm düzeyleri anlamlı biçimde azalır; şeffaf, savunmacılıktan uzak ve kararlara katılımı destekleyen bir iletişim dili öğretmenlerin kuruma duyduğu güvensizliği ve tükenmişliği kırar."
+          }
+        ],
+        "text": "İletişim kanalları kapandığında veya tek yönlü emirlere dönüştüğünde okulda iki ciddi patoloji tetiklenir: örgütsel sinizm ve okul şiddeti. Örgütsel sinizm, çalışanların kuruma ve yöneticilere yönelik geliştirdiği olumsuz, güvensiz ve alaycı tutumu ifade eder. Uzun ve Ayık'ın araştırması bu bağı açıkça ortaya koyar: Okul müdürünün iletişim becerileri arttıkça öğretmenlerin örgütsel sinizm düzeyleri anlamlı biçimde azalır; şeffaf, savunmacılıktan uzak ve kararlara katılımı destekleyen bir iletişim dili öğretmenlerin kuruma duyduğu güvensizliği ve tükenmişliği kırar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öte yandan olumlu okul iklimi yalnızca yetişkinlerin çalışma huzurunu değil, doğrudan öğrencilerin davranışsal güvenliğini de belirler. Acarbay ve Güçkıran'ın çalışmalarının yanı sıra Şengül Uysal'ın 19 araştırmayı incelediği meta-analiz çalışması, okul iklimi ile okul içi şiddet ve saldırganlık/zorbalık eğilimleri arasında negatif yönlü bir ilişki bulunduğunu gösterir. Açık, adil ve empatik iletişime dayalı bir okul iklimi kurulduğunda yalnızca öğretmen bağlılığı ve iş doyumu artmakla kalmaz, aynı zamanda okul içi şiddet ve zorbalık davranışları da geriler."
+          }
+        ],
+        "text": "Öte yandan olumlu okul iklimi yalnızca yetişkinlerin çalışma huzurunu değil, doğrudan öğrencilerin davranışsal güvenliğini de belirler. Acarbay ve Güçkıran'ın çalışmalarının yanı sıra Şengül Uysal'ın 19 araştırmayı incelediği meta-analiz çalışması, okul iklimi ile okul içi şiddet ve saldırganlık/zorbalık eğilimleri arasında negatif yönlü bir ilişki bulunduğunu gösterir. Açık, adil ve empatik iletişime dayalı bir okul iklimi kurulduğunda yalnızca öğretmen bağlılığı ve iş doyumu artmakla kalmaz, aynı zamanda okul içi şiddet ve zorbalık davranışları da geriler."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-2-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Zümreler Arası Bir Kaynak Çatışmasını İkili İlgi Kuramı'yla Çözümlemek"
+          }
+        ],
+        "text": "Zümreler Arası Bir Kaynak Çatışmasını İkili İlgi Kuramı'yla Çözümlemek"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İnsan ilişkilerinin bu kadar yoğun olduğu bir okul ortamında görüş ayrılıklarının ve çıkar çatışmalarının yaşanmaması düşünülemez. Geleneksel yönetim anlayışı "
+          },
+          {
+            "type": "text",
+            "text": "örgütsel çatışmayı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " mutlaka önlenmesi, bastırılması veya yok edilmesi gereken zararlı bir arıza olarak görürdü. Oysa çağdaş eğitim yönetimi yaklaşımı çatışmayı insanın olduğu her yerde kaçınılmaz bir olgu ve doğal bir iletişim yolu olarak kabul eder. Gümüşeli'nin belirttiği üzere okulun büyüklüğü arttıkça ilişkiler formalleşir, işbölümü derinleştikçe farklı amaç ve beklentilere sahip zümreler ortaya çıkar; bunlara yüksek otoriterlik, dogmatiklik veya düşük öz saygı gibi kişilik farklılıkları da eklendiğinde çatışma kaçınılmaz hale gelir. Önemli olan çatışmanın varlığı değil, yöneticinin bunu nasıl yönettiğidir; çünkü iyi yönetilen çatışma okulda yenilik ve değişim fırsatı doğururken, kötü yönetilen çatışma örgütsel işleyişi durma noktasına getirir."
+          }
+        ],
+        "text": "İnsan ilişkilerinin bu kadar yoğun olduğu bir okul ortamında görüş ayrılıklarının ve çıkar çatışmalarının yaşanmaması düşünülemez. Geleneksel yönetim anlayışı örgütsel çatışmayı mutlaka önlenmesi, bastırılması veya yok edilmesi gereken zararlı bir arıza olarak görürdü. Oysa çağdaş eğitim yönetimi yaklaşımı çatışmayı insanın olduğu her yerde kaçınılmaz bir olgu ve doğal bir iletişim yolu olarak kabul eder. Gümüşeli'nin belirttiği üzere okulun büyüklüğü arttıkça ilişkiler formalleşir, işbölümü derinleştikçe farklı amaç ve beklentilere sahip zümreler ortaya çıkar; bunlara yüksek otoriterlik, dogmatiklik veya düşük öz saygı gibi kişilik farklılıkları da eklendiğinde çatışma kaçınılmaz hale gelir. Önemli olan çatışmanın varlığı değil, yöneticinin bunu nasıl yönettiğidir; çünkü iyi yönetilen çatışma okulda yenilik ve değişim fırsatı doğururken, kötü yönetilen çatışma örgütsel işleyişi durma noktasına getirir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Blake ve Mouton'un temelini attığı, Thomas ve Rahim'in geliştirdiği "
+          },
+          {
+            "type": "text",
+            "text": "İkili İlgi Kuramı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "Dual Concern Theory",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), bir yöneticinin çatışma karşısındaki davranışını iki eksenin kesişimiyle açıklar: karar vericinin kendi ilgi/çıkarlarına verdiği önem (Thomas-Kilmann modelinde Atılganlık / Assertiveness) ve başkalarının ilgi/çıkarlarına verdiği önem (İşbirliği / Cooperativeness). Bu iki boyutun farklı düzeylerde birleşmesinden beş temel çatışma yönetimi stratejisi doğar; Rahim'in literatüründeki tümleştirme, ödün verme ve hükmetme kavramları Thomas-Kilmann Çatışma Modu Aracı'nda (TKI) sırasıyla işbirliği (collaborating), uyum sağlama (accommodating) ve rekabet (competing) olarak adlandırılır."
+          }
+        ],
+        "text": "Blake ve Mouton'un temelini attığı, Thomas ve Rahim'in geliştirdiği İkili İlgi Kuramı (Dual Concern Theory), bir yöneticinin çatışma karşısındaki davranışını iki eksenin kesişimiyle açıklar: karar vericinin kendi ilgi/çıkarlarına verdiği önem (Thomas-Kilmann modelinde Atılganlık / Assertiveness) ve başkalarının ilgi/çıkarlarına verdiği önem (İşbirliği / Cooperativeness). Bu iki boyutun farklı düzeylerde birleşmesinden beş temel çatışma yönetimi stratejisi doğar; Rahim'in literatüründeki tümleştirme, ödün verme ve hükmetme kavramları Thomas-Kilmann Çatışma Modu Aracı'nda (TKI) sırasıyla işbirliği (collaborating), uyum sağlama (accommodating) ve rekabet (competing) olarak adlandırılır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-2-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gerçekçi Bir Vaka: Ortak Laboratuvar ve Seçmeli Ders Saatleri Krizi"
+          }
+        ],
+        "text": "Gerçekçi Bir Vaka: Ortak Laboratuvar ve Seçmeli Ders Saatleri Krizi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu beş stratejinin okul içindeki somut işleyişini görmek için gerçekçi bir zümre çatışmasını ele alalım. Bir ortaokulda yeni eğitim öğretim yılı başında "
+          },
+          {
+            "type": "text",
+            "text": "Fen Bilimleri zümresi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "Teknoloji ve Tasarım / Bilişim seçmeli ders zümresi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aynı çok amaçlı atölye-laboratuvar alanını ve haftanın en verimli orta saatlerini (salı ve çarşamba öğleden önce) talep etmektedir. Fen öğretmenleri deneylerin müfredat gereği öğleden önce yapılmasının verimi artırdığını savunurken, seçmeli ders öğretmenleri de uygulama projelerinin aynı saatlere konulduğunu ve ders programının değişmesi halinde öğrencilerin motivasyonunun düşeceğini ileri sürer. İki zümre arasındaki gerilim öğretmenler odasına taşar ve sorun okul müdürünün masasına gelir. Müdürün bu krizde seçebileceği beş farklı yol vardır:"
+          }
+        ],
+        "text": "Bu beş stratejinin okul içindeki somut işleyişini görmek için gerçekçi bir zümre çatışmasını ele alalım. Bir ortaokulda yeni eğitim öğretim yılı başında Fen Bilimleri zümresi ile Teknoloji ve Tasarım / Bilişim seçmeli ders zümresi aynı çok amaçlı atölye-laboratuvar alanını ve haftanın en verimli orta saatlerini (salı ve çarşamba öğleden önce) talep etmektedir. Fen öğretmenleri deneylerin müfredat gereği öğleden önce yapılmasının verimi artırdığını savunurken, seçmeli ders öğretmenleri de uygulama projelerinin aynı saatlere konulduğunu ve ders programının değişmesi halinde öğrencilerin motivasyonunun düşeceğini ileri sürer. İki zümre arasındaki gerilim öğretmenler odasına taşar ve sorun okul müdürünün masasına gelir. Müdürün bu krizde seçebileceği beş farklı yol vardır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hükmetme / Rekabet (Dominating / Competing — Atılganlık Yüksek, İşbirliği Düşük): Müdür iki zümreyi de dinlemeden toplantıyı kapatır ve "
+              },
+              {
+                "type": "text",
+                "text": "\"Ders programını ben yaparım; Fen zümresi salı-çarşamba kullanacak, diğer zümre cuma son saatlere geçecek, karar kesindir\"",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " der. Bu "
+              },
+              {
+                "type": "text",
+                "text": "kazan–kaybet",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " yaklaşımıdır; müdür kendi otoritesini ve belirlediği düzeni korurken diğer tarafın pedagojik ihtiyaçlarını tamamen dışlar. Kısa vadede koridordaki tartışma susar gibi görünse de seçmeli ders zümresinde öfke, değersizlik hissi ve kuruma karşı sinizm birikir."
+              }
+            ],
+            "text": "Hükmetme / Rekabet (Dominating / Competing — Atılganlık Yüksek, İşbirliği Düşük): Müdür iki zümreyi de dinlemeden toplantıyı kapatır ve \"Ders programını ben yaparım; Fen zümresi salı-çarşamba kullanacak, diğer zümre cuma son saatlere geçecek, karar kesindir\" der. Bu kazan–kaybet yaklaşımıdır; müdür kendi otoritesini ve belirlediği düzeni korurken diğer tarafın pedagojik ihtiyaçlarını tamamen dışlar. Kısa vadede koridordaki tartışma susar gibi görünse de seçmeli ders zümresinde öfke, değersizlik hissi ve kuruma karşı sinizm birikir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kaçınma (Avoiding — Atılganlık Düşük, İşbirliği Düşük): Müdür iki zümre başkanına da "
+              },
+              {
+                "type": "text",
+                "text": "\"Siz aranızda anlaşın, ben programı şimdilik eski haliyle bırakıyorum, dönem ortasında bakarız\"",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " diyerek konuyu erteler ve sorumluluktan çekilir. Bu geri çekilme stratejisi ne okulun verimliliğini ne de zümrelerin ihtiyacını gözetir. Sorun çözülmediği için laboratuvar kapısında her hafta yeni tartışmalar yaşanır, dersler aksar ve yönetime duyulan güven aşınır."
+              }
+            ],
+            "text": "Kaçınma (Avoiding — Atılganlık Düşük, İşbirliği Düşük): Müdür iki zümre başkanına da \"Siz aranızda anlaşın, ben programı şimdilik eski haliyle bırakıyorum, dönem ortasında bakarız\" diyerek konuyu erteler ve sorumluluktan çekilir. Bu geri çekilme stratejisi ne okulun verimliliğini ne de zümrelerin ihtiyacını gözetir. Sorun çözülmediği için laboratuvar kapısında her hafta yeni tartışmalar yaşanır, dersler aksar ve yönetime duyulan güven aşınır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ödün Verme / Uyum Sağlama (Obliging / Accommodating — Atılganlık Düşük, İşbirliği Yüksek): İki zümre arasında veya müdür ile baskın bir zümre arasında, yalnızca gerilimi yatıştırmak adına bir tarafın kendi beklentisinden tamamen vazgeçmesidir. Örneğin yeni atanmış seçmeli ders öğretmenlerinin ya da çatışmadan çekinen müdürün, ısrarcı olan Fen zümresinin tüm taleplerini sorgulamadan kabul etmesi "
+              },
+              {
+                "type": "text",
+                "text": "kaybet–kazan",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " sonucunu doğurur. Ortam anlık olarak yumuşar; ancak fedakârlık yapan tarafın ihtiyaçları karşılanmadığı için uzun vadede motivasyon kaybı ve içten içe kırgınlık oluşur."
+              }
+            ],
+            "text": "Ödün Verme / Uyum Sağlama (Obliging / Accommodating — Atılganlık Düşük, İşbirliği Yüksek): İki zümre arasında veya müdür ile baskın bir zümre arasında, yalnızca gerilimi yatıştırmak adına bir tarafın kendi beklentisinden tamamen vazgeçmesidir. Örneğin yeni atanmış seçmeli ders öğretmenlerinin ya da çatışmadan çekinen müdürün, ısrarcı olan Fen zümresinin tüm taleplerini sorgulamadan kabul etmesi kaybet–kazan sonucunu doğurur. Ortam anlık olarak yumuşar; ancak fedakârlık yapan tarafın ihtiyaçları karşılanmadığı için uzun vadede motivasyon kaybı ve içten içe kırgınlık oluşur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uzlaşma (Compromising — Atılganlık Orta, İşbirliği Orta): Müdür iki zümreyi çağırır ve "
+              },
+              {
+                "type": "text",
+                "text": "\"İkinizin de istediği tam saati veremeyiz ama ortada buluşalım: salı günleri Fen zümresi, çarşamba günleri seçmeli ders zümresi laboratuvarı kullansın; kalan saatlerde ise normal sınıflara geçin\"",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " önerisini getirir. Burada iki taraf da kendi ideal beklentisinden kısmen taviz verir ve karşılıklı olarak kabul edilebilir bir ara çözümde buluşur."
+              }
+            ],
+            "text": "Uzlaşma (Compromising — Atılganlık Orta, İşbirliği Orta): Müdür iki zümreyi çağırır ve \"İkinizin de istediği tam saati veremeyiz ama ortada buluşalım: salı günleri Fen zümresi, çarşamba günleri seçmeli ders zümresi laboratuvarı kullansın; kalan saatlerde ise normal sınıflara geçin\" önerisini getirir. Burada iki taraf da kendi ideal beklentisinden kısmen taviz verir ve karşılıklı olarak kabul edilebilir bir ara çözümde buluşur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tümleştirme / İşbirliği (Integrating / Collaborating — Atılganlık Yüksek, İşbirliği Yüksek): Müdür iki zümreyi şeffaf bir toplantıda bir araya getirir, empatik dinleme ile her iki tarafın asıl pedagojik ihtiyacını (deney güvenliği, araç-gereç erişimi, öğrenci dikkati) masaya yatırır. Birlikte veri ve program incelendiğinde, laboratuvarın iki bölüme ayrılabileceği veya Fen deneylerinin uygulamalı tasarım projeleriyle ortak haftalık modüllere dönüştürülerek disiplinlerarası saatler kurulabileceği, ayrıca öğleden sonraki blokların eşgüdümlü donanım paylaşımıyla verimli hale getirilebileceği keşfedilir. Sorun kaynağında, bilgi paylaşımı ve iş birliğiyle her iki tarafın da ihtiyacını tam karşılayan yaratıcı bir "
+              },
+              {
+                "type": "text",
+                "text": "kazan–kazan",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " çözümüyle aşılır."
+              }
+            ],
+            "text": "Tümleştirme / İşbirliği (Integrating / Collaborating — Atılganlık Yüksek, İşbirliği Yüksek): Müdür iki zümreyi şeffaf bir toplantıda bir araya getirir, empatik dinleme ile her iki tarafın asıl pedagojik ihtiyacını (deney güvenliği, araç-gereç erişimi, öğrenci dikkati) masaya yatırır. Birlikte veri ve program incelendiğinde, laboratuvarın iki bölüme ayrılabileceği veya Fen deneylerinin uygulamalı tasarım projeleriyle ortak haftalık modüllere dönüştürülerek disiplinlerarası saatler kurulabileceği, ayrıca öğleden sonraki blokların eşgüdümlü donanım paylaşımıyla verimli hale getirilebileceği keşfedilir. Sorun kaynağında, bilgi paylaşımı ve iş birliğiyle her iki tarafın da ihtiyacını tam karşılayan yaratıcı bir kazan–kazan çözümüyle aşılır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-2-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kavramsal İncelikler ve Eleştirel Tartışmalar"
+          }
+        ],
+        "text": "Kavramsal İncelikler ve Eleştirel Tartışmalar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul yaşamını bu dört kavram üzerinden okurken, alanyazında sıklıkla birbirine karıştırılan noktaları ve ampirik araştırmaların ortaya koyduğu eleştirel bulguları netleştirmek gerekir."
+          }
+        ],
+        "text": "Okul yaşamını bu dört kavram üzerinden okurken, alanyazında sıklıkla birbirine karıştırılan noktaları ve ampirik araştırmaların ortaya koyduğu eleştirel bulguları netleştirmek gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-2-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kültür ve İklim Neden Aynı Şey Değildir?"
+          }
+        ],
+        "text": "Kültür ve İklim Neden Aynı Şey Değildir?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul kültürü ve okul iklimi hem akademik çalışmalarda hem de günlük okul dilinde sıkça birbirinin yerine kullanılsa da, Schoen ve Teddlie'nin belirttiği gibi bu iki kavram farklı araştırma geleneklerinden beslenir ve okulun farklı katmanlarına odaklanır. Aydın ve Van Houtte'nin vurguladığı temel ayrım şudur: "
+          },
+          {
+            "type": "text",
+            "text": "Kültür",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", sosyal sistemin özelliğidir; okulun normlarını, varsayımlarını, değerlerini ve tarihsel kimliğini ifade eder. "
+          },
+          {
+            "type": "text",
+            "text": "İklim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise bu sistem içindeki bireylerin o ortama yönelik ortak algılarını ve duygusal deneyimini yansıtır. Başaran ve Piotrowsky'nin işaret ettiği üzere iklim, kültürün daha gözlemlenebilir bir bileşeni ve ürünüdür; kültür daha derin, karmaşık ve ancak uzun vadede değişen bir yapı iken, iklim yöneticinin günlük tutum ve iletişim biçimlerinden daha hızlı etkilenir."
+          }
+        ],
+        "text": "Okul kültürü ve okul iklimi hem akademik çalışmalarda hem de günlük okul dilinde sıkça birbirinin yerine kullanılsa da, Schoen ve Teddlie'nin belirttiği gibi bu iki kavram farklı araştırma geleneklerinden beslenir ve okulun farklı katmanlarına odaklanır. Aydın ve Van Houtte'nin vurguladığı temel ayrım şudur: Kültür, sosyal sistemin özelliğidir; okulun normlarını, varsayımlarını, değerlerini ve tarihsel kimliğini ifade eder. İklim ise bu sistem içindeki bireylerin o ortama yönelik ortak algılarını ve duygusal deneyimini yansıtır. Başaran ve Piotrowsky'nin işaret ettiği üzere iklim, kültürün daha gözlemlenebilir bir bileşeni ve ürünüdür; kültür daha derin, karmaşık ve ancak uzun vadede değişen bir yapı iken, iklim yöneticinin günlük tutum ve iletişim biçimlerinden daha hızlı etkilenir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu fark ampirik verilere de çarpıcı biçimde yansır. Şengül Uysal'ın meta-analiz bulguları, okul yöneticilerinin liderlik davranışları ile "
+          },
+          {
+            "type": "text",
+            "text": "okul iklimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasında pozitif ve "
+          },
+          {
+            "type": "text",
+            "text": "büyük",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyde bir ilişki olduğunu gösterirken; liderlik davranışları ile "
+          },
+          {
+            "type": "text",
+            "text": "okul kültürü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasındaki ilişkinin pozitif ama "
+          },
+          {
+            "type": "text",
+            "text": "zayıf/küçük",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyde kaldığını ortaya koyar. Buna karşılık aynı meta-analizde yöneticilerin "
+          },
+          {
+            "type": "text",
+            "text": "iletişim becerileri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile okul kültürü arasında pozitif ve "
+          },
+          {
+            "type": "text",
+            "text": "büyük",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bir ilişki saptanmıştır."
+          }
+        ],
+        "text": "Bu fark ampirik verilere de çarpıcı biçimde yansır. Şengül Uysal'ın meta-analiz bulguları, okul yöneticilerinin liderlik davranışları ile okul iklimi arasında pozitif ve büyük düzeyde bir ilişki olduğunu gösterirken; liderlik davranışları ile okul kültürü arasındaki ilişkinin pozitif ama zayıf/küçük düzeyde kaldığını ortaya koyar. Buna karşılık aynı meta-analizde yöneticilerin iletişim becerileri ile okul kültürü arasında pozitif ve büyük bir ilişki saptanmıştır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu bulgu son derece öğreticidir: Yeni atanan bir müdür kendi liderlik tarzıyla okulun günlük iklimini (algılanan havayı) görece hızlı değiştirebilir; ancak okulun köklü kültürünü dönüştürmek tek başına formal liderlik hamleleriyle değil, uzun soluklu, güvene dayalı ve tutarlı bir örgütsel iletişimle mümkündür. Ayrıca aynı meta-analizde okul kültürü ile öğrenci başarısı arasındaki doğrudan ilişkinin 10 çalışma üzerinden çok zayıf düzeyde (0.083) çıkması, kültürün akademik başarıyı doğrudan bir sihirli değnek gibi değil, öğretmen bağlılığı, iş doyumu ve öğrenme çevresi üzerinden dolaylı biçimde etkilediğini düşündürür."
+          }
+        ],
+        "text": "Bu bulgu son derece öğreticidir: Yeni atanan bir müdür kendi liderlik tarzıyla okulun günlük iklimini (algılanan havayı) görece hızlı değiştirebilir; ancak okulun köklü kültürünü dönüştürmek tek başına formal liderlik hamleleriyle değil, uzun soluklu, güvene dayalı ve tutarlı bir örgütsel iletişimle mümkündür. Ayrıca aynı meta-analizde okul kültürü ile öğrenci başarısı arasındaki doğrudan ilişkinin 10 çalışma üzerinden çok zayıf düzeyde (0.083) çıkması, kültürün akademik başarıyı doğrudan bir sihirli değnek gibi değil, öğretmen bağlılığı, iş doyumu ve öğrenme çevresi üzerinden dolaylı biçimde etkilediğini düşündürür."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-2-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tümleştirme ve Uzlaşma Arasındaki İnce Çizgi"
+          }
+        ],
+        "text": "Tümleştirme ve Uzlaşma Arasındaki İnce Çizgi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çatışma yönetiminde hem "
+          },
+          {
+            "type": "text",
+            "text": "tümleştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hem de "
+          },
+          {
+            "type": "text",
+            "text": "uzlaşma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yapıcı ve olumlu stratejiler olarak değerlendirilir; nitekim Ahmet Şahin'in Antalya'da 90 yönetici ve 486 öğretmenle yaptığı araştırmada öğretmen görüşlerine göre yöneticilerin kişiler arası iletişim becerileri (empatik dinleme, etkililik, geri bildirim ve güven verme) arttıkça problem çözme ve uzlaşma stratejilerini kullanma düzeylerinin anlamlı biçimde yükseldiği, kaçınma eğiliminin ise düştüğü; buna karşılık iletişim becerileri ile hükmetme stratejisi arasında anlamlı bir ilişki bulunmadığı görülmüştür."
+          }
+        ],
+        "text": "Çatışma yönetiminde hem tümleştirme hem de uzlaşma yapıcı ve olumlu stratejiler olarak değerlendirilir; nitekim Ahmet Şahin'in Antalya'da 90 yönetici ve 486 öğretmenle yaptığı araştırmada öğretmen görüşlerine göre yöneticilerin kişiler arası iletişim becerileri (empatik dinleme, etkililik, geri bildirim ve güven verme) arttıkça problem çözme ve uzlaşma stratejilerini kullanma düzeylerinin anlamlı biçimde yükseldiği, kaçınma eğiliminin ise düştüğü; buna karşılık iletişim becerileri ile hükmetme stratejisi arasında anlamlı bir ilişki bulunmadığı görülmüştür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak bu iki yapıcı strateji aynı şey değildir. "
+          },
+          {
+            "type": "text",
+            "text": "Uzlaşma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", tarafların kendi çıkarlarından kısmen vazgeçerek orta bir noktada buluşmasını ifade eder; yani iki taraf da biraz kazanır ama biraz da kaybeder. Oysa "
+          },
+          {
+            "type": "text",
+            "text": "tümleştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", hiçbir tarafın temel ihtiyacından vazgeçmesini gerektirmeyen, sorunun kökenine inerek tarafların yüksek düzeyde bilgi alışverişiyle yeni ve yaratıcı bir alternatif üretmesini sağlayan stratejidir. Uzlaşma zaman baskısının yüksek olduğu durumlarda pratik bir ara çözüm sunarken, okulda kalıcı güven ve yenilikçi bir kültür inşa eden asıl mekanizma tümleştirmedir."
+          }
+        ],
+        "text": "Ancak bu iki yapıcı strateji aynı şey değildir. Uzlaşma, tarafların kendi çıkarlarından kısmen vazgeçerek orta bir noktada buluşmasını ifade eder; yani iki taraf da biraz kazanır ama biraz da kaybeder. Oysa tümleştirme, hiçbir tarafın temel ihtiyacından vazgeçmesini gerektirmeyen, sorunun kökenine inerek tarafların yüksek düzeyde bilgi alışverişiyle yeni ve yaratıcı bir alternatif üretmesini sağlayan stratejidir. Uzlaşma zaman baskısının yüksek olduğu durumlarda pratik bir ara çözüm sunarken, okulda kalıcı güven ve yenilikçi bir kültür inşa eden asıl mekanizma tümleştirmedir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-7-2-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hükmetme Stratejisinin Okul Kültürüyle Ters İlişkisi"
+          }
+        ],
+        "text": "Hükmetme Stratejisinin Okul Kültürüyle Ters İlişkisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çatışma yönetiminde en çarpıcı eleştirel bulgu, otoriterliğe dayalı "
+          },
+          {
+            "type": "text",
+            "text": "hükmetme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " stratejisinin okul kültürü üzerindeki yıkıcı etkisidir. Ersay Özkara ve Binali Tunç'un Mersin'de 622 öğretmen üzerinde ROCI-II ve Okul Kültürü Ölçeği kullanarak yürüttükleri araştırma, bütünleştirme, uzlaşma ve ödün verme stratejilerinin okul kültürüyle olumlu yönde ilişkilendiğini; buna karşılık yöneticilerin çatışmaları "
+          },
+          {
+            "type": "text",
+            "text": "hükmetme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " stratejisiyle yönetmesi ile okul kültürü arasında "
+          },
+          {
+            "type": "text",
+            "text": "ters yönlü (negatif)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bir ilişki bulunduğunu ortaya koymuştur. Yani okul müdürünün baskıcı, tek taraflı ve otoriter davranışları arttıkça okulun tarihsel değerleri, hikâyeleri, güven bağı ve kurumsal kültürü doğrudan zarar görmektedir. Kaçınma stratejisi de benzer biçimde sorunları dondurarak kültürün kurumsallaşmasını zayıflatır."
+          }
+        ],
+        "text": "Çatışma yönetiminde en çarpıcı eleştirel bulgu, otoriterliğe dayalı hükmetme stratejisinin okul kültürü üzerindeki yıkıcı etkisidir. Ersay Özkara ve Binali Tunç'un Mersin'de 622 öğretmen üzerinde ROCI-II ve Okul Kültürü Ölçeği kullanarak yürüttükleri araştırma, bütünleştirme, uzlaşma ve ödün verme stratejilerinin okul kültürüyle olumlu yönde ilişkilendiğini; buna karşılık yöneticilerin çatışmaları hükmetme stratejisiyle yönetmesi ile okul kültürü arasında ters yönlü (negatif) bir ilişki bulunduğunu ortaya koymuştur. Yani okul müdürünün baskıcı, tek taraflı ve otoriter davranışları arttıkça okulun tarihsel değerleri, hikâyeleri, güven bağı ve kurumsal kültürü doğrudan zarar görmektedir. Kaçınma stratejisi de benzer biçimde sorunları dondurarak kültürün kurumsallaşmasını zayıflatır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı araştırmanın ortaya koyduğu kademe farkı ise okul yöneticileri için önemli bir uyarı niteliğindedir: İlkokul öğretmenleri yöneticilerinin "
+          },
+          {
+            "type": "text",
+            "text": "bütünleştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " stratejisini daha fazla kullandığını bildirirken, ortaokul öğretmenleri yöneticilerinin "
+          },
+          {
+            "type": "text",
+            "text": "hükmetme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " stratejisine çok daha sık başvurduğunu belirtmiştir. Okullar büyüdükçe, branşlaşma ve işbölümü arttıkça yöneticilerin iletişim kanallarını açık tutmak yerine bürokratik otoriteye sığınma eğilimi yükselmektedir. Bu durum hem öğretmenlerle yönetici arasında kapalı bir iklim üretmekte hem de sınıf düzeyinde tepkisel yönetim alışkanlıklarını beslemektedir. Dolayısıyla sağlıklı bir okul inşa etmek, yönetmelik maddelerini eksiksiz uygulamaktan çok daha fazlasını; okulun kültürel dokusunu okuyabilmeyi, açık ve empatik bir iletişimle sinizmi önlemeyi ve ortaya çıkan her çatışmayı hükmederek bastırmak yerine bütünleştirici bir gelişim fırsatına dönüştürebilmeyi gerektirir."
+          }
+        ],
+        "text": "Aynı araştırmanın ortaya koyduğu kademe farkı ise okul yöneticileri için önemli bir uyarı niteliğindedir: İlkokul öğretmenleri yöneticilerinin bütünleştirme stratejisini daha fazla kullandığını bildirirken, ortaokul öğretmenleri yöneticilerinin hükmetme stratejisine çok daha sık başvurduğunu belirtmiştir. Okullar büyüdükçe, branşlaşma ve işbölümü arttıkça yöneticilerin iletişim kanallarını açık tutmak yerine bürokratik otoriteye sığınma eğilimi yükselmektedir. Bu durum hem öğretmenlerle yönetici arasında kapalı bir iklim üretmekte hem de sınıf düzeyinde tepkisel yönetim alışkanlıklarını beslemektedir. Dolayısıyla sağlıklı bir okul inşa etmek, yönetmelik maddelerini eksiksiz uygulamaktan çok daha fazlasını; okulun kültürel dokusunu okuyabilmeyi, açık ve empatik bir iletişimle sinizmi önlemeyi ve ortaya çıkan her çatışmayı hükmederek bastırmak yerine bütünleştirici bir gelişim fırsatına dönüştürebilmeyi gerektirir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-7-2-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Okul Kültürü vs. Okul İklimi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kültür antropoloji kökenlidir; tarih, derin değerler ve varsayımlardır (yavaş değişir). İklim sosyal psikoloji kökenlidir; üyelerin algıladığı günlük atmosfer, “okulun kişiliği”dir (liderlikten hızlı etkilenir)."
+              }
+            ],
+            "text": "Okul Kültürü vs. Okul İklimi: Kültür antropoloji kökenlidir; tarih, derin değerler ve varsayımlardır (yavaş değişir). İklim sosyal psikoloji kökenlidir; üyelerin algıladığı günlük atmosfer, “okulun kişiliği”dir (liderlikten hızlı etkilenir).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Schein Buzdağı Katmanları: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yüzeyde gözlemlenebilir semboller ve törenler, ortada paylaşılan değerler ve normlar, en derinde ise sorgulanmayan temel varsayımlar yer alır."
+              }
+            ],
+            "text": "Schein Buzdağı Katmanları: Yüzeyde gözlemlenebilir semboller ve törenler, ortada paylaşılan değerler ve normlar, en derinde ise sorgulanmayan temel varsayımlar yer alır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hoy & Miskel 4 İklim Tipi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Açık (güven ve inisiyatif yüksek), Bağımlı/İlgili (destekleyici ve uyumlu), Çözülmüş (kopuk/eşgüdümsüz) ve Kapalı (otoriter, iletişimsiz)."
+              }
+            ],
+            "text": "Hoy & Miskel 4 İklim Tipi: Açık (güven ve inisiyatif yüksek), Bağımlı/İlgili (destekleyici ve uyumlu), Çözülmüş (kopuk/eşgüdümsüz) ve Kapalı (otoriter, iletişimsiz).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örgütsel Sinizm İpucu: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Çalışanın kuruma yönelik alaycı ve güvensiz tutumudur; yöneticinin şeffaf ve empatik iletişim becerileri arttıkça anlamlı biçimde azalır."
+              }
+            ],
+            "text": "Örgütsel Sinizm İpucu: Çalışanın kuruma yönelik alaycı ve güvensiz tutumudur; yöneticinin şeffaf ve empatik iletişim becerileri arttıkça anlamlı biçimde azalır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tümleştirme vs. Uzlaşma (TKI / Rahim): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tümleştirmede (İşbirliği) iki taraf da ihtiyacını tam karşılar (kazan–kazan). Uzlaşmada iki taraf da kısmen taviz vererek orta noktada buluşur."
+              }
+            ],
+            "text": "Tümleştirme vs. Uzlaşma (TKI / Rahim): Tümleştirmede (İşbirliği) iki taraf da ihtiyacını tam karşılar (kazan–kazan). Uzlaşmada iki taraf da kısmen taviz vererek orta noktada buluşur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hükmetme (Rekabet) Stratejisinin Riski: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kazan–kaybet ve otoriter baskıya dayandığı için okul kültürüyle ters (negatif) ilişkilidir; ortaokullarda ilkokullara göre daha sık algılanır."
+              }
+            ],
+            "text": "Hükmetme (Rekabet) Stratejisinin Riski: Kazan–kaybet ve otoriter baskıya dayandığı için okul kültürüyle ters (negatif) ilişkilidir; ortaokullarda ilkokullara göre daha sık algılanır.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

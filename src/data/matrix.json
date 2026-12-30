@@ -1,0 +1,2550 @@
+{
+  "title": "Eğitim Bilimleri Ana Matrisi",
+  "subtitle": "8 Ana Modül · 22 Ünite · 5 Alanlar Arası Çapraz Köprü",
+  "introRuns": [
+    {
+      "type": "text",
+      "text": "Aşağıdaki matris, eğitim bilimleri bütün konular defterine işlediğimiz "
+    },
+    {
+      "type": "text",
+      "text": "8 modül ve 20 alt ünitenin tamamını",
+      "bold": true
+    },
+    {
+      "type": "text",
+      "text": " ([MODÜL-1.1] – [MODÜL-8.3]) tek bir bütüncül mimaride birleştirir."
+    }
+  ],
+  "introText": "Aşağıdaki matris, eğitim bilimleri bütün konular defterine işlediğimiz 8 modül ve 20 alt ünitenin tamamını ([MODÜL-1.1] – [MODÜL-8.3]) tek bir bütüncül mimaride birleştirir.",
+  "headers": [
+    "Modül / Ünite",
+    "Çekirdek Soru",
+    "Ana Kuramcılar / Modeller / Yasalar",
+    "Kritik Kavramlar & Ayrımlar",
+    "Doğrudan Bağlandığı Üniteler"
+  ],
+  "rows": [
+    {
+      "unitId": "1.1",
+      "domainId": "1",
+      "shortTitle": "Temel Kavramlar ve Eğitim Felsefesi",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Temel Kavramlar ve Eğitim Felsefesi"
+          }
+        ],
+        "text": "1.1 Temel Kavramlar ve Eğitim Felsefesi"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Neden ve nasıl bir insan yetiştirmeliyiz?\""
+          }
+        ],
+        "text": "\"Neden ve nasıl bir insan yetiştirmeliyiz?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Daimicilik, Esasicilik "
+          },
+          {
+            "type": "text",
+            "text": "(Bagley)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", İlerlemecilik "
+          },
+          {
+            "type": "text",
+            "text": "(Dewey)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Yeniden Kurmacılık "
+          },
+          {
+            "type": "text",
+            "text": "(Brameld)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Politeknik "
+          },
+          {
+            "type": "text",
+            "text": "(Marx)",
+            "italic": true
+          }
+        ],
+        "text": "Daimicilik, Esasicilik (Bagley), İlerlemecilik (Dewey), Yeniden Kurmacılık (Brameld), Politeknik (Marx)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Formal (örgün/yaygın) vs. informal; yaşanılmış vs. kazanılmış yaşantı; kasıtlı/gelişigüzel/zoraki kültürleme; "
+          },
+          {
+            "type": "text",
+            "text": "Daimicilik vs. Esasicilik",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "text",
+            "text": "İlerlemecilik vs. Yeniden Kurmacılık",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Formal (örgün/yaygın) vs. informal; yaşanılmış vs. kazanılmış yaşantı; kasıtlı/gelişigüzel/zoraki kültürleme; Daimicilik vs. Esasicilik; İlerlemecilik vs. Yeniden Kurmacılık."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "3.1 (hedef süzgeci), 4.1 (strateji seçimi), 5.1 (ürün vs. süreç ölçme), 8.3 (bilim paradigmaları)"
+          }
+        ],
+        "text": "3.1 (hedef süzgeci), 4.1 (strateji seçimi), 5.1 (ürün vs. süreç ölçme), 8.3 (bilim paradigmaları)"
+      },
+      "linkedUnitIds": [
+        "3.1",
+        "4.1",
+        "5.1",
+        "8.3"
+      ]
+    },
+    {
+      "unitId": "1.2",
+      "domainId": "1",
+      "shortTitle": "Sosyolojik, Ekonomik ve Politik Temeller",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Sosyolojik, Ekonomik ve Politik Temeller"
+          }
+        ],
+        "text": "1.2 Sosyolojik, Ekonomik ve Politik Temeller"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Eğitim toplum, ekonomi ve iktidarla nasıl etkileşir?\""
+          }
+        ],
+        "text": "\"Eğitim toplum, ekonomi ve iktidarla nasıl etkileşir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yapısal İşlevselcilik, Çatışmacı/Marksist "
+          },
+          {
+            "type": "text",
+            "text": "(Althusser, Bourdieu, Bowles & Gintis)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", İnsan Sermayesi "
+          },
+          {
+            "type": "text",
+            "text": "(Schultz, Becker)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Neoliberalizm, Demokratik Katılım"
+          }
+        ],
+        "text": "Yapısal İşlevselcilik, Çatışmacı/Marksist (Althusser, Bourdieu, Bowles & Gintis), İnsan Sermayesi (Schultz, Becker), Neoliberalizm, Demokratik Katılım"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dikey hareketlilik vs. toplumsal yeniden üretim; baskı vs. ideolojik aygıtlar ("
+          },
+          {
+            "type": "text",
+            "text": "ISA",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "); beşeri vs. kültürel sermaye; "
+          },
+          {
+            "type": "text",
+            "text": "educare vs. educere",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "; açık vs. gizil işlevler."
+          }
+        ],
+        "text": "Dikey hareketlilik vs. toplumsal yeniden üretim; baskı vs. ideolojik aygıtlar (ISA); beşeri vs. kültürel sermaye; educare vs. educere; açık vs. gizil işlevler."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "3.1 (örtük program), 6.3 (kapsayıcı eğitim), 7.3 (merkeziyetçilik ve fırsat eşitliği)"
+          }
+        ],
+        "text": "3.1 (örtük program), 6.3 (kapsayıcı eğitim), 7.3 (merkeziyetçilik ve fırsat eşitliği)"
+      },
+      "linkedUnitIds": [
+        "3.1",
+        "6.3",
+        "7.3"
+      ]
+    },
+    {
+      "unitId": "1.3",
+      "domainId": "1",
+      "shortTitle": "Osmanlı'dan Cumhuriyet'e Türk Eğitim Tarihi",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.3",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Osmanlı'dan Cumhuriyet'e Türk Eğitim Tarihi"
+          }
+        ],
+        "text": "1.3 Osmanlı'dan Cumhuriyet'e Türk Eğitim Tarihi"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Mevcut eğitim sistemimiz hangi tarihsel kırılmalardan doğdu?\""
+          }
+        ],
+        "text": "\"Mevcut eğitim sistemimiz hangi tarihsel kırılmalardan doğdu?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tanzimat & 1869 Maarif-i Umumiye Nizamnamesi, 1924 Tevhid-i Tedrisat, 1928 Harf İnkılabı, Millet Mektepleri, Köy Enstitüleri "
+          },
+          {
+            "type": "text",
+            "text": "(Tonguç, Yücel)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", 1939–2014 Şûraları"
+          }
+        ],
+        "text": "Tanzimat & 1869 Maarif-i Umumiye Nizamnamesi, 1924 Tevhid-i Tedrisat, 1928 Harf İnkılabı, Millet Mektepleri, Köy Enstitüleri (Tonguç, Yücel), 1939–2014 Şûraları"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Medrese–mektep ikiliği; eklemeci (Tanzimat) vs. bütünleştirici (Cumhuriyet) reform; Millet Mektepleri (A/B) vs. Köy Enstitüleri; 8 yıllık kesintisiz (1997) vs. 4+4+4 (2012)."
+          }
+        ],
+        "text": "Medrese–mektep ikiliği; eklemeci (Tanzimat) vs. bütünleştirici (Cumhuriyet) reform; Millet Mektepleri (A/B) vs. Köy Enstitüleri; 8 yıllık kesintisiz (1997) vs. 4+4+4 (2012)."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.1 (İlerlemecilik & Köy Enstitüleri), 7.3 (1739 s. Kanun ve MEB yapısı)"
+          }
+        ],
+        "text": "1.1 (İlerlemecilik & Köy Enstitüleri), 7.3 (1739 s. Kanun ve MEB yapısı)"
+      },
+      "linkedUnitIds": [
+        "1.1",
+        "7.3"
+      ]
+    },
+    {
+      "unitId": "2.1",
+      "domainId": "2",
+      "shortTitle": "Fiziksel, Motor, Dil, Bilişsel, Psikososyal ve Ahlaki Gelişim",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Fiziksel, Motor, Dil, Bilişsel, Psikososyal ve Ahlaki Gelişim"
+          }
+        ],
+        "text": "2.1 Fiziksel, Motor, Dil, Bilişsel, Psikososyal ve Ahlaki Gelişim"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Öğrenen hangi yaşta neye hazırdır?\""
+          }
+        ],
+        "text": "\"Öğrenen hangi yaşta neye hazırdır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gallahue (4 motor evre), Chomsky "
+          },
+          {
+            "type": "text",
+            "text": "(LAD, Evrensel Dilbilgisi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Piaget (4 bilişsel evre), Vygotsky "
+          },
+          {
+            "type": "text",
+            "text": "(ZPD, MKO)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Erikson (8 kriz), Kohlberg (3 düzey/6 evre)"
+          }
+        ],
+        "text": "Gallahue (4 motor evre), Chomsky (LAD, Evrensel Dilbilgisi), Piaget (4 bilişsel evre), Vygotsky (ZPD, MKO), Erikson (8 kriz), Kohlberg (3 düzey/6 evre)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Büyüme vs. olgunlaşma; benmerkezci vs. özel/içsel konuşma; ZPD vs. "
+          },
+          {
+            "type": "text",
+            "text": "scaffolding",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Wood, Bruner, Ross); Evre 2 (çıkar) vs. Evre 5–6 (evrensel ilkeler)."
+          }
+        ],
+        "text": "Büyüme vs. olgunlaşma; benmerkezci vs. özel/içsel konuşma; ZPD vs. scaffolding (Wood, Bruner, Ross); Evre 2 (çıkar) vs. Evre 5–6 (evrensel ilkeler)."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "3.1 (psikoloji süzgeci), 4.1 (öğrenciye görelik), 6.1 (gelişimsel sınıf yönetimi), 8.2 (CoI)"
+          }
+        ],
+        "text": "3.1 (psikoloji süzgeci), 4.1 (öğrenciye görelik), 6.1 (gelişimsel sınıf yönetimi), 8.2 (CoI)"
+      },
+      "linkedUnitIds": [
+        "3.1",
+        "4.1",
+        "6.1",
+        "8.2"
+      ]
+    },
+    {
+      "unitId": "2.2",
+      "domainId": "2",
+      "shortTitle": "Davranışçı, Sosyal ve Gestalt Öğrenme Kuramları",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Davranışçı, Sosyal ve Gestalt Öğrenme Kuramları"
+          }
+        ],
+        "text": "2.2 Davranışçı, Sosyal ve Gestalt Öğrenme Kuramları"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Öğrenme uyaran, gözlem veya algısal bütünlükle nasıl oluşur?\""
+          }
+        ],
+        "text": "\"Öğrenme uyaran, gözlem veya algısal bütünlükle nasıl oluşur?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pavlov, Watson, Thorndike "
+          },
+          {
+            "type": "text",
+            "text": "(Etki Yasası)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Skinner "
+          },
+          {
+            "type": "text",
+            "text": "(Edimsel Koşullanma)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Bandura "
+          },
+          {
+            "type": "text",
+            "text": "(Sosyal Bilişsel)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Wertheimer, Köhler "
+          },
+          {
+            "type": "text",
+            "text": "(Sultan)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Koffka"
+          }
+        ],
+        "text": "Pavlov, Watson, Thorndike (Etki Yasası), Skinner (Edimsel Koşullanma), Bandura (Sosyal Bilişsel), Wertheimer, Köhler (Sultan), Koffka"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Klasik vs. edimsel; "
+          },
+          {
+            "type": "text",
+            "text": "olumsuz pekiştirme (artırır) vs. ceza (azaltır)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; pekiştirme tarifeleri (FR, VR, FI, VI); öğrenme vs. performans; "
+          },
+          {
+            "type": "text",
+            "text": "Prägnanz",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", yakınlık, benzerlik, tamamlama."
+          }
+        ],
+        "text": "Klasik vs. edimsel; olumsuz pekiştirme (artırır) vs. ceza (azaltır); pekiştirme tarifeleri (FR, VR, FI, VI); öğrenme vs. performans; Prägnanz, yakınlık, benzerlik, tamamlama."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "4.2 (Tam Öğrenme), 6.1 (tepkisel/önlemsel yönetim), 6.2 (davranışçı danışma), 8.1 (Mayer ilkeleri)"
+          }
+        ],
+        "text": "4.2 (Tam Öğrenme), 6.1 (tepkisel/önlemsel yönetim), 6.2 (davranışçı danışma), 8.1 (Mayer ilkeleri)"
+      },
+      "linkedUnitIds": [
+        "4.2",
+        "6.1",
+        "6.2",
+        "8.1"
+      ]
+    },
+    {
+      "unitId": "2.3",
+      "domainId": "2",
+      "shortTitle": "Bilgiyi İşleme, Bilişsel Yük, Bellek ve Güdülenme",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.3",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bilgiyi İşleme, Bilişsel Yük, Bellek ve Güdülenme"
+          }
+        ],
+        "text": "2.3 Bilgiyi İşleme, Bilişsel Yük, Bellek ve Güdülenme"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Zihin bilgiyi nasıl kodlar ve çabayı ne sürdürür?\""
+          }
+        ],
+        "text": "\"Zihin bilgiyi nasıl kodlar ve çabayı ne sürdürür?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Atkinson–Shiffrin, Baddeley–Hitch, Tulving, Paivio, Sweller "
+          },
+          {
+            "type": "text",
+            "text": "(CLT 2019)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Deci & Ryan "
+          },
+          {
+            "type": "text",
+            "text": "(SDT)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Weiner "
+          },
+          {
+            "type": "text",
+            "text": "(Yükleme)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Eccles & Wigfield, Dweck/Elliot (2×2)"
+          }
+        ],
+        "text": "Atkinson–Shiffrin, Baddeley–Hitch, Tulving, Paivio, Sweller (CLT 2019), Deci & Ryan (SDT), Weiner (Yükleme), Eccles & Wigfield, Dweck/Elliot (2×2)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Koruyucu tekrar vs. ayrıntılandırma; asıl/dışsal/etkili yük; bölünmüş dikkat vs. gereksizlik; uzmanlık tersine dönme; yetenek vs. çaba/strateji yüklemesi; özerklik-yetkinlik-aidiyet."
+          }
+        ],
+        "text": "Koruyucu tekrar vs. ayrıntılandırma; asıl/dışsal/etkili yük; bölünmüş dikkat vs. gereksizlik; uzmanlık tersine dönme; yetenek vs. çaba/strateji yüklemesi; özerklik-yetkinlik-aidiyet."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "4.3 (Gagné'nin 9 durumu), 5.2 (geri getirme etkisi), 8.1 (CTML çoklu ortam ilkeleri)"
+          }
+        ],
+        "text": "4.3 (Gagné'nin 9 durumu), 5.2 (geri getirme etkisi), 8.1 (CTML çoklu ortam ilkeleri)"
+      },
+      "linkedUnitIds": [
+        "4.3",
+        "5.2",
+        "8.1"
+      ]
+    },
+    {
+      "unitId": "3.1",
+      "domainId": "3",
+      "shortTitle": "Program Türleri, Temelleri ve Geliştirme Modelleri",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "3.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Program Türleri, Temelleri ve Geliştirme Modelleri"
+          }
+        ],
+        "text": "3.1 Program Türleri, Temelleri ve Geliştirme Modelleri"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Program nedir ve hangi aşamalarla tasarlanır?\""
+          }
+        ],
+        "text": "\"Program nedir ve hangi aşamalarla tasarlanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tyler, Taba, Taba–Tyler "
+          },
+          {
+            "type": "text",
+            "text": "(Demirel)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Saylor-Alexander-Lewis, Hunkins, Wheeler, Tanner & Tanner, Kerr, Miller & Seller, Davies, Sezgin, Mahiroğlu"
+          }
+        ],
+        "text": "Tyler, Taba, Taba–Tyler (Demirel), Saylor-Alexander-Lewis, Hunkins, Wheeler, Tanner & Tanner, Kerr, Miller & Seller, Davies, Sezgin, Mahiroğlu"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim vs. öğretim vs. ders programı; resmî vs. örtük vs. işlevsel/ihmal edilen/ekstra; Tyler (yukarıdan aşağı) vs. Taba (öğretmen/ihtiyaç odaklı); doğrusal vs. dairesel."
+          }
+        ],
+        "text": "Eğitim vs. öğretim vs. ders programı; resmî vs. örtük vs. işlevsel/ihmal edilen/ekstra; Tyler (yukarıdan aşağı) vs. Taba (öğretmen/ihtiyaç odaklı); doğrusal vs. dairesel."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.1–1.2 (felsefi ve ideolojik temel), 4.3 (ADDIE–Yeterlik paralelliği), 7.2 (okul kültürü & örtük program)"
+          }
+        ],
+        "text": "1.1–1.2 (felsefi ve ideolojik temel), 4.3 (ADDIE–Yeterlik paralelliği), 7.2 (okul kültürü & örtük program)"
+      },
+      "linkedUnitIds": [
+        "1.1",
+        "1.2",
+        "4.3",
+        "7.2"
+      ]
+    },
+    {
+      "unitId": "3.2",
+      "domainId": "3",
+      "shortTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "3.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme"
+          }
+        ],
+        "text": "3.2 İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"İhtiyaç nasıl saptanır, hedefler ve içerik nasıl sıralanır?\""
+          }
+        ],
+        "text": "\"İhtiyaç nasıl saptanır, hedefler ve içerik nasıl sıralanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Delphi, Progel (DACUM), Meslek-İş Analizi; Orijinal/Yenilenmiş Bloom, Krathwohl (duyuşsal), Simpson (psikomotor), EDTAKS "
+          },
+          {
+            "type": "text",
+            "text": "(Semerci)",
+            "italic": true
+          }
+        ],
+        "text": "Delphi, Progel (DACUM), Meslek-İş Analizi; Orijinal/Yenilenmiş Bloom, Krathwohl (duyuşsal), Simpson (psikomotor), EDTAKS (Semerci)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Delphi (yüz yüze değil) vs. Progel vs. İş Analizi; Bloom'da 2. boyut ("
+          },
+          {
+            "type": "text",
+            "text": "biliş üstü bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ve 5–6. basamak değişimi ("
+          },
+          {
+            "type": "text",
+            "text": "Yaratma",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " zirvede); piramitsel vs. çekirdek içerik."
+          }
+        ],
+        "text": "Delphi (yüz yüze değil) vs. Progel vs. İş Analizi; Bloom'da 2. boyut (biliş üstü bilgi) ve 5–6. basamak değişimi (Yaratma zirvede); piramitsel vs. çekirdek içerik."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "4.1 (hedefe görelik), 5.1 (belirtke tablosu & kapsam geçerliği), 8.1 (PICRAT–Bloom uyumu)"
+          }
+        ],
+        "text": "4.1 (hedefe görelik), 5.1 (belirtke tablosu & kapsam geçerliği), 8.1 (PICRAT–Bloom uyumu)"
+      },
+      "linkedUnitIds": [
+        "4.1",
+        "5.1",
+        "8.1"
+      ]
+    },
+    {
+      "unitId": "4.1",
+      "domainId": "4",
+      "shortTitle": "Öğretim İlkeleri ve Öğretim Stratejileri",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "4.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Öğretim İlkeleri ve Öğretim Stratejileri"
+          }
+        ],
+        "text": "4.1 Öğretim İlkeleri ve Öğretim Stratejileri"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Ders hangi ilkeler ve genel stratejik yolla işlenir?\""
+          }
+        ],
+        "text": "\"Ders hangi ilkeler ve genel stratejik yolla işlenir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "14 Öğretim İlkesi, Dale Yaşantı Konisi, Ausubel "
+          },
+          {
+            "type": "text",
+            "text": "(Sunuş)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Bruner "
+          },
+          {
+            "type": "text",
+            "text": "(Buluş)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Dewey "
+          },
+          {
+            "type": "text",
+            "text": "(Araştırma–İnceleme)",
+            "italic": true
+          }
+        ],
+        "text": "14 Öğretim İlkesi, Dale Yaşantı Konisi, Ausubel (Sunuş), Bruner (Buluş), Dewey (Araştırma–İnceleme)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yaklaşım→Strateji→Yöntem→Teknik→Taktik; sunuş (tümdengelim/etkileşim) vs. düz anlatım; buluş (tümevarım/zıt örnek) vs. araştırma (bilimsel problem çözme); somuttan soyuta vs. açıklık."
+          }
+        ],
+        "text": "Yaklaşım→Strateji→Yöntem→Teknik→Taktik; sunuş (tümdengelim/etkileşim) vs. düz anlatım; buluş (tümevarım/zıt örnek) vs. araştırma (bilimsel problem çözme); somuttan soyuta vs. açıklık."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.1–2.3 (ön bilgi, ön düzenleyici), 3.2 (hedef düzeyi), 8.2 (CoI pratik sorgulama)"
+          }
+        ],
+        "text": "2.1–2.3 (ön bilgi, ön düzenleyici), 3.2 (hedef düzeyi), 8.2 (CoI pratik sorgulama)"
+      },
+      "linkedUnitIds": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "3.2",
+        "8.2"
+      ]
+    },
+    {
+      "unitId": "4.2",
+      "domainId": "4",
+      "shortTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "4.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller"
+          }
+        ],
+        "text": "4.2 Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Sınıf içi etkileşim ve ustalık hangi yöntem/modellerle sağlanır?\""
+          }
+        ],
+        "text": "\"Sınıf içi etkileşim ve ustalık hangi yöntem/modellerle sağlanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gösterip yaptırma, örnek olay, problem çözme; beyin fırtınası, 6 şapka, istasyon, akvaryum, mikro öğretim; Tam Öğrenme "
+          },
+          {
+            "type": "text",
+            "text": "(Bloom, Guskey)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", PBL, Ters Yüz Sınıf"
+          }
+        ],
+        "text": "Gösterip yaptırma, örnek olay, problem çözme; beyin fırtınası, 6 şapka, istasyon, akvaryum, mikro öğretim; Tam Öğrenme (Bloom, Guskey), PBL, Ters Yüz Sınıf"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yöntem vs. teknik; Tam Öğrenme'de başarı varyansını azaltma + ek öğretim/zenginleştirme; PBL'de süreç–ürün bütünlüğü; Ters Yüz'de Bloom kayması (aktif öğrenme)."
+          }
+        ],
+        "text": "Yöntem vs. teknik; Tam Öğrenme'de başarı varyansını azaltma + ek öğretim/zenginleştirme; PBL'de süreç–ürün bütünlüğü; Ters Yüz'de Bloom kayması (aktif öğrenme)."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "5.2 (biçimlendirici test, rubrik, portfolyo), 6.3 (işbirlikli öğrenme), 8.2 (harmanlanmış öğrenme)"
+          }
+        ],
+        "text": "5.2 (biçimlendirici test, rubrik, portfolyo), 6.3 (işbirlikli öğrenme), 8.2 (harmanlanmış öğrenme)"
+      },
+      "linkedUnitIds": [
+        "5.2",
+        "6.3",
+        "8.2"
+      ]
+    },
+    {
+      "unitId": "4.3",
+      "domainId": "4",
+      "shortTitle": "Öğretim Tasarımı Modelleri",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "4.3",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Öğretim Tasarımı Modelleri"
+          }
+        ],
+        "text": "4.3 Öğretim Tasarımı Modelleri"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Öğretim bir mühendislik süreci gibi nasıl tasarlanır?\""
+          }
+        ],
+        "text": "\"Öğretim bir mühendislik süreci gibi nasıl tasarlanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "ADDIE",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Dick & Carey",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (10 basamak), "
+          },
+          {
+            "type": "text",
+            "text": "Gagné'nin 9 Öğretim Durumu",
+            "bold": true
+          }
+        ],
+        "text": "ADDIE, Dick & Carey (10 basamak), Gagné'nin 9 Öğretim Durumu"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "ADDIE (makro şemsiye) vs. Dick & Carey (5. adımda ölçme aracı yazar) vs. Gagné (mikro ders akışı); 7. durum (biçimlendirici dönüt) vs. 8. durum (ipuçsuz değerlendirme)."
+          }
+        ],
+        "text": "ADDIE (makro şemsiye) vs. Dick & Carey (5. adımda ölçme aracı yazar) vs. Gagné (mikro ders akışı); 7. durum (biçimlendirici dönüt) vs. 8. durum (ipuçsuz değerlendirme)."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.3 (bilgiyi işleme), 3.1 (Yeterliğe Dayalı Model), 8.1 (ASSURE modeli)"
+          }
+        ],
+        "text": "2.3 (bilgiyi işleme), 3.1 (Yeterliğe Dayalı Model), 8.1 (ASSURE modeli)"
+      },
+      "linkedUnitIds": [
+        "2.3",
+        "3.1",
+        "8.1"
+      ]
+    },
+    {
+      "unitId": "5.1",
+      "domainId": "5",
+      "shortTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "5.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik"
+          }
+        ],
+        "text": "5.1 Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Bir ölçme aracının bilimsel niteliği nasıl kanıtlanır?\""
+          }
+        ],
+        "text": "\"Bir ölçme aracının bilimsel niteliği nasıl kanıtlanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınıflama, Sıralama, Eşit Aralıklı, Oranlı; Test-tekrar test, Paralel formlar, İki yarı, "
+          },
+          {
+            "type": "text",
+            "text": "KR-20 / KR-21",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; Kapsam, Ölçüt, Yapı, Görünüş geçerliği"
+          }
+        ],
+        "text": "Sınıflama, Sıralama, Eşit Aralıklı, Oranlı; Test-tekrar test, Paralel formlar, İki yarı, KR-20 / KR-21; Kapsam, Ölçüt, Yapı, Görünüş geçerliği"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Doğrudan/dolaylı/türetilmiş; sabit & sistematik hata ("
+          },
+          {
+            "type": "text",
+            "text": "geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bozar) vs. tesadüfi hata ("
+          },
+          {
+            "type": "text",
+            "text": "güvenirliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bozar); KR-21 ≤ KR-20; güvenirlik geçerlik için "
+          },
+          {
+            "type": "text",
+            "text": "gerekli ama yetersiz",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Doğrudan/dolaylı/türetilmiş; sabit & sistematik hata (geçerliği bozar) vs. tesadüfi hata (güvenirliği bozar); KR-21 ≤ KR-20; güvenirlik geçerlik için gerekli ama yetersiz."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "3.2 (kapsam geçerliği & belirtke tablosu), 6.1 (test teknikleri), 8.3 (nicel ölçek kalitesi)"
+          }
+        ],
+        "text": "3.2 (kapsam geçerliği & belirtke tablosu), 6.1 (test teknikleri), 8.3 (nicel ölçek kalitesi)"
+      },
+      "linkedUnitIds": [
+        "3.2",
+        "6.1",
+        "8.3"
+      ]
+    },
+    {
+      "unitId": "5.2",
+      "domainId": "5",
+      "shortTitle": "Madde Analizi, İstatistik, z/T ve Performans Değerlendirme",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "5.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Madde Analizi, İstatistik, "
+          },
+          {
+            "type": "math",
+            "latex": "z/T"
+          },
+          {
+            "type": "text",
+            "text": " ve Performans Değerlendirme"
+          }
+        ],
+        "text": "5.2 Madde Analizi, İstatistik, z/T ve Performans Değerlendirme"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Test puanları ve süreç ürünleri nasıl yorumlanır?\""
+          }
+        ],
+        "text": "\"Test puanları ve süreç ürünleri nasıl yorumlanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "math",
+            "latex": "\\bar{X}"
+          },
+          {
+            "type": "text",
+            "text": ", Medyan, Mod, Ranj, "
+          },
+          {
+            "type": "math",
+            "latex": "Q"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "S"
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "math",
+            "latex": "z"
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "math",
+            "latex": "T"
+          },
+          {
+            "type": "text",
+            "text": " puanları; "
+          },
+          {
+            "type": "math",
+            "latex": "{p}_{j}"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "{r}_{jx}"
+          },
+          {
+            "type": "text",
+            "text": "; Kontrol Listesi, Rubrik, Portfolyo, Öz/Akran Değerlendirme"
+          }
+        ],
+        "text": "X, Medyan, Mod, Ranj, Q, S; z ve T puanları; p_j, r_jx; Kontrol Listesi, Rubrik, Portfolyo, Öz/Akran Değerlendirme"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yüzde vs. yüzdelik; kontrol listesi (1/0) vs. rubrik (3–5 sözlü düzey); "
+          },
+          {
+            "type": "math",
+            "latex": "z/T"
+          },
+          {
+            "type": "text",
+            "text": " ile bağıl değerlendirme; "
+          },
+          {
+            "type": "math",
+            "latex": "S"
+          },
+          {
+            "type": "text",
+            "text": " küçükse homojen, büyükse heterojen grup."
+          }
+        ],
+        "text": "Yüzde vs. yüzdelik; kontrol listesi (1/0) vs. rubrik (3–5 sözlü düzey); z/T ile bağıl değerlendirme; S küçükse homojen, büyükse heterojen grup."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "4.2 (PBL & portfolyo/rubrik), 8.2 (LMS quiz madde analizi)"
+          }
+        ],
+        "text": "4.2 (PBL & portfolyo/rubrik), 8.2 (LMS quiz madde analizi)"
+      },
+      "linkedUnitIds": [
+        "4.2",
+        "8.2"
+      ]
+    },
+    {
+      "unitId": "6.1",
+      "domainId": "6",
+      "shortTitle": "PDR Hizmetleri, Bireyi Tanıma ve Sınıf Yönetimi",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "6.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " PDR Hizmetleri, Bireyi Tanıma ve Sınıf Yönetimi"
+          }
+        ],
+        "text": "6.1 PDR Hizmetleri, Bireyi Tanıma ve Sınıf Yönetimi"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Öğrenci bütüncül nasıl tanınır ve sınıf iklimi nasıl yönetilir?\""
+          }
+        ],
+        "text": "\"Öğrenci bütüncül nasıl tanınır ve sınıf iklimi nasıl yönetilir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Doğrudan/Dolaylı PDR hizmetleri, RAM, Test ve Test Dışı teknikler, Geleneksel/Tepkisel/Önlemsel/Gelişimsel/Bütünsel Modeller "
+          },
+          {
+            "type": "text",
+            "text": "(Başar)",
+            "italic": true
+          }
+        ],
+        "text": "Doğrudan/Dolaylı PDR hizmetleri, RAM, Test ve Test Dışı teknikler, Geleneksel/Tepkisel/Önlemsel/Gelişimsel/Bütünsel Modeller (Başar)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yönlendirme vs. yöneltme; sosyometri (nedeni vermez) vs. Kimdir Bu? (bağdaşım); tepkisel (sonuç/birey) vs. önlemsel (neden/olay); bütünsel modelde önlemsel öncelik."
+          }
+        ],
+        "text": "Yönlendirme vs. yöneltme; sosyometri (nedeni vermez) vs. Kimdir Bu? (bağdaşım); tepkisel (sonuç/birey) vs. önlemsel (neden/olay); bütünsel modelde önlemsel öncelik."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.1–2.2 (gelişim & pekiştirme), 5.1 (test güvenirliği), 7.2 (okul iklimi), 7.3 (1739 md. 6 yöneltme)"
+          }
+        ],
+        "text": "2.1–2.2 (gelişim & pekiştirme), 5.1 (test güvenirliği), 7.2 (okul iklimi), 7.3 (1739 md. 6 yöneltme)"
+      },
+      "linkedUnitIds": [
+        "2.1",
+        "2.2",
+        "5.1",
+        "7.2",
+        "7.3"
+      ]
+    },
+    {
+      "unitId": "6.2",
+      "domainId": "6",
+      "shortTitle": "Psikolojik Danışma Kuramları",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "6.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Psikolojik Danışma Kuramları"
+          }
+        ],
+        "text": "6.2 Psikolojik Danışma Kuramları"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Psikolojik yardım sürecinde değişim nasıl sağlanır?\""
+          }
+        ],
+        "text": "\"Psikolojik yardım sürecinde değişim nasıl sağlanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Freud "
+          },
+          {
+            "type": "text",
+            "text": "(Psikanalitik)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Skinner/Wolpe "
+          },
+          {
+            "type": "text",
+            "text": "(Davranışçı)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Rogers "
+          },
+          {
+            "type": "text",
+            "text": "(Hümanistik)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Beck/Ellis "
+          },
+          {
+            "type": "text",
+            "text": "(CBT/REBT)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Yalom/May/Frankl "
+          },
+          {
+            "type": "text",
+            "text": "(Varoluşçu)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Perls "
+          },
+          {
+            "type": "text",
+            "text": "(Gestalt)",
+            "italic": true
+          }
+        ],
+        "text": "Freud (Psikanalitik), Skinner/Wolpe (Davranışçı), Rogers (Hümanistik), Beck/Ellis (CBT/REBT), Yalom/May/Frankl (Varoluşçu), Perls (Gestalt)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beck (kanıt/deney) vs. Ellis (akılcı tartışma); Rogers koşulsuz kabul (her davranışı onaylamak değil); sistematik duyarsızlaştırma vs. taşırma; bitirilmemiş işler & boş sandalye."
+          }
+        ],
+        "text": "Beck (kanıt/deney) vs. Ellis (akılcı tartışma); Rogers koşulsuz kabul (her davranışı onaylamak değil); sistematik duyarsızlaştırma vs. taşırma; bitirilmemiş işler & boş sandalye."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.2 (koşullanma), 6.1 (iletişim becerileri), 6.3 (aile uyum ve savunma mekanizmaları), 7.2 (yönetici iletişimi)"
+          }
+        ],
+        "text": "2.2 (koşullanma), 6.1 (iletişim becerileri), 6.3 (aile uyum ve savunma mekanizmaları), 7.2 (yönetici iletişimi)"
+      },
+      "linkedUnitIds": [
+        "2.2",
+        "6.1",
+        "6.3",
+        "7.2"
+      ]
+    },
+    {
+      "unitId": "6.3",
+      "domainId": "6",
+      "shortTitle": "Kapsayıcı Eğitim, Özel Eğitim ve BEP",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "6.3",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Kapsayıcı Eğitim, Özel Eğitim ve BEP"
+          }
+        ],
+        "text": "6.3 Kapsayıcı Eğitim, Özel Eğitim ve BEP"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Farklılıklar eşit ve nitelikli eğitimle nasıl bütünleştirilir?\""
+          }
+        ],
+        "text": "\"Farklılıklar eşit ve nitelikli eğitimle nasıl bütünleştirilir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsayıcı Eğitim "
+          },
+          {
+            "type": "text",
+            "text": "(Erişim, Katılım, Destek)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", ÖÖG, DEHB "
+          },
+          {
+            "type": "text",
+            "text": "(eş tanılar)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", OSB, Zihin Yetersizliği; "
+          },
+          {
+            "type": "text",
+            "text": "Özel Eğitim Hiz. Yön. (2018)",
+            "bold": true
+          }
+        ],
+        "text": "Kapsayıcı Eğitim (Erişim, Katılım, Destek), ÖÖG, DEHB (eş tanılar), OSB, Zihin Yetersizliği; Özel Eğitim Hiz. Yön. (2018)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kaynaştırma (öğrenci ortama uyar) vs. kapsayıcı (ortam öğrenciye uyar); öğretmen tanı koymaz ("
+          },
+          {
+            "type": "text",
+            "text": "RAM",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "); BEP ekip işidir; destek eğitim odası ≤%40; başarı BEP'e göre ölçülür."
+          }
+        ],
+        "text": "Kaynaştırma (öğrenci ortama uyar) vs. kapsayıcı (ortam öğrenciye uyar); öğretmen tanı koymaz (RAM); BEP ekip işidir; destek eğitim odası ≤%40; başarı BEP'e göre ölçülür."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.2 (sosyal adalet), 4.1–4.2 (uyarlama & işbirlikli), 5.1–5.2 (ölçme uyarlaması), 7.3 (1739 md. 4 & 8)"
+          }
+        ],
+        "text": "1.2 (sosyal adalet), 4.1–4.2 (uyarlama & işbirlikli), 5.1–5.2 (ölçme uyarlaması), 7.3 (1739 md. 4 & 8)"
+      },
+      "linkedUnitIds": [
+        "4.1",
+        "4.2",
+        "5.1",
+        "5.2",
+        "1.2",
+        "7.3"
+      ]
+    },
+    {
+      "unitId": "7.1",
+      "domainId": "7",
+      "shortTitle": "Örgüt Kuramları ve Liderlik Modelleri",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "7.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Örgüt Kuramları ve Liderlik Modelleri"
+          }
+        ],
+        "text": "7.1 Örgüt Kuramları ve Liderlik Modelleri"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Eğitim kurumları ve çalışanlar hangi kuramlarla yönetilir?\""
+          }
+        ],
+        "text": "\"Eğitim kurumları ve çalışanlar hangi kuramlarla yönetilir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Taylor, Fayol "
+          },
+          {
+            "type": "text",
+            "text": "(14 ilke, PODCC)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Weber "
+          },
+          {
+            "type": "text",
+            "text": "(bürokrasi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Gulick & Urwick "
+          },
+          {
+            "type": "text",
+            "text": "(POSDCORB)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Mayo "
+          },
+          {
+            "type": "text",
+            "text": "(Hawthorne)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", McGregor "
+          },
+          {
+            "type": "text",
+            "text": "(X/Y)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Katz & Kahn "
+          },
+          {
+            "type": "text",
+            "text": "(Açık Sistem)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "; Liderlik "
+          },
+          {
+            "type": "text",
+            "text": "(4I, Öğretimsel)",
+            "italic": true
+          }
+        ],
+        "text": "Taylor, Fayol (14 ilke, PODCC), Weber (bürokrasi), Gulick & Urwick (POSDCORB), Mayo (Hawthorne), McGregor (X/Y), Katz & Kahn (Açık Sistem); Liderlik (4I, Öğretimsel)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Taylor (operasyonel) vs. Fayol (tepe yönetim); klasik (\"insansız örgüt\") vs. insan ilişkileri (\"örgütsüz insan\"); etkileşimci vs. dönüşümcü; yönetsel vs. öğretimsel liderlik."
+          }
+        ],
+        "text": "Taylor (operasyonel) vs. Fayol (tepe yönetim); klasik (\"insansız örgüt\") vs. insan ilişkileri (\"örgütsüz insan\"); etkileşimci vs. dönüşümcü; yönetsel vs. öğretimsel liderlik."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.2–2.3 (pekiştirme & SDT), 7.2 (iklim & iletişim), 7.3 (merkeziyetçilikte liderlik)"
+          }
+        ],
+        "text": "2.2–2.3 (pekiştirme & SDT), 7.2 (iklim & iletişim), 7.3 (merkeziyetçilikte liderlik)"
+      },
+      "linkedUnitIds": [
+        "2.2",
+        "2.3",
+        "7.2",
+        "7.3"
+      ]
+    },
+    {
+      "unitId": "7.2",
+      "domainId": "7",
+      "shortTitle": "Okul Kültürü, İklimi, İletişim ve Çatışma Yönetimi",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "7.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Okul Kültürü, İklimi, İletişim ve Çatışma Yönetimi"
+          }
+        ],
+        "text": "7.2 Okul Kültürü, İklimi, İletişim ve Çatışma Yönetimi"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Okulun sosyal dokusu ve çatışmaları nasıl yönetilir?\""
+          }
+        ],
+        "text": "\"Okulun sosyal dokusu ve çatışmaları nasıl yönetilir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Deal & Peterson, Halpin, Hoy & Miskel "
+          },
+          {
+            "type": "text",
+            "text": "(4 iklim)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", Çelik (2009), İkili İlgi Kuramı "
+          },
+          {
+            "type": "text",
+            "text": "(Blake & Mouton, Thomas, Rahim, Gümüşeli)",
+            "italic": true
+          }
+        ],
+        "text": "Deal & Peterson, Halpin, Hoy & Miskel (4 iklim), Çelik (2009), İkili İlgi Kuramı (Blake & Mouton, Thomas, Rahim, Gümüşeli)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kültür (antropoloji, derin değerler) vs. iklim (sosyal psikoloji, algılanan hava); tümleştirme (kazan-kazan) vs. uzlaşma (orta yol); hükmetme → kültürle "
+          },
+          {
+            "type": "text",
+            "text": "ters ilişki",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kültür (antropoloji, derin değerler) vs. iklim (sosyal psikoloji, algılanan hava); tümleştirme (kazan-kazan) vs. uzlaşma (orta yol); hükmetme → kültürle ters ilişki."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "3.1 (örtük program), 6.1–6.2 (empati & şiddeti önleme), 7.1 (Follett & dönüşümcü liderlik)"
+          }
+        ],
+        "text": "3.1 (örtük program), 6.1–6.2 (empati & şiddeti önleme), 7.1 (Follett & dönüşümcü liderlik)"
+      },
+      "linkedUnitIds": [
+        "6.1",
+        "6.2",
+        "3.1",
+        "7.1"
+      ]
+    },
+    {
+      "unitId": "7.3",
+      "domainId": "7",
+      "shortTitle": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 s. Kanun",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "7.3",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 s. Kanun"
+          }
+        ],
+        "text": "7.3 Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 s. Kanun"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Türk eğitim sisteminin yasal ve örgütsel omurgası nedir?\""
+          }
+        ],
+        "text": "\"Türk eğitim sisteminin yasal ve örgütsel omurgası nedir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1739 s. Kanun",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (3 Genel Amaç: YKM, 14 Temel İlke), 1982 Anayasası "
+          },
+          {
+            "type": "text",
+            "text": "(md. 24, 42)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", 1 s. CBK (2018), 7528 s. Kanun"
+          }
+        ],
+        "text": "1739 s. Kanun (3 Genel Amaç: YKM, 14 Temel İlke), 1982 Anayasası (md. 24, 42), 1 s. CBK (2018), 7528 s. Kanun"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Genellik ve eşitlik (md. 4, imtiyaz yok) vs. fırsat ve imkân eşitliği (md. 8, burs/yatılılık); okul öncesi isteğe bağlı, ilk/ortaöğretim zorunlu (72 ay, 4+4+4), yükseköğretim paralı."
+          }
+        ],
+        "text": "Genellik ve eşitlik (md. 4, imtiyaz yok) vs. fırsat ve imkân eşitliği (md. 8, burs/yatılılık); okul öncesi isteğe bağlı, ilk/ortaöğretim zorunlu (72 ay, 4+4+4), yükseköğretim paralı."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.3 (tarihsel temel), 6.1 & 6.3 (yöneltme & özel eğitim), 7.1 (merkeziyetçi yapı)"
+          }
+        ],
+        "text": "1.3 (tarihsel temel), 6.1 & 6.3 (yöneltme & özel eğitim), 7.1 (merkeziyetçi yapı)"
+      },
+      "linkedUnitIds": [
+        "1.3",
+        "6.1",
+        "6.3",
+        "7.1"
+      ]
+    },
+    {
+      "unitId": "8.1",
+      "domainId": "8",
+      "shortTitle": "Teknoloji Entegrasyonu ve Çoklu Ortam Kuramı",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "8.1",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Teknoloji Entegrasyonu ve Çoklu Ortam Kuramı"
+          }
+        ],
+        "text": "8.1 Teknoloji Entegrasyonu ve Çoklu Ortam Kuramı"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Teknoloji pedagoji ve bilişsel mimariyle nasıl birleşir?\""
+          }
+        ],
+        "text": "\"Teknoloji pedagoji ve bilişsel mimariyle nasıl birleşir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "TPACK",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(Mishra & Koehler)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "SAMR",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(Puentedura)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(Kimmons vd.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "ASSURE",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(Heinich vd.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "CTML",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(Mayer)",
+            "italic": true
+          }
+        ],
+        "text": "TPACK (Mishra & Koehler), SAMR (Puentedura), PICRAT (Kimmons vd.), ASSURE (Heinich vd.), CTML (Mayer)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "SAMR (\"sen ne yaptın?\") vs. PICRAT (\"öğrencin ne yaptı?\" – 3×3 matris); "
+          },
+          {
+            "type": "text",
+            "text": "Creative",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " = bilgi ürünü ("
+          },
+          {
+            "type": "text",
+            "text": "artifact",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "); dışsal yük (5 ilke) vs. asıl işleme yönetimi (3 ilke)."
+          }
+        ],
+        "text": "SAMR (\"sen ne yaptın?\") vs. PICRAT (\"öğrencin ne yaptı?\" – 3×3 matris); Creative = bilgi ürünü (artifact); dışsal yük (5 ilke) vs. asıl işleme yönetimi (3 ilke)."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.3 (Çalışma belleği & CLT), 3.2 (Bloom), 4.3 (Gagné & ADDIE), 8.2 (çevrimiçi tasarım)"
+          }
+        ],
+        "text": "2.3 (Çalışma belleği & CLT), 3.2 (Bloom), 4.3 (Gagné & ADDIE), 8.2 (çevrimiçi tasarım)"
+      },
+      "linkedUnitIds": [
+        "2.3",
+        "3.2",
+        "4.3",
+        "8.2"
+      ]
+    },
+    {
+      "unitId": "8.2",
+      "domainId": "8",
+      "shortTitle": "Uzaktan Eğitim, CoI, TD ve Öğrenme Analitikleri",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "8.2",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Uzaktan Eğitim, CoI, TD ve Öğrenme Analitikleri"
+          }
+        ],
+        "text": "8.2 Uzaktan Eğitim, CoI, TD ve Öğrenme Analitikleri"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Çevrimiçi topluluk nasıl kurulur ve veriyle nasıl iyileştirilir?\""
+          }
+        ],
+        "text": "\"Çevrimiçi topluluk nasıl kurulur ve veriyle nasıl iyileştirilir?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Transaksiyonel Uzaklık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(Moore)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "CoI",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(Garrison, Anderson & Archer)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "LD–LA Sinerjisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "EVA-LA",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", Random Forest/XGBoost/LIME"
+          }
+        ],
+        "text": "Transaksiyonel Uzaklık (Moore), CoI (Garrison, Anderson & Archer), LD–LA Sinerjisi, EVA-LA, Random Forest/XGBoost/LIME"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Fiziksel vs. transaksiyonel uzaklık; kolaylaştırma vs. doğrudan öğretim; bağlamsız "
+          },
+          {
+            "type": "text",
+            "text": "BLA",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " vs. tasarım temelli LA; korelasyon vs. nedensellik."
+          }
+        ],
+        "text": "Fiziksel vs. transaksiyonel uzaklık; kolaylaştırma vs. doğrudan öğretim; bağlamsız BLA vs. tasarım temelli LA; korelasyon vs. nedensellik."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "2.1 (Vygotsky), 4.1–4.2 (sorgulama & harmanlanmış), 5.2 (madde analizi), 8.3 (karma analiz)"
+          }
+        ],
+        "text": "2.1 (Vygotsky), 4.1–4.2 (sorgulama & harmanlanmış), 5.2 (madde analizi), 8.3 (karma analiz)"
+      },
+      "linkedUnitIds": [
+        "4.1",
+        "4.2",
+        "2.1",
+        "5.2",
+        "8.3"
+      ]
+    },
+    {
+      "unitId": "8.3",
+      "domainId": "8",
+      "shortTitle": "Eğitimde Bilimsel Araştırma Desenleri",
+      "unitCell": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "8.3",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Eğitimde Bilimsel Araştırma Desenleri"
+          }
+        ],
+        "text": "8.3 Eğitimde Bilimsel Araştırma Desenleri"
+      },
+      "coreQuestion": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Eğitimdeki kuram ve uygulamalar bilimsel olarak nasıl sınanır?\""
+          }
+        ],
+        "text": "\"Eğitimdeki kuram ve uygulamalar bilimsel olarak nasıl sınanır?\""
+      },
+      "theorists": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Creswell",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(4 Dünya Görüşü, Nicel, Nitel, Karma Yöntemler)",
+            "italic": true
+          }
+        ],
+        "text": "Creswell (4 Dünya Görüşü, Nicel, Nitel, Karma Yöntemler)"
+      },
+      "criticalConcepts": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "Karma vs. çoklu yöntem; fenomenoloji (yaşanmış öz) vs. durum çalışması (sınırlı sistem); sıralı açıklayıcı (NİCEL→nitel) vs. keşfedici (NİTEL→nicel); gerçek vs. yarı deneysel."
+          }
+        ],
+        "text": "Karma vs. çoklu yöntem; fenomenoloji (yaşanmış öz) vs. durum çalışması (sınırlı sistem); sıralı açıklayıcı (NİCEL→nitel) vs. keşfedici (NİTEL→nicel); gerçek vs. yarı deneysel."
+      },
+      "connections": {
+        "runs": [
+          {
+            "type": "text",
+            "text": "1.1 (epistemoloji), 5.1 (geçerlik/güvenirlik), 8.2 (veri madenciliği & transkript analizi)"
+          }
+        ],
+        "text": "1.1 (epistemoloji), 5.1 (geçerlik/güvenirlik), 8.2 (veri madenciliği & transkript analizi)"
+      },
+      "linkedUnitIds": [
+        "1.1",
+        "5.1",
+        "8.2"
+      ]
+    }
+  ],
+  "bridges": [
+    {
+      "id": "bridge-1",
+      "number": 1,
+      "title": "Felsefe → Program → Yöntem → Ölçme Zinciri",
+      "descriptionRuns": [
+        {
+          "type": "text",
+          "text": "Esasicilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "1.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → Konu merkezli program ("
+        },
+        {
+          "type": "text",
+          "text": "3.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → Sunuş/tekrar ("
+        },
+        {
+          "type": "text",
+          "text": "4.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → Standart test ve ürün ölçümü ("
+        },
+        {
+          "type": "text",
+          "text": "5.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "). Buna karşılık "
+        },
+        {
+          "type": "text",
+          "text": "İlerlemecilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "1.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → Öğrenen merkezli program ("
+        },
+        {
+          "type": "text",
+          "text": "3.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → Buluş/Araştırma/PBL ("
+        },
+        {
+          "type": "text",
+          "text": "4.1–4.2",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → Rubrik ve portfolyo ("
+        },
+        {
+          "type": "text",
+          "text": "5.2",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "descriptionText": "Esasicilik (1.1) → Konu merkezli program (3.1) → Sunuş/tekrar (4.1) → Standart test ve ürün ölçümü (5.1). Buna karşılık İlerlemecilik (1.1) → Öğrenen merkezli program (3.1) → Buluş/Araştırma/PBL (4.1–4.2) → Rubrik ve portfolyo (5.2).",
+      "unitIds": [
+        "4.1",
+        "4.2",
+        "1.1",
+        "3.1",
+        "5.1",
+        "5.2"
+      ]
+    },
+    {
+      "id": "bridge-2",
+      "number": 2,
+      "title": "Bilişsel Mimari → Tasarım → Teknoloji Zinciri",
+      "descriptionRuns": [
+        {
+          "type": "text",
+          "text": "Bilgiyi İşleme & Bilişsel Yük",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "2.3",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Gagné'nin 9 Durumu & Rehberliği Azaltma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "4.3",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Mayer'in CTML İlkeleri",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "8.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "LMS Öğrenme Analitikleri & Erken Risk Müdahalesi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "8.2",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "descriptionText": "Bilgiyi İşleme & Bilişsel Yük (2.3) → Gagné'nin 9 Durumu & Rehberliği Azaltma (4.3) → Mayer'in CTML İlkeleri (8.1) → LMS Öğrenme Analitikleri & Erken Risk Müdahalesi (8.2).",
+      "unitIds": [
+        "2.3",
+        "4.3",
+        "8.1",
+        "8.2"
+      ]
+    },
+    {
+      "id": "bridge-3",
+      "number": 3,
+      "title": "Sosyoloji/İktidar → Kültür → İklim → Sınıf İçi Güven Zinciri",
+      "descriptionRuns": [
+        {
+          "type": "text",
+          "text": "Toplumsal Yeniden Üretim & İdeoloji",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "1.2",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Örtük Program",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "3.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Okul Kültürü & Çatışma Stratejileri",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "7.2",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Kapsayıcı Eğitim & Önlemsel Sınıf Yönetimi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "6.1 & 6.3",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "descriptionText": "Toplumsal Yeniden Üretim & İdeoloji (1.2) → Örtük Program (3.1) → Okul Kültürü & Çatışma Stratejileri (7.2) → Kapsayıcı Eğitim & Önlemsel Sınıf Yönetimi (6.1 & 6.3).",
+      "unitIds": [
+        "1.2",
+        "3.1",
+        "7.2",
+        "6.1",
+        "6.3"
+      ]
+    },
+    {
+      "id": "bridge-4",
+      "number": 4,
+      "title": "Tarihsel Süreklilik & Mevzuat Zinciri",
+      "descriptionRuns": [
+        {
+          "type": "text",
+          "text": "1869 Maarif-i Umumiye Nizamnamesi & 1924 Tevhid-i Tedrisat",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "1.3",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "1973 – 1739 s. Kanun & 2018 CBK",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "7.3",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Merkeziyetçi yapıda yönetsel vs. öğretimsel liderlik dengesi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "7.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "descriptionText": "1869 Maarif-i Umumiye Nizamnamesi & 1924 Tevhid-i Tedrisat (1.3) → 1973 – 1739 s. Kanun & 2018 CBK (7.3) → Merkeziyetçi yapıda yönetsel vs. öğretimsel liderlik dengesi (7.1).",
+      "unitIds": [
+        "1.3",
+        "7.3",
+        "7.1"
+      ]
+    },
+    {
+      "id": "bridge-5",
+      "number": 5,
+      "title": "Bilimsel Doğrulama Zinciri",
+      "descriptionRuns": [
+        {
+          "type": "text",
+          "text": "Bloom Belirtke Tablosu",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "3.2",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Kapsam/Yapı Geçerliği & KR-20/21",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "5.1",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "İstatistik & Madde Analizi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "5.2",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ") → "
+        },
+        {
+          "type": "text",
+          "text": "Nicel, Nitel ve Karma Araştırma Desenleri",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "8.3",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "descriptionText": "Bloom Belirtke Tablosu (3.2) → Kapsam/Yapı Geçerliği & KR-20/21 (5.1) → İstatistik & Madde Analizi (5.2) → Nicel, Nitel ve Karma Araştırma Desenleri (8.3).",
+      "unitIds": [
+        "3.2",
+        "5.1",
+        "5.2",
+        "8.3"
+      ]
+    }
+  ],
+  "mathCount": 10
+}

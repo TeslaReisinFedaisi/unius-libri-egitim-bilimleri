@@ -1,0 +1,3694 @@
+{
+  "id": "6.3",
+  "slug": "6-3",
+  "domainId": "6",
+  "sourceFile": "[MODÜL-6.3] Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci.docx",
+  "fullTitle": "Ünite 6.3: Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 6.3: Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci"
+    }
+  ],
+  "title": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+  "shortTitle": "Kapsayıcı Eğitim, Özel Eğitim ve BEP",
+  "coreQuestion": "\"Farklılıklar eşit ve nitelikli eğitimle nasıl bütünleştirilir?\"",
+  "matrixTheorists": "Kapsayıcı Eğitim (Erişim, Katılım, Destek), ÖÖG, DEHB (eş tanılar), OSB, Zihin Yetersizliği; Özel Eğitim Hiz. Yön. (2018)",
+  "matrixCriticalConcepts": "Kaynaştırma (öğrenci ortama uyar) vs. kapsayıcı (ortam öğrenciye uyar); öğretmen tanı koymaz (RAM); BEP ekip işidir; destek eğitim odası ≤%40; başarı BEP'e göre ölçülür.",
+  "summaryExcerpt": "Bu ünite, bireysel farklılıkların ve özel gereksinimlerin eğitim ortamında bir engel değil doğal bir çeşitlilik olarak ele alındığı kapsayıcı eğitim paradigmasını, Türkiye'de yasal zemini oluşturan kaynaştırma/bütünleştirme uygulamalarını, başlıca özel eğitim yetersizlik…",
+  "wordCount": 1214,
+  "readingMinutes": 7,
+  "tableCount": 3,
+  "mathCount": 0,
+  "glossaryCount": 9,
+  "distinctionCount": 4,
+  "scenarioCount": 2,
+  "relatedUnitIds": [
+    "1.2",
+    "4.1",
+    "4.2",
+    "5.1",
+    "5.2",
+    "6.1",
+    "7.3"
+  ],
+  "sections": [
+    {
+      "id": "6-3-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, bireysel farklılıkların ve özel gereksinimlerin eğitim ortamında bir engel değil doğal bir çeşitlilik olarak ele alındığı "
+            },
+            {
+              "type": "text",
+              "text": "kapsayıcı eğitim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " paradigmasını, Türkiye'de yasal zemini oluşturan "
+            },
+            {
+              "type": "text",
+              "text": "kaynaştırma/bütünleştirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " uygulamalarını, başlıca özel eğitim yetersizlik türlerini ("
+            },
+            {
+              "type": "text",
+              "text": "OSB, DEHB, ÖÖG, Zihin Yetersizliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ") ve eğitsel değerlendirmeden "
+            },
+            {
+              "type": "text",
+              "text": "Bireyselleştirilmiş Eğitim Programı (BEP)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " hazırlamaya uzanan 6 adımlı yasal süreci inceler. Özel gereksinimli bireylerin en az kısıtlayıcı ortamda, destek eğitim odası ve öğretimsel/ölçme uyarlamalarıyla akranlarıyla birlikte nitelikli eğitim almasının kuramsal ve pratik çerçevesini kurar."
+            }
+          ],
+          "text": "Bu ünite, bireysel farklılıkların ve özel gereksinimlerin eğitim ortamında bir engel değil doğal bir çeşitlilik olarak ele alındığı kapsayıcı eğitim paradigmasını, Türkiye'de yasal zemini oluşturan kaynaştırma/bütünleştirme uygulamalarını, başlıca özel eğitim yetersizlik türlerini (OSB, DEHB, ÖÖG, Zihin Yetersizliği) ve eğitsel değerlendirmeden Bireyselleştirilmiş Eğitim Programı (BEP) hazırlamaya uzanan 6 adımlı yasal süreci inceler. Özel gereksinimli bireylerin en az kısıtlayıcı ortamda, destek eğitim odası ve öğretimsel/ölçme uyarlamalarıyla akranlarıyla birlikte nitelikli eğitim almasının kuramsal ve pratik çerçevesini kurar."
+        }
+      ]
+    },
+    {
+      "id": "6-3-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsayıcı Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Inclusive Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tüm çocukların özelliklerine veya kişisel koşullarına bakılmaksızın eğitimde eşit erişime, aktif katılıma ve aidiyete sahip olmasını sağlayan; eğitim ortamının çocuğa göre yapısal ve işlevsel olarak düzenlendiği temel bir insan hakkı ve sistemli reform sürecidir. Üç ana bileşeni: "
+            },
+            {
+              "type": "text",
+              "text": "Erişim, Katılım ve Destek",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kapsayıcı Eğitim (Inclusive Education): Tüm çocukların özelliklerine veya kişisel koşullarına bakılmaksızın eğitimde eşit erişime, aktif katılıma ve aidiyete sahip olmasını sağlayan; eğitim ortamının çocuğa göre yapısal ve işlevsel olarak düzenlendiği temel bir insan hakkı ve sistemli reform sürecidir. Üç ana bileşeni: Erişim, Katılım ve Destek."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kaynaştırma / Bütünleştirme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Mainstreaming / Integration",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Özel gereksinimli bireylerin bireysel gelişimlerini ve toplumla bütünleşmelerini en üst düzeye çıkarmak için akranlarıyla birlikte genel eğitim ortamlarında (tam veya yarı zamanlı) destek hizmetleriyle eğitim almasıdır."
+            }
+          ],
+          "text": "Kaynaştırma / Bütünleştirme (Mainstreaming / Integration): Özel gereksinimli bireylerin bireysel gelişimlerini ve toplumla bütünleşmelerini en üst düzeye çıkarmak için akranlarıyla birlikte genel eğitim ortamlarında (tam veya yarı zamanlı) destek hizmetleriyle eğitim almasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitsel Değerlendirme ve Tanılama (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Educational Assessment & Diagnosis",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Özel gereksinimli birey hakkında karar vermek için yapılan bilgi toplama sürecidir ("
+            },
+            {
+              "type": "text",
+              "text": "İlk belirleme → Gönderme öncesi → Gönderme → Ayrıntılı değerlendirme → Uygunluğa karar verme → BEP → İzleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "). Türkiye'de eğitsel değerlendirme ve tanılama "
+            },
+            {
+              "type": "text",
+              "text": "Rehberlik ve Araştırma Merkezi (RAM)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " özel eğitim değerlendirme kurulu tarafından yapılır; "
+            },
+            {
+              "type": "text",
+              "text": "öğretmen tanı koymaz",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Eğitsel Değerlendirme ve Tanılama (Educational Assessment & Diagnosis): Özel gereksinimli birey hakkında karar vermek için yapılan bilgi toplama sürecidir (İlk belirleme → Gönderme öncesi → Gönderme → Ayrıntılı değerlendirme → Uygunluğa karar verme → BEP → İzleme). Türkiye'de eğitsel değerlendirme ve tanılama Rehberlik ve Araştırma Merkezi (RAM) özel eğitim değerlendirme kurulu tarafından yapılır; öğretmen tanı koymaz."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bireyselleştirilmiş Eğitim Programı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "BEP – Individualized Education Program, IEP",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Özel eğitim ihtiyacı olan bireyin takip ettiği eğitim programı temel alınarak; yıllık (uzun dönemli) ve kısa dönemli amaçları, destek eğitimin türü/süresini, yöntem-teknik-materyal ve ortam düzenlemelerini, ölçme uyarlamalarını ve davranış tedbirlerini içeren yazılı plandır ("
+            },
+            {
+              "type": "text",
+              "text": "Özel Eğitim Hizmetleri Yönetmeliği, m. 20",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Bireyselleştirilmiş Eğitim Programı (BEP – Individualized Education Program, IEP): Özel eğitim ihtiyacı olan bireyin takip ettiği eğitim programı temel alınarak; yıllık (uzun dönemli) ve kısa dönemli amaçları, destek eğitimin türü/süresini, yöntem-teknik-materyal ve ortam düzenlemelerini, ölçme uyarlamalarını ve davranış tedbirlerini içeren yazılı plandır (Özel Eğitim Hizmetleri Yönetmeliği, m. 20)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "BEP Geliştirme Birimi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "IEP Team",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kaynaştırma yapılan okullarda kurulması zorunlu birimdir ("
+            },
+            {
+              "type": "text",
+              "text": "m. 22/4 ve m. 47",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "). Başkanlığını okul müdürü veya görevlendireceği müdür yardımcısı yapar; üyeleri rehber öğretmen, sınıf öğretmeni, dersine giren alan öğretmenleri, veli ve (görüşü alınan) öğrencidir."
+            }
+          ],
+          "text": "BEP Geliştirme Birimi (IEP Team): Kaynaştırma yapılan okullarda kurulması zorunlu birimdir (m. 22/4 ve m. 47). Başkanlığını okul müdürü veya görevlendireceği müdür yardımcısı yapar; üyeleri rehber öğretmen, sınıf öğretmeni, dersine giren alan öğretmenleri, veli ve (görüşü alınan) öğrencidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Destek Eğitim Odası (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Resource Room",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kaynaştırma/bütünleştirme öğrencilerinin ihtiyaç duyduğu derslerde bire bir veya performansı aynı düzeyde en fazla 3 öğrenciyle grup eğitimi aldığı ortamdır ("
+            },
+            {
+              "type": "text",
+              "text": "m. 25",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "). Haftalık planlama toplam ders saatinin "
+            },
+            {
+              "type": "text",
+              "text": "%40'ını aşamaz",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; okul müdürü ve müdür yardımcıları burada görevlendirilmez."
+            }
+          ],
+          "text": "Destek Eğitim Odası (Resource Room): Kaynaştırma/bütünleştirme öğrencilerinin ihtiyaç duyduğu derslerde bire bir veya performansı aynı düzeyde en fazla 3 öğrenciyle grup eğitimi aldığı ortamdır (m. 25). Haftalık planlama toplam ders saatinin %40'ını aşamaz; okul müdürü ve müdür yardımcıları burada görevlendirilmez."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Özel Öğrenme Güçlüğü – ÖÖG (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Specific Learning Disability",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okuma ("
+            },
+            {
+              "type": "text",
+              "text": "disleksi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), yazma ("
+            },
+            {
+              "type": "text",
+              "text": "disgrafi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") veya matematik ("
+            },
+            {
+              "type": "text",
+              "text": "diskalkuli",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") alanlarında görülen özgül öğrenme güçlüğüdür; türünü ve düzeyini öğretmen değil RAM değerlendirmesi belirler."
+            }
+          ],
+          "text": "Özel Öğrenme Güçlüğü – ÖÖG (Specific Learning Disability): Okuma (disleksi), yazma (disgrafi) veya matematik (diskalkuli) alanlarında görülen özgül öğrenme güçlüğüdür; türünü ve düzeyini öğretmen değil RAM değerlendirmesi belirler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu – DEHB (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "ADHD",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Dikkat dağınıklığı, dürtüsellik ve/veya aşırı hareketlilikle seyreden, sıklıkla ÖÖG, karşıt olma-karşı gelme, kaygı, depresyon ve tik bozuklukları gibi "
+            },
+            {
+              "type": "text",
+              "text": "eş tanılarla",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " birlikte görülebilen nörogelişimsel durumdur."
+            }
+          ],
+          "text": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu – DEHB (ADHD): Dikkat dağınıklığı, dürtüsellik ve/veya aşırı hareketlilikle seyreden, sıklıkla ÖÖG, karşıt olma-karşı gelme, kaygı, depresyon ve tik bozuklukları gibi eş tanılarla birlikte görülebilen nörogelişimsel durumdur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Otizm Spektrum Bozukluğu – OSB (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Autism Spectrum Disorder",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sosyal etkileşim, iletişim ve tekrarlayıcı davranış/ilgi alanlarında bireyden bireye geniş bir yelpazede (spektrumda) farklılaşan nörogelişimsel durumdur."
+            }
+          ],
+          "text": "Otizm Spektrum Bozukluğu – OSB (Autism Spectrum Disorder): Sosyal etkileşim, iletişim ve tekrarlayıcı davranış/ilgi alanlarında bireyden bireye geniş bir yelpazede (spektrumda) farklılaşan nörogelişimsel durumdur."
+        }
+      ]
+    },
+    {
+      "id": "6-3-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar, Karşılaştırmalar ve Süreç Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar, Karşılaştırmalar ve Süreç Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Kaynaştırma/Bütünleştirme vs. Kapsayıcı Eğitim",
+              "bold": true
+            }
+          ],
+          "text": "A. Kaynaştırma/Bütünleştirme vs. Kapsayıcı Eğitim"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kaynaştırma / Bütünleştirme",
+                  "bold": true
+                }
+              ],
+              "text": "Kaynaştırma / Bütünleştirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kapsayıcı Eğitim",
+                  "bold": true
+                }
+              ],
+              "text": "Kapsayıcı Eğitim"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Odak Kitle",
+                    "bold": true
+                  }
+                ],
+                "text": "Odak Kitle"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Özel gereksinimli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " çocuklara odaklıdır."
+                  }
+                ],
+                "text": "Özel gereksinimli çocuklara odaklıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tüm çocukların",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " özelliklerini dikkate alarak eşit erişime yöneliktir."
+                  }
+                ],
+                "text": "Tüm çocukların özelliklerini dikkate alarak eşit erişime yöneliktir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hazır Olma & Uyarlama",
+                    "bold": true
+                  }
+                ],
+                "text": "Hazır Olma & Uyarlama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çocuğun mevcut eğitim ortamına hazır olmasını bekler."
+                  }
+                ],
+                "text": "Çocuğun mevcut eğitim ortamına hazır olmasını bekler."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitim ortamlarının çocukların özelliklerine göre "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yapısal ve işlevsel",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " olarak düzenlenmesini esas alır."
+                  }
+                ],
+                "text": "Eğitim ortamlarının çocukların özelliklerine göre yapısal ve işlevsel olarak düzenlenmesini esas alır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Farklılık Algısı",
+                    "bold": true
+                  }
+                ],
+                "text": "Farklılık Algısı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Bireysel farklılıklar\" ön plandadır; çoğu zaman sorun veya ayırıcı özellik olarak görülür."
+                  }
+                ],
+                "text": "\"Bireysel farklılıklar\" ön plandadır; çoğu zaman sorun veya ayırıcı özellik olarak görülür."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Çeşitlilik\"",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " esastır; bireysel farklılıklar olağan karşılanır ve ayırıcı özellik olarak vurgulanmaz."
+                  }
+                ],
+                "text": "\"Çeşitlilik\" esastır; bireysel farklılıklar olağan karşılanır ve ayırıcı özellik olarak vurgulanmaz."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uygulama Biçimi",
+                    "bold": true
+                  }
+                ],
+                "text": "Uygulama Biçimi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Genel eğitim ortamlarında yarı zamanlı veya tam zamanlı bulunma ve ayrıştırılan çocukları bütünleştirme."
+                  }
+                ],
+                "text": "Genel eğitim ortamlarında yarı zamanlı veya tam zamanlı bulunma ve ayrıştırılan çocukları bütünleştirme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tüm çocukların gelişimsel özelliklerine göre "
+                  },
+                  {
+                    "type": "text",
+                    "text": "öğretimsel uyarlamalar",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " yaparak okula aidiyetini ve aktif katılımını sağlama."
+                  }
+                ],
+                "text": "Tüm çocukların gelişimsel özelliklerine göre öğretimsel uyarlamalar yaparak okula aidiyetini ve aktif katılımını sağlama."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Başlıca Özel Eğitim Yetersizlik Türleri ve Eğitsel Yaklaşımlar",
+              "bold": true
+            }
+          ],
+          "text": "B. Başlıca Özel Eğitim Yetersizlik Türleri ve Eğitsel Yaklaşımlar"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yetersizlik / Durum",
+                  "bold": true
+                }
+              ],
+              "text": "Yetersizlik / Durum"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Özellikler & Alt Türler",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Özellikler & Alt Türler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eş Tanı / Riskler",
+                  "bold": true
+                }
+              ],
+              "text": "Eş Tanı / Riskler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıf İçi Temel Destek",
+                  "bold": true
+                }
+              ],
+              "text": "Sınıf İçi Temel Destek"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Özel Öğrenme Güçlüğü (ÖÖG)",
+                    "bold": true
+                  }
+                ],
+                "text": "Özel Öğrenme Güçlüğü (ÖÖG)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Okuma ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "disleksi",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), yazma ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "disgrafi",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), matematik ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "diskalkuli",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") alanlarında güçlük; harf karıştırma, ters yazma, okuma akıcılığı sorunları."
+                  }
+                ],
+                "text": "Okuma (disleksi), yazma (disgrafi), matematik (diskalkuli) alanlarında güçlük; harf karıştırma, ters yazma, okuma akıcılığı sorunları."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Özgüven kaybı, görevden kaçınma, DEHB eş tanısı."
+                  }
+                ],
+                "text": "Özgüven kaybı, görevden kaçınma, DEHB eş tanısı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Görevleri küçük adımlara bölme, somut materyal/görsel destek, hazırlıksız sesli okumadan kaçınma, ek süre."
+                  }
+                ],
+                "text": "Görevleri küçük adımlara bölme, somut materyal/görsel destek, hazırlıksız sesli okumadan kaçınma, ek süre."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "DEHB",
+                    "bold": true
+                  }
+                ],
+                "text": "DEHB"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dikkat sürdürme, dürtü kontrolü ve organizasyon güçlüğü."
+                  }
+                ],
+                "text": "Dikkat sürdürme, dürtü kontrolü ve organizasyon güçlüğü."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eş tanılar:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ÖÖG, karşıt olma-karşı gelme bozukluğu, davranım güçlükleri, anksiyete, depresyon, tikler."
+                  }
+                ],
+                "text": "Eş tanılar: ÖÖG, karşıt olma-karşı gelme bozukluğu, davranım güçlükleri, anksiyete, depresyon, tikler."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Açık/kısa yönergeler, dikkat dağıtıcıları azaltma, yapılandırılmış rutin ve olumlu pekiştirme."
+                  }
+                ],
+                "text": "Açık/kısa yönergeler, dikkat dağıtıcıları azaltma, yapılandırılmış rutin ve olumlu pekiştirme."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Otizm Spektrum Bozukluğu (OSB)",
+                    "bold": true
+                  }
+                ],
+                "text": "Otizm Spektrum Bozukluğu (OSB)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sosyal iletişim, etkileşim ve tekrarlayıcı davranış alanlarında geniş spektrumda farklılaşma."
+                  }
+                ],
+                "text": "Sosyal iletişim, etkileşim ve tekrarlayıcı davranış alanlarında geniş spektrumda farklılaşma."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Duyusal hassasiyet, değişime direnç ve iletişim güçlükleri."
+                  }
+                ],
+                "text": "Duyusal hassasiyet, değişime direnç ve iletişim güçlükleri."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Görsel çizelgeler, öngörülebilir rutinler, yapılandırılmış öğretim ve okul geneli olumlu tutum."
+                  }
+                ],
+                "text": "Görsel çizelgeler, öngörülebilir rutinler, yapılandırılmış öğretim ve okul geneli olumlu tutum."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Zihin Yetersizliği",
+                    "bold": true
+                  }
+                ],
+                "text": "Zihin Yetersizliği"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilişsel işlevlerde ve uyumsal becerilerde yaşıtlardan anlamlı farklılık."
+                  }
+                ],
+                "text": "Bilişsel işlevlerde ve uyumsal becerilerde yaşıtlardan anlamlı farklılık."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Akademik ve bağımsız yaşam becerilerinde destek ihtiyacı."
+                  }
+                ],
+                "text": "Akademik ve bağımsız yaşam becerilerinde destek ihtiyacı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Beceri analizi, basitten karmaşığa somutlaştırma, tekrar ve bireyselleştirilmiş amaçlar."
+                  }
+                ],
+                "text": "Beceri analizi, basitten karmaşığa somutlaştırma, tekrar ve bireyselleştirilmiş amaçlar."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "C. BEP Hazırlama ve Uygulama Süreci (6 Adım & Yasal Dayanak: R.G. 07/07/2018 - 30471)",
+              "bold": true
+            }
+          ],
+          "text": "C. BEP Hazırlama ve Uygulama Süreci (6 Adım & Yasal Dayanak: R.G. 07/07/2018 - 30471)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Adım",
+                  "bold": true
+                }
+              ],
+              "text": "Adım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yapılan İşlem",
+                  "bold": true
+                }
+              ],
+              "text": "Yapılan İşlem"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sorumlu",
+                  "bold": true
+                }
+              ],
+              "text": "Sorumlu"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1",
+                    "bold": true
+                  }
+                ],
+                "text": "1"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "RAM raporunu ve yerleştirme kararını kontrol etme, dosyaya işleme."
+                  }
+                ],
+                "text": "RAM raporunu ve yerleştirme kararını kontrol etme, dosyaya işleme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Müdür yardımcısı, rehber öğretmen"
+                  }
+                ],
+                "text": "Müdür yardımcısı, rehber öğretmen"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2",
+                    "bold": true
+                  }
+                ],
+                "text": "2"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "BEP Geliştirme Birimini",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " oluşturma ve ilk toplantıyı yapma ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "m. 22/4, 47",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")."
+                  }
+                ],
+                "text": "BEP Geliştirme Birimini oluşturma ve ilk toplantıyı yapma (m. 22/4, 47)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Müdür / müdür yardımcısı"
+                  }
+                ],
+                "text": "Müdür / müdür yardımcısı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "3",
+                    "bold": true
+                  }
+                ],
+                "text": "3"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrencinin mevcut performansını gözlemleyip güçlü yönler/önceliklerle tablo halinde yazma."
+                  }
+                ],
+                "text": "Öğrencinin mevcut performansını gözlemleyip güçlü yönler/önceliklerle tablo halinde yazma."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınıf öğretmeni, branş öğretmenleri"
+                  }
+                ],
+                "text": "Sınıf öğretmeni, branş öğretmenleri"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "4",
+                    "bold": true
+                  }
+                ],
+                "text": "4"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Takip edilen program temelinde "
+                  },
+                  {
+                    "type": "text",
+                    "text": "uzun dönemli (yıllık)",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "kısa dönemli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " amaçları ve ölçütleri belirleme."
+                  }
+                ],
+                "text": "Takip edilen program temelinde uzun dönemli (yıllık) ve kısa dönemli amaçları ve ölçütleri belirleme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "BEP geliştirme birimi"
+                  }
+                ],
+                "text": "BEP geliştirme birimi"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "5",
+                    "bold": true
+                  }
+                ],
+                "text": "5"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretim/ölçme uyarlamaları, destek eğitim odası ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "m. 25",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), davranış tedbirleri ve aile planını doldurup imzalama."
+                  }
+                ],
+                "text": "Öğretim/ölçme uyarlamaları, destek eğitim odası (m. 25), davranış tedbirleri ve aile planını doldurup imzalama."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "BEP geliştirme birimi, veli"
+                  }
+                ],
+                "text": "BEP geliştirme birimi, veli"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6",
+                    "bold": true
+                  }
+                ],
+                "text": "6"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uygulama, dönem sonlarında ilerlemeyi izleme ve gerektiğinde amaçları güncelleme ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "m. 48",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")."
+                  }
+                ],
+                "text": "Uygulama, dönem sonlarında ilerlemeyi izleme ve gerektiğinde amaçları güncelleme (m. 48)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınıf öğretmeni, birim"
+                  }
+                ],
+                "text": "Sınıf öğretmeni, birim"
+              }
+            ]
+          ],
+          "rowCount": 6,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "6-3-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretmenin Gözlemi vs. RAM Tanılaması:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen "
+            },
+            {
+              "type": "text",
+              "text": "asla tanı koymaz",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve öğrenme güçlüğünün türünü/düzeyini belirlemez. Belirtileri gözlemler, gönderme öncesi uyarlamaları dener ve sonuç alınamazsa okul yönetimi ile rehberlik servisi aracılığıyla "
+            },
+            {
+              "type": "text",
+              "text": "RAM'a yönlendirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " başlatır ("
+            },
+            {
+              "type": "text",
+              "text": "m. 7",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Öğretmenin Gözlemi vs. RAM Tanılaması: Öğretmen asla tanı koymaz ve öğrenme güçlüğünün türünü/düzeyini belirlemez. Belirtileri gözlemler, gönderme öncesi uyarlamaları dener ve sonuç alınamazsa okul yönetimi ile rehberlik servisi aracılığıyla RAM'a yönlendirme başlatır (m. 7)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tek Kişilik BEP vs. Ekip Çalışması:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " BEP'i yalnızca sınıf öğretmeni veya rehber öğretmen "
+            },
+            {
+              "type": "text",
+              "text": "tek başına yazmaz",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". BEP Geliştirme Birimi (yönetici, rehber öğretmen, sınıf/alan öğretmenleri, veli, öğrenci) tarafından ortaklaşa hazırlanır."
+            }
+          ],
+          "text": "Tek Kişilik BEP vs. Ekip Çalışması: BEP'i yalnızca sınıf öğretmeni veya rehber öğretmen tek başına yazmaz. BEP Geliştirme Birimi (yönetici, rehber öğretmen, sınıf/alan öğretmenleri, veli, öğrenci) tarafından ortaklaşa hazırlanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kaynaştırmada Değerlendirme Ölçütü (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "m. 23–24",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını takip etse bile "
+            },
+            {
+              "type": "text",
+              "text": "başarısı kendi BEP amaçlarına göre değerlendirilir",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". Ölçme sürecinde "
+            },
+            {
+              "type": "text",
+              "text": "süre (ek süre), ortam (ayrı sessiz oda), yöntem (sözlü yerine yazılı/seçmeli) ve materyalde",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " uyarlama yapılması zorunludur."
+            }
+          ],
+          "text": "Kaynaştırmada Değerlendirme Ölçütü (m. 23–24): Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını takip etse bile başarısı kendi BEP amaçlarına göre değerlendirilir. Ölçme sürecinde süre (ek süre), ortam (ayrı sessiz oda), yöntem (sözlü yerine yazılı/seçmeli) ve materyalde uyarlama yapılması zorunludur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Etiketleme vs. Güçlü Yön Odaklı Destek:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenciyi \"tembel\" veya \"dikkatsiz\" diye etiketlemek ya da hatalarını sınıfta yüksek sesle/kırmızı kalemle vurgulamak yerine, görevleri küçük adımlara bölüp yapıcı dönüt vermek esastır."
+            }
+          ],
+          "text": "Etiketleme vs. Güçlü Yön Odaklı Destek: Öğrenciyi \"tembel\" veya \"dikkatsiz\" diye etiketlemek ya da hatalarını sınıfta yüksek sesle/kırmızı kalemle vurgulamak yerine, görevleri küçük adımlara bölüp yapıcı dönüt vermek esastır."
+        }
+      ]
+    },
+    {
+      "id": "6-3-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (İlkokul ÖÖG Öğrencisi İçin Sınıf İçi ve Ölçme Uyarlaması):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 3. sınıfta okuma akıcılığında ve yazımında zorlanan (disleksi/disgrafi) bir öğrenciden hazırlıksız sesli okuma yapması istenmez. Sınavlarda "
+            },
+            {
+              "type": "text",
+              "text": "ek süre",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " verilir, sorular sade dille okunur, yazma hızı BEP amacı değilse puanlamadan düşülmez ve öğrenciye haftalık ders saatinin %40'ını aşmayacak şekilde "
+            },
+            {
+              "type": "text",
+              "text": "destek eğitim odası",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " planlanır."
+            }
+          ],
+          "text": "Senaryo 1 (İlkokul ÖÖG Öğrencisi İçin Sınıf İçi ve Ölçme Uyarlaması): 3. sınıfta okuma akıcılığında ve yazımında zorlanan (disleksi/disgrafi) bir öğrenciden hazırlıksız sesli okuma yapması istenmez. Sınavlarda ek süre verilir, sorular sade dille okunur, yazma hızı BEP amacı değilse puanlamadan düşülmez ve öğrenciye haftalık ders saatinin %40'ını aşmayacak şekilde destek eğitim odası planlanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (DEHB Eş Tanısı ve Disiplin İş Birliği — ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "m. 22/5",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " DEHB'li bir öğrenci derste sık sık görevden kaçınıp karşı gelme davranışı sergilediğinde, Ödül ve Disiplin Kurulu doğrudan ceza kararı almaz; yönetmelik gereği öncelikle "
+            },
+            {
+              "type": "text",
+              "text": "BEP Geliştirme Birimi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile iş birliği yaparak davranışın kökenini (eş tanı, yönerge karmaşası, özgüven kaybı) inceler ve olumlu davranış planı hazırlar."
+            }
+          ],
+          "text": "Senaryo 2 (DEHB Eş Tanısı ve Disiplin İş Birliği — m. 22/5): DEHB'li bir öğrenci derste sık sık görevden kaçınıp karşı gelme davranışı sergilediğinde, Ödül ve Disiplin Kurulu doğrudan ceza kararı almaz; yönetmelik gereği öncelikle BEP Geliştirme Birimi ile iş birliği yaparak davranışın kökenini (eş tanı, yönerge karmaşası, özgüven kaybı) inceler ve olumlu davranış planı hazırlar."
+        }
+      ]
+    },
+    {
+      "id": "6-3-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PDR Hizmetleri (Ünite 6.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İlk belirleme, gözlem ve RAM'a sevk ("
+            },
+            {
+              "type": "text",
+              "text": "refere",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") süreçleri doğrudan Ünite 6.1'deki "
+            },
+            {
+              "type": "text",
+              "text": "bireyi tanıma",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "sevk/konsültasyon",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " hizmetlerinin özel eğitim ayağıdır."
+            }
+          ],
+          "text": "PDR Hizmetleri (Ünite 6.1): İlk belirleme, gözlem ve RAM'a sevk (refere) süreçleri doğrudan Ünite 6.1'deki bireyi tanıma ve sevk/konsültasyon hizmetlerinin özel eğitim ayağıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "ÖYT ve Program Geliştirme (Modül 3 & 4):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kapsayıcı eğitimde "
+            },
+            {
+              "type": "text",
+              "text": "sunum, tepki, süre, beceri düzeyi, bireysel destek ve materyal",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " uyarlamaları (Booth & Ainscow), Öğretim İlke ve Yöntemleri'ndeki "
+            },
+            {
+              "type": "text",
+              "text": "öğrenciye görelik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "somuttan soyuta",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "işbirlikli öğrenme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımlarının (Putnam, Slavin) doğrudan uygulamasıdır."
+            }
+          ],
+          "text": "ÖYT ve Program Geliştirme (Modül 3 & 4): Kapsayıcı eğitimde sunum, tepki, süre, beceri düzeyi, bireysel destek ve materyal uyarlamaları (Booth & Ainscow), Öğretim İlke ve Yöntemleri'ndeki öğrenciye görelik, somuttan soyuta ve işbirlikli öğrenme yaklaşımlarının (Putnam, Slavin) doğrudan uygulamasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Modül 5):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Özel eğitimde eğitsel değerlendirme sürecindeki standart testlerin "
+            },
+            {
+              "type": "text",
+              "text": "geçerlik ve güvenirliği",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Ünite 5.1) ile bireye uygun alternatif ölçme araçları (Ünite 5.2), doğru yerleştirme kararının ön koşuludur."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (Modül 5): Özel eğitimde eğitsel değerlendirme sürecindeki standart testlerin geçerlik ve güvenirliği (Ünite 5.1) ile bireye uygun alternatif ölçme araçları (Ünite 5.2), doğru yerleştirme kararının ön koşuludur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Yönetimi ve Mevzuat (Modül 7):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Özel Eğitim Hizmetleri Yönetmeliği ("
+            },
+            {
+              "type": "text",
+              "text": "m. 7, 18, 20, 22, 23, 24, 25, 47, 48",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve okul yöneticisinin BEP birimi başkanlığı görevi doğrudan Modül 7'deki okul yönetimi ve mevzuat konularıyla kesişir."
+            }
+          ],
+          "text": "Eğitim Yönetimi ve Mevzuat (Modül 7): Özel Eğitim Hizmetleri Yönetmeliği (m. 7, 18, 20, 22, 23, 24, 25, 47, 48) ve okul yöneticisinin BEP birimi başkanlığı görevi doğrudan Modül 7'deki okul yönetimi ve mevzuat konularıyla kesişir."
+        }
+      ]
+    },
+    {
+      "id": "6-3-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [REHBERLİK] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Uzman Öğretmenlik Ders Notları – Modül 5 Eğitimde Kapsayıcılık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu (Sabancı Vakfı)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Kapsayıcı Eğitimin Psikolojisi (DergiPark)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu (Gazi Üniversitesi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "İlkokul Özel Öğrenme Güçlüğü BEP Dosyası (Öğretmenler Odası Network)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Özel Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [REHBERLİK] kaynakları: Uzman Öğretmenlik Ders Notları – Modül 5 Eğitimde Kapsayıcılık, Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu (Sabancı Vakfı), Kapsayıcı Eğitimin Psikolojisi (DergiPark), Dikkat Eksikliği ve Hiperaktivite Bozukluğu (Gazi Üniversitesi), İlkokul Özel Öğrenme Güçlüğü BEP Dosyası (Öğretmenler Odası Network), Özel Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 2-Otizm spektrum bozukluğu EĞİTİM.pdf ve Zihin Yetersizliği kaynakları bu sorgu turunda ayrıntılı pasaj döndürmediği için OSB ve Zihin Yetersizliği başlıkları genel kapsam düzeyinde tutulmuş; yasal dayanak olarak 07/07/2018 tarihli Özel Eğitim Hizmetleri Yönetmeliği'nin yayım metni esas alınmıştır."
+            }
+          ],
+          "text": "Kapsam Notu: 2-Otizm spektrum bozukluğu EĞİTİM.pdf ve Zihin Yetersizliği kaynakları bu sorgu turunda ayrıntılı pasaj döndürmediği için OSB ve Zihin Yetersizliği başlıkları genel kapsam düzeyinde tutulmuş; yasal dayanak olarak 07/07/2018 tarihli Özel Eğitim Hizmetleri Yönetmeliği'nin yayım metni esas alınmıştır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "6.3-g-1",
+      "tr": "Kapsayıcı Eğitim",
+      "en": "Inclusive Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tüm çocukların özelliklerine veya kişisel koşullarına bakılmaksızın eğitimde eşit erişime, aktif katılıma ve aidiyete sahip olmasını sağlayan; eğitim ortamının çocuğa göre yapısal ve işlevsel olarak düzenlendiği temel bir insan hakkı ve sistemli reform sürecidir. Üç ana bileşeni: "
+        },
+        {
+          "type": "text",
+          "text": "Erişim, Katılım ve Destek",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Tüm çocukların özelliklerine veya kişisel koşullarına bakılmaksızın eğitimde eşit erişime, aktif katılıma ve aidiyete sahip olmasını sağlayan; eğitim ortamının çocuğa göre yapısal ve işlevsel olarak düzenlendiği temel bir insan hakkı ve sistemli reform sürecidir. Üç ana bileşeni: Erişim, Katılım ve Destek.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "K"
+    },
+    {
+      "id": "6.3-g-2",
+      "tr": "Kaynaştırma / Bütünleştirme",
+      "en": "Mainstreaming / Integration",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Özel gereksinimli bireylerin bireysel gelişimlerini ve toplumla bütünleşmelerini en üst düzeye çıkarmak için akranlarıyla birlikte genel eğitim ortamlarında (tam veya yarı zamanlı) destek hizmetleriyle eğitim almasıdır."
+        }
+      ],
+      "definitionText": "Özel gereksinimli bireylerin bireysel gelişimlerini ve toplumla bütünleşmelerini en üst düzeye çıkarmak için akranlarıyla birlikte genel eğitim ortamlarında (tam veya yarı zamanlı) destek hizmetleriyle eğitim almasıdır.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "K"
+    },
+    {
+      "id": "6.3-g-3",
+      "tr": "Eğitsel Değerlendirme ve Tanılama",
+      "en": "Educational Assessment & Diagnosis",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Özel gereksinimli birey hakkında karar vermek için yapılan bilgi toplama sürecidir ("
+        },
+        {
+          "type": "text",
+          "text": "İlk belirleme → Gönderme öncesi → Gönderme → Ayrıntılı değerlendirme → Uygunluğa karar verme → BEP → İzleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "). Türkiye'de eğitsel değerlendirme ve tanılama "
+        },
+        {
+          "type": "text",
+          "text": "Rehberlik ve Araştırma Merkezi (RAM)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " özel eğitim değerlendirme kurulu tarafından yapılır; "
+        },
+        {
+          "type": "text",
+          "text": "öğretmen tanı koymaz",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Özel gereksinimli birey hakkında karar vermek için yapılan bilgi toplama sürecidir (İlk belirleme → Gönderme öncesi → Gönderme → Ayrıntılı değerlendirme → Uygunluğa karar verme → BEP → İzleme). Türkiye'de eğitsel değerlendirme ve tanılama Rehberlik ve Araştırma Merkezi (RAM) özel eğitim değerlendirme kurulu tarafından yapılır; öğretmen tanı koymaz.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "E"
+    },
+    {
+      "id": "6.3-g-4",
+      "tr": "Bireyselleştirilmiş Eğitim Programı",
+      "en": "BEP – Individualized Education Program, IEP",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Özel eğitim ihtiyacı olan bireyin takip ettiği eğitim programı temel alınarak; yıllık (uzun dönemli) ve kısa dönemli amaçları, destek eğitimin türü/süresini, yöntem-teknik-materyal ve ortam düzenlemelerini, ölçme uyarlamalarını ve davranış tedbirlerini içeren yazılı plandır ("
+        },
+        {
+          "type": "text",
+          "text": "Özel Eğitim Hizmetleri Yönetmeliği, m. 20",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Özel eğitim ihtiyacı olan bireyin takip ettiği eğitim programı temel alınarak; yıllık (uzun dönemli) ve kısa dönemli amaçları, destek eğitimin türü/süresini, yöntem-teknik-materyal ve ortam düzenlemelerini, ölçme uyarlamalarını ve davranış tedbirlerini içeren yazılı plandır (Özel Eğitim Hizmetleri Yönetmeliği, m. 20).",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "B"
+    },
+    {
+      "id": "6.3-g-5",
+      "tr": "BEP Geliştirme Birimi",
+      "en": "IEP Team",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Kaynaştırma yapılan okullarda kurulması zorunlu birimdir ("
+        },
+        {
+          "type": "text",
+          "text": "m. 22/4 ve m. 47",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "). Başkanlığını okul müdürü veya görevlendireceği müdür yardımcısı yapar; üyeleri rehber öğretmen, sınıf öğretmeni, dersine giren alan öğretmenleri, veli ve (görüşü alınan) öğrencidir."
+        }
+      ],
+      "definitionText": "Kaynaştırma yapılan okullarda kurulması zorunlu birimdir (m. 22/4 ve m. 47). Başkanlığını okul müdürü veya görevlendireceği müdür yardımcısı yapar; üyeleri rehber öğretmen, sınıf öğretmeni, dersine giren alan öğretmenleri, veli ve (görüşü alınan) öğrencidir.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "B"
+    },
+    {
+      "id": "6.3-g-6",
+      "tr": "Destek Eğitim Odası",
+      "en": "Resource Room",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Kaynaştırma/bütünleştirme öğrencilerinin ihtiyaç duyduğu derslerde bire bir veya performansı aynı düzeyde en fazla 3 öğrenciyle grup eğitimi aldığı ortamdır ("
+        },
+        {
+          "type": "text",
+          "text": "m. 25",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "). Haftalık planlama toplam ders saatinin "
+        },
+        {
+          "type": "text",
+          "text": "%40'ını aşamaz",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; okul müdürü ve müdür yardımcıları burada görevlendirilmez."
+        }
+      ],
+      "definitionText": "Kaynaştırma/bütünleştirme öğrencilerinin ihtiyaç duyduğu derslerde bire bir veya performansı aynı düzeyde en fazla 3 öğrenciyle grup eğitimi aldığı ortamdır (m. 25). Haftalık planlama toplam ders saatinin %40'ını aşamaz; okul müdürü ve müdür yardımcıları burada görevlendirilmez.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "D"
+    },
+    {
+      "id": "6.3-g-7",
+      "tr": "Özel Öğrenme Güçlüğü – ÖÖG",
+      "en": "Specific Learning Disability",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Okuma ("
+        },
+        {
+          "type": "text",
+          "text": "disleksi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), yazma ("
+        },
+        {
+          "type": "text",
+          "text": "disgrafi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") veya matematik ("
+        },
+        {
+          "type": "text",
+          "text": "diskalkuli",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") alanlarında görülen özgül öğrenme güçlüğüdür; türünü ve düzeyini öğretmen değil RAM değerlendirmesi belirler."
+        }
+      ],
+      "definitionText": "Okuma (disleksi), yazma (disgrafi) veya matematik (diskalkuli) alanlarında görülen özgül öğrenme güçlüğüdür; türünü ve düzeyini öğretmen değil RAM değerlendirmesi belirler.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "Ö"
+    },
+    {
+      "id": "6.3-g-8",
+      "tr": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu – DEHB",
+      "en": "ADHD",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Dikkat dağınıklığı, dürtüsellik ve/veya aşırı hareketlilikle seyreden, sıklıkla ÖÖG, karşıt olma-karşı gelme, kaygı, depresyon ve tik bozuklukları gibi "
+        },
+        {
+          "type": "text",
+          "text": "eş tanılarla",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " birlikte görülebilen nörogelişimsel durumdur."
+        }
+      ],
+      "definitionText": "Dikkat dağınıklığı, dürtüsellik ve/veya aşırı hareketlilikle seyreden, sıklıkla ÖÖG, karşıt olma-karşı gelme, kaygı, depresyon ve tik bozuklukları gibi eş tanılarla birlikte görülebilen nörogelişimsel durumdur.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "D"
+    },
+    {
+      "id": "6.3-g-9",
+      "tr": "Otizm Spektrum Bozukluğu – OSB",
+      "en": "Autism Spectrum Disorder",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Sosyal etkileşim, iletişim ve tekrarlayıcı davranış/ilgi alanlarında bireyden bireye geniş bir yelpazede (spektrumda) farklılaşan nörogelişimsel durumdur."
+        }
+      ],
+      "definitionText": "Sosyal etkileşim, iletişim ve tekrarlayıcı davranış/ilgi alanlarında bireyden bireye geniş bir yelpazede (spektrumda) farklılaşan nörogelişimsel durumdur.",
+      "unitId": "6.3",
+      "unitTitle": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+      "domainId": "6",
+      "letter": "O"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Öğretmenin Gözlemi vs. RAM Tanılaması",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen "
+        },
+        {
+          "type": "text",
+          "text": "asla tanı koymaz",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve öğrenme güçlüğünün türünü/düzeyini belirlemez. Belirtileri gözlemler, gönderme öncesi uyarlamaları dener ve sonuç alınamazsa okul yönetimi ile rehberlik servisi aracılığıyla "
+        },
+        {
+          "type": "text",
+          "text": "RAM'a yönlendirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " başlatır ("
+        },
+        {
+          "type": "text",
+          "text": "m. 7",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "text": "Öğretmen asla tanı koymaz ve öğrenme güçlüğünün türünü/düzeyini belirlemez. Belirtileri gözlemler, gönderme öncesi uyarlamaları dener ve sonuç alınamazsa okul yönetimi ile rehberlik servisi aracılığıyla RAM'a yönlendirme başlatır (m. 7)."
+    },
+    {
+      "label": "Tek Kişilik BEP vs. Ekip Çalışması",
+      "runs": [
+        {
+          "type": "text",
+          "text": "BEP'i yalnızca sınıf öğretmeni veya rehber öğretmen "
+        },
+        {
+          "type": "text",
+          "text": "tek başına yazmaz",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ". BEP Geliştirme Birimi (yönetici, rehber öğretmen, sınıf/alan öğretmenleri, veli, öğrenci) tarafından ortaklaşa hazırlanır."
+        }
+      ],
+      "text": "BEP'i yalnızca sınıf öğretmeni veya rehber öğretmen tek başına yazmaz. BEP Geliştirme Birimi (yönetici, rehber öğretmen, sınıf/alan öğretmenleri, veli, öğrenci) tarafından ortaklaşa hazırlanır."
+    },
+    {
+      "label": "Kaynaştırmada Değerlendirme Ölçütü (m. 23–24)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını takip etse bile "
+        },
+        {
+          "type": "text",
+          "text": "başarısı kendi BEP amaçlarına göre değerlendirilir",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ". Ölçme sürecinde "
+        },
+        {
+          "type": "text",
+          "text": "süre (ek süre), ortam (ayrı sessiz oda), yöntem (sözlü yerine yazılı/seçmeli) ve materyalde",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " uyarlama yapılması zorunludur."
+        }
+      ],
+      "text": "Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını takip etse bile başarısı kendi BEP amaçlarına göre değerlendirilir. Ölçme sürecinde süre (ek süre), ortam (ayrı sessiz oda), yöntem (sözlü yerine yazılı/seçmeli) ve materyalde uyarlama yapılması zorunludur."
+    },
+    {
+      "label": "Etiketleme vs. Güçlü Yön Odaklı Destek",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğrenciyi \"tembel\" veya \"dikkatsiz\" diye etiketlemek ya da hatalarını sınıfta yüksek sesle/kırmızı kalemle vurgulamak yerine, görevleri küçük adımlara bölüp yapıcı dönüt vermek esastır."
+        }
+      ],
+      "text": "Öğrenciyi \"tembel\" veya \"dikkatsiz\" diye etiketlemek ya da hatalarını sınıfta yüksek sesle/kırmızı kalemle vurgulamak yerine, görevleri küçük adımlara bölüp yapıcı dönüt vermek esastır."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (İlkokul ÖÖG Öğrencisi İçin Sınıf İçi ve Ölçme Uyarlaması)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "3. sınıfta okuma akıcılığında ve yazımında zorlanan (disleksi/disgrafi) bir öğrenciden hazırlıksız sesli okuma yapması istenmez. Sınavlarda "
+        },
+        {
+          "type": "text",
+          "text": "ek süre",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " verilir, sorular sade dille okunur, yazma hızı BEP amacı değilse puanlamadan düşülmez ve öğrenciye haftalık ders saatinin %40'ını aşmayacak şekilde "
+        },
+        {
+          "type": "text",
+          "text": "destek eğitim odası",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " planlanır."
+        }
+      ],
+      "text": "3. sınıfta okuma akıcılığında ve yazımında zorlanan (disleksi/disgrafi) bir öğrenciden hazırlıksız sesli okuma yapması istenmez. Sınavlarda ek süre verilir, sorular sade dille okunur, yazma hızı BEP amacı değilse puanlamadan düşülmez ve öğrenciye haftalık ders saatinin %40'ını aşmayacak şekilde destek eğitim odası planlanır."
+    },
+    {
+      "label": "Senaryo 2 (DEHB Eş Tanısı ve Disiplin İş Birliği — m. 22/5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "DEHB'li bir öğrenci derste sık sık görevden kaçınıp karşı gelme davranışı sergilediğinde, Ödül ve Disiplin Kurulu doğrudan ceza kararı almaz; yönetmelik gereği öncelikle "
+        },
+        {
+          "type": "text",
+          "text": "BEP Geliştirme Birimi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile iş birliği yaparak davranışın kökenini (eş tanı, yönerge karmaşası, özgüven kaybı) inceler ve olumlu davranış planı hazırlar."
+        }
+      ],
+      "text": "DEHB'li bir öğrenci derste sık sık görevden kaçınıp karşı gelme davranışı sergilediğinde, Ödül ve Disiplin Kurulu doğrudan ceza kararı almaz; yönetmelik gereği öncelikle BEP Geliştirme Birimi ile iş birliği yaparak davranışın kökenini (eş tanı, yönerge karmaşası, özgüven kaybı) inceler ve olumlu davranış planı hazırlar."
+    }
+  ],
+  "connections": [
+    {
+      "label": "PDR Hizmetleri (Ünite 6.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İlk belirleme, gözlem ve RAM'a sevk ("
+        },
+        {
+          "type": "text",
+          "text": "refere",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") süreçleri doğrudan Ünite 6.1'deki "
+        },
+        {
+          "type": "text",
+          "text": "bireyi tanıma",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "sevk/konsültasyon",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " hizmetlerinin özel eğitim ayağıdır."
+        }
+      ],
+      "text": "İlk belirleme, gözlem ve RAM'a sevk (refere) süreçleri doğrudan Ünite 6.1'deki bireyi tanıma ve sevk/konsültasyon hizmetlerinin özel eğitim ayağıdır.",
+      "linkedUnitIds": [
+        "6.1"
+      ]
+    },
+    {
+      "label": "ÖYT ve Program Geliştirme (Modül 3 & 4)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsayıcı eğitimde "
+        },
+        {
+          "type": "text",
+          "text": "sunum, tepki, süre, beceri düzeyi, bireysel destek ve materyal",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " uyarlamaları (Booth & Ainscow), Öğretim İlke ve Yöntemleri'ndeki "
+        },
+        {
+          "type": "text",
+          "text": "öğrenciye görelik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "somuttan soyuta",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "işbirlikli öğrenme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımlarının (Putnam, Slavin) doğrudan uygulamasıdır."
+        }
+      ],
+      "text": "Kapsayıcı eğitimde sunum, tepki, süre, beceri düzeyi, bireysel destek ve materyal uyarlamaları (Booth & Ainscow), Öğretim İlke ve Yöntemleri'ndeki öğrenciye görelik, somuttan soyuta ve işbirlikli öğrenme yaklaşımlarının (Putnam, Slavin) doğrudan uygulamasıdır.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (Modül 5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Özel eğitimde eğitsel değerlendirme sürecindeki standart testlerin "
+        },
+        {
+          "type": "text",
+          "text": "geçerlik ve güvenirliği",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Ünite 5.1) ile bireye uygun alternatif ölçme araçları (Ünite 5.2), doğru yerleştirme kararının ön koşuludur."
+        }
+      ],
+      "text": "Özel eğitimde eğitsel değerlendirme sürecindeki standart testlerin geçerlik ve güvenirliği (Ünite 5.1) ile bireye uygun alternatif ölçme araçları (Ünite 5.2), doğru yerleştirme kararının ön koşuludur.",
+      "linkedUnitIds": [
+        "5.1",
+        "5.2"
+      ]
+    },
+    {
+      "label": "Eğitim Yönetimi ve Mevzuat (Modül 7)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Özel Eğitim Hizmetleri Yönetmeliği ("
+        },
+        {
+          "type": "text",
+          "text": "m. 7, 20, 22, 23, 24, 25, 47, 48, 57",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve okul yöneticisinin BEP birimi başkanlığı görevi doğrudan Modül 7'deki okul yönetimi ve mevzuat konularıyla kesişir."
+        }
+      ],
+      "text": "Özel Eğitim Hizmetleri Yönetmeliği (m. 7, 20, 22, 23, 24, 25, 47, 48, 57) ve okul yöneticisinin BEP birimi başkanlığı görevi doğrudan Modül 7'deki okul yönetimi ve mevzuat konularıyla kesişir.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [REHBERLİK] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Uzman Öğretmenlik Ders Notları – Modül 5 Eğitimde Kapsayıcılık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu (Sabancı Vakfı)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Kapsayıcı Eğitimin Psikolojisi (DergiPark)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu (Gazi Üniversitesi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "İlkokul Özel Öğrenme Güçlüğü BEP Dosyası (Öğretmenler Odası Network)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Özel Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [REHBERLİK] kaynakları: Uzman Öğretmenlik Ders Notları – Modül 5 Eğitimde Kapsayıcılık, Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu (Sabancı Vakfı), Kapsayıcı Eğitimin Psikolojisi (DergiPark), Dikkat Eksikliği ve Hiperaktivite Bozukluğu (Gazi Üniversitesi), İlkokul Özel Öğrenme Güçlüğü BEP Dosyası (Öğretmenler Odası Network), Özel Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " 2-Otizm spektrum bozukluğu EĞİTİM.pdf ve Zihin Yetersizliği kaynakları bu sorgu turunda ayrıntılı pasaj döndürmediği için OSB ve Zihin Yetersizliği başlıkları genel kapsam düzeyinde tutulmuş; yasal dayanak olarak 07/07/2018 tarihli Özel Eğitim Hizmetleri Yönetmeliği'nin yayım metni esas alınmıştır."
+        }
+      ],
+      "text": "Kapsam Notu: 2-Otizm spektrum bozukluğu EĞİTİM.pdf ve Zihin Yetersizliği kaynakları bu sorgu turunda ayrıntılı pasaj döndürmediği için OSB ve Zihin Yetersizliği başlıkları genel kapsam düzeyinde tutulmuş; yasal dayanak olarak 07/07/2018 tarihli Özel Eğitim Hizmetleri Yönetmeliği'nin yayım metni esas alınmıştır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-6.3] Kapsayıcı Eğitim, Özel Eğitim ve BEP.docx",
+    "title": "Etiketin Ötesinde Bir Sınıf Kurmak: Kapsayıcı Eğitim, Özel Gereksinimler ve BEP Süreci",
+    "wordCount": 2663,
+    "readingMinutes": 13,
+    "headingCount": 18,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-6-3-h-1",
+        "level": 2,
+        "text": "\"Tembel ve Dikkatsiz\" Etiketinin Gölgesinde: Okuma Güçlüğü, Dikkat Dağınıklığı ve Dışlanma Riski"
+      },
+      {
+        "id": "lesson-6-3-h-2",
+        "level": 3,
+        "text": "Görünmeyeni Okumak: ÖÖG, DEHB ve OSB Neden Karıştırılır?"
+      },
+      {
+        "id": "lesson-6-3-h-3",
+        "level": 2,
+        "text": "İlk Gözlemden İzlemeye: Altı Adımlı Gerçekçi Bir Vaka Dosyası"
+      },
+      {
+        "id": "lesson-6-3-h-4",
+        "level": 3,
+        "text": "1. Adım: İlk Gözlem ve Etiket Yerine Veri Toplama"
+      },
+      {
+        "id": "lesson-6-3-h-5",
+        "level": 3,
+        "text": "2. Adım: Gönderme Öncesi Uyarlama (Sınıf İçi İlk Müdahaleler)"
+      },
+      {
+        "id": "lesson-6-3-h-6",
+        "level": 3,
+        "text": "3. Adım: RAM Yönlendirmesi ve Eğitsel Değerlendirme (m. 7)"
+      },
+      {
+        "id": "lesson-6-3-h-7",
+        "level": 3,
+        "text": "4. Adım: BEP Geliştirme Birimi Toplantısı ve Amaç Yazımı (m. 20, m. 22/4, m. 47)"
+      },
+      {
+        "id": "lesson-6-3-h-8",
+        "level": 3,
+        "text": "5. Adım: Sınıf İçi, Ölçme Uyarlamaları ve Destek Eğitim Odası (%40 Sınırı) (m. 23, m. 24, m. 25)"
+      },
+      {
+        "id": "lesson-6-3-h-9",
+        "level": 3,
+        "text": "6. Adım: Uygulama, Davranış Kurullarıyla İş Birliği ve Dönem Sonu İzleme (m. 22/5, m. 48)"
+      },
+      {
+        "id": "lesson-6-3-h-10",
+        "level": 2,
+        "text": "Tek Sınıfta Çoklu Profil: ÖÖG, DEHB ve OSB İçin Öğretimsel Uyarlama Mantığı"
+      },
+      {
+        "id": "lesson-6-3-h-bilsem",
+        "level": 2,
+        "text": "Özel Yetenekliler ve BİLSEM (Bilim ve Sanat Merkezleri)"
+      },
+      {
+        "id": "lesson-6-3-h-bilsem-tanilama",
+        "level": 3,
+        "text": "Tanılama ve Yerleştirme Aşamaları (MEB BİLSEM Yönergesi)"
+      },
+      {
+        "id": "lesson-6-3-h-bilsem-program",
+        "level": 3,
+        "text": "BİLSEM'in 5 Kademeli Eğitim Programı"
+      },
+      {
+        "id": "lesson-6-3-h-11",
+        "level": 2,
+        "text": "Sistemin Gerilimleri ve Sınırlar: Kaynaştırma mı Kapsayıcılık mı, Öğretmen Tanı Koyar mı, Ölçme Nasıl Adil Olur?"
+      },
+      {
+        "id": "lesson-6-3-h-12",
+        "level": 3,
+        "text": "Kaynaştırma/Bütünleştirme ile Kapsayıcı Eğitim Arasındaki Paradigma Gerilimi"
+      },
+      {
+        "id": "lesson-6-3-h-13",
+        "level": 3,
+        "text": "Öğretmenin Tanı Koyma Sınırı: Gözlemci ile Tanı Koyucu Arasındaki Çizgi"
+      },
+      {
+        "id": "lesson-6-3-h-14",
+        "level": 3,
+        "text": "BEP'e Göre Ölçme İlkeleri: Eşitlik Değil Ölçme Adaleti"
+      },
+      {
+        "id": "lesson-6-3-h-quick",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-3-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Tembel ve Dikkatsiz\" Etiketinin Gölgesinde: Okuma Güçlüğü, Dikkat Dağınıklığı ve Dışlanma Riski"
+          }
+        ],
+        "text": "\"Tembel ve Dikkatsiz\" Etiketinin Gölgesinde: Okuma Güçlüğü, Dikkat Dağınıklığı ve Dışlanma Riski"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü sınıf Türkçe dersinde sırayla sesli okuma yapılırken Arda harfleri karıştırır, hece atlar; defterinde ters yazılmış harfler ve yarım kalmış etkinlikler vardır. Öğretmen zihninden hemen bir not düşer: "
+          },
+          {
+            "type": "text",
+            "text": "\"Aslında zeki ama çok dikkatsiz ve tembel.\"",
+            "italic": true
+          }
+        ],
+        "text": "Üçüncü sınıf Türkçe dersinde sırayla sesli okuma yapılırken Arda harfleri karıştırır, hece atlar; defterinde ters yazılmış harfler ve yarım kalmış etkinlikler vardır. Öğretmen zihninden hemen bir not düşer: \"Aslında zeki ama çok dikkatsiz ve tembel.\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu sahne eğitimdeki en ağır yanılgılardan birini gösterir: "
+          },
+          {
+            "type": "text",
+            "text": "nörogelişimsel bir öğrenme veya dikkat farklılığını isteksizlik olarak etiketlemek.",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Sürekli akran önünde mahcup edilen öğrenci görevden kaçınır, özgüvenini yitirir ve sosyal olarak dışlanma riskiyle karşılaşır."
+          }
+        ],
+        "text": "Bu sahne eğitimdeki en ağır yanılgılardan birini gösterir: nörogelişimsel bir öğrenme veya dikkat farklılığını isteksizlik olarak etiketlemek. Sürekli akran önünde mahcup edilen öğrenci görevden kaçınır, özgüvenini yitirir ve sosyal olarak dışlanma riskiyle karşılaşır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Görünmeyeni Okumak: ÖÖG, DEHB ve OSB Neden Karıştırılır?"
+          }
+        ],
+        "text": "Görünmeyeni Okumak: ÖÖG, DEHB ve OSB Neden Karıştırılır?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Arda'nın yaşadığı bu tablo, sınıf ortamında birbirine benzeyen ama farklı nörogelişimsel mekanizmalara dayanan üç temel özel gereksinim alanıyla yakından ilişkilidir. İlk olarak "
+          },
+          {
+            "type": "text",
+            "text": "Özel Öğrenme Güçlüğü (ÖÖG)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bireyin genel zekâ düzeyi normal ya da normalin üzerinde olmasına karşın okuma ("
+          },
+          {
+            "type": "text",
+            "text": "disleksi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), yazılı anlatım ("
+          },
+          {
+            "type": "text",
+            "text": "disgrafi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") veya matematik ("
+          },
+          {
+            "type": "text",
+            "text": "diskalkuli",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") alanlarında özgül ve kalıcı güçlükler yaşamasıdır. ÖÖG yaşayan bir çocuk harfleri karıştırabilir, ters yazabilir ve okuma akıcılığında zorlanabilir; dolayısıyla sorun zihinsel kapasite eksikliği değil, belirli akademik becerilerin işlenmesindeki özgül farklılıktır."
+          }
+        ],
+        "text": "Arda'nın yaşadığı bu tablo, sınıf ortamında birbirine benzeyen ama farklı nörogelişimsel mekanizmalara dayanan üç temel özel gereksinim alanıyla yakından ilişkilidir. İlk olarak Özel Öğrenme Güçlüğü (ÖÖG), bireyin genel zekâ düzeyi normal ya da normalin üzerinde olmasına karşın okuma (disleksi), yazılı anlatım (disgrafi) veya matematik (diskalkuli) alanlarında özgül ve kalıcı güçlükler yaşamasıdır. ÖÖG yaşayan bir çocuk harfleri karıştırabilir, ters yazabilir ve okuma akıcılığında zorlanabilir; dolayısıyla sorun zihinsel kapasite eksikliği değil, belirli akademik becerilerin işlenmesindeki özgül farklılıktır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci olarak "
+          },
+          {
+            "type": "text",
+            "text": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu (DEHB)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", gelişimsel düzeyle uyumsuz dikkatsizlik, dürtüsellik ve aşırı hareketlilik örüntüleriyle seyreder. Gazi Üniversitesi kaynağında ayrıntılandırıldığı üzere DEHB'li çocukların dikkat süreleri kısa ve değişkendir; özellikle tekrarlayan veya ilgi çekmeyen görevlerde dikkatlerini sürdürmekte zorlanırken, ilgi duydukları alanlarda yoğun bir odaklanma ("
+          },
+          {
+            "type": "text",
+            "text": "hiperfokus",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") sergileyebilirler. Burada asıl kırılma "
+          },
+          {
+            "type": "text",
+            "text": "yönetici işlevlerde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaşanır: planlama, organize etme, zaman yönetimi, çalışan bellek ve bilişsel esneklikteki güçlükler, öğrencinin görevi başlatmasını, sürdürmesini ve tamamlamasını doğrudan baltalar. Bu nedenle DEHB'li öğrenciler genellikle zekâ düzeylerinden beklenen akademik performansın altında kalırlar ve bu durum sıklıkla yanlış biçimde \"tembellik\" diye etiketlenir. Üstelik DEHB tek başına seyretmeyebilir; ÖÖG, karşıt olma-karşı gelme bozukluğu, davranım güçlükleri, kaygı, depresyon ve tik bozuklukları gibi "
+          },
+          {
+            "type": "text",
+            "text": "eş tanılarla",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " birlikte görülebilir."
+          }
+        ],
+        "text": "İkinci olarak Dikkat Eksikliği ve Hiperaktivite Bozukluğu (DEHB), gelişimsel düzeyle uyumsuz dikkatsizlik, dürtüsellik ve aşırı hareketlilik örüntüleriyle seyreder. Gazi Üniversitesi kaynağında ayrıntılandırıldığı üzere DEHB'li çocukların dikkat süreleri kısa ve değişkendir; özellikle tekrarlayan veya ilgi çekmeyen görevlerde dikkatlerini sürdürmekte zorlanırken, ilgi duydukları alanlarda yoğun bir odaklanma (hiperfokus) sergileyebilirler. Burada asıl kırılma yönetici işlevlerde yaşanır: planlama, organize etme, zaman yönetimi, çalışan bellek ve bilişsel esneklikteki güçlükler, öğrencinin görevi başlatmasını, sürdürmesini ve tamamlamasını doğrudan baltalar. Bu nedenle DEHB'li öğrenciler genellikle zekâ düzeylerinden beklenen akademik performansın altında kalırlar ve bu durum sıklıkla yanlış biçimde \"tembellik\" diye etiketlenir. Üstelik DEHB tek başına seyretmeyebilir; ÖÖG, karşıt olma-karşı gelme bozukluğu, davranım güçlükleri, kaygı, depresyon ve tik bozuklukları gibi eş tanılarla birlikte görülebilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü bir farklılık alanı olan "
+          },
+          {
+            "type": "text",
+            "text": "Otizm Spektrum Bozukluğu (OSB)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise sosyal iletişim ve etkileşimde süreklilik gösteren sınırlılıklar ile tekrarlayıcı davranış, ilgi ve etkinlik örüntüleriyle kendini gösterir. \"Spektrum\" kavramı, belirtilerin ve destek gereksinimlerinin bireyden bireye çok geniş bir yelpazede farklılaştığını anlatır. OSB'li bir öğrenci sosyal ipuçlarını çözmede zorlanabilir, duyusal uyaranlara karşı aşırı hassasiyet geliştirebilir ve öngörülemeyen değişikliklere karşı yoğun direnç ya da kaygı gösterebilir. ÖÖG'de okuma-yazma, DEHB'de dikkat ve yönetici işlev, OSB'de ise sosyal iletişim ve rutin ihtiyacı ön planda olsa da üçünde de ortak bir tehlike vardır: davranışın ardındaki işlevi ve öğrenme ihtiyacını görmeden verilen sert tepkiler, öğrenciyi sınıfın dışına iter."
+          },
+          {
+            "type": "text",
+            "text": " Bunun yanında "
+          },
+          {
+            "type": "text",
+            "text": "Zihin Yetersizliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bilişsel işlevlerde ve günlük uyumsal becerilerde yaşıtlardan anlamlı düzeyde farklılıkla seyreden bir gelişimsel durumdur; burada beceri analizi, somutlaştırma ve basamaklandırılmış tekrar temel destek ilkeleridir."
+          }
+        ],
+        "text": "Üçüncü bir farklılık alanı olan Otizm Spektrum Bozukluğu (OSB) ise sosyal iletişim ve etkileşimde süreklilik gösteren sınırlılıklar ile tekrarlayıcı davranış, ilgi ve etkinlik örüntüleriyle kendini gösterir. \"Spektrum\" kavramı, belirtilerin ve destek gereksinimlerinin bireyden bireye çok geniş bir yelpazede farklılaştığını anlatır. OSB'li bir öğrenci sosyal ipuçlarını çözmede zorlanabilir, duyusal uyaranlara karşı aşırı hassasiyet geliştirebilir ve öngörülemeyen değişikliklere karşı yoğun direnç ya da kaygı gösterebilir. ÖÖG'de okuma-yazma, DEHB'de dikkat ve yönetici işlev, OSB'de ise sosyal iletişim ve rutin ihtiyacı ön planda olsa da üçünde de ortak bir tehlike vardır: davranışın ardındaki işlevi ve öğrenme ihtiyacını görmeden verilen sert tepkiler, öğrenciyi sınıfın dışına iter. Bunun yanında Zihin Yetersizliği, bilişsel işlevlerde ve günlük uyumsal becerilerde yaşıtlardan anlamlı düzeyde farklılıkla seyreden bir gelişimsel durumdur; burada beceri analizi, somutlaştırma ve basamaklandırılmış tekrar temel destek ilkeleridir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu dışlanma riskini ortadan kaldırmak, öğretmenin iyi niyetli ama plansız çabalarıyla değil; ilk gözlemden başlayıp yasal ve eğitsel bir çerçeveye oturan sistematik bir vaka yönetimiyle mümkündür."
+          }
+        ],
+        "text": "Bu dışlanma riskini ortadan kaldırmak, öğretmenin iyi niyetli ama plansız çabalarıyla değil; ilk gözlemden başlayıp yasal ve eğitsel bir çerçeveye oturan sistematik bir vaka yönetimiyle mümkündür."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-3-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İlk Gözlemden İzlemeye: Altı Adımlı Gerçekçi Bir Vaka Dosyası"
+          }
+        ],
+        "text": "İlk Gözlemden İzlemeye: Altı Adımlı Gerçekçi Bir Vaka Dosyası"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir öğrencinin etiketlenmesini önlemenin yolu, izlenimlerle yargıya varmak değil, "
+          },
+          {
+            "type": "text",
+            "text": "573 sayılı Özel Eğitim Hakkında KHK (1997)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve 7 Temmuz 2018 tarihli (30471 sayılı Resmî Gazete) "
+          },
+          {
+            "type": "text",
+            "text": "Özel Eğitim Hizmetleri Yönetmeliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "'nde tanımlanan basamakları izlemektir. Bu mevzuatın temel ilkelerinden biri olan "
+          },
+          {
+            "type": "text",
+            "text": "en az kısıtlayıcı (en az sınırlandırılmış) ortam",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", özel gereksinimli bireyin eğitim ihtiyaçları ve gelişim özellikleri elverdiğince akranlarıyla birlikte genel eğitim ortamlarında eğitim görmesini ifade eder. Arda vakasını altı adımlı bir vaka dosyası olarak takip edelim."
+          }
+        ],
+        "text": "Bir öğrencinin etiketlenmesini önlemenin yolu, izlenimlerle yargıya varmak değil, 573 sayılı Özel Eğitim Hakkında KHK (1997) ve 7 Temmuz 2018 tarihli (30471 sayılı Resmî Gazete) Özel Eğitim Hizmetleri Yönetmeliği'nde tanımlanan basamakları izlemektir. Bu mevzuatın temel ilkelerinden biri olan en az kısıtlayıcı (en az sınırlandırılmış) ortam, özel gereksinimli bireyin eğitim ihtiyaçları ve gelişim özellikleri elverdiğince akranlarıyla birlikte genel eğitim ortamlarında eğitim görmesini ifade eder. Arda vakasını altı adımlı bir vaka dosyası olarak takip edelim."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1. Adım: İlk Gözlem ve Etiket Yerine Veri Toplama"
+          }
+        ],
+        "text": "1. Adım: İlk Gözlem ve Etiket Yerine Veri Toplama"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Süreç sınıf öğretmeninin Arda'yı \"tembel\" diye yaftalamaktan vazgeçip somut gözlem verisi toplamasıyla başlar. Öğretmen, Arda'nın hangi görevlerde tıkandığını not eder: Arda sözlü tartışmalarda fikir üretip soruları yanıtlayabilmekte, ancak uzun okuma parçalarında satır atlamakta, yazarken harf sırasını karıştırmakta ve çok basamaklı yönergelerin ilk adımından sonra durmaktadır. Böylece öğretmen, sorunun genel bir isteksizlikten değil, okuma akıcılığı ve görev organizasyonundaki belirli güçlüklerden kaynaklandığına dair ilk belirlemeyi yapar."
+          }
+        ],
+        "text": "Süreç sınıf öğretmeninin Arda'yı \"tembel\" diye yaftalamaktan vazgeçip somut gözlem verisi toplamasıyla başlar. Öğretmen, Arda'nın hangi görevlerde tıkandığını not eder: Arda sözlü tartışmalarda fikir üretip soruları yanıtlayabilmekte, ancak uzun okuma parçalarında satır atlamakta, yazarken harf sırasını karıştırmakta ve çok basamaklı yönergelerin ilk adımından sonra durmaktadır. Böylece öğretmen, sorunun genel bir isteksizlikten değil, okuma akıcılığı ve görev organizasyonundaki belirli güçlüklerden kaynaklandığına dair ilk belirlemeyi yapar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "2. Adım: Gönderme Öncesi Uyarlama (Sınıf İçi İlk Müdahaleler)"
+          }
+        ],
+        "text": "2. Adım: Gönderme Öncesi Uyarlama (Sınıf İçi İlk Müdahaleler)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Resmî bir yönlendirme yapmadan önce, öğretmenin sınıf içi koşulları değiştirerek öğrencinin bu uyarlamalara nasıl tepki verdiğini görmesi gerekir. Sabancı Vakfı'nın Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu ve İlkokul ÖÖG BEP Dosyası'nda önerilen düzenlemeler doğrultusunda öğretmen şu adımları dener: Arda'yı tahtayı ve kendisini rahat görebileceği ön sıraya oturtur; dersin konusunu, sürecini ve beklentilerini uzun, karmaşık cümleler yerine kısa ve net biçimde ifade eder. Hazırlıksız sesli okuma yaptırmaktan kaçınır, çünkü akran önünde yaşanan bu durum yalnızca kaygıyı ve kaçınmayı büyütür. Çalışma alanındaki gereksiz materyalleri azaltır, büyük görevleri küçük parçalara böler ve görsel zamanlayıcı ile yapılacaklar kartı kullanır. Ayrıca hataları sınıf içinde yüksek sesle veya kırmızı kalemle vurgulamak yerine, çocuğa başarabileceği sorumluluklar verip yapıcı dönüt sağlar."
+          }
+        ],
+        "text": "Resmî bir yönlendirme yapmadan önce, öğretmenin sınıf içi koşulları değiştirerek öğrencinin bu uyarlamalara nasıl tepki verdiğini görmesi gerekir. Sabancı Vakfı'nın Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu ve İlkokul ÖÖG BEP Dosyası'nda önerilen düzenlemeler doğrultusunda öğretmen şu adımları dener: Arda'yı tahtayı ve kendisini rahat görebileceği ön sıraya oturtur; dersin konusunu, sürecini ve beklentilerini uzun, karmaşık cümleler yerine kısa ve net biçimde ifade eder. Hazırlıksız sesli okuma yaptırmaktan kaçınır, çünkü akran önünde yaşanan bu durum yalnızca kaygıyı ve kaçınmayı büyütür. Çalışma alanındaki gereksiz materyalleri azaltır, büyük görevleri küçük parçalara böler ve görsel zamanlayıcı ile yapılacaklar kartı kullanır. Ayrıca hataları sınıf içinde yüksek sesle veya kırmızı kalemle vurgulamak yerine, çocuğa başarabileceği sorumluluklar verip yapıcı dönüt sağlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "3. Adım: RAM Yönlendirmesi ve Eğitsel Değerlendirme (m. 7)"
+          }
+        ],
+        "text": "3. Adım: RAM Yönlendirmesi ve Eğitsel Değerlendirme (m. 7)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gönderme öncesi uyarlamalar Arda'yı bir miktar rahatlatsa da okuma-yazma ve dikkat alanındaki kalıcı güçlükler devam etmektedir. Bu noktada yönetmeliğin "
+          },
+          {
+            "type": "text",
+            "text": "7. maddesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " devreye girer: Türkiye'de eğitsel değerlendirme ve tanılama yalnızca "
+          },
+          {
+            "type": "text",
+            "text": "Rehberlik ve Araştırma Merkezi (RAM)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bünyesindeki özel eğitim değerlendirme kurulu tarafından yapılır. İlk başvuruyu okul yönetimi, veli veya on sekiz yaşını doldurmuş bireyin kendisi başlatabilir; sınıf öğretmeni ise okul yönetimi ve rehberlik servisiyle iş birliği yaparak veliyi bilgilendirir ve gözlem verilerini RAM'a iletir. RAM'da yürütülen ayrıntılı eğitsel değerlendirme ve uygunluk kararı sonucunda Arda için özel eğitim ihtiyacı ve tam zamanlı kaynaştırma/bütünleştirme yoluyla eğitim yerleştirme kararı çıkar. Okula ulaşan RAM raporu ve yerleştirme kararı, müdür yardımcısı ve rehber öğretmen tarafından kontrol edilerek öğrenci dosyasına işlenir."
+          }
+        ],
+        "text": "Gönderme öncesi uyarlamalar Arda'yı bir miktar rahatlatsa da okuma-yazma ve dikkat alanındaki kalıcı güçlükler devam etmektedir. Bu noktada yönetmeliğin 7. maddesi devreye girer: Türkiye'de eğitsel değerlendirme ve tanılama yalnızca Rehberlik ve Araştırma Merkezi (RAM) bünyesindeki özel eğitim değerlendirme kurulu tarafından yapılır. İlk başvuruyu okul yönetimi, veli veya on sekiz yaşını doldurmuş bireyin kendisi başlatabilir; sınıf öğretmeni ise okul yönetimi ve rehberlik servisiyle iş birliği yaparak veliyi bilgilendirir ve gözlem verilerini RAM'a iletir. RAM'da yürütülen ayrıntılı eğitsel değerlendirme ve uygunluk kararı sonucunda Arda için özel eğitim ihtiyacı ve tam zamanlı kaynaştırma/bütünleştirme yoluyla eğitim yerleştirme kararı çıkar. Okula ulaşan RAM raporu ve yerleştirme kararı, müdür yardımcısı ve rehber öğretmen tarafından kontrol edilerek öğrenci dosyasına işlenir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "4. Adım: BEP Geliştirme Birimi Toplantısı ve Amaç Yazımı (m. 20, m. 22/4, m. 47)"
+          }
+        ],
+        "text": "4. Adım: BEP Geliştirme Birimi Toplantısı ve Amaç Yazımı (m. 20, m. 22/4, m. 47)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kaynaştırma yoluyla eğitim yapılan okullarda "
+          },
+          {
+            "type": "text",
+            "text": "BEP Geliştirme Birimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kurulması yönetmeliğin "
+          },
+          {
+            "type": "text",
+            "text": "22/4 ve 47. maddeleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gereğince zorunludur. Okul müdürü veya görevlendireceği müdür yardımcısının başkanlığında toplanan bu birimde rehber öğretmen, Arda'nın sınıf öğretmeni, varsa dersine giren alan öğretmenleri, Arda'nın velisi ve görüşü alınmak üzere Arda yer alır; gerektiğinde RAM'dan da bir üye toplantıya katılabilir. Burada kritik bir ilke vardır: "
+          },
+          {
+            "type": "text",
+            "text": "BEP'i sınıf öğretmeni ya da rehber öğretmen tek başına yazmaz",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; plan bu ekip tarafından ortaklaşa hazırlanır."
+          }
+        ],
+        "text": "Kaynaştırma yoluyla eğitim yapılan okullarda BEP Geliştirme Birimi kurulması yönetmeliğin 22/4 ve 47. maddeleri gereğince zorunludur. Okul müdürü veya görevlendireceği müdür yardımcısının başkanlığında toplanan bu birimde rehber öğretmen, Arda'nın sınıf öğretmeni, varsa dersine giren alan öğretmenleri, Arda'nın velisi ve görüşü alınmak üzere Arda yer alır; gerektiğinde RAM'dan da bir üye toplantıya katılabilir. Burada kritik bir ilke vardır: BEP'i sınıf öğretmeni ya da rehber öğretmen tek başına yazmaz; plan bu ekip tarafından ortaklaşa hazırlanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Birimin ilk işi, Arda'nın takip ettiği genel eğitim programını temel alarak ("
+          },
+          {
+            "type": "text",
+            "text": "m. 20",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") "
+          },
+          {
+            "type": "text",
+            "text": "Bireyselleştirilmiş Eğitim Programı (BEP)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hazırlamaktır. Sınıf ve branş öğretmenleri önce Arda'nın mevcut eğitsel performans düzeyini gözlemlere dayanarak yazarlar; burada yalnızca yapamadıklarını değil, güçlü olduğu yönleri (örneğin sözlü ifade gücü ve grup çalışmasına yatkınlığı) ve öncelikli destek alanlarını tablolaştırırlar. Ardından bu temel üzerine "
+          },
+          {
+            "type": "text",
+            "text": "uzun dönemli (yıllık)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " amaçlar ve ölçütleri açıkça tanımlanmış "
+          },
+          {
+            "type": "text",
+            "text": "kısa dönemli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " amaçlar kurulur. Örneğin \"bellek, strateji ve özgüven\" alanı için belirlenen uzun dönemli bir amaç, kısa dönemde "
+          },
+          {
+            "type": "text",
+            "text": "\"Öğrendiği bilgiyi hatırlamak için tekrar, görselleştirme veya ritim stratejilerinden birini kullanır (5 durumda 4 / %80 ölçüt)\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ya da "
+          },
+          {
+            "type": "text",
+            "text": "\"Zorlandığı görevde pes etmeden en az iki kez daha dener\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gibi somut ve izlenebilir hedeflere dönüştürülür."
+          }
+        ],
+        "text": "Birimin ilk işi, Arda'nın takip ettiği genel eğitim programını temel alarak (m. 20) Bireyselleştirilmiş Eğitim Programı (BEP) hazırlamaktır. Sınıf ve branş öğretmenleri önce Arda'nın mevcut eğitsel performans düzeyini gözlemlere dayanarak yazarlar; burada yalnızca yapamadıklarını değil, güçlü olduğu yönleri (örneğin sözlü ifade gücü ve grup çalışmasına yatkınlığı) ve öncelikli destek alanlarını tablolaştırırlar. Ardından bu temel üzerine uzun dönemli (yıllık) amaçlar ve ölçütleri açıkça tanımlanmış kısa dönemli amaçlar kurulur. Örneğin \"bellek, strateji ve özgüven\" alanı için belirlenen uzun dönemli bir amaç, kısa dönemde \"Öğrendiği bilgiyi hatırlamak için tekrar, görselleştirme veya ritim stratejilerinden birini kullanır (5 durumda 4 / %80 ölçüt)\" ya da \"Zorlandığı görevde pes etmeden en az iki kez daha dener\" gibi somut ve izlenebilir hedeflere dönüştürülür."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "5. Adım: Sınıf İçi, Ölçme Uyarlamaları ve Destek Eğitim Odası (%40 Sınırı) (m. 23, m. 24, m. 25)"
+          }
+        ],
+        "text": "5. Adım: Sınıf İçi, Ölçme Uyarlamaları ve Destek Eğitim Odası (%40 Sınırı) (m. 23, m. 24, m. 25)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "BEP yalnızca amaçlardan ibaret değildir; bu amaçlara nasıl ulaşılacağını ve başarının nasıl ölçüleceğini de bağlayıcı biçimde düzenler. Yönetmeliğin "
+          },
+          {
+            "type": "text",
+            "text": "23. ve 24. maddeleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uyarınca tam zamanlı kaynaştırma öğrencisi sınıfın programını takip etse bile "
+          },
+          {
+            "type": "text",
+            "text": "başarısı kendi BEP amaçlarına göre değerlendirilir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve ölçme-değerlendirme sürecinde süre, ortam, yöntem, cihaz ve materyal düzenlemesi yapılır. Arda için sınavlarda ek süre tanımlanır, yönergeler sade bir dille okunur, yazılı anlatım güçlüğü nedeniyle yazma hızı BEP amacı değilse puanlamadan düşülmez ve gerektiğinde sözlü, kısa yanıtlı veya boşluk doldurmalı sınav alternatifleri sunulur."
+          }
+        ],
+        "text": "BEP yalnızca amaçlardan ibaret değildir; bu amaçlara nasıl ulaşılacağını ve başarının nasıl ölçüleceğini de bağlayıcı biçimde düzenler. Yönetmeliğin 23. ve 24. maddeleri uyarınca tam zamanlı kaynaştırma öğrencisi sınıfın programını takip etse bile başarısı kendi BEP amaçlarına göre değerlendirilir ve ölçme-değerlendirme sürecinde süre, ortam, yöntem, cihaz ve materyal düzenlemesi yapılır. Arda için sınavlarda ek süre tanımlanır, yönergeler sade bir dille okunur, yazılı anlatım güçlüğü nedeniyle yazma hızı BEP amacı değilse puanlamadan düşülmez ve gerektiğinde sözlü, kısa yanıtlı veya boşluk doldurmalı sınav alternatifleri sunulur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bunun yanında Arda'nın bireysel okuma-yazma ve strateji becerilerini güçlendirmek amacıyla "
+          },
+          {
+            "type": "text",
+            "text": "25. madde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kapsamında "
+          },
+          {
+            "type": "text",
+            "text": "Destek Eğitim Odası",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " planlanır. BEP Geliştirme Birimi hangi derslerden ve haftada kaç saat destek eğitimi alacağına karar verir; ancak kesin bir yasal sınır vardır: "
+          },
+          {
+            "type": "text",
+            "text": "destek eğitim odası planlaması, öğrencinin haftalık toplam ders saatinin %40'ını aşamaz",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "m. 25/1-a",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "). Bu odada eğitim esas olarak bire bir yürütülür; gerektiğinde eğitim performansı aynı düzeyde olan en fazla üç öğrenciyle grup eğitimi yapılabilir ("
+          },
+          {
+            "type": "text",
+            "text": "m. 25/1-ç",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "). Ayrıca yönetmelik gereği ("
+          },
+          {
+            "type": "text",
+            "text": "m. 25/1-ğ",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") okul müdürü ve müdür yardımcıları destek eğitim odasında görevlendirilemez. Birim, davranış tedbirlerini ve aileye sunulan rehberlik-danışmanlık desteğini kapsayan "
+          },
+          {
+            "type": "text",
+            "text": "aile eğitimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " planını da ("
+          },
+          {
+            "type": "text",
+            "text": "m. 18",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") belirleyerek ortak imzayla yürürlüğe koyar."
+          }
+        ],
+        "text": "Bunun yanında Arda'nın bireysel okuma-yazma ve strateji becerilerini güçlendirmek amacıyla 25. madde kapsamında Destek Eğitim Odası planlanır. BEP Geliştirme Birimi hangi derslerden ve haftada kaç saat destek eğitimi alacağına karar verir; ancak kesin bir yasal sınır vardır: destek eğitim odası planlaması, öğrencinin haftalık toplam ders saatinin %40'ını aşamaz (m. 25/1-a). Bu odada eğitim esas olarak bire bir yürütülür; gerektiğinde eğitim performansı aynı düzeyde olan en fazla üç öğrenciyle grup eğitimi yapılabilir (m. 25/1-ç). Ayrıca yönetmelik gereği (m. 25/1-ğ) okul müdürü ve müdür yardımcıları destek eğitim odasında görevlendirilemez. Birim, davranış tedbirlerini ve aileye sunulan rehberlik-danışmanlık desteğini kapsayan aile eğitimi planını da (m. 18) belirleyerek ortak imzayla yürürlüğe koyar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "6. Adım: Uygulama, Davranış Kurullarıyla İş Birliği ve Dönem Sonu İzleme (m. 22/5, m. 48)"
+          }
+        ],
+        "text": "6. Adım: Uygulama, Davranış Kurullarıyla İş Birliği ve Dönem Sonu İzleme (m. 22/5, m. 48)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "BEP raflarda duran bir evrak değil, yaşayan bir süreçtir. Uygulama sürerken Arda bir gün ödev baskısı nedeniyle sınıf içinde öfkelenip kurallara karşı gelirse, yönetmeliğin "
+          },
+          {
+            "type": "text",
+            "text": "22/5. maddesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kritik bir güvence sunar: Öğrenci Davranışlarını Değerlendirme Kurulu veya Ödül ve Disiplin Kurulu, kaynaştırma öğrencileri hakkında tek başına ceza kararı alamaz; karar öncesinde mutlaka "
+          },
+          {
+            "type": "text",
+            "text": "BEP Geliştirme Birimi ile iş birliği yapar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Böylece davranışın ardındaki eş tanı, yönerge karmaşası veya özgüven yaralanması incelenerek cezalandırıcı değil, olumlu davranış kazandırıcı yöntemler devreye sokulur. Dönem sonlarında ise birim "
+          },
+          {
+            "type": "text",
+            "text": "48. madde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gereği yeniden toplanır; Arda'nın kısa dönemli amaçları "
+          },
+          {
+            "type": "text",
+            "text": "\"Kazandı / Kısmen kazandı / Kazanamadı\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " düzeyinde değerlendirilir ve yeni performans verilerine göre BEP güncellenir."
+          }
+        ],
+        "text": "BEP raflarda duran bir evrak değil, yaşayan bir süreçtir. Uygulama sürerken Arda bir gün ödev baskısı nedeniyle sınıf içinde öfkelenip kurallara karşı gelirse, yönetmeliğin 22/5. maddesi kritik bir güvence sunar: Öğrenci Davranışlarını Değerlendirme Kurulu veya Ödül ve Disiplin Kurulu, kaynaştırma öğrencileri hakkında tek başına ceza kararı alamaz; karar öncesinde mutlaka BEP Geliştirme Birimi ile iş birliği yapar. Böylece davranışın ardındaki eş tanı, yönerge karmaşası veya özgüven yaralanması incelenerek cezalandırıcı değil, olumlu davranış kazandırıcı yöntemler devreye sokulur. Dönem sonlarında ise birim 48. madde gereği yeniden toplanır; Arda'nın kısa dönemli amaçları \"Kazandı / Kısmen kazandı / Kazanamadı\" düzeyinde değerlendirilir ve yeni performans verilerine göre BEP güncellenir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-3-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tek Sınıfta Çoklu Profil: ÖÖG, DEHB ve OSB İçin Öğretimsel Uyarlama Mantığı"
+          }
+        ],
+        "text": "Tek Sınıfta Çoklu Profil: ÖÖG, DEHB ve OSB İçin Öğretimsel Uyarlama Mantığı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Arda'nın vaka dosyası bize yasal ve kurumsal omurgayı verir; ancak sınıfın kapısı kapandığında öğretmenin karşısında tek bir profil değil, farklı öğrenme yollarına sahip bütün bir sınıf vardır. Kapsayıcı Eğitim Psikolojisi alan yazınında Florian ve Booth ile Ainscow'un çizdiği çerçeveye göre nitelikli bir öğretmen, her öğrenci için ayrı bir ders icat etmek yerine "
+          },
+          {
+            "type": "text",
+            "text": "öğretim tasarımını baştan esnek ve çok kanallı kurarak",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ÖÖG, DEHB ve OSB gibi profilleri aynı sınıf içinde doğal biçimde destekleyebilir."
+          }
+        ],
+        "text": "Arda'nın vaka dosyası bize yasal ve kurumsal omurgayı verir; ancak sınıfın kapısı kapandığında öğretmenin karşısında tek bir profil değil, farklı öğrenme yollarına sahip bütün bir sınıf vardır. Kapsayıcı Eğitim Psikolojisi alan yazınında Florian ve Booth ile Ainscow'un çizdiği çerçeveye göre nitelikli bir öğretmen, her öğrenci için ayrı bir ders icat etmek yerine öğretim tasarımını baştan esnek ve çok kanallı kurarak ÖÖG, DEHB ve OSB gibi profilleri aynı sınıf içinde doğal biçimde destekleyebilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu esnekliğin ilk ayağı "
+          },
+          {
+            "type": "text",
+            "text": "görev parçalama ve bilişsel yükü yönetmektir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Örneğin DEHB'li bir öğrenciye yirmi soruluk tek bir çalışma kâğıdı verildiğinde yönetici işlevleri daha başlamadan tıkanabilir; bunun yerine dörder soruluk mikro bloklar sunulması, her blok bitiminde kısa, somut bir dönüt verilmesi ve planlı hareket molalarının eklenmesi sürdürülebilir dikkat sağlar. Benzer biçimde Gazi Üniversitesi kaynağında vurgulanan görsel zamanlayıcılar ve dijital/somut planlayıcılar, soyut olan \"zaman\" kavramını görünür kılarak öğrencinin kendi hızını düzenlemesine yardım eder."
+          }
+        ],
+        "text": "Bu esnekliğin ilk ayağı görev parçalama ve bilişsel yükü yönetmektir. Örneğin DEHB'li bir öğrenciye yirmi soruluk tek bir çalışma kâğıdı verildiğinde yönetici işlevleri daha başlamadan tıkanabilir; bunun yerine dörder soruluk mikro bloklar sunulması, her blok bitiminde kısa, somut bir dönüt verilmesi ve planlı hareket molalarının eklenmesi sürdürülebilir dikkat sağlar. Benzer biçimde Gazi Üniversitesi kaynağında vurgulanan görsel zamanlayıcılar ve dijital/somut planlayıcılar, soyut olan \"zaman\" kavramını görünür kılarak öğrencinin kendi hızını düzenlemesine yardım eder."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci ayak "
+          },
+          {
+            "type": "text",
+            "text": "öngörülebilir rutin, sosyal destek ve duyusal düzenlemedir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Özellikle OSB'li öğrenciler için etkinlik değişimleri belirsizlik ve kaygı kaynağıdır. Ders tahtasına üç adımlı görsel bir akış yerleştirmek, kuralları yazılı ve görsel bir panoda açık tutmak ve bir etkinlik bitmeden iki dakika önce sözel/görsel geçiş uyarısı vermek, sınıftaki öngörülebilirliği artırır. Gerektiğinde sosyal beceri ve geçişlerin "
+          },
+          {
+            "type": "text",
+            "text": "Sosyal Öykü",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gibi yapılandırılmış materyallerle desteklenmesi, sadeleştirilmiş sayfa ve tahta düzeni kurulması hem OSB'deki duyusal aşırı yüklenmeyi hem de DEHB ve ÖÖG'deki dikkat dağılmasını azaltır; TOHUM ve ERG destek modelinde vurgulandığı üzere okul genelinde geliştirilen olumlu tutum ise bu uyarlamaların iklimini kurar."
+          }
+        ],
+        "text": "İkinci ayak öngörülebilir rutin, sosyal destek ve duyusal düzenlemedir. Özellikle OSB'li öğrenciler için etkinlik değişimleri belirsizlik ve kaygı kaynağıdır. Ders tahtasına üç adımlı görsel bir akış yerleştirmek, kuralları yazılı ve görsel bir panoda açık tutmak ve bir etkinlik bitmeden iki dakika önce sözel/görsel geçiş uyarısı vermek, sınıftaki öngörülebilirliği artırır. Gerektiğinde sosyal beceri ve geçişlerin Sosyal Öykü gibi yapılandırılmış materyallerle desteklenmesi, sadeleştirilmiş sayfa ve tahta düzeni kurulması hem OSB'deki duyusal aşırı yüklenmeyi hem de DEHB ve ÖÖG'deki dikkat dağılmasını azaltır; TOHUM ve ERG destek modelinde vurgulandığı üzere okul genelinde geliştirilen olumlu tutum ise bu uyarlamaların iklimini kurar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü ayak "
+          },
+          {
+            "type": "text",
+            "text": "çok duyulu sunum ve işbirlikli öğrenmedir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". ÖÖG yaşayan öğrenciler yalnızca sözel anlatımla ya da yalnızca yazılı metinle ilerlemekte zorlandığında, dersin jest ve mimiklerle, somut materyallerle, görsel ipuçlarıyla ve basamaklandırılmış kavram haritalarıyla desteklenmesi öğrenme kanallarını çoğaltır. Putnam, Slavin ve Kagan'ın vurguladığı "
+          },
+          {
+            "type": "text",
+            "text": "işbirlikli öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " düzenlemeleri ise farklı yeterlik düzeyindeki öğrencilerin birbirini dışlamadan ortak akademik ve sosyal hedefler etrafında buluşmasını sağlar. Böylece uyarlama, \"özel öğrenciye ayrıcalık\" olmaktan çıkar; sınıftaki herkesin öğrenme kalitesini yükselten pedagojik bir standarda dönüşür."
+          }
+        ],
+        "text": "Üçüncü ayak çok duyulu sunum ve işbirlikli öğrenmedir. ÖÖG yaşayan öğrenciler yalnızca sözel anlatımla ya da yalnızca yazılı metinle ilerlemekte zorlandığında, dersin jest ve mimiklerle, somut materyallerle, görsel ipuçlarıyla ve basamaklandırılmış kavram haritalarıyla desteklenmesi öğrenme kanallarını çoğaltır. Putnam, Slavin ve Kagan'ın vurguladığı işbirlikli öğrenme düzenlemeleri ise farklı yeterlik düzeyindeki öğrencilerin birbirini dışlamadan ortak akademik ve sosyal hedefler etrafında buluşmasını sağlar. Böylece uyarlama, \"özel öğrenciye ayrıcalık\" olmaktan çıkar; sınıftaki herkesin öğrenme kalitesini yükselten pedagojik bir standarda dönüşür."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-3-h-bilsem",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Özel Yetenekliler ve BİLSEM (Bilim ve Sanat Merkezleri)"
+          }
+        ],
+        "text": "Özel Yetenekliler ve BİLSEM (Bilim ve Sanat Merkezleri)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Özel eğitim yalnızca yetersizlik alanlarını değil, yaşıtlarına göre yüksek performans gösteren "
+          },
+          {
+            "type": "text",
+            "text": "özel yetenekli bireyleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " de kapsar. Türkiye'de MEB'e bağlı "
+          },
+          {
+            "type": "text",
+            "text": "Bilim ve Sanat Merkezleri (BİLSEM)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", örgün eğitimin dışında destekleyici ve zenginleştirilmiş eğitim sunan kurumlardır."
+          }
+        ],
+        "text": "Özel eğitim yalnızca yetersizlik alanlarını değil, yaşıtlarına göre yüksek performans gösteren özel yetenekli bireyleri de kapsar. Türkiye'de MEB'e bağlı Bilim ve Sanat Merkezleri (BİLSEM), örgün eğitimin dışında destekleyici ve zenginleştirilmiş eğitim sunan kurumlardır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-bilsem-tanilama",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tanılama ve Yerleştirme Aşamaları (MEB BİLSEM Yönergesi)"
+          }
+        ],
+        "text": "Tanılama ve Yerleştirme Aşamaları (MEB BİLSEM Yönergesi)"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "1. Aday Gösterme: "
+              },
+              {
+                "type": "text",
+                "text": "İlkokul 1, 2 ve 3. sınıf öğrencileri sınıf öğretmenlerince e-Okul gözlem formuyla aday gösterilir (genel zihinsel, resim ve müzik alanlarından en fazla iki alan; okul/sınıf düzeyinde belirlenen kontenjan kapsamında). Veli doğrudan başvuru yapamaz."
+              }
+            ],
+            "text": "1. Aday Gösterme: İlkokul 1, 2 ve 3. sınıf öğrencileri sınıf öğretmenlerince e-Okul gözlem formuyla aday gösterilir (genel zihinsel, resim ve müzik alanlarından en fazla iki alan; okul/sınıf düzeyinde belirlenen kontenjan kapsamında). Veli doğrudan başvuru yapamaz.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "2. Ön Değerlendirme (Grup Tarama): "
+              },
+              {
+                "type": "text",
+                "text": "Aday öğrenciler uygulama merkezlerinde tablet bilgisayarlar üzerinden dikkat, görsel algı ve akıl yürütme odaklı ön değerlendirmeye alınır."
+              }
+            ],
+            "text": "2. Ön Değerlendirme (Grup Tarama): Aday öğrenciler uygulama merkezlerinde tablet bilgisayarlar üzerinden dikkat, görsel algı ve akıl yürütme odaklı ön değerlendirmeye alınır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "3. Bireysel Değerlendirme: "
+              },
+              {
+                "type": "text",
+                "text": "Genel zihinsel alanda RAM'larda bireysel zekâ testleri; resim ve müzik alanlarında ise BİLSEM komisyonlarınca uygulamalı yetenek sınavları yapılır."
+              }
+            ],
+            "text": "3. Bireysel Değerlendirme: Genel zihinsel alanda RAM'larda bireysel zekâ testleri; resim ve müzik alanlarında ise BİLSEM komisyonlarınca uygulamalı yetenek sınavları yapılır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-bilsem-program",
+        "runs": [
+          {
+            "type": "text",
+            "text": "BİLSEM'in 5 Kademeli Eğitim Programı"
+          }
+        ],
+        "text": "BİLSEM'in 5 Kademeli Eğitim Programı"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "1. Uyum (Oryantasyon) Programı: "
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin kuruma, atölyelere, öğretmenlere ve merkezin kültürüne uyumunu sağlar."
+              }
+            ],
+            "text": "1. Uyum (Oryantasyon) Programı: Öğrencinin kuruma, atölyelere, öğretmenlere ve merkezin kültürüne uyumunu sağlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "2. Destek Eğitimi Programı: "
+              },
+              {
+                "type": "text",
+                "text": "İletişim, iş birliği, problem çözme, bilimsel araştırma, teknoloji okuryazarlığı ve eleştirel-yaratıcı düşünme gibi temel beceriler kazandırılır."
+              }
+            ],
+            "text": "2. Destek Eğitimi Programı: İletişim, iş birliği, problem çözme, bilimsel araştırma, teknoloji okuryazarlığı ve eleştirel-yaratıcı düşünme gibi temel beceriler kazandırılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "3. Bireysel Yetenekleri Fark Ettirme (BYF): "
+              },
+              {
+                "type": "text",
+                "text": "Ağırlıkla genel zihinsel yetenek alanından gelen öğrencilerin farklı disiplin atölyelerinde ilgi ve güçlü alanlarını keşfetmesini amaçlar (resim/müzik alanındaki öğrenciler doğrudan ÖYG'ye geçebilir)."
+              }
+            ],
+            "text": "3. Bireysel Yetenekleri Fark Ettirme (BYF): Ağırlıkla genel zihinsel yetenek alanından gelen öğrencilerin farklı disiplin atölyelerinde ilgi ve güçlü alanlarını keşfetmesini amaçlar (resim/müzik alanındaki öğrenciler doğrudan ÖYG'ye geçebilir).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "4. Özel Yetenekleri Geliştirme (ÖYG): "
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin belirlenen özel alanda (genel zihinsel, görsel sanatlar veya müzik) disiplinler arası ve ileri düzey çalışmalarla derinleşmesini sağlar."
+              }
+            ],
+            "text": "4. Özel Yetenekleri Geliştirme (ÖYG): Öğrencinin belirlenen özel alanda (genel zihinsel, görsel sanatlar veya müzik) disiplinler arası ve ileri düzey çalışmalarla derinleşmesini sağlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "5. Proje Üretimi ve Yönetimi Programı: "
+              },
+              {
+                "type": "text",
+                "text": "Lise sonuna dek özgün bilimsel veya sanatsal projeler tasarlama, yürütme ve yarışma/sergilerde sunma sürecidir."
+              }
+            ],
+            "text": "5. Proje Üretimi ve Yönetimi Programı: Lise sonuna dek özgün bilimsel veya sanatsal projeler tasarlama, yürütme ve yarışma/sergilerde sunma sürecidir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-3-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sistemin Gerilimleri ve Sınırlar: Kaynaştırma mı Kapsayıcılık mı, Öğretmen Tanı Koyar mı, Ölçme Nasıl Adil Olur?"
+          }
+        ],
+        "text": "Sistemin Gerilimleri ve Sınırlar: Kaynaştırma mı Kapsayıcılık mı, Öğretmen Tanı Koyar mı, Ölçme Nasıl Adil Olur?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Uygulamada ne kadar iyi niyetli adımlar atılırsa atılsın, özel eğitim ve kapsayıcılık alanında öğretmenin zihnini bulandıran ve sıklıkla yanlış kararlara yol açan üç temel gerilim vardır."
+          }
+        ],
+        "text": "Uygulamada ne kadar iyi niyetli adımlar atılırsa atılsın, özel eğitim ve kapsayıcılık alanında öğretmenin zihnini bulandıran ve sıklıkla yanlış kararlara yol açan üç temel gerilim vardır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kaynaştırma/Bütünleştirme ile Kapsayıcı Eğitim Arasındaki Paradigma Gerilimi"
+          }
+        ],
+        "text": "Kaynaştırma/Bütünleştirme ile Kapsayıcı Eğitim Arasındaki Paradigma Gerilimi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Özel eğitimin tarihsel dönüşümü dört aşamalı bir yelpazede özetlenir: Özel gereksinimli bireyin eğitim sisteminin dışında bırakılması "
+          },
+          {
+            "type": "text",
+            "text": "dışlama (exclusion)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", genel sınıflardan koparılarak yalnızca ayrı özel okullara/sınıflara alınması "
+          },
+          {
+            "type": "text",
+            "text": "ayrıştırma (segregation)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak tanımlanır. Buna karşılık "
+          },
+          {
+            "type": "text",
+            "text": "kaynaştırma/bütünleştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " odağına özel gereksinimli çocukları alır ve çocuğun mevcut genel eğitim ortamına uyum sağlayıp hazır olmasını bekler; bireysel farklılıklar çoğu zaman çözülmesi gereken bir sorun veya ayırıcı özellik olarak görülebilir."
+          }
+        ],
+        "text": "Özel eğitimin tarihsel dönüşümü dört aşamalı bir yelpazede özetlenir: Özel gereksinimli bireyin eğitim sisteminin dışında bırakılması dışlama (exclusion), genel sınıflardan koparılarak yalnızca ayrı özel okullara/sınıflara alınması ayrıştırma (segregation) olarak tanımlanır. Buna karşılık kaynaştırma/bütünleştirme odağına özel gereksinimli çocukları alır ve çocuğun mevcut genel eğitim ortamına uyum sağlayıp hazır olmasını bekler; bireysel farklılıklar çoğu zaman çözülmesi gereken bir sorun veya ayırıcı özellik olarak görülebilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsayıcı eğitim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise odağına özel gereksinimliler dahil "
+          },
+          {
+            "type": "text",
+            "text": "tüm çocukları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " alır. Çocuğu mevcut katı okul yapısına uydurmaya çalışmak yerine, "
+          },
+          {
+            "type": "text",
+            "text": "eğitim ortamının kendisini çocukların özelliklerine göre yapısal ve işlevsel olarak düzenlemeyi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " esas alır. Burada farklılık bir eksiklik değil, doğal bir "
+          },
+          {
+            "type": "text",
+            "text": "çeşitlilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "tir ve ayırıcı özellik olarak vurgulanmaz. Uzman Öğretmenlik kaynaklarında özetlendiği gibi kapsayıcı eğitim üç ayak üzerinde yükselir: "
+          },
+          {
+            "type": "text",
+            "text": "erişim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (engellerin kaldırılması), "
+          },
+          {
+            "type": "text",
+            "text": "katılım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (sınıfta yalnızca fiziksel olarak bulunma değil, etkin öğrenme ve sosyal aidiyet) ve "
+          },
+          {
+            "type": "text",
+            "text": "destek",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (öğretmen, aile ve kurum iş birliği). Başka bir deyişle, bir öğrenciyi sınıfın en arka sırasına oturtup kendi başına bırakmak fiziksel bir kaynaştırma görüntüsü verebilir ama asla kapsayıcı eğitim değildir."
+          }
+        ],
+        "text": "Kapsayıcı eğitim ise odağına özel gereksinimliler dahil tüm çocukları alır. Çocuğu mevcut katı okul yapısına uydurmaya çalışmak yerine, eğitim ortamının kendisini çocukların özelliklerine göre yapısal ve işlevsel olarak düzenlemeyi esas alır. Burada farklılık bir eksiklik değil, doğal bir çeşitliliktir ve ayırıcı özellik olarak vurgulanmaz. Uzman Öğretmenlik kaynaklarında özetlendiği gibi kapsayıcı eğitim üç ayak üzerinde yükselir: erişim (engellerin kaldırılması), katılım (sınıfta yalnızca fiziksel olarak bulunma değil, etkin öğrenme ve sosyal aidiyet) ve destek (öğretmen, aile ve kurum iş birliği). Başka bir deyişle, bir öğrenciyi sınıfın en arka sırasına oturtup kendi başına bırakmak fiziksel bir kaynaştırma görüntüsü verebilir ama asla kapsayıcı eğitim değildir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmenin Tanı Koyma Sınırı: Gözlemci ile Tanı Koyucu Arasındaki Çizgi"
+          }
+        ],
+        "text": "Öğretmenin Tanı Koyma Sınırı: Gözlemci ile Tanı Koyucu Arasındaki Çizgi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınıfta güçlükleri ilk fark eden kişi çoğunlukla öğretmen olduğu için, öğretmenin kendini tanı koyma yetkisine sahip sanması ciddi bir mesleki ve etik hatadır. Öğretmen "
+          },
+          {
+            "type": "text",
+            "text": "asla tıbbi ya da eğitsel tanı koymaz",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; bir öğrencinin disleksi mi, DEHB mi yoksa eş tanılı bir durum mu yaşadığını, ya da güçlüğün düzeyini belirleyemez. Yönetmeliğin 7. maddesi bu sınırı kesin biçimde çizer: Eğitsel değerlendirme ve tanılama RAM'daki özel eğitim değerlendirme kurulunun görevidir. Öğretmenin görevi, öğrencinin sınıf içi performansını ve tepkilerini nesnel biçimde gözlemlemek, gönderme öncesi uyarlamaları uygulayıp sonuçlarını kaydetmek, ardından rehberlik servisi ve okul yönetimi aracılığıyla RAM yönlendirmesini başlatmaktır. Tanı koymaya kalkışmak hem yanlış etiketlemeye yol açar hem de öğrencinin alması gereken yasal destek hizmetlerini geciktirir."
+          }
+        ],
+        "text": "Sınıfta güçlükleri ilk fark eden kişi çoğunlukla öğretmen olduğu için, öğretmenin kendini tanı koyma yetkisine sahip sanması ciddi bir mesleki ve etik hatadır. Öğretmen asla tıbbi ya da eğitsel tanı koymaz; bir öğrencinin disleksi mi, DEHB mi yoksa eş tanılı bir durum mu yaşadığını, ya da güçlüğün düzeyini belirleyemez. Yönetmeliğin 7. maddesi bu sınırı kesin biçimde çizer: Eğitsel değerlendirme ve tanılama RAM'daki özel eğitim değerlendirme kurulunun görevidir. Öğretmenin görevi, öğrencinin sınıf içi performansını ve tepkilerini nesnel biçimde gözlemlemek, gönderme öncesi uyarlamaları uygulayıp sonuçlarını kaydetmek, ardından rehberlik servisi ve okul yönetimi aracılığıyla RAM yönlendirmesini başlatmaktır. Tanı koymaya kalkışmak hem yanlış etiketlemeye yol açar hem de öğrencinin alması gereken yasal destek hizmetlerini geciktirir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-3-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "BEP'e Göre Ölçme İlkeleri: Eşitlik Değil Ölçme Adaleti"
+          }
+        ],
+        "text": "BEP'e Göre Ölçme İlkeleri: Eşitlik Değil Ölçme Adaleti"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Son ve en kritik gerilim noktası ölçme-değerlendirmedir. Birçok öğretmen \"herkese aynı sınavı uygulamanın\" adalet olduğunu düşünür. Oysa ölçme bilimi açısından bir aracın amaca hizmet etmesi, yani "
+          },
+          {
+            "type": "text",
+            "text": "geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", ölçmek istediği özelliği başka özelliklerle karıştırmamasına bağlıdır. Okuma hızı veya el yazısı akıcılığı güçlüğü olan bir ÖÖG öğrencisine ek süre vermeden yirmi soruluk uzun bir yazılı sınav uyguladığınızda, ölçtüğünüz şey öğrencinin Fen Bilimleri bilgisi değil, okuma ve yazma hızıdır. Bu durumda sınav sonuçları geçerli olmaktan çıkar."
+          }
+        ],
+        "text": "Son ve en kritik gerilim noktası ölçme-değerlendirmedir. Birçok öğretmen \"herkese aynı sınavı uygulamanın\" adalet olduğunu düşünür. Oysa ölçme bilimi açısından bir aracın amaca hizmet etmesi, yani geçerliği, ölçmek istediği özelliği başka özelliklerle karıştırmamasına bağlıdır. Okuma hızı veya el yazısı akıcılığı güçlüğü olan bir ÖÖG öğrencisine ek süre vermeden yirmi soruluk uzun bir yazılı sınav uyguladığınızda, ölçtüğünüz şey öğrencinin Fen Bilimleri bilgisi değil, okuma ve yazma hızıdır. Bu durumda sınav sonuçları geçerli olmaktan çıkar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Özel Eğitim Hizmetleri Yönetmeliği'nin 23. ve 24. maddeleri bu yüzden nettir: Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını takip etse bile "
+          },
+          {
+            "type": "text",
+            "text": "başarısı kendi BEP amaçlarına göre değerlendirilir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve ölçme sürecinde süre, ortam, yöntem ve materyal uyarlaması yapılır. Yazım ve noktalama hatalarını içerik puanından ayırmak, gerektiğinde sessiz bir ayrı ortam sunmak, sözlü ek kanıt almak ve standart testlerin tek başına yakalayamadığı gelişimi görünür kılmak için süreç odaklı rubrikler, kavram haritaları ya da portfolyolar kullanmak öğrenciye \"kolaylık ya da ayrıcalık\" tanımak değildir; tam aksine, engeli aşarak öğrencinin gerçek bilgisini ortaya çıkaran "
+          },
+          {
+            "type": "text",
+            "text": "ölçme adaletini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sağlamaktır."
+          }
+        ],
+        "text": "Özel Eğitim Hizmetleri Yönetmeliği'nin 23. ve 24. maddeleri bu yüzden nettir: Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını takip etse bile başarısı kendi BEP amaçlarına göre değerlendirilir ve ölçme sürecinde süre, ortam, yöntem ve materyal uyarlaması yapılır. Yazım ve noktalama hatalarını içerik puanından ayırmak, gerektiğinde sessiz bir ayrı ortam sunmak, sözlü ek kanıt almak ve standart testlerin tek başına yakalayamadığı gelişimi görünür kılmak için süreç odaklı rubrikler, kavram haritaları ya da portfolyolar kullanmak öğrenciye \"kolaylık ya da ayrıcalık\" tanımak değildir; tam aksine, engeli aşarak öğrencinin gerçek bilgisini ortaya çıkaran ölçme adaletini sağlamaktır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etiketin gölgesinden çıkıp bilimsel veri, yasal ekip çalışması ve esnek öğretim tasarımıyla kurulan bir sınıf, yalnızca özel gereksinimli öğrenciyi değil, farklı hız ve biçimlerde öğrenen bütün sınıfı güçlendirir."
+          }
+        ],
+        "text": "Etiketin gölgesinden çıkıp bilimsel veri, yasal ekip çalışması ve esnek öğretim tasarımıyla kurulan bir sınıf, yalnızca özel gereksinimli öğrenciyi değil, farklı hız ve biçimlerde öğrenen bütün sınıfı güçlendirir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-3-h-quick",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kaynaştırma vs. Kapsayıcı Eğitim: "
+              },
+              {
+                "type": "text",
+                "text": "Kaynaştırmada öğrenci mevcut ortama uyar; kapsayıcı eğitimde ortam tüm çocukların çeşitliliğine göre düzenlenir (Erişim · Katılım · Destek)."
+              }
+            ],
+            "text": "Kaynaştırma vs. Kapsayıcı Eğitim: Kaynaştırmada öğrenci mevcut ortama uyar; kapsayıcı eğitimde ortam tüm çocukların çeşitliliğine göre düzenlenir (Erişim · Katılım · Destek).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğretmen Gözlemi vs. RAM Tanılaması: "
+              },
+              {
+                "type": "text",
+                "text": "Öğretmen asla tanı koymaz; gönderme öncesi uyarlamaları dener ve okul yönetimi/rehberlik aracılığıyla RAM'a (m. 7) yönlendirir."
+              }
+            ],
+            "text": "Öğretmen Gözlemi vs. RAM Tanılaması: Öğretmen asla tanı koymaz; gönderme öncesi uyarlamaları dener ve okul yönetimi/rehberlik aracılığıyla RAM'a (m. 7) yönlendirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Destek Eğitim Odası Sınırları (m. 25): "
+              },
+              {
+                "type": "text",
+                "text": "Haftalık toplam ders saatinin %40'ını aşamaz (m. 25/1-a); bire bir veya aynı düzeyde en fazla 3 öğrenci (m. 25/1-ç); müdür/yardımcıları görevlendirilmez (m. 25/1-ğ)."
+              }
+            ],
+            "text": "Destek Eğitim Odası Sınırları (m. 25): Haftalık toplam ders saatinin %40'ını aşamaz (m. 25/1-a); bire bir veya aynı düzeyde en fazla 3 öğrenci (m. 25/1-ç); müdür/yardımcıları görevlendirilmez (m. 25/1-ğ).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "BEP Yönetmelik Maddeleri (2018 – 30471): "
+              },
+              {
+                "type": "text",
+                "text": "m. 7 tanılama · m. 18 aile eğitimi · m. 20 BEP · m. 22/4 & 47 Birim · m. 22/5 disiplin iş birliği · m. 23–24 değerlendirme · m. 48 izleme (m. 57 eski yönetmeliğin yürürlükten kaldırılmasıdır!)."
+              }
+            ],
+            "text": "BEP Yönetmelik Maddeleri (2018 – 30471): m. 7 tanılama · m. 18 aile eğitimi · m. 20 BEP · m. 22/4 & 47 Birim · m. 22/5 disiplin iş birliği · m. 23–24 değerlendirme · m. 48 izleme (m. 57 eski yönetmeliğin yürürlükten kaldırılmasıdır!).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçmede Eşitlik vs. Adalet: "
+              },
+              {
+                "type": "text",
+                "text": "Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını izlese de başarısı kendi BEP amaçlarına göre değerlendirilir (süre, ortam, yöntem uyarlaması)."
+              }
+            ],
+            "text": "Ölçmede Eşitlik vs. Adalet: Tam zamanlı kaynaştırma öğrencisi sınıfın genel programını izlese de başarısı kendi BEP amaçlarına göre değerlendirilir (süre, ortam, yöntem uyarlaması).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "BİLSEM 5 Program Sırası: "
+              },
+              {
+                "type": "text",
+                "text": "Uyum → Destek Eğitimi → Bireysel Yetenekleri Fark Ettirme (BYF) → Özel Yetenekleri Geliştirme (ÖYG) → Proje Üretimi ve Yönetimi."
+              }
+            ],
+            "text": "BİLSEM 5 Program Sırası: Uyum → Destek Eğitimi → Bireysel Yetenekleri Fark Ettirme (BYF) → Özel Yetenekleri Geliştirme (ÖYG) → Proje Üretimi ve Yönetimi.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

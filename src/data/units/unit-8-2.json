@@ -1,0 +1,3770 @@
+{
+  "id": "8.2",
+  "slug": "8-2",
+  "domainId": "8",
+  "sourceFile": "[MODÜL-8.2] Uzaktan_Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri.docx",
+  "fullTitle": "Ünite 8.2: Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 8.2: Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri"
+    }
+  ],
+  "title": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+  "shortTitle": "Uzaktan Eğitim, CoI, TD ve Öğrenme Analitikleri",
+  "coreQuestion": "\"Çevrimiçi topluluk nasıl kurulur ve veriyle nasıl iyileştirilir?\"",
+  "matrixTheorists": "Transaksiyonel Uzaklık (Moore), CoI (Garrison, Anderson & Archer), LD–LA Sinerjisi, EVA-LA, Random Forest/XGBoost/LIME",
+  "matrixCriticalConcepts": "Fiziksel vs. transaksiyonel uzaklık; kolaylaştırma vs. doğrudan öğretim; bağlamsız BLA vs. tasarım temelli LA; korelasyon vs. nedensellik.",
+  "summaryExcerpt": "Bu ünite, çevrimiçi ve harmanlanmış öğrenme ortamlarının yalnızca fiziksel mesafeyi teknolojiyle kapatmaya çalışmadığını; iletişimsel, psikolojik ve pedagojik bir ekosistem olarak tasarlanması gerektiğini ortaya koyar. Uzaktan eğitimin iki temel kuramsal sütunu olan…",
+  "wordCount": 1246,
+  "readingMinutes": 7,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 9,
+  "distinctionCount": 4,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "2.1",
+    "2.3",
+    "4.1",
+    "4.2",
+    "5.2",
+    "8.1",
+    "8.3"
+  ],
+  "sections": [
+    {
+      "id": "8-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, çevrimiçi ve harmanlanmış öğrenme ortamlarının yalnızca fiziksel mesafeyi teknolojiyle kapatmaya çalışmadığını; "
+            },
+            {
+              "type": "text",
+              "text": "iletişimsel, psikolojik ve pedagojik bir ekosistem",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " olarak tasarlanması gerektiğini ortaya koyar. Uzaktan eğitimin iki temel kuramsal sütunu olan "
+            },
+            {
+              "type": "text",
+              "text": "Transaksiyonel Uzaklık Kuramı (Moore)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Sorgulama Topluluğu Modeli'ni (Community of Inquiry – CoI; Garrison, Anderson & Archer)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " inceler; ardından bu dijital ortamlarda oluşan iz verilerini anlamlı pedagojik kararlara ve erken risk müdahalelerine dönüştüren "
+            },
+            {
+              "type": "text",
+              "text": "Öğrenme Analitikleri (Learning Analytics – LA)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " alanını nedensellik, açıklanabilirlik ve etik ilkeleriyle sentezler."
+            }
+          ],
+          "text": "Bu ünite, çevrimiçi ve harmanlanmış öğrenme ortamlarının yalnızca fiziksel mesafeyi teknolojiyle kapatmaya çalışmadığını; iletişimsel, psikolojik ve pedagojik bir ekosistem olarak tasarlanması gerektiğini ortaya koyar. Uzaktan eğitimin iki temel kuramsal sütunu olan Transaksiyonel Uzaklık Kuramı (Moore) ve Sorgulama Topluluğu Modeli'ni (Community of Inquiry – CoI; Garrison, Anderson & Archer) inceler; ardından bu dijital ortamlarda oluşan iz verilerini anlamlı pedagojik kararlara ve erken risk müdahalelerine dönüştüren Öğrenme Analitikleri (Learning Analytics – LA) alanını nedensellik, açıklanabilirlik ve etik ilkeleriyle sentezler."
+        }
+      ]
+    },
+    {
+      "id": "8-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Transaksiyonel Uzaklık (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Transactional Distance – TD",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", Moore, 1993/2013):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Uzaktan (veya yüz yüze) eğitimde öğretmen ile öğrenen arasındaki fiziksel mesafeden öte "
+            },
+            {
+              "type": "text",
+              "text": "psikolojik ve iletişimsel boşluktur",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". Üç temel değişken tarafından belirlenir: "
+            },
+            {
+              "type": "text",
+              "text": "Diyalog (Dialogue)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Yapı (Structure)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Öğrenen Özerkliği (Learner Autonomy)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Transaksiyonel Uzaklık (Transactional Distance – TD, Moore, 1993/2013): Uzaktan (veya yüz yüze) eğitimde öğretmen ile öğrenen arasındaki fiziksel mesafeden öte psikolojik ve iletişimsel boşluktur. Üç temel değişken tarafından belirlenir: Diyalog (Dialogue), Yapı (Structure) ve Öğrenen Özerkliği (Learner Autonomy)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sorgulama Topluluğu Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Community of Inquiry – CoI",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", Garrison, Anderson & Archer, 2000):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İşbirlikli yapılandırmacı ("
+            },
+            {
+              "type": "text",
+              "text": "collaborative constructivist",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") öğrenme deneyiminin üç karşılıklı ve dinamik buradalık öğesinin kesişiminde doğduğunu savunan çevrimiçi/harmanlanmış öğrenme çerçevesidir: "
+            },
+            {
+              "type": "text",
+              "text": "Bilişsel Buradalık, Sosyal Buradalık ve Öğretimsel Buradalık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Sorgulama Topluluğu Modeli (Community of Inquiry – CoI, Garrison, Anderson & Archer, 2000): İşbirlikli yapılandırmacı (collaborative constructivist) öğrenme deneyiminin üç karşılıklı ve dinamik buradalık öğesinin kesişiminde doğduğunu savunan çevrimiçi/harmanlanmış öğrenme çerçevesidir: Bilişsel Buradalık, Sosyal Buradalık ve Öğretimsel Buradalık."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bilişsel Buradalık (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Cognitive Presence",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Katılımcıların sürdürülebilir iletişim ve yansıtma yoluyla anlam yapılandırma ve doğrulama düzeyidir. Pratik sorgulama modelinin 4 evresiyle işler: "
+            },
+            {
+              "type": "text",
+              "text": "Tetikleyici Olay (Triggering Event) → Keşfetme (Exploration) → Bütünleştirme (Integration) → Çözümleme (Resolution)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Bilişsel Buradalık (Cognitive Presence): Katılımcıların sürdürülebilir iletişim ve yansıtma yoluyla anlam yapılandırma ve doğrulama düzeyidir. Pratik sorgulama modelinin 4 evresiyle işler: Tetikleyici Olay (Triggering Event) → Keşfetme (Exploration) → Bütünleştirme (Integration) → Çözümleme (Resolution)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sosyal Buradalık (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Social Presence",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenenlerin kendilerini gerçek bir insan olarak topluluğa sosyal ve duyuşsal biçimde yansıtma, güven ortamında amaçlı iletişim kurma ve grup bağlılığı geliştirme yeteneğidir. Üç kategorisi: "
+            },
+            {
+              "type": "text",
+              "text": "Duyuşsal İfade (Affective Expression), Açık İletişim (Open Communication)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Grup Uyumu/Bağlılığı (Group Cohesion)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Sosyal Buradalık (Social Presence): Öğrenenlerin kendilerini gerçek bir insan olarak topluluğa sosyal ve duyuşsal biçimde yansıtma, güven ortamında amaçlı iletişim kurma ve grup bağlılığı geliştirme yeteneğidir. Üç kategorisi: Duyuşsal İfade (Affective Expression), Açık İletişim (Open Communication) ve Grup Uyumu/Bağlılığı (Group Cohesion)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretimsel Buradalık (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Teaching Presence",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bilişsel ve sosyal süreçlerin kişisel açıdan anlamlı çıktılara yönelmesi için yürütülen "
+            },
+            {
+              "type": "text",
+              "text": "Tasarım ve Organizasyon (Design & Organization)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Kolaylaştırma (Facilitation)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Doğrudan Öğretim (Direct Instruction)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " etkinlikleridir."
+            }
+          ],
+          "text": "Öğretimsel Buradalık (Teaching Presence): Bilişsel ve sosyal süreçlerin kişisel açıdan anlamlı çıktılara yönelmesi için yürütülen Tasarım ve Organizasyon (Design & Organization), Kolaylaştırma (Facilitation) ve Doğrudan Öğretim (Direct Instruction) etkinlikleridir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Harmanlanmış Öğrenme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Blended Learning",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yüz yüze etkileşim ile çevrimiçi eşzamanlı/eşzamansız öğrenme etkinliklerinin bilinçli bir pedagojik tasarımla bütünleştirildiği modeldir."
+            }
+          ],
+          "text": "Harmanlanmış Öğrenme (Blended Learning): Yüz yüze etkileşim ile çevrimiçi eşzamanlı/eşzamansız öğrenme etkinliklerinin bilinçli bir pedagojik tasarımla bütünleştirildiği modeldir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenme Analitikleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Learning Analytics – LA",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenmeyi ve öğrenmenin gerçekleştiği ortamları iyileştirmek amacıyla öğrenenler ve bağlamları hakkında veri toplama, analiz etme ve yorumlama sürecidir."
+            }
+          ],
+          "text": "Öğrenme Analitikleri (Learning Analytics – LA): Öğrenmeyi ve öğrenmenin gerçekleştiği ortamları iyileştirmek amacıyla öğrenenler ve bağlamları hakkında veri toplama, analiz etme ve yorumlama sürecidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenme Tasarımı – Öğrenme Analitikleri Sinerjisi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "LD–LA Synergy",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ham LMS (Canvas, Moodle, Blackboard, Brightspace) etkileşim loglarının tek başına bağlamsız kalmaması için pedagojik tasarım ve hedefler ışığında yorumlanmasıdır."
+            }
+          ],
+          "text": "Öğrenme Tasarımı – Öğrenme Analitikleri Sinerjisi (LD–LA Synergy): Ham LMS (Canvas, Moodle, Blackboard, Brightspace) etkileşim loglarının tek başına bağlamsız kalmaması için pedagojik tasarım ve hedefler ışığında yorumlanmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Açıklanabilir Katma Değerli Öğrenme Analitikleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "EVA-LA",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrencinin önceki hazırbulunuşluk temelini net öğrenme kazanımından ayırarak ("
+            },
+            {
+              "type": "text",
+              "text": "Elastic Net",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " vb.) ve çok düzeyli açıklayıcılarla ("
+            },
+            {
+              "type": "text",
+              "text": "Bi-Lens",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") adil büyüme ölçümü yapmayı hedefleyen analitik çerçevedir."
+            }
+          ],
+          "text": "Açıklanabilir Katma Değerli Öğrenme Analitikleri (EVA-LA): Öğrencinin önceki hazırbulunuşluk temelini net öğrenme kazanımından ayırarak (Elastic Net vb.) ve çok düzeyli açıklayıcılarla (Bi-Lens) adil büyüme ölçümü yapmayı hedefleyen analitik çerçevedir."
+        }
+      ]
+    },
+    {
+      "id": "8-2-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar, Boyutlar ve Yaklaşımlar Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar, Boyutlar ve Yaklaşımlar Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Transaksiyonel Uzaklık vs. Community of Inquiry (CoI)",
+              "bold": true
+            }
+          ],
+          "text": "A. Transaksiyonel Uzaklık vs. Community of Inquiry (CoI)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Transaksiyonel Uzaklık Kuramı (Moore)",
+                  "bold": true
+                }
+              ],
+              "text": "Transaksiyonel Uzaklık Kuramı (Moore)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Community of Inquiry (Garrison, Anderson & Archer)",
+                  "bold": true
+                }
+              ],
+              "text": "Community of Inquiry (Garrison, Anderson & Archer)"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Soru",
+                    "bold": true
+                  }
+                ],
+                "text": "Temel Soru"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Öğrenen ile öğretmen arasındaki psikolojik ve iletişimsel kopukluk nasıl azaltılır?\""
+                  }
+                ],
+                "text": "\"Öğrenen ile öğretmen arasındaki psikolojik ve iletişimsel kopukluk nasıl azaltılır?\""
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Derin ve anlamlı bir çevrimiçi/harmanlanmış öğrenme topluluğu nasıl kurulur?\""
+                  }
+                ],
+                "text": "\"Derin ve anlamlı bir çevrimiçi/harmanlanmış öğrenme topluluğu nasıl kurulur?\""
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Değişkenler / Öğeler",
+                    "bold": true
+                  }
+                ],
+                "text": "Temel Değişkenler / Öğeler"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Diyalog",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (yapıcı etkileşim artınca TD azalır) 2. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Yapı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (program esnekliği) 3. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Öğrenen Özerkliği",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (kendi öğrenmesini yönetme)"
+                  }
+                ],
+                "text": "1. Diyalog (yapıcı etkileşim artınca TD azalır) 2. Yapı (program esnekliği) 3. Öğrenen Özerkliği (kendi öğrenmesini yönetme)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Bilişsel Buradalık",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (4 evre) 2. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sosyal Buradalık",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (3 kategori) 3. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Öğretimsel Buradalık",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (3 rol)"
+                  }
+                ],
+                "text": "1. Bilişsel Buradalık (4 evre) 2. Sosyal Buradalık (3 kategori) 3. Öğretimsel Buradalık (3 rol)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tasarım Etkisi",
+                    "bold": true
+                  }
+                ],
+                "text": "Tasarım Etkisi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek etkileşim ve uygun esneklik/özerklik yalıtılmışlık hissini azaltıp katılımı artırır."
+                  }
+                ],
+                "text": "Yüksek etkileşim ve uygun esneklik/özerklik yalıtılmışlık hissini azaltıp katılımı artırır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Üç buradalık eşzamanlı desteklendiğinde üst düzey eleştirel düşünme ve memnuniyet yükselir."
+                  }
+                ],
+                "text": "Üç buradalık eşzamanlı desteklendiğinde üst düzey eleştirel düşünme ve memnuniyet yükselir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çevrimiçi vs. Harmanlanmış Bulgu",
+                    "bold": true
+                  }
+                ],
+                "text": "Çevrimiçi vs. Harmanlanmış Bulgu"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Fiziksel mesafe arttığında dikkatli tasarım yapılmazsa algılanan TD yükselir."
+                  }
+                ],
+                "text": "Fiziksel mesafe arttığında dikkatli tasarım yapılmazsa algılanan TD yükselir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Akyol, Garrison ve Özden (2009) çalışmasında her iki formatta da CoI gelişmiş; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "sosyal ve bilişsel buradalık algısı harmanlanmış derste daha yüksek",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " bulunmuştur."
+                  }
+                ],
+                "text": "Akyol, Garrison ve Özden (2009) çalışmasında her iki formatta da CoI gelişmiş; sosyal ve bilişsel buradalık algısı harmanlanmış derste daha yüksek bulunmuştur."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Öğrenme Analitikleri (LA) Uygulama Düzeyleri ve Yaklaşımları",
+              "bold": true
+            }
+          ],
+          "text": "B. Öğrenme Analitikleri (LA) Uygulama Düzeyleri ve Yaklaşımları"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Düzey / Yaklaşım",
+                  "bold": true
+                }
+              ],
+              "text": "Düzey / Yaklaşım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedef Paydaş / Odak",
+                  "bold": true
+                }
+              ],
+              "text": "Hedef Paydaş / Odak"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Veri ve Yöntemler",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Veri ve Yöntemler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Pedagojik / Kurumsal Çıktı",
+                  "bold": true
+                }
+              ],
+              "text": "Pedagojik / Kurumsal Çıktı"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mikro Düzey (Öğrenci)",
+                    "bold": true
+                  }
+                ],
+                "text": "Mikro Düzey (Öğrenci)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireysel öğrenen"
+                  }
+                ],
+                "text": "Bireysel öğrenen"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öz-değerlendirme panoları ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "dashboards",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), akran karşılaştırması, zaman ve görev tamamlama izleri."
+                  }
+                ],
+                "text": "Öz-değerlendirme panoları (dashboards), akran karşılaştırması, zaman ve görev tamamlama izleri."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öz-düzenleme ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "self-regulation",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), erken farkındalık ve uyarlanabilir dönüt."
+                  }
+                ],
+                "text": "Öz-düzenleme (self-regulation), erken farkındalık ve uyarlanabilir dönüt."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mezo Düzey (Öğretim Elemanı)",
+                    "bold": true
+                  }
+                ],
+                "text": "Mezo Düzey (Öğretim Elemanı)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ders tasarımı ve sınıf içi müdahale"
+                  }
+                ],
+                "text": "Ders tasarımı ve sınıf içi müdahale"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "LMS quiz madde analizi (güçlük, ayırt edicilik, çeldirici), etkileşim görselleştirmeleri, "
+                  },
+                  {
+                    "type": "text",
+                    "text": "rastgele orman / XGBoost / karar ağacı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " modelleri."
+                  }
+                ],
+                "text": "LMS quiz madde analizi (güçlük, ayırt edicilik, çeldirici), etkileşim görselleştirmeleri, rastgele orman / XGBoost / karar ağacı modelleri."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Risk altındaki öğrencileri dönem bitmeden erken tespit etme, sorunlu konuya ek zaman ayırma ve sınav maddelerini revize etme."
+                  }
+                ],
+                "text": "Risk altındaki öğrencileri dönem bitmeden erken tespit etme, sorunlu konuya ek zaman ayırma ve sınav maddelerini revize etme."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Makro Düzey (Kurum)",
+                    "bold": true
+                  }
+                ],
+                "text": "Makro Düzey (Kurum)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yükseköğretim kurumu / yönetim"
+                  }
+                ],
+                "text": "Yükseköğretim kurumu / yönetim"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci kohort analizleri, terk ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "dropout",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") oranları, kayıt ve müfredat planlaması."
+                  }
+                ],
+                "text": "Öğrenci kohort analizleri, terk (dropout) oranları, kayıt ve müfredat planlaması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Program kalitesi, elde tutma ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "retention",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") oranlarının artırılması ve uzun vadeli stratejik planlama."
+                  }
+                ],
+                "text": "Program kalitesi, elde tutma (retention) oranlarının artırılması ve uzun vadeli stratejik planlama."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Korelasyondan Nedenselliğe (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Causal LA",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Korelasyondan Nedenselliğe (Causal LA)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Etkili müdahale tasarımı"
+                  }
+                ],
+                "text": "Etkili müdahale tasarımı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Giriş düzenliliği ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "entropi",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), kronotip analizi, Sparse Multiple CCA, LIME ve nedensel çıkarım."
+                  }
+                ],
+                "text": "Giriş düzenliliği (entropi), kronotip analizi, Sparse Multiple CCA, LIME ve nedensel çıkarım."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Salt \"çok giriş yapmak başarıyla ilişkilidir\" bilgisinin ötesine geçip "
+                  },
+                  {
+                    "type": "text",
+                    "text": "gerçek neden-sonuç ilişkili",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " müdahale üretmek."
+                  }
+                ],
+                "text": "Salt \"çok giriş yapmak başarıyla ilişkilidir\" bilgisinin ötesine geçip gerçek neden-sonuç ilişkili müdahale üretmek."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "id": "8-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Fiziksel Uzaklık vs. Transaksiyonel Uzaklık:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Fiziksel uzaklık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " coğrafi mesafedir; "
+            },
+            {
+              "type": "text",
+              "text": "Transaksiyonel Uzaklık (TD)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise iletişimsel ve psikolojik boşluktur. Dolayısıyla kalabalık, tek yönlü bir yüz yüze amfi dersinde TD çok yüksek olabilirken; diyalog ve etkileşimi güçlü bir çevrimiçi derste TD çok düşük olabilir."
+            }
+          ],
+          "text": "Fiziksel Uzaklık vs. Transaksiyonel Uzaklık: Fiziksel uzaklık coğrafi mesafedir; Transaksiyonel Uzaklık (TD) ise iletişimsel ve psikolojik boşluktur. Dolayısıyla kalabalık, tek yönlü bir yüz yüze amfi dersinde TD çok yüksek olabilirken; diyalog ve etkileşimi güçlü bir çevrimiçi derste TD çok düşük olabilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretimsel Buradalıkta \"Kolaylaştırma\" vs. \"Doğrudan Öğretim\":",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Kolaylaştırma (Facilitation)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " topluluk içinde sosyal ve bilişsel etkileşimi canlı tutar; öğretmenin aşırı baskın olması katılımı düşürür. "
+            },
+            {
+              "type": "text",
+              "text": "Doğrudan öğretim (Direct Instruction)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise içerik doğruluğunu sağlamak, kavram yanılgılarını düzeltmek ve sınırları çizmek için uzmanlık liderliği sunmaktır."
+            }
+          ],
+          "text": "Öğretimsel Buradalıkta \"Kolaylaştırma\" vs. \"Doğrudan Öğretim\": Kolaylaştırma (Facilitation) topluluk içinde sosyal ve bilişsel etkileşimi canlı tutar; öğretmenin aşırı baskın olması katılımı düşürür. Doğrudan öğretim (Direct Instruction) ise içerik doğruluğunu sağlamak, kavram yanılgılarını düzeltmek ve sınırları çizmek için uzmanlık liderliği sunmaktır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bağlamsız Öğrenme Analitikleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "BLA Eleştirisi",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") vs. Öğrenme Tasarımı Temelli LA:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Mevcut LMS analitiklerinin çoğu yalnızca "
+            },
+            {
+              "type": "text",
+              "text": "öğrenme ürünlerini",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (notlar, tıklama sayıları, tamamlanma oranları) izleyen davranışçı/bilişselci bir eğilim ("
+            },
+            {
+              "type": "text",
+              "text": "BLA",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") taşır. Oysa "
+            },
+            {
+              "type": "text",
+              "text": "nasıl",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " öğrenildiğini anlamak için analitik verilerin mutlaka "
+            },
+            {
+              "type": "text",
+              "text": "Öğrenme Tasarımı (LD)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " bağlamıyla yorumlanması gerekir."
+            }
+          ],
+          "text": "Bağlamsız Öğrenme Analitikleri (BLA Eleştirisi) vs. Öğrenme Tasarımı Temelli LA: Mevcut LMS analitiklerinin çoğu yalnızca öğrenme ürünlerini (notlar, tıklama sayıları, tamamlanma oranları) izleyen davranışçı/bilişselci bir eğilim (BLA) taşır. Oysa nasıl öğrenildiğini anlamak için analitik verilerin mutlaka Öğrenme Tasarımı (LD) bağlamıyla yorumlanması gerekir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Korelasyon vs. Nedensellik (LA Müdahalelerinde):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir öğrencinin LMS'e düzenli girmesi ("
+            },
+            {
+              "type": "text",
+              "text": "login regularity",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ile not ortalaması arasında güçlü korelasyon bulunabilir; ancak korelasyon tek başına müdahalenin işe yarayacağını kanıtlamaz. Etkili müdahale için açıklanabilirlik (LIME) ve "
+            },
+            {
+              "type": "text",
+              "text": "nedensel çıkarım",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " modelleri gerekir."
+            }
+          ],
+          "text": "Korelasyon vs. Nedensellik (LA Müdahalelerinde): Bir öğrencinin LMS'e düzenli girmesi (login regularity) ile not ortalaması arasında güçlü korelasyon bulunabilir; ancak korelasyon tek başına müdahalenin işe yarayacağını kanıtlamaz. Etkili müdahale için açıklanabilirlik (LIME) ve nedensel çıkarım modelleri gerekir."
+        }
+      ]
+    },
+    {
+      "id": "8-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (CoI + TD ile Çevrimiçi Tartışma Tasarımı):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretim üyesi ilk hafta tartışmayı nasıl kolaylaştıracağını bizzat modeller ("
+            },
+            {
+              "type": "text",
+              "text": "Öğretimsel Buradalık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), sonraki haftalarda tartışma liderliğini öğrencilere devreder. Tartışmaya gerçek bir ikilemle başlar ("
+            },
+            {
+              "type": "text",
+              "text": "Tetikleyici Olay",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), kaynak araştırması yaptırır ("
+            },
+            {
+              "type": "text",
+              "text": "Keşfetme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), fikirleri sentezletir ("
+            },
+            {
+              "type": "text",
+              "text": "Bütünleştirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve somut bir çözüm/tasarım ürettirir ("
+            },
+            {
+              "type": "text",
+              "text": "Çözümleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "). Bu süreçte katılımcıların birbirine isimleriyle hitap edip \"biz/bizim\" zamirlerini kullanması ("
+            },
+            {
+              "type": "text",
+              "text": "Sosyal Buradalık – Grup Uyumu",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") algılanan transaksiyonel uzaklığı düşürür."
+            }
+          ],
+          "text": "Senaryo 1 (CoI + TD ile Çevrimiçi Tartışma Tasarımı): Öğretim üyesi ilk hafta tartışmayı nasıl kolaylaştıracağını bizzat modeller (Öğretimsel Buradalık), sonraki haftalarda tartışma liderliğini öğrencilere devreder. Tartışmaya gerçek bir ikilemle başlar (Tetikleyici Olay), kaynak araştırması yaptırır (Keşfetme), fikirleri sentezletir (Bütünleştirme) ve somut bir çözüm/tasarım ürettirir (Çözümleme). Bu süreçte katılımcıların birbirine isimleriyle hitap edip \"biz/bizim\" zamirlerini kullanması (Sosyal Buradalık – Grup Uyumu) algılanan transaksiyonel uzaklığı düşürür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Biçimlendirici LMS Analitiğiyle Ders İyileştirme):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir çevrimiçi bilgisayar bilimleri dersinde Canvas quizlerinin madde düzeyinde güçlük, ayırt edicilik ve çeldirici analizleri yapılır. Öğrencilerin belirli bir konuda eşik değerin altında kaldığı ve bir sorunun çeldiricisinin belirsiz olduğu saptanır. Öğretim elemanı konuyu yeniden işler, hedefli dönüt paylaşır, tekrar denemeyi teşvik eder ve belirsiz soruyu düzeltir; bu döngü dönem sonu ortalamalarını artırır."
+            }
+          ],
+          "text": "Senaryo 2 (Biçimlendirici LMS Analitiğiyle Ders İyileştirme): Bir çevrimiçi bilgisayar bilimleri dersinde Canvas quizlerinin madde düzeyinde güçlük, ayırt edicilik ve çeldirici analizleri yapılır. Öğrencilerin belirli bir konuda eşik değerin altında kaldığı ve bir sorunun çeldiricisinin belirsiz olduğu saptanır. Öğretim elemanı konuyu yeniden işler, hedefli dönüt paylaşır, tekrar denemeyi teşvik eder ve belirsiz soruyu düzeltir; bu döngü dönem sonu ortalamalarını artırır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 3 (Dönem Ortasında Risk Altındaki Öğrenciyi Yakalama):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Brightspace/Moodle loglarından (katılım, giriş düzeni, ödev teslim süresi, erteleme eğilimi) ağaç tabanlı algoritmalarla (Random Forest, Decision Tree, XGBoost) dönem bitmeden (%10–%50 ilerleme düzeylerinde) risk grubu belirlenir ve akademik destek müdahalesi erken başlatılır."
+            }
+          ],
+          "text": "Senaryo 3 (Dönem Ortasında Risk Altındaki Öğrenciyi Yakalama): Brightspace/Moodle loglarından (katılım, giriş düzeni, ödev teslim süresi, erteleme eğilimi) ağaç tabanlı algoritmalarla (Random Forest, Decision Tree, XGBoost) dönem bitmeden (%10–%50 ilerleme düzeylerinde) risk grubu belirlenir ve akademik destek müdahalesi erken başlatılır."
+        }
+      ]
+    },
+    {
+      "id": "8-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " CoI'deki "
+            },
+            {
+              "type": "text",
+              "text": "Sosyal Buradalık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve işbirlikli anlam inşası doğrudan Vygotsky'nin "
+            },
+            {
+              "type": "text",
+              "text": "Sosyokültürel Kuramı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "na (Ünite 2.1); LMS'teki erteleme ve düzenli çalışma göstergeleri ise Ünite 2.3'teki "
+            },
+            {
+              "type": "text",
+              "text": "öz-düzenleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "güdülenme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kuramlarına bağlanır."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): CoI'deki Sosyal Buradalık ve işbirlikli anlam inşası doğrudan Vygotsky'nin Sosyokültürel Kuramına (Ünite 2.1); LMS'teki erteleme ve düzenli çalışma göstergeleri ise Ünite 2.3'teki öz-düzenleme ve güdülenme kuramlarına bağlanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "ÖYT ve Çağdaş Modeller (Modül 4):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " CoI'nin 4 aşamalı pratik sorgulaması, Ünite 4.1'deki "
+            },
+            {
+              "type": "text",
+              "text": "Araştırma–İnceleme stratejisi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve Ünite 4.2'deki "
+            },
+            {
+              "type": "text",
+              "text": "Ters Yüz Sınıf / PBL",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " modelleriyle birebir örtüşür."
+            }
+          ],
+          "text": "ÖYT ve Çağdaş Modeller (Modül 4): CoI'nin 4 aşamalı pratik sorgulaması, Ünite 4.1'deki Araştırma–İnceleme stratejisi ve Ünite 4.2'deki Ters Yüz Sınıf / PBL modelleriyle birebir örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Modül 5):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " LMS analitiklerinde kullanılan madde güçlüğü, ayırt edicilik ve çeldirici analizi doğrudan Ünite 5.2'deki "
+            },
+            {
+              "type": "text",
+              "text": "madde analizi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkelerinin dijital otomasyonudur."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (Modül 5): LMS analitiklerinde kullanılan madde güçlüğü, ayırt edicilik ve çeldirici analizi doğrudan Ünite 5.2'deki madde analizi ilkelerinin dijital otomasyonudur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Teknoloji Entegrasyonu (Ünite 8.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " CoI ve TD çerçeveleri, çevrimiçi ortamda yalnızca "
+            },
+            {
+              "type": "text",
+              "text": "Pasif–Yerine Koyma (PR)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yerine etkileşimli ve yaratıcı ("
+            },
+            {
+              "type": "text",
+              "text": "IC",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") öğrenme toplulukları kurmayı hedefler."
+            }
+          ],
+          "text": "Teknoloji Entegrasyonu (Ünite 8.1): CoI ve TD çerçeveleri, çevrimiçi ortamda yalnızca Pasif–Yerine Koyma (PR) yerine etkileşimli ve yaratıcı (IC) öğrenme toplulukları kurmayı hedefler."
+        }
+      ]
+    },
+    {
+      "id": "8-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+            }
+          ],
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "The Theory and Practice of Online Learning, second edition (Athabasca University Press)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (T. Anderson: CoI modeli, Garrison, Anderson & Archer 2000/2001)"
+            }
+          ],
+          "text": "The Theory and Practice of Online Learning, second edition (Athabasca University Press) (T. Anderson: CoI modeli, Garrison, Anderson & Archer 2000/2001)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Teaching in Blended Learning Environments",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Vaughan vd., 2013: harmanlanmış öğrenme, kolaylaştırma vs. doğrudan öğretim)"
+            }
+          ],
+          "text": "Teaching in Blended Learning Environments (Vaughan vd., 2013: harmanlanmış öğrenme, kolaylaştırma vs. doğrudan öğretim)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Online and Blended Communities of Inquiry (AVESİS)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Akyol, Garrison & Özden, 2009: çevrimiçi vs. harmanlanmış CoI karşılaştırması)"
+            }
+          ],
+          "text": "Online and Blended Communities of Inquiry (AVESİS) (Akyol, Garrison & Özden, 2009: çevrimiçi vs. harmanlanmış CoI karşılaştırması)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Distance and Presence in Interdisciplinary Online Learning",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " & "
+            },
+            {
+              "type": "text",
+              "text": "Student Engagement, Community of Inquiry, and Transactional Distance (ERIC)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Moore TD: diyalog, yapı, özerklik)"
+            }
+          ],
+          "text": "Distance and Presence in Interdisciplinary Online Learning & Student Engagement, Community of Inquiry, and Transactional Distance (ERIC) (Moore TD: diyalog, yapı, özerklik)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Learning Design and Learning Analytics to Improve Higher Education (ERIC)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Jayashanka vd.: 55 yayınlık sistematik derleme, LD–LA sinerjisi, mikro/mezo/makro düzeyler)"
+            }
+          ],
+          "text": "Learning Design and Learning Analytics to Improve Higher Education (ERIC) (Jayashanka vd.: 55 yayınlık sistematik derleme, LD–LA sinerjisi, mikro/mezo/makro düzeyler)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Learning Analytics for Assessment Design and Pedagogical Decision-Making (IntechOpen)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Canvas VLE quiz madde analizi)"
+            }
+          ],
+          "text": "Learning Analytics for Assessment Design and Pedagogical Decision-Making (IntechOpen) (Canvas VLE quiz madde analizi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Identifying Critical LMS Features for Predicting At-risk Students (arXiv)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (ağaç tabanlı algoritmalarla erken risk tespiti)"
+            }
+          ],
+          "text": "Identifying Critical LMS Features for Predicting At-risk Students (arXiv) (ağaç tabanlı algoritmalarla erken risk tespiti)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Student-centric Model of LMS Activity and Academic Performance: from Correlation to Causation (arXiv)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (giriş düzenliliği, kronotip, LIME, nedensel çıkarım)"
+            }
+          ],
+          "text": "Student-centric Model of LMS Activity and Academic Performance: from Correlation to Causation (arXiv) (giriş düzenliliği, kronotip, LIME, nedensel çıkarım)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "EVA-LA: An Explainable Value-Added Learning Analytics Framework",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " & "
+            },
+            {
+              "type": "text",
+              "text": "Pedagogical Design: Bridging Learning Theory and Learning Analytics (CJLT)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (Elastic Net, Bi-Lens açıklayıcı ve BLA eleştirisi)"
+            }
+          ],
+          "text": "EVA-LA: An Explainable Value-Added Learning Analytics Framework & Pedagogical Design: Bridging Learning Theory and Learning Analytics (CJLT) (Elastic Net, Bi-Lens açıklayıcı ve BLA eleştirisi)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitimde bilimsel araştırma desenleri (Nicel, Nitel ve Karma Yöntemler – Creswell) müfredatın 20. ve son ünitesi olan "
+            },
+            {
+              "type": "text",
+              "text": "Ünite 8.3",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "'te ele alınacaktır."
+            }
+          ],
+          "text": "Kapsam Notu: Eğitimde bilimsel araştırma desenleri (Nicel, Nitel ve Karma Yöntemler – Creswell) müfredatın 20. ve son ünitesi olan Ünite 8.3'te ele alınacaktır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "8.2-g-1",
+      "tr": "Transaksiyonel Uzaklık",
+      "en": "Transactional Distance – TD, Moore, 1993/2013",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Uzaktan (veya yüz yüze) eğitimde öğretmen ile öğrenen arasındaki fiziksel mesafeden öte "
+        },
+        {
+          "type": "text",
+          "text": "psikolojik ve iletişimsel boşluktur",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ". Üç temel değişken tarafından belirlenir: "
+        },
+        {
+          "type": "text",
+          "text": "Diyalog (Dialogue)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Yapı (Structure)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Öğrenen Özerkliği (Learner Autonomy)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Uzaktan (veya yüz yüze) eğitimde öğretmen ile öğrenen arasındaki fiziksel mesafeden öte psikolojik ve iletişimsel boşluktur. Üç temel değişken tarafından belirlenir: Diyalog (Dialogue), Yapı (Structure) ve Öğrenen Özerkliği (Learner Autonomy).",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "T"
+    },
+    {
+      "id": "8.2-g-2",
+      "tr": "Sorgulama Topluluğu Modeli",
+      "en": "Community of Inquiry – CoI, Garrison, Anderson & Archer, 2000",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İşbirlikli yapılandırmacı ("
+        },
+        {
+          "type": "text",
+          "text": "collaborative constructivist",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") öğrenme deneyiminin üç karşılıklı ve dinamik buradalık öğesinin kesişiminde doğduğunu savunan çevrimiçi/harmanlanmış öğrenme çerçevesidir: "
+        },
+        {
+          "type": "text",
+          "text": "Bilişsel Buradalık, Sosyal Buradalık ve Öğretimsel Buradalık",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "İşbirlikli yapılandırmacı (collaborative constructivist) öğrenme deneyiminin üç karşılıklı ve dinamik buradalık öğesinin kesişiminde doğduğunu savunan çevrimiçi/harmanlanmış öğrenme çerçevesidir: Bilişsel Buradalık, Sosyal Buradalık ve Öğretimsel Buradalık.",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "S"
+    },
+    {
+      "id": "8.2-g-3",
+      "tr": "Bilişsel Buradalık",
+      "en": "Cognitive Presence",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Katılımcıların sürdürülebilir iletişim ve yansıtma yoluyla anlam yapılandırma ve doğrulama düzeyidir. Pratik sorgulama modelinin 4 evresiyle işler: "
+        },
+        {
+          "type": "text",
+          "text": "Tetikleyici Olay (Triggering Event) → Keşfetme (Exploration) → Bütünleştirme (Integration) → Çözümleme (Resolution)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Katılımcıların sürdürülebilir iletişim ve yansıtma yoluyla anlam yapılandırma ve doğrulama düzeyidir. Pratik sorgulama modelinin 4 evresiyle işler: Tetikleyici Olay (Triggering Event) → Keşfetme (Exploration) → Bütünleştirme (Integration) → Çözümleme (Resolution).",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "B"
+    },
+    {
+      "id": "8.2-g-4",
+      "tr": "Sosyal Buradalık",
+      "en": "Social Presence",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenenlerin kendilerini gerçek bir insan olarak topluluğa sosyal ve duyuşsal biçimde yansıtma, güven ortamında amaçlı iletişim kurma ve grup bağlılığı geliştirme yeteneğidir. Üç kategorisi: "
+        },
+        {
+          "type": "text",
+          "text": "Duyuşsal İfade (Affective Expression), Açık İletişim (Open Communication)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Grup Uyumu/Bağlılığı (Group Cohesion)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Öğrenenlerin kendilerini gerçek bir insan olarak topluluğa sosyal ve duyuşsal biçimde yansıtma, güven ortamında amaçlı iletişim kurma ve grup bağlılığı geliştirme yeteneğidir. Üç kategorisi: Duyuşsal İfade (Affective Expression), Açık İletişim (Open Communication) ve Grup Uyumu/Bağlılığı (Group Cohesion).",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "S"
+    },
+    {
+      "id": "8.2-g-5",
+      "tr": "Öğretimsel Buradalık",
+      "en": "Teaching Presence",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bilişsel ve sosyal süreçlerin kişisel açıdan anlamlı çıktılara yönelmesi için yürütülen "
+        },
+        {
+          "type": "text",
+          "text": "Tasarım ve Organizasyon (Design & Organization)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Kolaylaştırma (Facilitation)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Doğrudan Öğretim (Direct Instruction)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " etkinlikleridir."
+        }
+      ],
+      "definitionText": "Bilişsel ve sosyal süreçlerin kişisel açıdan anlamlı çıktılara yönelmesi için yürütülen Tasarım ve Organizasyon (Design & Organization), Kolaylaştırma (Facilitation) ve Doğrudan Öğretim (Direct Instruction) etkinlikleridir.",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "Ö"
+    },
+    {
+      "id": "8.2-g-6",
+      "tr": "Harmanlanmış Öğrenme",
+      "en": "Blended Learning",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yüz yüze etkileşim ile çevrimiçi eşzamanlı/eşzamansız öğrenme etkinliklerinin bilinçli bir pedagojik tasarımla bütünleştirildiği modeldir."
+        }
+      ],
+      "definitionText": "Yüz yüze etkileşim ile çevrimiçi eşzamanlı/eşzamansız öğrenme etkinliklerinin bilinçli bir pedagojik tasarımla bütünleştirildiği modeldir.",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "H"
+    },
+    {
+      "id": "8.2-g-7",
+      "tr": "Öğrenme Analitikleri",
+      "en": "Learning Analytics – LA",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenmeyi ve öğrenmenin gerçekleştiği ortamları iyileştirmek amacıyla öğrenenler ve bağlamları hakkında veri toplama, analiz etme ve yorumlama sürecidir."
+        }
+      ],
+      "definitionText": "Öğrenmeyi ve öğrenmenin gerçekleştiği ortamları iyileştirmek amacıyla öğrenenler ve bağlamları hakkında veri toplama, analiz etme ve yorumlama sürecidir.",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "Ö"
+    },
+    {
+      "id": "8.2-g-8",
+      "tr": "Öğrenme Tasarımı – Öğrenme Analitikleri Sinerjisi",
+      "en": "LD–LA Synergy",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ham LMS (Canvas, Moodle, Blackboard, Brightspace) etkileşim loglarının tek başına bağlamsız kalmaması için pedagojik tasarım ve hedefler ışığında yorumlanmasıdır."
+        }
+      ],
+      "definitionText": "Ham LMS (Canvas, Moodle, Blackboard, Brightspace) etkileşim loglarının tek başına bağlamsız kalmaması için pedagojik tasarım ve hedefler ışığında yorumlanmasıdır.",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "Ö"
+    },
+    {
+      "id": "8.2-g-9",
+      "tr": "Açıklanabilir Katma Değerli Öğrenme Analitikleri",
+      "en": "EVA-LA",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrencinin önceki hazırbulunuşluk temelini net öğrenme kazanımından ayırarak ("
+        },
+        {
+          "type": "text",
+          "text": "Elastic Net",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " vb.) ve çok düzeyli açıklayıcılarla ("
+        },
+        {
+          "type": "text",
+          "text": "Bi-Lens",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") adil büyüme ölçümü yapmayı hedefleyen analitik çerçevedir."
+        }
+      ],
+      "definitionText": "Öğrencinin önceki hazırbulunuşluk temelini net öğrenme kazanımından ayırarak (Elastic Net vb.) ve çok düzeyli açıklayıcılarla (Bi-Lens) adil büyüme ölçümü yapmayı hedefleyen analitik çerçevedir.",
+      "unitId": "8.2",
+      "unitTitle": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+      "domainId": "8",
+      "letter": "A"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Fiziksel Uzaklık vs. Transaksiyonel Uzaklık",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Fiziksel uzaklık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " coğrafi mesafedir; "
+        },
+        {
+          "type": "text",
+          "text": "Transaksiyonel Uzaklık (TD)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise iletişimsel ve psikolojik boşluktur. Dolayısıyla kalabalık, tek yönlü bir yüz yüze amfi dersinde TD çok yüksek olabilirken; diyalog ve etkileşimi güçlü bir çevrimiçi derste TD çok düşük olabilir."
+        }
+      ],
+      "text": "Fiziksel uzaklık coğrafi mesafedir; Transaksiyonel Uzaklık (TD) ise iletişimsel ve psikolojik boşluktur. Dolayısıyla kalabalık, tek yönlü bir yüz yüze amfi dersinde TD çok yüksek olabilirken; diyalog ve etkileşimi güçlü bir çevrimiçi derste TD çok düşük olabilir."
+    },
+    {
+      "label": "Öğretimsel Buradalıkta \"Kolaylaştırma\" vs. \"Doğrudan Öğretim\"",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kolaylaştırma (Facilitation)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " topluluk içinde sosyal ve bilişsel etkileşimi canlı tutar; öğretmenin aşırı baskın olması katılımı düşürür. "
+        },
+        {
+          "type": "text",
+          "text": "Doğrudan öğretim (Direct Instruction)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise içerik doğruluğunu sağlamak, kavram yanılgılarını düzeltmek ve sınırları çizmek için uzmanlık liderliği sunmaktır."
+        }
+      ],
+      "text": "Kolaylaştırma (Facilitation) topluluk içinde sosyal ve bilişsel etkileşimi canlı tutar; öğretmenin aşırı baskın olması katılımı düşürür. Doğrudan öğretim (Direct Instruction) ise içerik doğruluğunu sağlamak, kavram yanılgılarını düzeltmek ve sınırları çizmek için uzmanlık liderliği sunmaktır."
+    },
+    {
+      "label": "Bağlamsız Öğrenme Analitikleri (BLA Eleştirisi) vs. Öğrenme Tasarımı Temelli LA",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mevcut LMS analitiklerinin çoğu yalnızca "
+        },
+        {
+          "type": "text",
+          "text": "öğrenme ürünlerini",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (notlar, tıklama sayıları, tamamlanma oranları) izleyen davranışçı/bilişselci bir eğilim ("
+        },
+        {
+          "type": "text",
+          "text": "BLA",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") taşır. Oysa "
+        },
+        {
+          "type": "text",
+          "text": "nasıl",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " öğrenildiğini anlamak için analitik verilerin mutlaka "
+        },
+        {
+          "type": "text",
+          "text": "Öğrenme Tasarımı (LD)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " bağlamıyla yorumlanması gerekir."
+        }
+      ],
+      "text": "Mevcut LMS analitiklerinin çoğu yalnızca öğrenme ürünlerini (notlar, tıklama sayıları, tamamlanma oranları) izleyen davranışçı/bilişselci bir eğilim (BLA) taşır. Oysa nasıl öğrenildiğini anlamak için analitik verilerin mutlaka Öğrenme Tasarımı (LD) bağlamıyla yorumlanması gerekir."
+    },
+    {
+      "label": "Korelasyon vs. Nedensellik (LA Müdahalelerinde)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir öğrencinin LMS'e düzenli girmesi ("
+        },
+        {
+          "type": "text",
+          "text": "login regularity",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ile not ortalaması arasında güçlü korelasyon bulunabilir; ancak korelasyon tek başına müdahalenin işe yarayacağını kanıtlamaz. Etkili müdahale için açıklanabilirlik (LIME) ve "
+        },
+        {
+          "type": "text",
+          "text": "nedensel çıkarım",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " modelleri gerekir."
+        }
+      ],
+      "text": "Bir öğrencinin LMS'e düzenli girmesi (login regularity) ile not ortalaması arasında güçlü korelasyon bulunabilir; ancak korelasyon tek başına müdahalenin işe yarayacağını kanıtlamaz. Etkili müdahale için açıklanabilirlik (LIME) ve nedensel çıkarım modelleri gerekir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (CoI + TD ile Çevrimiçi Tartışma Tasarımı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretim üyesi ilk hafta tartışmayı nasıl kolaylaştıracağını bizzat modeller ("
+        },
+        {
+          "type": "text",
+          "text": "Öğretimsel Buradalık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), sonraki haftalarda tartışma liderliğini öğrencilere devreder. Tartışmaya gerçek bir ikilemle başlar ("
+        },
+        {
+          "type": "text",
+          "text": "Tetikleyici Olay",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), kaynak araştırması yaptırır ("
+        },
+        {
+          "type": "text",
+          "text": "Keşfetme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), fikirleri sentezletir ("
+        },
+        {
+          "type": "text",
+          "text": "Bütünleştirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve somut bir çözüm/tasarım ürettirir ("
+        },
+        {
+          "type": "text",
+          "text": "Çözümleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "). Bu süreçte katılımcıların birbirine isimleriyle hitap edip \"biz/bizim\" zamirlerini kullanması ("
+        },
+        {
+          "type": "text",
+          "text": "Sosyal Buradalık – Grup Uyumu",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") algılanan transaksiyonel uzaklığı düşürür."
+        }
+      ],
+      "text": "Öğretim üyesi ilk hafta tartışmayı nasıl kolaylaştıracağını bizzat modeller (Öğretimsel Buradalık), sonraki haftalarda tartışma liderliğini öğrencilere devreder. Tartışmaya gerçek bir ikilemle başlar (Tetikleyici Olay), kaynak araştırması yaptırır (Keşfetme), fikirleri sentezletir (Bütünleştirme) ve somut bir çözüm/tasarım ürettirir (Çözümleme). Bu süreçte katılımcıların birbirine isimleriyle hitap edip \"biz/bizim\" zamirlerini kullanması (Sosyal Buradalık – Grup Uyumu) algılanan transaksiyonel uzaklığı düşürür."
+    },
+    {
+      "label": "Senaryo 2 (Biçimlendirici LMS Analitiğiyle Ders İyileştirme)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir çevrimiçi bilgisayar bilimleri dersinde Canvas quizlerinin madde düzeyinde güçlük, ayırt edicilik ve çeldirici analizleri yapılır. Öğrencilerin belirli bir konuda eşik değerin altında kaldığı ve bir sorunun çeldiricisinin belirsiz olduğu saptanır. Öğretim elemanı konuyu yeniden işler, hedefli dönüt paylaşır, tekrar denemeyi teşvik eder ve belirsiz soruyu düzeltir; bu döngü dönem sonu ortalamalarını artırır."
+        }
+      ],
+      "text": "Bir çevrimiçi bilgisayar bilimleri dersinde Canvas quizlerinin madde düzeyinde güçlük, ayırt edicilik ve çeldirici analizleri yapılır. Öğrencilerin belirli bir konuda eşik değerin altında kaldığı ve bir sorunun çeldiricisinin belirsiz olduğu saptanır. Öğretim elemanı konuyu yeniden işler, hedefli dönüt paylaşır, tekrar denemeyi teşvik eder ve belirsiz soruyu düzeltir; bu döngü dönem sonu ortalamalarını artırır."
+    },
+    {
+      "label": "Senaryo 3 (Dönem Ortasında Risk Altındaki Öğrenciyi Yakalama)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Brightspace/Moodle loglarından (katılım, giriş düzeni, ödev teslim süresi, erteleme eğilimi) ağaç tabanlı algoritmalarla (Random Forest, Decision Tree, XGBoost) dönem bitmeden (%10–%50 ilerleme düzeylerinde) risk grubu belirlenir ve akademik destek müdahalesi erken başlatılır."
+        }
+      ],
+      "text": "Brightspace/Moodle loglarından (katılım, giriş düzeni, ödev teslim süresi, erteleme eğilimi) ağaç tabanlı algoritmalarla (Random Forest, Decision Tree, XGBoost) dönem bitmeden (%10–%50 ilerleme düzeylerinde) risk grubu belirlenir ve akademik destek müdahalesi erken başlatılır."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "CoI'deki "
+        },
+        {
+          "type": "text",
+          "text": "Sosyal Buradalık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve işbirlikli anlam inşası doğrudan Vygotsky'nin "
+        },
+        {
+          "type": "text",
+          "text": "Sosyokültürel Kuramı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "na (Ünite 2.1); LMS'teki erteleme ve düzenli çalışma göstergeleri ise Ünite 2.3'teki "
+        },
+        {
+          "type": "text",
+          "text": "öz-düzenleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "güdülenme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " kuramlarına bağlanır."
+        }
+      ],
+      "text": "CoI'deki Sosyal Buradalık ve işbirlikli anlam inşası doğrudan Vygotsky'nin Sosyokültürel Kuramına (Ünite 2.1); LMS'teki erteleme ve düzenli çalışma göstergeleri ise Ünite 2.3'teki öz-düzenleme ve güdülenme kuramlarına bağlanır.",
+      "linkedUnitIds": [
+        "2.1",
+        "2.3"
+      ]
+    },
+    {
+      "label": "ÖYT ve Çağdaş Modeller (Modül 4)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "CoI'nin 4 aşamalı pratik sorgulaması, Ünite 4.1'deki "
+        },
+        {
+          "type": "text",
+          "text": "Araştırma–İnceleme stratejisi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve Ünite 4.2'deki "
+        },
+        {
+          "type": "text",
+          "text": "Ters Yüz Sınıf / PBL",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " modelleriyle birebir örtüşür."
+        }
+      ],
+      "text": "CoI'nin 4 aşamalı pratik sorgulaması, Ünite 4.1'deki Araştırma–İnceleme stratejisi ve Ünite 4.2'deki Ters Yüz Sınıf / PBL modelleriyle birebir örtüşür.",
+      "linkedUnitIds": [
+        "4.1",
+        "4.2"
+      ]
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (Modül 5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "LMS analitiklerinde kullanılan madde güçlüğü, ayırt edicilik ve çeldirici analizi doğrudan Ünite 5.2'deki "
+        },
+        {
+          "type": "text",
+          "text": "madde analizi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkelerinin dijital otomasyonudur."
+        }
+      ],
+      "text": "LMS analitiklerinde kullanılan madde güçlüğü, ayırt edicilik ve çeldirici analizi doğrudan Ünite 5.2'deki madde analizi ilkelerinin dijital otomasyonudur.",
+      "linkedUnitIds": [
+        "5.2"
+      ]
+    },
+    {
+      "label": "Teknoloji Entegrasyonu (Ünite 8.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "CoI ve TD çerçeveleri, çevrimiçi ortamda yalnızca "
+        },
+        {
+          "type": "text",
+          "text": "Pasif–Yerine Koyma (PR)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yerine etkileşimli ve yaratıcı ("
+        },
+        {
+          "type": "text",
+          "text": "IC",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") öğrenme toplulukları kurmayı hedefler."
+        }
+      ],
+      "text": "CoI ve TD çerçeveleri, çevrimiçi ortamda yalnızca Pasif–Yerine Koyma (PR) yerine etkileşimli ve yaratıcı (IC) öğrenme toplulukları kurmayı hedefler.",
+      "linkedUnitIds": [
+        "8.1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+        }
+      ],
+      "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "The Theory and Practice of Online Learning, second edition (Athabasca University Press)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (T. Anderson: CoI modeli, Garrison, Anderson & Archer 2000/2001)"
+        }
+      ],
+      "text": "The Theory and Practice of Online Learning, second edition (Athabasca University Press) (T. Anderson: CoI modeli, Garrison, Anderson & Archer 2000/2001)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Teaching in Blended Learning Environments",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Vaughan vd., 2013: harmanlanmış öğrenme, kolaylaştırma vs. doğrudan öğretim)"
+        }
+      ],
+      "text": "Teaching in Blended Learning Environments (Vaughan vd., 2013: harmanlanmış öğrenme, kolaylaştırma vs. doğrudan öğretim)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Online and Blended Communities of Inquiry (AVESİS)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Akyol, Garrison & Özden, 2009: çevrimiçi vs. harmanlanmış CoI karşılaştırması)"
+        }
+      ],
+      "text": "Online and Blended Communities of Inquiry (AVESİS) (Akyol, Garrison & Özden, 2009: çevrimiçi vs. harmanlanmış CoI karşılaştırması)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Distance and Presence in Interdisciplinary Online Learning",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " & "
+        },
+        {
+          "type": "text",
+          "text": "Student Engagement, Community of Inquiry, and Transactional Distance (ERIC)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Moore TD: diyalog, yapı, özerklik)"
+        }
+      ],
+      "text": "Distance and Presence in Interdisciplinary Online Learning & Student Engagement, Community of Inquiry, and Transactional Distance (ERIC) (Moore TD: diyalog, yapı, özerklik)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Learning Design and Learning Analytics to Improve Higher Education (ERIC)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Jayashanka vd.: 55 yayınlık sistematik derleme, LD–LA sinerjisi, mikro/mezo/makro düzeyler)"
+        }
+      ],
+      "text": "Learning Design and Learning Analytics to Improve Higher Education (ERIC) (Jayashanka vd.: 55 yayınlık sistematik derleme, LD–LA sinerjisi, mikro/mezo/makro düzeyler)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Learning Analytics for Assessment Design and Pedagogical Decision-Making (IntechOpen)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Canvas VLE quiz madde analizi)"
+        }
+      ],
+      "text": "Learning Analytics for Assessment Design and Pedagogical Decision-Making (IntechOpen) (Canvas VLE quiz madde analizi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Identifying Critical LMS Features for Predicting At-risk Students (arXiv)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (ağaç tabanlı algoritmalarla erken risk tespiti)"
+        }
+      ],
+      "text": "Identifying Critical LMS Features for Predicting At-risk Students (arXiv) (ağaç tabanlı algoritmalarla erken risk tespiti)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Student-centric Model of LMS Activity and Academic Performance: from Correlation to Causation (arXiv)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (giriş düzenliliği, kronotip, LIME, nedensel çıkarım)"
+        }
+      ],
+      "text": "Student-centric Model of LMS Activity and Academic Performance: from Correlation to Causation (arXiv) (giriş düzenliliği, kronotip, LIME, nedensel çıkarım)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "EVA-LA: An Explainable Value-Added Learning Analytics Framework",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " & "
+        },
+        {
+          "type": "text",
+          "text": "Pedagogical Design: Bridging Learning Theory and Learning Analytics (CJLT)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (Elastic Net, Bi-Lens açıklayıcı ve BLA eleştirisi)"
+        }
+      ],
+      "text": "EVA-LA: An Explainable Value-Added Learning Analytics Framework & Pedagogical Design: Bridging Learning Theory and Learning Analytics (CJLT) (Elastic Net, Bi-Lens açıklayıcı ve BLA eleştirisi)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Eğitimde bilimsel araştırma desenleri (Nicel, Nitel ve Karma Yöntemler – Creswell) müfredatın 20. ve son ünitesi olan "
+        },
+        {
+          "type": "text",
+          "text": "Ünite 8.3",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "'te ele alınacaktır."
+        }
+      ],
+      "text": "Kapsam Notu: Eğitimde bilimsel araştırma desenleri (Nicel, Nitel ve Karma Yöntemler – Creswell) müfredatın 20. ve son ünitesi olan Ünite 8.3'te ele alınacaktır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-8.2] Uzaktan Eğitim, CoI, Transaksiyonel Uzaklık ve Öğrenme Analitikleri.docx",
+    "title": "Kapalı Kameralardan Öğrenme Topluluğuna: Uzaktan Eğitim, CoI, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+    "wordCount": 2679,
+    "readingMinutes": 14,
+    "headingCount": 14,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-8-2-h-1",
+        "level": 2,
+        "text": "Kapalı Kameralar, Sessiz Sohbet Kutusu: Çevrimiçi Dersin Görünmeyen Krizi"
+      },
+      {
+        "id": "lesson-8-2-h-2",
+        "level": 2,
+        "text": "Sessizliği Kırmak: Transaksiyonel Uzaklık ve Sorgulama Topluluğu (CoI) ile Dersi Yeniden Kurmak"
+      },
+      {
+        "id": "lesson-8-2-h-3",
+        "level": 3,
+        "text": "Moore'un Üç Kaldıracı: Diyalog, Yapı ve Öğrenen Özerkliği"
+      },
+      {
+        "id": "lesson-8-2-h-4",
+        "level": 3,
+        "text": "Üç Buradalığın Kesişimi: Öğretimsel, Sosyal ve Bilişsel Mimarinin Kurulumu"
+      },
+      {
+        "id": "lesson-8-2-h-5",
+        "level": 3,
+        "text": "Harmanlanmış Öğrenmede Buradalık Dengesi ve Pratik Sorgulama Döngüsü"
+      },
+      {
+        "id": "lesson-8-2-h-6",
+        "level": 2,
+        "text": "Tıklamadan Müdahaleye: LMS Loglarıyla Veri Temelli Pedagojik Akış Kurmak"
+      },
+      {
+        "id": "lesson-8-2-h-7",
+        "level": 3,
+        "text": "Quiz Madde Analizinden Öğretim Revizyonuna: Biçimlendirici Analitik Döngüsü"
+      },
+      {
+        "id": "lesson-8-2-h-8",
+        "level": 3,
+        "text": "Dönem Bitmeden Riski Yakalamak: Ödev Teslimi, Giriş Düzenliliği ve Kronotip"
+      },
+      {
+        "id": "lesson-8-2-h-9",
+        "level": 3,
+        "text": "Mikro, Mezo ve Makro Düzeylerde Açıklanabilirlik ve Etik Tasarım (PPEDD)"
+      },
+      {
+        "id": "lesson-8-2-h-10",
+        "level": 2,
+        "text": "Mesafe Yanılsamaları ve Veri Tuzakları: Kuramsal ve Analitik Hesaplaşma"
+      },
+      {
+        "id": "lesson-8-2-h-11",
+        "level": 3,
+        "text": "Fiziksel Uzaklık Yanılgısı: Neden Amfi Dersi Çevrimiçi Dersten Daha \"Uzak\" Olabilir?"
+      },
+      {
+        "id": "lesson-8-2-h-12",
+        "level": 3,
+        "text": "Bağlamsız Davranışçı Analitik (BLA) Eleştirisi ve Tasarım Sinerjisi"
+      },
+      {
+        "id": "lesson-8-2-h-13",
+        "level": 3,
+        "text": "Korelasyon Nedensellik Değildir: Tahmin Modellerinden Nedensel Çıkarıma Geçiş"
+      },
+      {
+        "id": "lesson-8-2-h-14",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-2-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapalı Kameralar, Sessiz Sohbet Kutusu: Çevrimiçi Dersin Görünmeyen Krizi"
+          }
+        ],
+        "text": "Kapalı Kameralar, Sessiz Sohbet Kutusu: Çevrimiçi Dersin Görünmeyen Krizi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Salı akşamı saat 20.00'de açılan çevrimiçi bir lisans veya yükseköğretim dersini düşünün: Ekranda yirmi beş kare vardır, ancak öğretim üyesinin kamerası dışında hepsi siyahtır. Öğretim üyesi elli dakika boyunca slaytlarını tek yönlü olarak anlatır, arada \"Anlaşılmayan bir yer var mı?\" diye sorar, birkaç saniyelik ağır sessizliğin ardından sohbet kutusuna düşen tek bir \"Yok hocam\" mesajıyla devam eder. Dersin sonunda öğrenme yönetim sistemine (LMS) bir PDF ve on soruluk bir haftalık okuma özeti yüklenir; ancak iki hafta sonra sistem kayıtlarına bakıldığında öğrencilerin yarısının videoyu ilk beş dakikada kapattığı, tartışma forumunun bomboş kaldığı ve bazı öğrencilerin sisteme günlerdir hiç girmediği görülür."
+          }
+        ],
+        "text": "Salı akşamı saat 20.00'de açılan çevrimiçi bir lisans veya yükseköğretim dersini düşünün: Ekranda yirmi beş kare vardır, ancak öğretim üyesinin kamerası dışında hepsi siyahtır. Öğretim üyesi elli dakika boyunca slaytlarını tek yönlü olarak anlatır, arada \"Anlaşılmayan bir yer var mı?\" diye sorar, birkaç saniyelik ağır sessizliğin ardından sohbet kutusuna düşen tek bir \"Yok hocam\" mesajıyla devam eder. Dersin sonunda öğrenme yönetim sistemine (LMS) bir PDF ve on soruluk bir haftalık okuma özeti yüklenir; ancak iki hafta sonra sistem kayıtlarına bakıldığında öğrencilerin yarısının videoyu ilk beş dakikada kapattığı, tartışma forumunun bomboş kaldığı ve bazı öğrencilerin sisteme günlerdir hiç girmediği görülür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu tabloyla karşılaşan pek çok eğitimci sorunu teknik altyapıya, ekran yorgunluğuna ya da öğrencilerin ilgisizliğine bağlar. Oysa eğitim teknolojileri araştırmaları, meselenin kilometrelerce ötede oturmakla değil, öğretim tasarımının yarattığı "
+          },
+          {
+            "type": "text",
+            "text": "iletişimsel ve psikolojik boşlukla",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilgili olduğunu ortaya koyar. Yüz yüze bir dersin kalıbını olduğu gibi kameranın önüne taşımak, öğrenciyi pasif bir izleyiciye dönüştürür; üstelik dijital ortamda akran etkileşimi ve güven duygusu kendiliğinden oluşmadığı için katılımcılar kendilerini yalıtılmış hisseder. Öğretim materyalini ve canlı oturumu yalnızca bir içerik aktarım kanalı olarak değil, karşılıklı sorgulama, sosyal güven ve veri temelli erken müdahale üreten bir ekosistem olarak kurgulamadan kapalı kameraların arkasındaki sessizliği kırmak mümkün değildir."
+          }
+        ],
+        "text": "Bu tabloyla karşılaşan pek çok eğitimci sorunu teknik altyapıya, ekran yorgunluğuna ya da öğrencilerin ilgisizliğine bağlar. Oysa eğitim teknolojileri araştırmaları, meselenin kilometrelerce ötede oturmakla değil, öğretim tasarımının yarattığı iletişimsel ve psikolojik boşlukla ilgili olduğunu ortaya koyar. Yüz yüze bir dersin kalıbını olduğu gibi kameranın önüne taşımak, öğrenciyi pasif bir izleyiciye dönüştürür; üstelik dijital ortamda akran etkileşimi ve güven duygusu kendiliğinden oluşmadığı için katılımcılar kendilerini yalıtılmış hisseder. Öğretim materyalini ve canlı oturumu yalnızca bir içerik aktarım kanalı olarak değil, karşılıklı sorgulama, sosyal güven ve veri temelli erken müdahale üreten bir ekosistem olarak kurgulamadan kapalı kameraların arkasındaki sessizliği kırmak mümkün değildir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-2-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sessizliği Kırmak: Transaksiyonel Uzaklık ve Sorgulama Topluluğu (CoI) ile Dersi Yeniden Kurmak"
+          }
+        ],
+        "text": "Sessizliği Kırmak: Transaksiyonel Uzaklık ve Sorgulama Topluluğu (CoI) ile Dersi Yeniden Kurmak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapalı kameralar ve düşen katılımla felce uğrayan bu çevrimiçi dersi kurtarmak için iki temel kuramsal merceği birlikte kullanmak gerekir: Michael Moore'un Transaksiyonel Uzaklık Kuramı (Transactional Distance – TD, 1993) ile Garrison, Anderson ve Archer'ın Sorgulama Topluluğu Modeli (Community of Inquiry – CoI, 2000). İlk kuram öğretmen ile öğrenen arasındaki psikolojik ve iletişimsel kopukluğun hangi mekanizmalarla büyüyüp küçüldüğünü açıklarken; ikinci model bu boşluğu dolduracak anlamlı, işbirlikli ve yapılandırmacı öğrenme topluluğunun hangi üç sacayağı üzerine kurulacağını gösterir. Gökoğlu, Karaoğlan Yılmaz ve Yılmaz'ın 1.281 katılımcı üzerinde adım adım çoklu doğrusal regresyon (SMLR) ile yürüttükleri çalışma da öğrenci katılımını (davranışsal, duygusal ve bilişsel) yordamada transaksiyonel uzaklık ve Sorgulama Topluluğu algılarının belirleyici bir rol oynadığını doğrulamaktadır."
+          }
+        ],
+        "text": "Kapalı kameralar ve düşen katılımla felce uğrayan bu çevrimiçi dersi kurtarmak için iki temel kuramsal merceği birlikte kullanmak gerekir: Michael Moore'un Transaksiyonel Uzaklık Kuramı (Transactional Distance – TD, 1993) ile Garrison, Anderson ve Archer'ın Sorgulama Topluluğu Modeli (Community of Inquiry – CoI, 2000). İlk kuram öğretmen ile öğrenen arasındaki psikolojik ve iletişimsel kopukluğun hangi mekanizmalarla büyüyüp küçüldüğünü açıklarken; ikinci model bu boşluğu dolduracak anlamlı, işbirlikli ve yapılandırmacı öğrenme topluluğunun hangi üç sacayağı üzerine kurulacağını gösterir. Gökoğlu, Karaoğlan Yılmaz ve Yılmaz'ın 1.281 katılımcı üzerinde adım adım çoklu doğrusal regresyon (SMLR) ile yürüttükleri çalışma da öğrenci katılımını (davranışsal, duygusal ve bilişsel) yordamada transaksiyonel uzaklık ve Sorgulama Topluluğu algılarının belirleyici bir rol oynadığını doğrulamaktadır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Moore'un Üç Kaldıracı: Diyalog, Yapı ve Öğrenen Özerkliği"
+          }
+        ],
+        "text": "Moore'un Üç Kaldıracı: Diyalog, Yapı ve Öğrenen Özerkliği"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Moore'a göre uzaktan eğitimdeki asıl mesafe coğrafi değil, öğretmen ile öğrenen arasındaki "
+          },
+          {
+            "type": "text",
+            "text": "diyalog",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "program yapısı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "öğrenen özerkliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasındaki etkileşimden doğan pedagojik boşluktur; üstelik bu uzaklık Paul ve arkadaşlarının (2015) revize ettiği ölçekte (RSTD) "
+          },
+          {
+            "type": "text",
+            "text": "öğrenci–öğrenci",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "öğrenci–öğretmen",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "öğrenci–içerik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olmak üzere üç ayrı etkileşim düzeyinde yaşanır. Bu ders senaryosunda elli dakikalık kesintisiz sunum, diyaloğu sıfıra indirdiği için algılanan transaksiyonel uzaklığı en üst düzeye çıkarmıştır; çünkü Moore'un kuramında yapıcı etkileşim (diyalog) arttıkça transaksiyonel uzaklık azalır."
+          }
+        ],
+        "text": "Moore'a göre uzaktan eğitimdeki asıl mesafe coğrafi değil, öğretmen ile öğrenen arasındaki diyalog, program yapısı ve öğrenen özerkliği arasındaki etkileşimden doğan pedagojik boşluktur; üstelik bu uzaklık Paul ve arkadaşlarının (2015) revize ettiği ölçekte (RSTD) öğrenci–öğrenci, öğrenci–öğretmen ve öğrenci–içerik olmak üzere üç ayrı etkileşim düzeyinde yaşanır. Bu ders senaryosunda elli dakikalık kesintisiz sunum, diyaloğu sıfıra indirdiği için algılanan transaksiyonel uzaklığı en üst düzeye çıkarmıştır; çünkü Moore'un kuramında yapıcı etkileşim (diyalog) arttıkça transaksiyonel uzaklık azalır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dersi yeniden tasarlarken öğretim üyesi ilk olarak "
+          },
+          {
+            "type": "text",
+            "text": "diyalog",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kaldıracını devreye sokar: Canlı oturumları tek yönlü anlatımdan çıkarıp kısa kavram sunumlarının arasına yerleştirilmiş yapılandırılmış tartışmalara, anlık yoklamalara ve zamanında verilen biçimlendirici dönütlere böler. İkinci kaldıraç olan "
+          },
+          {
+            "type": "text",
+            "text": "yapı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", dersin neyi, nasıl ve ne zaman öğrenileceğine dair esnekliğini ifade eder. Katı ve tek tip bir ders akışı yerine öğrencilere seçmeli görev yolları, eşzamansız tartışma pencereleri ve farklı hızlarda ilerleyebilecekleri modüler materyaller sunulduğunda yapısal katılık kırılır."
+          }
+        ],
+        "text": "Dersi yeniden tasarlarken öğretim üyesi ilk olarak diyalog kaldıracını devreye sokar: Canlı oturumları tek yönlü anlatımdan çıkarıp kısa kavram sunumlarının arasına yerleştirilmiş yapılandırılmış tartışmalara, anlık yoklamalara ve zamanında verilen biçimlendirici dönütlere böler. İkinci kaldıraç olan yapı, dersin neyi, nasıl ve ne zaman öğrenileceğine dair esnekliğini ifade eder. Katı ve tek tip bir ders akışı yerine öğrencilere seçmeli görev yolları, eşzamansız tartışma pencereleri ve farklı hızlarda ilerleyebilecekleri modüler materyaller sunulduğunda yapısal katılık kırılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü kaldıraç olan "
+          },
+          {
+            "type": "text",
+            "text": "öğrenen özerkliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrencinin kendi öğrenme sürecini bağımsız biçimde yönetebilme kapasitesidir; ödevler üzerinde bağımsız ve seçime dayalı çalışma alanı açıldıkça özerklik artar ve algılanan transaksiyonel uzaklık düşer. Ancak burada kritik bir denge vardır: Hazırbulunuşluğu ve özerkliği henüz düşük olan öğrencilere hiçbir rehberlik vermeden tam serbestlik tanımak kopukluğu azaltmaz, tersine artırır. Bu nedenle başlangıç haftalarında yüksek diyalog ve esnek bir rehberlik iskelesi kurulup öğrenci yetkinleştikçe özerklik alanı genişletilmelidir."
+          }
+        ],
+        "text": "Üçüncü kaldıraç olan öğrenen özerkliği, öğrencinin kendi öğrenme sürecini bağımsız biçimde yönetebilme kapasitesidir; ödevler üzerinde bağımsız ve seçime dayalı çalışma alanı açıldıkça özerklik artar ve algılanan transaksiyonel uzaklık düşer. Ancak burada kritik bir denge vardır: Hazırbulunuşluğu ve özerkliği henüz düşük olan öğrencilere hiçbir rehberlik vermeden tam serbestlik tanımak kopukluğu azaltmaz, tersine artırır. Bu nedenle başlangıç haftalarında yüksek diyalog ve esnek bir rehberlik iskelesi kurulup öğrenci yetkinleştikçe özerklik alanı genişletilmelidir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üç Buradalığın Kesişimi: Öğretimsel, Sosyal ve Bilişsel Mimarinin Kurulumu"
+          }
+        ],
+        "text": "Üç Buradalığın Kesişimi: Öğretimsel, Sosyal ve Bilişsel Mimarinin Kurulumu"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Transaksiyonel uzaklığı düşürmek için kurulan iletişim kanallarının derin bir öğrenmeye dönüşmesi, Sorgulama Topluluğu (CoI) modelindeki üç dinamik öğenin — "
+          },
+          {
+            "type": "text",
+            "text": "öğretimsel buradalık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "sosyal buradalık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "bilişsel buradalık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " — eşzamanlı ve dengeli biçimde harekete geçirilmesine bağlıdır."
+          }
+        ],
+        "text": "Transaksiyonel uzaklığı düşürmek için kurulan iletişim kanallarının derin bir öğrenmeye dönüşmesi, Sorgulama Topluluğu (CoI) modelindeki üç dinamik öğenin — öğretimsel buradalık, sosyal buradalık ve bilişsel buradalık — eşzamanlı ve dengeli biçimde harekete geçirilmesine bağlıdır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sürecin merkezinde ve diğer iki buradalığın kesişiminde "
+          },
+          {
+            "type": "text",
+            "text": "öğretimsel buradalık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yer alır. Anderson, Rourke, Archer ve Garrison'ın tanımladığı üzere öğretimsel buradalık üç rolden oluşur: dersin önceden ve süreç içinde "
+          },
+          {
+            "type": "text",
+            "text": "tasarımı ve organizasyonu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", tartışma ve iklimin "
+          },
+          {
+            "type": "text",
+            "text": "kolaylaştırılması",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve konu uzmanlığıyla yürütülen "
+          },
+          {
+            "type": "text",
+            "text": "doğrudan öğretim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Kapalı kamera vakasındaki öğretim üyesi dersin tümünü doğrudan öğretim (slayt okuma) zannetmiş, kolaylaştırma boyutunu ise tamamen ihmal etmiştir. Oysa Vaughan ve arkadaşlarının vurguladığı gibi, kolaylaştırma sosyal ve bilişsel süreçler arasındaki örtüşmeleri yöneten en kritik etkinliktir; öğretim üyesi ilk hafta tartışmayı nasıl yönlendireceğini bizzat modellemeli, sonraki haftalarda tartışma liderliğini aşamalı olarak öğrencilere devretmeli ve aşırı baskın davranarak katılımı bastırmaktan kaçınmalıdır. Doğrudan öğretim ise yalnızca içerik doğruluğunu korumak, kavram yanılgılarını düzeltmek ve akademik sınırları çizmek için devreye girmelidir."
+          }
+        ],
+        "text": "Sürecin merkezinde ve diğer iki buradalığın kesişiminde öğretimsel buradalık yer alır. Anderson, Rourke, Archer ve Garrison'ın tanımladığı üzere öğretimsel buradalık üç rolden oluşur: dersin önceden ve süreç içinde tasarımı ve organizasyonu, tartışma ve iklimin kolaylaştırılması ve konu uzmanlığıyla yürütülen doğrudan öğretim. Kapalı kamera vakasındaki öğretim üyesi dersin tümünü doğrudan öğretim (slayt okuma) zannetmiş, kolaylaştırma boyutunu ise tamamen ihmal etmiştir. Oysa Vaughan ve arkadaşlarının vurguladığı gibi, kolaylaştırma sosyal ve bilişsel süreçler arasındaki örtüşmeleri yöneten en kritik etkinliktir; öğretim üyesi ilk hafta tartışmayı nasıl yönlendireceğini bizzat modellemeli, sonraki haftalarda tartışma liderliğini aşamalı olarak öğrencilere devretmeli ve aşırı baskın davranarak katılımı bastırmaktan kaçınmalıdır. Doğrudan öğretim ise yalnızca içerik doğruluğunu korumak, kavram yanılgılarını düzeltmek ve akademik sınırları çizmek için devreye girmelidir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci sütun olan "
+          },
+          {
+            "type": "text",
+            "text": "sosyal buradalık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrencilerin kendilerini ekrandaki birer isim veya siyah kare olarak değil, gerçek ve duygusal yönü olan birer insan olarak topluluğa yansıtabilmesi ve güven içinde iletişim kurabilmesidir. Üç alt kategorisi bulunur: "
+          },
+          {
+            "type": "text",
+            "text": "duyuşsal ifade",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "açık iletişim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "grup uyumu/bağlılığı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Öğrencinin fikir ayrılığını dile getiremediği, yanlış yapmaktan çekindiği bir ortamda eleştirel tartışma doğmaz. Bu nedenle yeniden tasarlanan derste öğretim üyesi ilk haftadan itibaren katılımcıların birbirine isimleriyle hitap etmesini, ortak projelerde \"biz/bizim\" dilinin kurulmasını teşvik eder; senkron (eşzamanlı) canlı oturumlarda küçük grup odaları, asenkron (eşzamansız) tartışma forumlarında ise akran geri bildirimi mekanizmaları kullanarak grup bağlılığını örer."
+          }
+        ],
+        "text": "İkinci sütun olan sosyal buradalık, öğrencilerin kendilerini ekrandaki birer isim veya siyah kare olarak değil, gerçek ve duygusal yönü olan birer insan olarak topluluğa yansıtabilmesi ve güven içinde iletişim kurabilmesidir. Üç alt kategorisi bulunur: duyuşsal ifade, açık iletişim ve grup uyumu/bağlılığı. Öğrencinin fikir ayrılığını dile getiremediği, yanlış yapmaktan çekindiği bir ortamda eleştirel tartışma doğmaz. Bu nedenle yeniden tasarlanan derste öğretim üyesi ilk haftadan itibaren katılımcıların birbirine isimleriyle hitap etmesini, ortak projelerde \"biz/bizim\" dilinin kurulmasını teşvik eder; senkron (eşzamanlı) canlı oturumlarda küçük grup odaları, asenkron (eşzamansız) tartışma forumlarında ise akran geri bildirimi mekanizmaları kullanarak grup bağlılığını örer."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü sütun olan "
+          },
+          {
+            "type": "text",
+            "text": "bilişsel buradalık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise sosyal güven ve öğretimsel rehberlik zemininde öğrencilerin sürdürülebilir yansıtma ve tartışma yoluyla anlam inşa etmesidir. Garrison ve arkadaşlarının "
+          },
+          {
+            "type": "text",
+            "text": "pratik sorgulama modeli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bu süreci dört ardışık evrede çalıştırır:"
+          }
+        ],
+        "text": "Üçüncü sütun olan bilişsel buradalık ise sosyal güven ve öğretimsel rehberlik zemininde öğrencilerin sürdürülebilir yansıtma ve tartışma yoluyla anlam inşa etmesidir. Garrison ve arkadaşlarının pratik sorgulama modeli bu süreci dört ardışık evrede çalıştırır:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tetikleyici olay:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretim üyesi haftaya düz bir tanım slaytıyla değil, öğrencide merak ve bilişsel çatışma uyandıran gerçek bir problem veya ikilemle başlar."
+              }
+            ],
+            "text": "Tetikleyici olay: Öğretim üyesi haftaya düz bir tanım slaytıyla değil, öğrencide merak ve bilişsel çatışma uyandıran gerçek bir problem veya ikilemle başlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Keşfetme:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenciler hem bireysel kaynak taraması yapar hem de forumda ve canlı oturumda farklı bakış açılarını paylaşarak bilgi toplar."
+              }
+            ],
+            "text": "Keşfetme: Öğrenciler hem bireysel kaynak taraması yapar hem de forumda ve canlı oturumda farklı bakış açılarını paylaşarak bilgi toplar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bütünleştirme:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Dağınık fikirler arasındaki ilişkiler kurulur, ortak bir kavramsal çerçeve ve sentez üretilir."
+              }
+            ],
+            "text": "Bütünleştirme: Dağınık fikirler arasındaki ilişkiler kurulur, ortak bir kavramsal çerçeve ve sentez üretilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çözümleme:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Üretilen sentez yeni bir vaka, tasarım veya uygulamada test edilerek doğrulanır."
+              }
+            ],
+            "text": "Çözümleme: Üretilen sentez yeni bir vaka, tasarım veya uygulamada test edilerek doğrulanır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu dört evre işletildiğinde öğrenci artık dersi pasifçe dinleyen bir izleyici değil, bilginin ortak kurucusu haline gelir."
+          }
+        ],
+        "text": "Bu dört evre işletildiğinde öğrenci artık dersi pasifçe dinleyen bir izleyici değil, bilginin ortak kurucusu haline gelir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Harmanlanmış Öğrenmede Buradalık Dengesi ve Pratik Sorgulama Döngüsü"
+          }
+        ],
+        "text": "Harmanlanmış Öğrenmede Buradalık Dengesi ve Pratik Sorgulama Döngüsü"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı ders tamamen çevrimiçi yerine yüz yüze oturumlarla desteklenen "
+          },
+          {
+            "type": "text",
+            "text": "harmanlanmış öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " biçiminde yürütülseydi dinamikler nasıl değişirdi? Akyol, Garrison ve Özden'in (2009) çevrimiçi ve harmanlanmış dersleri karşılaştırdığı araştırma, CoI çerçevesiyle tasarlandığında her iki ortamda da üç buradalığın başarıyla geliştiğini, ancak "
+          },
+          {
+            "type": "text",
+            "text": "sosyal ve bilişsel buradalık algısının harmanlanmış derste daha yüksek",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " çıktığını göstermektedir."
+          }
+        ],
+        "text": "Aynı ders tamamen çevrimiçi yerine yüz yüze oturumlarla desteklenen harmanlanmış öğrenme biçiminde yürütülseydi dinamikler nasıl değişirdi? Akyol, Garrison ve Özden'in (2009) çevrimiçi ve harmanlanmış dersleri karşılaştırdığı araştırma, CoI çerçevesiyle tasarlandığında her iki ortamda da üç buradalığın başarıyla geliştiğini, ancak sosyal ve bilişsel buradalık algısının harmanlanmış derste daha yüksek çıktığını göstermektedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dikkat çekici bir başka bulgu, pratik sorgulamanın evreleri arasındaki dağılımdır: Her iki formatta da tartışma panolarında en sık gözlenen evre "
+          },
+          {
+            "type": "text",
+            "text": "bütünleştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olmakla birlikte, harmanlanmış dersin çevrimiçi tartışma panosunda bütünleştirme daha yoğun gerçekleşirken "
+          },
+          {
+            "type": "text",
+            "text": "keşfetme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " evresi daha az yer tutmuştur; bunun nedeni öğrencilerin ilk keşif ve fikir alışverişini yüz yüze derste yapıp sentez aşamasını çevrimiçi ortama taşımasıdır. Ayrıca Vaughan ve arkadaşlarının uyardığı üzere, yüz yüze büyük bir sınıfta sosyal buradalığı kurmak sanıldığından daha zor olabilir; yüz yüze ve çevrimiçi bileşenlerin birbirinden kopuk iki ayrı ders gibi değil, aynı sorgulama topluluğunun kesintisiz devamı olarak örülmesi gerekir."
+          }
+        ],
+        "text": "Dikkat çekici bir başka bulgu, pratik sorgulamanın evreleri arasındaki dağılımdır: Her iki formatta da tartışma panolarında en sık gözlenen evre bütünleştirme olmakla birlikte, harmanlanmış dersin çevrimiçi tartışma panosunda bütünleştirme daha yoğun gerçekleşirken keşfetme evresi daha az yer tutmuştur; bunun nedeni öğrencilerin ilk keşif ve fikir alışverişini yüz yüze derste yapıp sentez aşamasını çevrimiçi ortama taşımasıdır. Ayrıca Vaughan ve arkadaşlarının uyardığı üzere, yüz yüze büyük bir sınıfta sosyal buradalığı kurmak sanıldığından daha zor olabilir; yüz yüze ve çevrimiçi bileşenlerin birbirinden kopuk iki ayrı ders gibi değil, aynı sorgulama topluluğunun kesintisiz devamı olarak örülmesi gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-2-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tıklamadan Müdahaleye: LMS Loglarıyla Veri Temelli Pedagojik Akış Kurmak"
+          }
+        ],
+        "text": "Tıklamadan Müdahaleye: LMS Loglarıyla Veri Temelli Pedagojik Akış Kurmak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Moore ve CoI ile yeniden tasarlanan çevrimiçi derste artık öğrenciler forumlara yazıyor, kısa testlere giriyor ve modül materyallerini açıyor. Ancak öğretim üyesi dönem ortasında hâlâ iki kritik sorunun yanıtını göremeyebilir: Öğrenciler gerçekten hangi kavramda takılıyor ve sessizce dersten kopmak üzere olan öğrenciler kimler? İşte Öğrenme Analitikleri (Learning Analytics – LA), öğrenmeyi ve öğrenmenin gerçekleştiği ortamları anlamak ve iyileştirmek amacıyla öğrenenlerin ve bağlamlarının dijital ortamlarda bıraktığı iz verilerini ölçme, toplama, analiz etme ve raporlama sürecidir."
+          }
+        ],
+        "text": "Moore ve CoI ile yeniden tasarlanan çevrimiçi derste artık öğrenciler forumlara yazıyor, kısa testlere giriyor ve modül materyallerini açıyor. Ancak öğretim üyesi dönem ortasında hâlâ iki kritik sorunun yanıtını göremeyebilir: Öğrenciler gerçekten hangi kavramda takılıyor ve sessizce dersten kopmak üzere olan öğrenciler kimler? İşte Öğrenme Analitikleri (Learning Analytics – LA), öğrenmeyi ve öğrenmenin gerçekleştiği ortamları anlamak ve iyileştirmek amacıyla öğrenenlerin ve bağlamlarının dijital ortamlarda bıraktığı iz verilerini ölçme, toplama, analiz etme ve raporlama sürecidir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Quiz Madde Analizinden Öğretim Revizyonuna: Biçimlendirici Analitik Döngüsü"
+          }
+        ],
+        "text": "Quiz Madde Analizinden Öğretim Revizyonuna: Biçimlendirici Analitik Döngüsü"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme analitikleri yalnızca öğrencileri izlemek için değil, öğretim materyalinin ve değerlendirme sorularının kalitesini ölçmek için de güçlü bir biçimlendirici araçtır. Queen's University Belfast'ta tamamen çevrimiçi yürütülen bir bilgisayar bilimleri modülünde (2020–2025 arası beş yıllık Canvas VLE verisi), öğretim ekibi ara sınav niteliğindeki biçimlendirici çoktan seçmeli testlerden gelen madde düzeyindeki verileri doğrudan pedagojik karar alma mekanizmasına dönüştürmüştür."
+          }
+        ],
+        "text": "Öğrenme analitikleri yalnızca öğrencileri izlemek için değil, öğretim materyalinin ve değerlendirme sorularının kalitesini ölçmek için de güçlü bir biçimlendirici araçtır. Queen's University Belfast'ta tamamen çevrimiçi yürütülen bir bilgisayar bilimleri modülünde (2020–2025 arası beş yıllık Canvas VLE verisi), öğretim ekibi ara sınav niteliğindeki biçimlendirici çoktan seçmeli testlerden gelen madde düzeyindeki verileri doğrudan pedagojik karar alma mekanizmasına dönüştürmüştür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu akışta öğretim üyesi her quiz sonrasında üç temel psikometrik göstergeyi inceler: soruyu doğru yanıtlayanların oranını gösteren "
+          },
+          {
+            "type": "text",
+            "text": "güçlük indeksi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", üst %27 ile alt %27'lik başarı gruplarını ayırma gücünü ölçen "
+          },
+          {
+            "type": "text",
+            "text": "ayırt edicilik indeksi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "point biserial",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " korelasyonu) ve yanlış seçeneklerin bilmeyen öğrenciler için ne kadar ikna edici olduğunu gösteren "
+          },
+          {
+            "type": "text",
+            "text": "çeldirici etkinliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Bu akışta öğretim üyesi her quiz sonrasında üç temel psikometrik göstergeyi inceler: soruyu doğru yanıtlayanların oranını gösteren güçlük indeksi, üst %27 ile alt %27'lik başarı gruplarını ayırma gücünü ölçen ayırt edicilik indeksi (point biserial korelasyonu) ve yanlış seçeneklerin bilmeyen öğrenciler için ne kadar ikna edici olduğunu gösteren çeldirici etkinliği."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İncelenen deneme sınavında örneğin 31. sorunun 75 öğrenciden yalnızca 4'ü tarafından yanlış yanıtlandığı (aşırı kolay) ve ayırt edicilik değerinin 0,05 gibi çok düşük bir düzeyde kaldığı görülmüştür; çeldirici analizi ise B şıkkının öğrencilerin yalnızca %3'ü tarafından seçildiğini, yani işlevsiz bir çeldirici olduğunu ortaya koymuştur. Balogh'un ölçütüne göre 0,10'un altındaki veya negatif ayırt ediciliğe sahip maddeler ya hatalı anahtar ya da zayıf çeldirici barındırdığı için mutlaka revize edilmelidir. (Klasik madde analizi ölçütlerinde ise genel olarak 0,20'nin altındaki maddeler zayıf kabul edilerek çıkarılır veya düzeltilir; bkz. Ünite 5.2.)"
+          }
+        ],
+        "text": "İncelenen deneme sınavında örneğin 31. sorunun 75 öğrenciden yalnızca 4'ü tarafından yanlış yanıtlandığı (aşırı kolay) ve ayırt edicilik değerinin 0,05 gibi çok düşük bir düzeyde kaldığı görülmüştür; çeldirici analizi ise B şıkkının öğrencilerin yalnızca %3'ü tarafından seçildiğini, yani işlevsiz bir çeldirici olduğunu ortaya koymuştur. Balogh'un ölçütüne göre 0,10'un altındaki veya negatif ayırt ediciliğe sahip maddeler ya hatalı anahtar ya da zayıf çeldirici barındırdığı için mutlaka revize edilmelidir. (Klasik madde analizi ölçütlerinde ise genel olarak 0,20'nin altındaki maddeler zayıf kabul edilerek çıkarılır veya düzeltilir; bkz. Ünite 5.2.)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretim üyesi bu tanıdan sonra üç somut adım atar: Belirsiz soru köklerini ve işlevsiz çeldiricileri düzeltir, başarının düşük kaldığı konuları ders materyalinde öne çekerek ek video dönüt ve tekrar oturumları ekler ve öğrencilere anlık otomatik geri bildirimle tekrar deneme olanağı tanır. Bu biçimlendirici analitik döngüsünün uygulanmasıyla yalnızca dönem sonu başarısı desteklenmekle kalmamış, öncesinde haftada 25–40 arasında seyreden rutin teknik/mantık hatası kaynaklı destek talepleri haftada 5–7'ye düşerek sınavla ilgili sorular "
+          },
+          {
+            "type": "text",
+            "text": "%40 oranında azalmıştır",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Öğretim üyesi bu tanıdan sonra üç somut adım atar: Belirsiz soru köklerini ve işlevsiz çeldiricileri düzeltir, başarının düşük kaldığı konuları ders materyalinde öne çekerek ek video dönüt ve tekrar oturumları ekler ve öğrencilere anlık otomatik geri bildirimle tekrar deneme olanağı tanır. Bu biçimlendirici analitik döngüsünün uygulanmasıyla yalnızca dönem sonu başarısı desteklenmekle kalmamış, öncesinde haftada 25–40 arasında seyreden rutin teknik/mantık hatası kaynaklı destek talepleri haftada 5–7'ye düşerek sınavla ilgili sorular %40 oranında azalmıştır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dönem Bitmeden Riski Yakalamak: Ödev Teslimi, Giriş Düzenliliği ve Kronotip"
+          }
+        ],
+        "text": "Dönem Bitmeden Riski Yakalamak: Ödev Teslimi, Giriş Düzenliliği ve Kronotip"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci müdahale hattı, dönem sonunu beklemeden akademik risk altındaki öğrencileri erken tespit etmektir. Brightspace LMS üzerinde dört yıllık lisans verisi (2019–2020 dönemleri; k-means kümeleme ile 44.318 kişilik yüksek etkileşimli ve 39.688 kişilik düşük etkileşimli iki büyük küme) incelendiğinde, dönem sonu başarısını yordamada kullanılan yedi farklı makine öğrenmesi algoritmasının tamamında en belirleyici özelliğin "
+          },
+          {
+            "type": "text",
+            "text": "ödev teslim sayısı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (Number_Of_Assignment_Submissions) olduğu, dört algoritmada ikinci sırada ise "
+          },
+          {
+            "type": "text",
+            "text": "tamamlanan içerik oranının",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (Content_Completed) geldiği saptanmıştır. Rastgele Orman (Random Forest) algoritması en yüksek doğruluğu verirken Karar Ağacı (Decision Tree) ve XGBoost modelleri de %90'ın üzerinde tahmin doğruluğuna ulaşmıştır; bu ağaç tabanlı modeller dönemin henüz %10 ila %50'si tamamlanmışken erken uyarı üretebilmektedir."
+          }
+        ],
+        "text": "İkinci müdahale hattı, dönem sonunu beklemeden akademik risk altındaki öğrencileri erken tespit etmektir. Brightspace LMS üzerinde dört yıllık lisans verisi (2019–2020 dönemleri; k-means kümeleme ile 44.318 kişilik yüksek etkileşimli ve 39.688 kişilik düşük etkileşimli iki büyük küme) incelendiğinde, dönem sonu başarısını yordamada kullanılan yedi farklı makine öğrenmesi algoritmasının tamamında en belirleyici özelliğin ödev teslim sayısı (Number_Of_Assignment_Submissions) olduğu, dört algoritmada ikinci sırada ise tamamlanan içerik oranının (Content_Completed) geldiği saptanmıştır. Rastgele Orman (Random Forest) algoritması en yüksek doğruluğu verirken Karar Ağacı (Decision Tree) ve XGBoost modelleri de %90'ın üzerinde tahmin doğruluğuna ulaşmıştır; bu ağaç tabanlı modeller dönemin henüz %10 ila %50'si tamamlanmışken erken uyarı üretebilmektedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak yalnızca toplam giriş veya teslim sayısına bakmak çalışma alışkanlıklarının ritmini gizler. Giriş davranışlarını öğrenci merkezli inceleyen araştırmalar, "
+          },
+          {
+            "type": "text",
+            "text": "giriş düzenliliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (entropi; yüksek entropi daha düzensiz ve son dakikaya yığılan bir çalışma örüntüsüne işaret eder) ile öğrencilerin günün hangi saatlerinde aktif olduğunu gösteren kronotip (bireyin biyolojik saatine bağlı sabahçı/akşamcı çalışma eğilimi) analizlerini öne çıkarır. Moodle platformunda 85 ders ve 68.000'den fazla etkinlik kaydı üzerinde yapılan kurumsal analizde de benzer biçimde erişim zaman aralığı ve sıklığı üzerinden yığınsal (son dakikaya sıkıştırılmış/cramming) ve dağıtılmış (zamana yayılmış/spaced) öğrenme, iş yükü ve aktif öğrenme göstergeleri üretilmiştir. Dönem ortasında son dakikaya yığılan, ödev teslimi aksayan ve içerik tamamlama oranı düşen bir öğrenciye otomatik uyarı e-postası veya ceza göndermek yerine; öğretim üyesi ya da akademik danışman birebir temas kurarak görevleri küçük parçalara bölen bir çalışma planı ve yapı iskelesi desteği sunar."
+          }
+        ],
+        "text": "Ancak yalnızca toplam giriş veya teslim sayısına bakmak çalışma alışkanlıklarının ritmini gizler. Giriş davranışlarını öğrenci merkezli inceleyen araştırmalar, giriş düzenliliği (entropi; yüksek entropi daha düzensiz ve son dakikaya yığılan bir çalışma örüntüsüne işaret eder) ile öğrencilerin günün hangi saatlerinde aktif olduğunu gösteren kronotip (bireyin biyolojik saatine bağlı sabahçı/akşamcı çalışma eğilimi) analizlerini öne çıkarır. Moodle platformunda 85 ders ve 68.000'den fazla etkinlik kaydı üzerinde yapılan kurumsal analizde de benzer biçimde erişim zaman aralığı ve sıklığı üzerinden yığınsal (son dakikaya sıkıştırılmış/cramming) ve dağıtılmış (zamana yayılmış/spaced) öğrenme, iş yükü ve aktif öğrenme göstergeleri üretilmiştir. Dönem ortasında son dakikaya yığılan, ödev teslimi aksayan ve içerik tamamlama oranı düşen bir öğrenciye otomatik uyarı e-postası veya ceza göndermek yerine; öğretim üyesi ya da akademik danışman birebir temas kurarak görevleri küçük parçalara bölen bir çalışma planı ve yapı iskelesi desteği sunar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mikro, Mezo ve Makro Düzeylerde Açıklanabilirlik ve Etik Tasarım (PPEDD)"
+          }
+        ],
+        "text": "Mikro, Mezo ve Makro Düzeylerde Açıklanabilirlik ve Etik Tasarım (PPEDD)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Jayashanka ve arkadaşlarının 55 çalışmayı incelediği sistematik derleme, öğrenme analitiklerinin üç farklı ölçekte değer ürettiğini gösterir:"
+          }
+        ],
+        "text": "Jayashanka ve arkadaşlarının 55 çalışmayı incelediği sistematik derleme, öğrenme analitiklerinin üç farklı ölçekte değer ürettiğini gösterir:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Mikro düzey (öğrenci):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öz-değerlendirme panoları, görev tamamlama izleri ve uyarlanabilir dönütlerle öğrencinin kendi öğrenmesini düzenlemesine ("
+              },
+              {
+                "type": "text",
+                "text": "self-regulation",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") destek olur."
+              }
+            ],
+            "text": "Mikro düzey (öğrenci): Öz-değerlendirme panoları, görev tamamlama izleri ve uyarlanabilir dönütlerle öğrencinin kendi öğrenmesini düzenlemesine (self-regulation) destek olur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Mezo düzey (öğretim elemanı):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Quiz madde analizi, etkileşim görselleştirmeleri ve erken risk modelleri aracılığıyla ders tasarımını ve sınıf içi müdahaleyi yönlendirir."
+              }
+            ],
+            "text": "Mezo düzey (öğretim elemanı): Quiz madde analizi, etkileşim görselleştirmeleri ve erken risk modelleri aracılığıyla ders tasarımını ve sınıf içi müdahaleyi yönlendirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Makro düzey (kurum):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Kohort analizleri, dersi bırakma ("
+              },
+              {
+                "type": "text",
+                "text": "dropout",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") oranları ve müfredat planlamasıyla kurumsal elde tutma ("
+              },
+              {
+                "type": "text",
+                "text": "retention",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") politikalarına veri sağlar."
+              }
+            ],
+            "text": "Makro düzey (kurum): Kohort analizleri, dersi bırakma (dropout) oranları ve müfredat planlamasıyla kurumsal elde tutma (retention) politikalarına veri sağlar.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu düzeyler arasında adil bir değerlendirme yapabilmek için geliştirilen "
+          },
+          {
+            "type": "text",
+            "text": "EVA-LA",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (Açıklanabilir Katma Değerli Öğrenme Analitikleri) çerçevesi, Elastic Net modeliyle öğrencinin derse getirdiği önceki hazırbulunuşluk temelini net öğrenme kazanımından ayırır ve çok düzeyli "
+          },
+          {
+            "type": "text",
+            "text": "Bi-Lens",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " açıklayıcısıyla kararların şeffaf biçimde gerekçelendirilmesini sağlar. Öte yandan tüm bu veri toplama ve tahmin süreçlerinin merkezinde etik sınırlar bulunmalıdır. PPEDD yaklaşımı —tasarım ve varsayılan olarak koruma (Protection), gizlilik (Privacy) ve etik (Ethics)— ile Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) gibi veri koruma düzenlemeleri, öğrenme analitiklerinin nihai amacının öğrenciyi etiketlemek veya cezalandırmak değil, öğrenen başarısını desteklemek ve verinin kim tarafından nasıl kullanılacağı konusunda öğrenciye söz hakkı tanımak olduğunu güvence altına alır."
+          }
+        ],
+        "text": "Bu düzeyler arasında adil bir değerlendirme yapabilmek için geliştirilen EVA-LA (Açıklanabilir Katma Değerli Öğrenme Analitikleri) çerçevesi, Elastic Net modeliyle öğrencinin derse getirdiği önceki hazırbulunuşluk temelini net öğrenme kazanımından ayırır ve çok düzeyli Bi-Lens açıklayıcısıyla kararların şeffaf biçimde gerekçelendirilmesini sağlar. Öte yandan tüm bu veri toplama ve tahmin süreçlerinin merkezinde etik sınırlar bulunmalıdır. PPEDD yaklaşımı —tasarım ve varsayılan olarak koruma (Protection), gizlilik (Privacy) ve etik (Ethics)— ile Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) gibi veri koruma düzenlemeleri, öğrenme analitiklerinin nihai amacının öğrenciyi etiketlemek veya cezalandırmak değil, öğrenen başarısını desteklemek ve verinin kim tarafından nasıl kullanılacağı konusunda öğrenciye söz hakkı tanımak olduğunu güvence altına alır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-2-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mesafe Yanılsamaları ve Veri Tuzakları: Kuramsal ve Analitik Hesaplaşma"
+          }
+        ],
+        "text": "Mesafe Yanılsamaları ve Veri Tuzakları: Kuramsal ve Analitik Hesaplaşma"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çevrimiçi eğitim ve öğrenme analitikleri alanında hem kuramcıların hem de uygulamacıların en sık düştüğü üç büyük yanılgı vardır: mesafeyi yalnızca fiziksel sanmak, tıklama verisini bağlamından koparıp öğrenmenin kendisi saymak ve istatistiksel ilişkiyi doğrudan nedensellik zannetmek."
+          }
+        ],
+        "text": "Çevrimiçi eğitim ve öğrenme analitikleri alanında hem kuramcıların hem de uygulamacıların en sık düştüğü üç büyük yanılgı vardır: mesafeyi yalnızca fiziksel sanmak, tıklama verisini bağlamından koparıp öğrenmenin kendisi saymak ve istatistiksel ilişkiyi doğrudan nedensellik zannetmek."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Fiziksel Uzaklık Yanılgısı: Neden Amfi Dersi Çevrimiçi Dersten Daha \"Uzak\" Olabilir?"
+          }
+        ],
+        "text": "Fiziksel Uzaklık Yanılgısı: Neden Amfi Dersi Çevrimiçi Dersten Daha \"Uzak\" Olabilir?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Günlük dilde \"uzaktan eğitim\" dendiğinde akla kampüsten kilometrelerce uzakta olmak gelir. Oysa Moore'un kuramı açısından "
+          },
+          {
+            "type": "text",
+            "text": "fiziksel uzaklık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "transaksiyonel uzaklık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tamamen farklı olgulardır. İki yüz kişilik bir üniversite amfisinde kürsüden tek yönlü ders anlatan, soru sormaya ve tartışmaya alan açmayan bir öğretim üyesinin yüz yüze dersinde fiziksel mesafe birkaç metredir; ancak öğrencilerle kurulan diyalog sıfıra yakın ve yapı katı olduğu için "
+          },
+          {
+            "type": "text",
+            "text": "transaksiyonel uzaklık son derece yüksektir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Buna karşılık farklı şehirlerden veya ülkelerden bağlanan yirmi öğrencinin küçük tartışma odalarında birbirinin argümanını geliştirdiği, öğretim üyesinin anlık ve kişiselleştirilmiş dönüt verdiği bir çevrimiçi derste coğrafi mesafe binlerce kilometre olsa bile transaksiyonel uzaklık oldukça düşüktür. Dolayısıyla temel ölçüt ekranın varlığı ya da sınıfın duvarları değil, diyalog, esneklik ve özerklik dengesidir."
+          }
+        ],
+        "text": "Günlük dilde \"uzaktan eğitim\" dendiğinde akla kampüsten kilometrelerce uzakta olmak gelir. Oysa Moore'un kuramı açısından fiziksel uzaklık ile transaksiyonel uzaklık tamamen farklı olgulardır. İki yüz kişilik bir üniversite amfisinde kürsüden tek yönlü ders anlatan, soru sormaya ve tartışmaya alan açmayan bir öğretim üyesinin yüz yüze dersinde fiziksel mesafe birkaç metredir; ancak öğrencilerle kurulan diyalog sıfıra yakın ve yapı katı olduğu için transaksiyonel uzaklık son derece yüksektir. Buna karşılık farklı şehirlerden veya ülkelerden bağlanan yirmi öğrencinin küçük tartışma odalarında birbirinin argümanını geliştirdiği, öğretim üyesinin anlık ve kişiselleştirilmiş dönüt verdiği bir çevrimiçi derste coğrafi mesafe binlerce kilometre olsa bile transaksiyonel uzaklık oldukça düşüktür. Dolayısıyla temel ölçüt ekranın varlığı ya da sınıfın duvarları değil, diyalog, esneklik ve özerklik dengesidir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bağlamsız Davranışçı Analitik (BLA) Eleştirisi ve Tasarım Sinerjisi"
+          }
+        ],
+        "text": "Bağlamsız Davranışçı Analitik (BLA) Eleştirisi ve Tasarım Sinerjisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme analitikleri panolarının pek çoğu kullanıcıya çekici grafikler sunar: \"Öğrenci sisteme 42 kez girdi, 18 video tıkladı, ortalama 3 saat kaldı.\" "
+          },
+          {
+            "type": "text",
+            "text": "Canadian Journal of Learning and Technology",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " çalışmasında tartışıldığı üzere, kuramsal ve pedagojik bağlamdan koparılmış bu yaklaşım "
+          },
+          {
+            "type": "text",
+            "text": "Bağlamsız Davranışçı Analitik (BLA)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve teknolojik determinizm riski taşır. Ertmer ve Newby'nin (2013) belirttiği gibi davranışçı ve nesnelci gelenek öğrenmeyi dışarıdan gözlenebilen ürünlere (tıklama sayısı, tamamlama oranı, sınav puanı) indirgerken; yapılandırmacı ve sosyal yapılandırmacı yaklaşımlar öğrenmenin "
+          },
+          {
+            "type": "text",
+            "text": "nasıl",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gerçekleştiğine —yani anlam müzakeresine, iş birliğine ve yansıtmaya— odaklanır."
+          }
+        ],
+        "text": "Öğrenme analitikleri panolarının pek çoğu kullanıcıya çekici grafikler sunar: \"Öğrenci sisteme 42 kez girdi, 18 video tıkladı, ortalama 3 saat kaldı.\" Canadian Journal of Learning and Technology çalışmasında tartışıldığı üzere, kuramsal ve pedagojik bağlamdan koparılmış bu yaklaşım Bağlamsız Davranışçı Analitik (BLA) ve teknolojik determinizm riski taşır. Ertmer ve Newby'nin (2013) belirttiği gibi davranışçı ve nesnelci gelenek öğrenmeyi dışarıdan gözlenebilen ürünlere (tıklama sayısı, tamamlama oranı, sınav puanı) indirgerken; yapılandırmacı ve sosyal yapılandırmacı yaklaşımlar öğrenmenin nasıl gerçekleştiğine —yani anlam müzakeresine, iş birliğine ve yansıtmaya— odaklanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir öğrencinin LMS üzerinde bir sayfayı açık bırakıp başka bir işle uğraşması yüksek oturum süresi olarak kaydedilebilir; tersine, bir PDF'i indirip çevrimdışı ortamda derinlemesine notlar alarak çalışan bir öğrenci sistemde \"az aktif\" görünebilir. Bu nedenle Gašević ve arkadaşlarının vurguladığı üzere öğrenme analitikleri her şeyden önce "
+          },
+          {
+            "type": "text",
+            "text": "öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile ilgili olmalıdır. Ham LMS loglarının tek başına bir anlamı yoktur; bu verilerin mutlaka dersin "
+          },
+          {
+            "type": "text",
+            "text": "Öğrenme Tasarımı (LD)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " niyetiyle —örneğin o hafta hedeflenen etkinliğin pasif bir okuma mı yoksa işbirlikli bir problem çözme mi olduğuyla— birleştirilmesi gerekir (LD–LA sinerjisi)."
+          }
+        ],
+        "text": "Bir öğrencinin LMS üzerinde bir sayfayı açık bırakıp başka bir işle uğraşması yüksek oturum süresi olarak kaydedilebilir; tersine, bir PDF'i indirip çevrimdışı ortamda derinlemesine notlar alarak çalışan bir öğrenci sistemde \"az aktif\" görünebilir. Bu nedenle Gašević ve arkadaşlarının vurguladığı üzere öğrenme analitikleri her şeyden önce öğrenme ile ilgili olmalıdır. Ham LMS loglarının tek başına bir anlamı yoktur; bu verilerin mutlaka dersin Öğrenme Tasarımı (LD) niyetiyle —örneğin o hafta hedeflenen etkinliğin pasif bir okuma mı yoksa işbirlikli bir problem çözme mi olduğuyla— birleştirilmesi gerekir (LD–LA sinerjisi)."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-2-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Korelasyon Nedensellik Değildir: Tahmin Modellerinden Nedensel Çıkarıma Geçiş"
+          }
+        ],
+        "text": "Korelasyon Nedensellik Değildir: Tahmin Modellerinden Nedensel Çıkarıma Geçiş"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme analitiklerindeki belki de en tehlikeli uygulama tuzağı korelasyonu nedensellik sanmaktır. Birçok çalışmada öğrencinin LMS'e giriş sayısı ve düzenliliği ile dönem sonu not ortalaması arasında güçlü bir pozitif korelasyon bulunduğu raporlanmıştır. Ancak \"Sisteme çok girenler yüksek not alıyor, o halde öğrencilere her gün sisteme girmelerini zorunlu tutalım\" çıkarımı çoğu zaman işe yaramaz; çünkü yüksek notun gerçek nedeni sisteme tıklamak değil, öğrencinin önceden sahip olduğu öz-düzenleme becerisi, akademik geçmişi veya çalışma disiplini olabilir."
+          }
+        ],
+        "text": "Öğrenme analitiklerindeki belki de en tehlikeli uygulama tuzağı korelasyonu nedensellik sanmaktır. Birçok çalışmada öğrencinin LMS'e giriş sayısı ve düzenliliği ile dönem sonu not ortalaması arasında güçlü bir pozitif korelasyon bulunduğu raporlanmıştır. Ancak \"Sisteme çok girenler yüksek not alıyor, o halde öğrencilere her gün sisteme girmelerini zorunlu tutalım\" çıkarımı çoğu zaman işe yaramaz; çünkü yüksek notun gerçek nedeni sisteme tıklamak değil, öğrencinin önceden sahip olduğu öz-düzenleme becerisi, akademik geçmişi veya çalışma disiplini olabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenci merkezli LMS verileri üzerinde "
+          },
+          {
+            "type": "text",
+            "text": "korelasyondan nedenselliğe",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geçişi inceleyen arXiv çalışması bu farkı çarpıcı biçimde ortaya koyar. Araştırmacılar önce LIME (Yerel Yorumlanabilir Model-Bağımsız Açıklamalar; karmaşık bir tahmin modelinin tek bir öğrenci için hangi değişkenlere dayandığını sadeleştirerek gösteren yöntem) gibi yerel açıklayıcılarla hangi özelliklerin tahminde öne çıktığını incelemiş (örneğin dönem başı genel not ortalamasının ve giriş hacminin yüksek ağırlığı), ardından değişken kümelerini Sparse Multiple CCA ile özetleyip PC ve GFCI nedensel keşif algoritmalarını çalıştırmıştır. Sonuçlar iki kritik gerçeği gün yüzüne çıkarmıştır:"
+          }
+        ],
+        "text": "Öğrenci merkezli LMS verileri üzerinde korelasyondan nedenselliğe geçişi inceleyen arXiv çalışması bu farkı çarpıcı biçimde ortaya koyar. Araştırmacılar önce LIME (Yerel Yorumlanabilir Model-Bağımsız Açıklamalar; karmaşık bir tahmin modelinin tek bir öğrenci için hangi değişkenlere dayandığını sadeleştirerek gösteren yöntem) gibi yerel açıklayıcılarla hangi özelliklerin tahminde öne çıktığını incelemiş (örneğin dönem başı genel not ortalamasının ve giriş hacminin yüksek ağırlığı), ardından değişken kümelerini Sparse Multiple CCA ile özetleyip PC ve GFCI nedensel keşif algoritmalarını çalıştırmıştır. Sonuçlar iki kritik gerçeği gün yüzüne çıkarmıştır:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Karıştırıcı değişkenler (confounders — hem nedeni hem sonucu aynı anda etkileyerek sahte ilişki üretebilen dış etmenler): Önceki başarı (geçmiş GPA) ile dönem sonu başarısı arasındaki ilişkide ölçülmemiş gizli karıştırıcı değişkenlerin bulunabileceği görülmüştür."
+              }
+            ],
+            "text": "Karıştırıcı değişkenler (confounders — hem nedeni hem sonucu aynı anda etkileyerek sahte ilişki üretebilen dış etmenler): Önceki başarı (geçmiş GPA) ile dönem sonu başarısı arasındaki ilişkide ölçülmemiş gizli karıştırıcı değişkenlerin bulunabileceği görülmüştür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Alt gruplara göre değişen nedensel yollar:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Nedensel ilişkiler tüm öğrencilerde aynı çalışmamaktadır. Örneğin giriş düzenliliği (entropi) ile performans arasındaki ilişki erkek öğrencilerde ve tam zamanlı öğrencilerde gözlenirken kadın öğrencilerde ve yarı zamanlı öğrencilerde aynı nedensel hat ortaya çıkmamıştır; azınlık grubundaki öğrencilerde ise giriş hacmi ile performans arasında doğrudan bir nedensel bağ saptanmıştır."
+              }
+            ],
+            "text": "Alt gruplara göre değişen nedensel yollar: Nedensel ilişkiler tüm öğrencilerde aynı çalışmamaktadır. Örneğin giriş düzenliliği (entropi) ile performans arasındaki ilişki erkek öğrencilerde ve tam zamanlı öğrencilerde gözlenirken kadın öğrencilerde ve yarı zamanlı öğrencilerde aynı nedensel hat ortaya çıkmamıştır; azınlık grubundaki öğrencilerde ise giriş hacmi ile performans arasında doğrudan bir nedensel bağ saptanmıştır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu bulgular, tek tip bir analitik kuralın (\"herkesi günde iki kez LMS'e sokalım\") neden başarısız olacağını kanıtlar. Etkili bir pedagojik müdahale, yalnızca korelasyon kuran tahmin algoritmalarına değil; öğrencinin özerkliğini, çalışma bağlamını, öğretim tasarımının amacını ve gerçek neden-sonuç ilişkilerini gözeten açıklanabilir, etik ve insan merkezli bir karar sürecine dayanmak zorundadır."
+          }
+        ],
+        "text": "Bu bulgular, tek tip bir analitik kuralın (\"herkesi günde iki kez LMS'e sokalım\") neden başarısız olacağını kanıtlar. Etkili bir pedagojik müdahale, yalnızca korelasyon kuran tahmin algoritmalarına değil; öğrencinin özerkliğini, çalışma bağlamını, öğretim tasarımının amacını ve gerçek neden-sonuç ilişkilerini gözeten açıklanabilir, etik ve insan merkezli bir karar sürecine dayanmak zorundadır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-2-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Fiziksel vs. Transaksiyonel Uzaklık (Moore, 1993): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kalabalık ve tek yönlü bir amfi dersinde fiziksel mesafe kısa ama transaksiyonel uzaklık yüksektir; yüksek diyaloglu çevrimiçi ders ise çok daha “yakın” olabilir."
+              }
+            ],
+            "text": "Fiziksel vs. Transaksiyonel Uzaklık (Moore, 1993): Kalabalık ve tek yönlü bir amfi dersinde fiziksel mesafe kısa ama transaksiyonel uzaklık yüksektir; yüksek diyaloglu çevrimiçi ders ise çok daha “yakın” olabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Diyalog · Yapı · Öğrenen Özerkliği: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yapıcı etkileşim (diyalog) arttıkça uzaklık azalır; düşük hazırbulunuşluklu öğrencide rehberliksiz tam serbestlik kopukluğu artırır."
+              }
+            ],
+            "text": "Diyalog · Yapı · Öğrenen Özerkliği: Yapıcı etkileşim (diyalog) arttıkça uzaklık azalır; düşük hazırbulunuşluklu öğrencide rehberliksiz tam serbestlik kopukluğu artırır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "CoI 3 Buradalık (Garrison, Anderson & Archer, 2000): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sosyal (duyuşsal ifade, açık iletişim, grup uyumu), Bilişsel (Tetikleyici → Keşfetme → Bütünleştirme → Çözümleme), Öğretimsel (tasarım, kolaylaştırma, doğrudan öğretim)."
+              }
+            ],
+            "text": "CoI 3 Buradalık (Garrison, Anderson & Archer, 2000): Sosyal (duyuşsal ifade, açık iletişim, grup uyumu), Bilişsel (Tetikleyici → Keşfetme → Bütünleştirme → Çözümleme), Öğretimsel (tasarım, kolaylaştırma, doğrudan öğretim).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kolaylaştırma vs. Doğrudan Öğretim: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kolaylaştırma tartışmayı canlı tutar ve zamanla öğrencilere devredilir; doğrudan öğretim kavram yanılgısı düzeltme ve içerik doğruluğu içindir."
+              }
+            ],
+            "text": "Kolaylaştırma vs. Doğrudan Öğretim: Kolaylaştırma tartışmayı canlı tutar ve zamanla öğrencilere devredilir; doğrudan öğretim kavram yanılgısı düzeltme ve içerik doğruluğu içindir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bağlamsız Davranışçı Analitik (BLA) Eleştirisi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tıklama/süre sayıları tek başına öğrenme değildir; LMS verisi mutlaka dersin Öğrenme Tasarımı niyetiyle yorumlanmalıdır (LD–LA sinerjisi)."
+              }
+            ],
+            "text": "Bağlamsız Davranışçı Analitik (BLA) Eleştirisi: Tıklama/süre sayıları tek başına öğrenme değildir; LMS verisi mutlaka dersin Öğrenme Tasarımı niyetiyle yorumlanmalıdır (LD–LA sinerjisi).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Korelasyon ≠ Nedensellik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Çok giriş yapanın yüksek not alması nedensel etki kanıtı değildir; önceki başarı (karıştırıcı değişken) ve alt grup farkları nedeniyle açıklanabilir (LIME) ve nedensel modeller gerekir."
+              }
+            ],
+            "text": "Korelasyon ≠ Nedensellik: Çok giriş yapanın yüksek not alması nedensel etki kanıtı değildir; önceki başarı (karıştırıcı değişken) ve alt grup farkları nedeniyle açıklanabilir (LIME) ve nedensel modeller gerekir.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

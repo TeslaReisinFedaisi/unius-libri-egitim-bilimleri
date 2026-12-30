@@ -1,0 +1,3630 @@
+{
+  "id": "4.2",
+  "slug": "4-2",
+  "domainId": "4",
+  "sourceFile": "[MODÜL-4.2] Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller.docx",
+  "fullTitle": "Ünite 4.2: Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 4.2: Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller"
+    }
+  ],
+  "title": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+  "shortTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+  "coreQuestion": "\"Sınıf içi etkileşim ve ustalık hangi yöntem/modellerle sağlanır?\"",
+  "matrixTheorists": "Gösterip yaptırma, örnek olay, problem çözme; beyin fırtınası, 6 şapka, istasyon, akvaryum, mikro öğretim; Tam Öğrenme (Bloom, Guskey), PBL, Ters Yüz Sınıf",
+  "matrixCriticalConcepts": "Yöntem vs. teknik; Tam Öğrenme'de başarı varyansını azaltma + ek öğretim/zenginleştirme; PBL'de süreç–ürün bütünlüğü; Ters Yüz'de Bloom kayması (aktif öğrenme).",
+  "summaryExcerpt": "Bu ünite, öğretim stratejilerinin sınıf içi uygulama araçları olan öğretim yöntem ve tekniklerini (anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma, beyin fırtınası, altı şapka, istasyon, akvaryum, konuşma halkası, mikro öğretim) ve çağdaş öğrenme modellerini (Tam…",
+  "wordCount": 1104,
+  "readingMinutes": 6,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 7,
+  "distinctionCount": 4,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "5.2",
+    "6.3",
+    "8.2"
+  ],
+  "sections": [
+    {
+      "id": "4-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, öğretim stratejilerinin sınıf içi uygulama araçları olan "
+            },
+            {
+              "type": "text",
+              "text": "öğretim yöntem ve tekniklerini",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma, beyin fırtınası, altı şapka, istasyon, akvaryum, konuşma halkası, mikro öğretim) ve çağdaş öğrenme modellerini ("
+            },
+            {
+              "type": "text",
+              "text": "Tam Öğrenme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Proje Tabanlı Öğrenme – PBL",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Ters Yüz Sınıf – Flipped Classroom",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ") inceler. Bireysel farklılıkları dikkate alan biçimlendirici döngülerden gerçek yaşam projelerine ve aktif sınıf içi ters yüz tasarımlarına kadar uzanan bu modeller, kalıcı ve üst düzey öğrenmeyi nasıl yapılandıracağımızı gösterir."
+            }
+          ],
+          "text": "Bu ünite, öğretim stratejilerinin sınıf içi uygulama araçları olan öğretim yöntem ve tekniklerini (anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma, beyin fırtınası, altı şapka, istasyon, akvaryum, konuşma halkası, mikro öğretim) ve çağdaş öğrenme modellerini (Tam Öğrenme, Proje Tabanlı Öğrenme – PBL, Ters Yüz Sınıf – Flipped Classroom) inceler. Bireysel farklılıkları dikkate alan biçimlendirici döngülerden gerçek yaşam projelerine ve aktif sınıf içi ters yüz tasarımlarına kadar uzanan bu modeller, kalıcı ve üst düzey öğrenmeyi nasıl yapılandıracağımızı gösterir."
+        }
+      ]
+    },
+    {
+      "id": "4-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Yöntemi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Teaching Method",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Belirli hedeflere ulaşmak için izlenen düzenli yol ve ana uygulama biçimidir ("
+            },
+            {
+              "type": "text",
+              "text": "anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Öğretim Yöntemi (Teaching Method): Belirli hedeflere ulaşmak için izlenen düzenli yol ve ana uygulama biçimidir (anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Grupla Öğretim Teknikleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Group Instructional Techniques",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sınıf içinde etkileşim, yaratıcılık veya beceri kazandırmak için kullanılan somut uygulamadır ("
+            },
+            {
+              "type": "text",
+              "text": "beyin fırtınası, soru-cevap, altı şapkalı düşünme, istasyon, konuşma halkası, akvaryum, mikro öğretim, benzetim",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Grupla Öğretim Teknikleri (Group Instructional Techniques): Sınıf içinde etkileşim, yaratıcılık veya beceri kazandırmak için kullanılan somut uygulamadır (beyin fırtınası, soru-cevap, altı şapkalı düşünme, istasyon, konuşma halkası, akvaryum, mikro öğretim, benzetim)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tam Öğrenme Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Mastery Learning",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Carroll, Bloom & Guskey):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yeterli zaman ve uygun öğretim kalitesi/dönütü sağlandığında öğrencilerin büyük çoğunluğunun ünite hedeflerinde ustalaşabileceğini savunan; "
+            },
+            {
+              "type": "text",
+              "text": "biçimlendirici (izleme) değerlendirme + düzeltici/ek öğretim + zenginleştirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " döngüsüne dayalı modeldir."
+            }
+          ],
+          "text": "Tam Öğrenme Modeli (Mastery Learning – Carroll, Bloom & Guskey): Yeterli zaman ve uygun öğretim kalitesi/dönütü sağlandığında öğrencilerin büyük çoğunluğunun ünite hedeflerinde ustalaşabileceğini savunan; biçimlendirici (izleme) değerlendirme + düzeltici/ek öğretim + zenginleştirme döngüsüne dayalı modeldir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Proje Tabanlı Öğrenme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Project-Based Learning",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – PBL):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrencilerin gerçek yaşam problemlerine bireysel veya küçük gruplarla, uzun vadeli ve disiplinler arası bir süreçte çözüm üreterek somut bir ürün ortaya koyduğu; "
+            },
+            {
+              "type": "text",
+              "text": "süreç ve ürünün birlikte",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " değerlendirildiği öğrenci merkezli yaklaşımdır (Kilpatrick, Dewey, Bruner sentezi)."
+            }
+          ],
+          "text": "Proje Tabanlı Öğrenme (Project-Based Learning – PBL): Öğrencilerin gerçek yaşam problemlerine bireysel veya küçük gruplarla, uzun vadeli ve disiplinler arası bir süreçte çözüm üreterek somut bir ürün ortaya koyduğu; süreç ve ürünün birlikte değerlendirildiği öğrenci merkezli yaklaşımdır (Kilpatrick, Dewey, Bruner sentezi)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ters Yüz Sınıf (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Flipped Classroom",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bloom taksonomisinin alt basamaklarının ("
+            },
+            {
+              "type": "text",
+              "text": "hatırlama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve ağırlıklı "
+            },
+            {
+              "type": "text",
+              "text": "anlama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ders öncesinde özerk/dijital materyallerle bireysel olarak tamamlandığı; "
+            },
+            {
+              "type": "text",
+              "text": "uygulama, çözümleme (analiz) ve değerlendirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " gibi üst düzey etkinliklerin ise öğretmen ve akran etkileşimiyle sınıf içine taşındığı modeldir."
+            }
+          ],
+          "text": "Ters Yüz Sınıf (Flipped Classroom): Bloom taksonomisinin alt basamaklarının (hatırlama ve ağırlıklı anlama) ders öncesinde özerk/dijital materyallerle bireysel olarak tamamlandığı; uygulama, çözümleme (analiz) ve değerlendirme gibi üst düzey etkinliklerin ise öğretmen ve akran etkileşimiyle sınıf içine taşındığı modeldir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Mikro Öğretim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Microteaching",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen adaylarının gerçek sınıf karmaşıklığı olmadan, küçültülmüş süre, öğrenci sayısı ve kapsamda \"öğret–yeniden öğret\" döngüsüyle mesleki beceri kazandığı laboratuvar tekniğidir."
+            }
+          ],
+          "text": "Mikro Öğretim (Microteaching): Öğretmen adaylarının gerçek sınıf karmaşıklığı olmadan, küçültülmüş süre, öğrenci sayısı ve kapsamda \"öğret–yeniden öğret\" döngüsüyle mesleki beceri kazandığı laboratuvar tekniğidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Akvaryum Tekniği (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Fishbowl Technique",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İç içe iki çember (veya ortada boş sandalye) düzeniyle, içteki grubun tartışıp dıştakilerin gözlem, not alma ve dönüt verdiği yapılandırılmış tartışma tekniğidir."
+            }
+          ],
+          "text": "Akvaryum Tekniği (Fishbowl Technique): İç içe iki çember (veya ortada boş sandalye) düzeniyle, içteki grubun tartışıp dıştakilerin gözlem, not alma ve dönüt verdiği yapılandırılmış tartışma tekniğidir."
+        }
+      ]
+    },
+    {
+      "id": "4-2-tables-3",
+      "kind": "tables",
+      "title": "3. Yöntemler, Teknikler ve Çağdaş Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Yöntemler, Teknikler ve Çağdaş Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Öne Çıkan Öğretim Yöntem ve Teknikleri",
+              "bold": true
+            }
+          ],
+          "text": "A. Öne Çıkan Öğretim Yöntem ve Teknikleri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yöntem / Teknik",
+                  "bold": true
+                }
+              ],
+              "text": "Yöntem / Teknik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Türü",
+                  "bold": true
+                }
+              ],
+              "text": "Türü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel İşleyiş & Pedagojik Odağı",
+                  "bold": true
+                }
+              ],
+              "text": "Temel İşleyiş & Pedagojik Odağı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Güçlü Yön / Sınırlılık",
+                  "bold": true
+                }
+              ],
+              "text": "Güçlü Yön / Sınırlılık"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gösterip Yaptırma",
+                    "bold": true
+                  }
+                ],
+                "text": "Gösterip Yaptırma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yöntem"
+                  }
+                ],
+                "text": "Yöntem"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İşlem/becerinin önce öğretmen tarafından doğru biçimde gösterilmesi, sonra öğrencinin tekrarlayıp anında dönüt alması."
+                  }
+                ],
+                "text": "İşlem/becerinin önce öğretmen tarafından doğru biçimde gösterilmesi, sonra öğrencinin tekrarlayıp anında dönüt alması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Devinişsel becerilerde çok etkili; yanlış alışkanlıkların yerleşmesini önler."
+                  }
+                ],
+                "text": "Devinişsel becerilerde çok etkili; yanlış alışkanlıkların yerleşmesini önler."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Örnek Olay İnceleme",
+                    "bold": true
+                  }
+                ],
+                "text": "Örnek Olay İnceleme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yöntem"
+                  }
+                ],
+                "text": "Yöntem"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gerçek yaşamdaki sorunların neden-nasıl-sonuç ilişkisiyle öğrenci merkezli çözümlenmesi."
+                  }
+                ],
+                "text": "Gerçek yaşamdaki sorunların neden-nasıl-sonuç ilişkisiyle öğrenci merkezli çözümlenmesi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Analiz ve karar verme becerisini geliştirir; seviye uygunluğu ve tartışma soruları kritiktir."
+                  }
+                ],
+                "text": "Analiz ve karar verme becerisini geliştirir; seviye uygunluğu ve tartışma soruları kritiktir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Problem Çözme",
+                    "bold": true
+                  }
+                ],
+                "text": "Problem Çözme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yöntem"
+                  }
+                ],
+                "text": "Yöntem"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konuların gerçek yaşam güçlükleri olarak ele alınıp veri toplama, karşılaştırma ve değerlendirmeyle çözülmesi."
+                  }
+                ],
+                "text": "Konuların gerçek yaşam güçlükleri olarak ele alınıp veri toplama, karşılaştırma ve değerlendirmeyle çözülmesi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bağımsız düşünme ve transfer sağlar; zaman ve rehberlik gerektirir."
+                  }
+                ],
+                "text": "Bağımsız düşünme ve transfer sağlar; zaman ve rehberlik gerektirir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Beyin Fırtınası",
+                    "bold": true
+                  }
+                ],
+                "text": "Beyin Fırtınası"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Teknik"
+                  }
+                ],
+                "text": "Teknik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "(1) "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Fikir üretme",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve (2) "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Değerlendirme",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " aşamalarından oluşan yaratıcı grup tartışması."
+                  }
+                ],
+                "text": "(1) Fikir üretme ve (2) Değerlendirme aşamalarından oluşan yaratıcı grup tartışması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek fikir çeşitliliği üretir; eleştirinin erken yapılması akışı bozar."
+                  }
+                ],
+                "text": "Yüksek fikir çeşitliliği üretir; eleştirinin erken yapılması akışı bozar."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Altı Şapkalı Düşünme",
+                    "bold": true
+                  }
+                ],
+                "text": "Altı Şapkalı Düşünme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Teknik"
+                  }
+                ],
+                "text": "Teknik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Farklı perspektiflerin (tarafsız veri, duygu, risk, fayda, yaratıcılık, süreç yönetimi) sistematik sırayla işletilmesi."
+                  }
+                ],
+                "text": "Farklı perspektiflerin (tarafsız veri, duygu, risk, fayda, yaratıcılık, süreç yönetimi) sistematik sırayla işletilmesi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok boyutlu ve empatik düşünmeyi destekler."
+                  }
+                ],
+                "text": "Çok boyutlu ve empatik düşünmeyi destekler."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İstasyon",
+                    "bold": true
+                  }
+                ],
+                "text": "İstasyon"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Teknik"
+                  }
+                ],
+                "text": "Teknik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrencilerin dönüşümlü olarak farklı görev masalarında (afiş, öykü, maket vb.) ortak ürüne katkı sunması."
+                  }
+                ],
+                "text": "Öğrencilerin dönüşümlü olarak farklı görev masalarında (afiş, öykü, maket vb.) ortak ürüne katkı sunması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek katılım ve iş birliği sağlar; sınıf yönetimi ve süre planlaması ister."
+                  }
+                ],
+                "text": "Yüksek katılım ve iş birliği sağlar; sınıf yönetimi ve süre planlaması ister."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konuşma Halkası",
+                    "bold": true
+                  }
+                ],
+                "text": "Konuşma Halkası"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Teknik"
+                  }
+                ],
+                "text": "Teknik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Duygu, değer ve kişisel deneyimlerin yargılanmadan paylaşıldığı çember etkileşimi."
+                  }
+                ],
+                "text": "Duygu, değer ve kişisel deneyimlerin yargılanmadan paylaşıldığı çember etkileşimi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Duyuşsal farkındalık ve dinleme becerisini güçlendirir."
+                  }
+                ],
+                "text": "Duyuşsal farkındalık ve dinleme becerisini güçlendirir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Akvaryum",
+                    "bold": true
+                  }
+                ],
+                "text": "Akvaryum"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Teknik"
+                  }
+                ],
+                "text": "Teknik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İç çember tartışırken dış çemberin gözlemleyip soru/dönüt verdiği (veya boş sandalyeye dönüşümlü oturulan) teknik."
+                  }
+                ],
+                "text": "İç çember tartışırken dış çemberin gözlemleyip soru/dönüt verdiği (veya boş sandalyeye dönüşümlü oturulan) teknik."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aktif dinleme ve eleştirel gözlem kazandırır."
+                  }
+                ],
+                "text": "Aktif dinleme ve eleştirel gözlem kazandırır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mikro Öğretim",
+                    "bold": true
+                  }
+                ],
+                "text": "Mikro Öğretim"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Teknik"
+                  }
+                ],
+                "text": "Teknik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Küçültülmüş sınıf/süre/konuda kayıt, dönüt ve \"öğret–yeniden öğret\" laboratuvar uygulaması."
+                  }
+                ],
+                "text": "Küçültülmüş sınıf/süre/konuda kayıt, dönüt ve \"öğret–yeniden öğret\" laboratuvar uygulaması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hizmet öncesi öğretmen eğitiminde yüksek etki; yüksek zaman ve kayıt altyapısı gerektirir."
+                  }
+                ],
+                "text": "Hizmet öncesi öğretmen eğitiminde yüksek etki; yüksek zaman ve kayıt altyapısı gerektirir."
+              }
+            ]
+          ],
+          "rowCount": 9,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Çağdaş Öğrenme Modellerinin Karşılaştırılması",
+              "bold": true
+            }
+          ],
+          "text": "B. Çağdaş Öğrenme Modellerinin Karşılaştırılması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tam Öğrenme (Mastery Learning)",
+                  "bold": true
+                }
+              ],
+              "text": "Tam Öğrenme (Mastery Learning)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Proje Tabanlı Öğrenme (PBL)",
+                  "bold": true
+                }
+              ],
+              "text": "Proje Tabanlı Öğrenme (PBL)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ters Yüz Sınıf (Flipped Classroom)",
+                  "bold": true
+                }
+              ],
+              "text": "Ters Yüz Sınıf (Flipped Classroom)"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Felsefe / Kuram",
+                    "bold": true
+                  }
+                ],
+                "text": "Temel Felsefe / Kuram"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Carroll (1963), Bloom (1968/1976), Guskey (1985/2005) – Biçimlendirici izleme ve bireyselleştirilmiş düzeltme."
+                  }
+                ],
+                "text": "Carroll (1963), Bloom (1968/1976), Guskey (1985/2005) – Biçimlendirici izleme ve bireyselleştirilmiş düzeltme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kilpatrick, Dewey, Bruner – Pragmatizm ve yapılandırmacılık."
+                  }
+                ],
+                "text": "Kilpatrick, Dewey, Bruner – Pragmatizm ve yapılandırmacılık."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bergmann & Sams (2012), FLN (2014) F-L-I-P sütunları ve Bloom basamaklarının tersine dağıtımı."
+                  }
+                ],
+                "text": "Bergmann & Sams (2012), FLN (2014) F-L-I-P sütunları ve Bloom basamaklarının tersine dağıtımı."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Süre & Kapsam",
+                    "bold": true
+                  }
+                ],
+                "text": "Süre & Kapsam"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ünite/hedef odaklı; ölçüt sağlanana kadar ek öğretim döngüsü."
+                  }
+                ],
+                "text": "Ünite/hedef odaklı; ölçüt sağlanana kadar ek öğretim döngüsü."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uzun dönemli, disiplinler arası, gerçek yaşam problemi ve nihai ürün."
+                  }
+                ],
+                "text": "Uzun dönemli, disiplinler arası, gerçek yaşam problemi ve nihai ürün."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ders öncesi özerk hazırlık + ders içi aktif uygulama/analiz/değerlendirme."
+                  }
+                ],
+                "text": "Ders öncesi özerk hazırlık + ders içi aktif uygulama/analiz/değerlendirme."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değerlendirme Odağı",
+                    "bold": true
+                  }
+                ],
+                "text": "Değerlendirme Odağı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İzleme (biçimlendirici) testlerle eksik tespiti + ölçüt dayalı ustalık."
+                  }
+                ],
+                "text": "İzleme (biçimlendirici) testlerle eksik tespiti + ölçüt dayalı ustalık."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Süreç ve ürün birlikte",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (portfolyo, sunum, yansıtma; salt kâğıt-kalem değil)."
+                  }
+                ],
+                "text": "Süreç ve ürün birlikte (portfolyo, sunum, yansıtma; salt kâğıt-kalem değil)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ders öncesi kontrol/hazırlık + sınıf içi problem çözme ve akran/öğretmen dönütü."
+                  }
+                ],
+                "text": "Ders öncesi kontrol/hazırlık + sınıf içi problem çözme ve akran/öğretmen dönütü."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başarı Koşulu",
+                    "bold": true
+                  }
+                ],
+                "text": "Başarı Koşulu"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kaliteli ek öğretim (akran desteği, alternatif materyal) ve zenginleştirme."
+                  }
+                ],
+                "text": "Kaliteli ek öğretim (akran desteği, alternatif materyal) ve zenginleştirme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Açık uçlu yapı, kaynak/teknoloji rehberliği ve grup sorumluluğu."
+                  }
+                ],
+                "text": "Açık uçlu yapı, kaynak/teknoloji rehberliği ve grup sorumluluğu."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ön hazırlık disiplini, erişilebilir kısa/etkili materyal ve aktif sınıf tasarımı."
+                  }
+                ],
+                "text": "Ön hazırlık disiplini, erişilebilir kısa/etkili materyal ve aktif sınıf tasarımı."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "id": "4-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yöntem vs. Teknik (Uygulama Düzeyi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Gösterip yaptırma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " veya "
+            },
+            {
+              "type": "text",
+              "text": "örnek olay",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ana uygulama çerçevesini (yöntem) kurarken; "
+            },
+            {
+              "type": "text",
+              "text": "beyin fırtınası",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "istasyon",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "akvaryum",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " sınıf içindeki somut etkileşim mekanizmalarıdır (teknik)."
+            }
+          ],
+          "text": "Yöntem vs. Teknik (Uygulama Düzeyi): Gösterip yaptırma veya örnek olay ana uygulama çerçevesini (yöntem) kurarken; beyin fırtınası, istasyon ve akvaryum sınıf içindeki somut etkileşim mekanizmalarıdır (teknik)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tam Öğrenme vs. Geleneksel Grup Karşılaştırması:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Geleneksel öğretimde başarı farkları sabit kabul edilirken, Tam Öğrenme "
+            },
+            {
+              "type": "text",
+              "text": "başarı dağılımındaki varyansı azaltmayı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve düzeltici öğretimle herkesi ölçüt düzeyine taşımayı hedefler; başarılı olanlara ise "
+            },
+            {
+              "type": "text",
+              "text": "zenginleştirme/genişletme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (rapor, dijital oyun, karmaşık görev) sunar."
+            }
+          ],
+          "text": "Tam Öğrenme vs. Geleneksel Grup Karşılaştırması: Geleneksel öğretimde başarı farkları sabit kabul edilirken, Tam Öğrenme başarı dağılımındaki varyansı azaltmayı ve düzeltici öğretimle herkesi ölçüt düzeyine taşımayı hedefler; başarılı olanlara ise zenginleştirme/genişletme (rapor, dijital oyun, karmaşık görev) sunar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PBL'de \"Proje\"nin Konumu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Proje kendi başına nihai amaç değil, "
+            },
+            {
+              "type": "text",
+              "text": "süreç odaklı öğrenmenin alt yapısıdır",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Erdem & Akkoyunlu, 2002). Sonuçtaki ürün kadar araştırma, kaynak doğrulama, grup içi iş bölümü ve yansıtma süreci değerlendirilir."
+            }
+          ],
+          "text": "PBL'de \"Proje\"nin Konumu: Proje kendi başına nihai amaç değil, süreç odaklı öğrenmenin alt yapısıdır (Erdem & Akkoyunlu, 2002). Sonuçtaki ürün kadar araştırma, kaynak doğrulama, grup içi iş bölümü ve yansıtma süreci değerlendirilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ters Yüz Sınıfta Bloom Kayması:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Geleneksel sınıfta "
+            },
+            {
+              "type": "text",
+              "text": "hatırlama/anlama",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " sınıfta yapılırken "
+            },
+            {
+              "type": "text",
+              "text": "uygulama/analiz/değerlendirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ev ödevine bırakılır; Ters Yüz Sınıfta bu dağılım tersine çevrilir. İyileşmenin kaynağı tek başına \"video izlemek\" değil, sınıf içinde kazanılan "
+            },
+            {
+              "type": "text",
+              "text": "aktif öğrenme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " süresidir (Freeman vd., 2014; Jensen vd., 2015)."
+            }
+          ],
+          "text": "Ters Yüz Sınıfta Bloom Kayması: Geleneksel sınıfta hatırlama/anlama sınıfta yapılırken uygulama/analiz/değerlendirme ev ödevine bırakılır; Ters Yüz Sınıfta bu dağılım tersine çevrilir. İyileşmenin kaynağı tek başına \"video izlemek\" değil, sınıf içinde kazanılan aktif öğrenme süresidir (Freeman vd., 2014; Jensen vd., 2015)."
+        }
+      ]
+    },
+    {
+      "id": "4-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Tam Öğrenme Döngüsü):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir ünite sonunda yapılan izleme testinde öğrencilerin %30'u kesirlerde payda eşitlemede takılır. Öğretmen bu gruba farklı görseller ve birebir/akran desteğiyle "
+            },
+            {
+              "type": "text",
+              "text": "ek öğretim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " verirken, ölçütü aşan öğrencilere şehir ulaşım ağı tasarımı gibi "
+            },
+            {
+              "type": "text",
+              "text": "zenginleştirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " görevi sunar; ardından ikinci izleme testiyle ustalık kontrol edilir."
+            }
+          ],
+          "text": "Senaryo 1 (Tam Öğrenme Döngüsü): Bir ünite sonunda yapılan izleme testinde öğrencilerin %30'u kesirlerde payda eşitlemede takılır. Öğretmen bu gruba farklı görseller ve birebir/akran desteğiyle ek öğretim verirken, ölçütü aşan öğrencilere şehir ulaşım ağı tasarımı gibi zenginleştirme görevi sunar; ardından ikinci izleme testiyle ustalık kontrol edilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (PBL Tasarımı):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Fen ve sosyal bilgiler öğretmenleri ortak bir \"Okulda Enerji ve Su Tüketimi\" projesi başlatır. Öğrenciler faturaları analiz eder, sahada ölçüm yapar, bütçe/tasarım raporu hazırlar ve sunum yapar; değerlendirme hem rapor/prototipe hem de ekip çalışması portfolyosuna dayanır."
+            }
+          ],
+          "text": "Senaryo 2 (PBL Tasarımı): Fen ve sosyal bilgiler öğretmenleri ortak bir \"Okulda Enerji ve Su Tüketimi\" projesi başlatır. Öğrenciler faturaları analiz eder, sahada ölçüm yapar, bütçe/tasarım raporu hazırlar ve sunum yapar; değerlendirme hem rapor/prototipe hem de ekip çalışması portfolyosuna dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 3 (Ters Yüz Sınıf Uygulaması):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Algoritmalar dersinde döngü sözdizimi ve kısa örnek videolar ders öncesinde paylaşılır. Sınıf saatinde ise hazır anlatım yerine çiftler halinde hata ayıklama ("
+            },
+            {
+              "type": "text",
+              "text": "code review",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), akran tartışması ve gerçek veri setiyle uygulama yapılır."
+            }
+          ],
+          "text": "Senaryo 3 (Ters Yüz Sınıf Uygulaması): Algoritmalar dersinde döngü sözdizimi ve kısa örnek videolar ders öncesinde paylaşılır. Sınıf saatinde ise hazır anlatım yerine çiftler halinde hata ayıklama (code review), akran tartışması ve gerçek veri setiyle uygulama yapılır."
+        }
+      ]
+    },
+    {
+      "id": "4-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tam Öğrenme'deki düzeltici/ek öğretim Vygotsky'nin "
+            },
+            {
+              "type": "text",
+              "text": "ZPD ve yapı iskelesiyle",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "; Ters Yüz Sınıf'taki ön hazırlık ise Bilişsel Yük Kuramı'ndaki "
+            },
+            {
+              "type": "text",
+              "text": "ön eğitim (pre-training)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "parçalama (segmenting)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkeleriyle örtüşür."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Tam Öğrenme'deki düzeltici/ek öğretim Vygotsky'nin ZPD ve yapı iskelesiyle; Ters Yüz Sınıf'taki ön hazırlık ise Bilişsel Yük Kuramı'ndaki ön eğitim (pre-training) ve parçalama (segmenting) ilkeleriyle örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " PBL'nin süreç–ürün bütünleşik değerlendirmesi ve çoklu zekâ/yaşam becerisi vurgusu, açık ve ekstra programın hedeflerini bir araya getirir."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): PBL'nin süreç–ürün bütünleşik değerlendirmesi ve çoklu zekâ/yaşam becerisi vurgusu, açık ve ekstra programın hedeflerini bir araya getirir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Modül 5):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tam Öğrenme "
+            },
+            {
+              "type": "text",
+              "text": "biçimlendirici (izleme)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " değerlendirmenin; PBL ise "
+            },
+            {
+              "type": "text",
+              "text": "performans ve portfolyo",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " değerlendirmenin doğrudan uygulama alanıdır."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (Modül 5): Tam Öğrenme biçimlendirici (izleme) değerlendirmenin; PBL ise performans ve portfolyo değerlendirmenin doğrudan uygulama alanıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Teknolojileri (Modül 8):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ters Yüz Sınıf ve PBL, LMS/dijital araçlar ve yapay zekâ çağında proje tabanlı değerlendirme (PBA) modelleriyle doğrudan kesişir."
+            }
+          ],
+          "text": "Eğitim Teknolojileri (Modül 8): Ters Yüz Sınıf ve PBL, LMS/dijital araçlar ve yapay zekâ çağında proje tabanlı değerlendirme (PBA) modelleriyle doğrudan kesişir."
+        }
+      ]
+    },
+    {
+      "id": "4-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [ÖYT] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Mastery Learning (Thomas R. Guskey & Associates)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Proje Tabanlı Öğrenme Yaklaşımı (Hatice Vatansever Bayraktar – İZÜ)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "A Field Guide for Implementing a Flipped Classroom (HAL)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Öğretim Stratejileri, Yöntemleri ve Teknikleri (Özkan Ergene)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Öğretim İlke ve Yöntemleri (Asos)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Akvaryum Tekniği (Prezi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Altı Şapkalı Düşünme Tekniği",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [ÖYT] kaynakları: Mastery Learning (Thomas R. Guskey & Associates), Proje Tabanlı Öğrenme Yaklaşımı (Hatice Vatansever Bayraktar – İZÜ), A Field Guide for Implementing a Flipped Classroom (HAL), Öğretim Stratejileri, Yöntemleri ve Teknikleri (Özkan Ergene), Öğretim İlke ve Yöntemleri (Asos), Akvaryum Tekniği (Prezi), Altı Şapkalı Düşünme Tekniği."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " AERO Mastery Learning ve Lucas PBL kaynaklarının bu sorgu turunda önizleme/bağlam sınırında kalan detayları Guskey ve İZÜ tam metinleriyle tamamlanmış; "
+            },
+            {
+              "type": "text",
+              "text": "istasyon",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "konuşma halkası",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " tekniklerinin ayrıntılı adım listeleri mevcut kaynaklardaki özet çerçeveyle sınırlandırılmıştır."
+            }
+          ],
+          "text": "Kapsam Notu: AERO Mastery Learning ve Lucas PBL kaynaklarının bu sorgu turunda önizleme/bağlam sınırında kalan detayları Guskey ve İZÜ tam metinleriyle tamamlanmış; istasyon ve konuşma halkası tekniklerinin ayrıntılı adım listeleri mevcut kaynaklardaki özet çerçeveyle sınırlandırılmıştır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "4.2-g-1",
+      "tr": "Öğretim Yöntemi",
+      "en": "Teaching Method",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Belirli hedeflere ulaşmak için izlenen düzenli yol ve ana uygulama biçimidir ("
+        },
+        {
+          "type": "text",
+          "text": "anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Belirli hedeflere ulaşmak için izlenen düzenli yol ve ana uygulama biçimidir (anlatım, tartışma, örnek olay, problem çözme, gösterip yaptırma).",
+      "unitId": "4.2",
+      "unitTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.2-g-2",
+      "tr": "Grupla Öğretim Teknikleri",
+      "en": "Group Instructional Techniques",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Sınıf içinde etkileşim, yaratıcılık veya beceri kazandırmak için kullanılan somut uygulamadır ("
+        },
+        {
+          "type": "text",
+          "text": "beyin fırtınası, soru-cevap, altı şapkalı düşünme, istasyon, konuşma halkası, akvaryum, mikro öğretim, benzetim",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Sınıf içinde etkileşim, yaratıcılık veya beceri kazandırmak için kullanılan somut uygulamadır (beyin fırtınası, soru-cevap, altı şapkalı düşünme, istasyon, konuşma halkası, akvaryum, mikro öğretim, benzetim).",
+      "unitId": "4.2",
+      "unitTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "domainId": "4",
+      "letter": "G"
+    },
+    {
+      "id": "4.2-g-3",
+      "tr": "Tam Öğrenme Modeli",
+      "en": "Mastery Learning – Bloom & Guskey",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yeterli zaman ve uygun öğretim kalitesi/dönütü sağlandığında öğrencilerin büyük çoğunluğunun ünite hedeflerinde ustalaşabileceğini savunan; "
+        },
+        {
+          "type": "text",
+          "text": "biçimlendirici (izleme) değerlendirme + düzeltici/ek öğretim + zenginleştirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " döngüsüne dayalı modeldir."
+        }
+      ],
+      "definitionText": "Yeterli zaman ve uygun öğretim kalitesi/dönütü sağlandığında öğrencilerin büyük çoğunluğunun ünite hedeflerinde ustalaşabileceğini savunan; biçimlendirici (izleme) değerlendirme + düzeltici/ek öğretim + zenginleştirme döngüsüne dayalı modeldir.",
+      "unitId": "4.2",
+      "unitTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "domainId": "4",
+      "letter": "T"
+    },
+    {
+      "id": "4.2-g-4",
+      "tr": "Proje Tabanlı Öğrenme",
+      "en": "Project-Based Learning – PBL",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrencilerin gerçek yaşam problemlerine bireysel veya küçük gruplarla, uzun vadeli ve disiplinler arası bir süreçte çözüm üreterek somut bir ürün ortaya koyduğu; "
+        },
+        {
+          "type": "text",
+          "text": "süreç ve ürünün birlikte",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " değerlendirildiği öğrenci merkezli yaklaşımdır (Kilpatrick, Dewey, Bruner sentezi)."
+        }
+      ],
+      "definitionText": "Öğrencilerin gerçek yaşam problemlerine bireysel veya küçük gruplarla, uzun vadeli ve disiplinler arası bir süreçte çözüm üreterek somut bir ürün ortaya koyduğu; süreç ve ürünün birlikte değerlendirildiği öğrenci merkezli yaklaşımdır (Kilpatrick, Dewey, Bruner sentezi).",
+      "unitId": "4.2",
+      "unitTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "domainId": "4",
+      "letter": "P"
+    },
+    {
+      "id": "4.2-g-5",
+      "tr": "Ters Yüz Sınıf",
+      "en": "Flipped Classroom",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bloom taksonomisinin alt basamaklarının ("
+        },
+        {
+          "type": "text",
+          "text": "hatırlama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve ağırlıklı "
+        },
+        {
+          "type": "text",
+          "text": "anlama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ders öncesinde özerk/dijital materyallerle bireysel olarak tamamlandığı; "
+        },
+        {
+          "type": "text",
+          "text": "uygulama, çözümleme (analiz) ve değerlendirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " gibi üst düzey etkinliklerin ise öğretmen ve akran etkileşimiyle sınıf içine taşındığı modeldir."
+        }
+      ],
+      "definitionText": "Bloom taksonomisinin alt basamaklarının (hatırlama ve ağırlıklı anlama) ders öncesinde özerk/dijital materyallerle bireysel olarak tamamlandığı; uygulama, çözümleme (analiz) ve değerlendirme gibi üst düzey etkinliklerin ise öğretmen ve akran etkileşimiyle sınıf içine taşındığı modeldir.",
+      "unitId": "4.2",
+      "unitTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "domainId": "4",
+      "letter": "T"
+    },
+    {
+      "id": "4.2-g-6",
+      "tr": "Mikro Öğretim",
+      "en": "Microteaching",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğretmen adaylarının gerçek sınıf karmaşıklığı olmadan, küçültülmüş süre, öğrenci sayısı ve kapsamda \"öğret–yeniden öğret\" döngüsüyle mesleki beceri kazandığı laboratuvar tekniğidir."
+        }
+      ],
+      "definitionText": "Öğretmen adaylarının gerçek sınıf karmaşıklığı olmadan, küçültülmüş süre, öğrenci sayısı ve kapsamda \"öğret–yeniden öğret\" döngüsüyle mesleki beceri kazandığı laboratuvar tekniğidir.",
+      "unitId": "4.2",
+      "unitTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "domainId": "4",
+      "letter": "M"
+    },
+    {
+      "id": "4.2-g-7",
+      "tr": "Akvaryum Tekniği",
+      "en": "Fishbowl Technique",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İç içe iki çember (veya ortada boş sandalye) düzeniyle, içteki grubun tartışıp dıştakilerin gözlem, not alma ve dönüt verdiği yapılandırılmış tartışma tekniğidir."
+        }
+      ],
+      "definitionText": "İç içe iki çember (veya ortada boş sandalye) düzeniyle, içteki grubun tartışıp dıştakilerin gözlem, not alma ve dönüt verdiği yapılandırılmış tartışma tekniğidir.",
+      "unitId": "4.2",
+      "unitTitle": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+      "domainId": "4",
+      "letter": "A"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Yöntem vs. Teknik (Uygulama Düzeyi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Gösterip yaptırma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " veya "
+        },
+        {
+          "type": "text",
+          "text": "örnek olay",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ana uygulama çerçevesini (yöntem) kurarken; "
+        },
+        {
+          "type": "text",
+          "text": "beyin fırtınası",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "istasyon",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "akvaryum",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " sınıf içindeki somut etkileşim mekanizmalarıdır (teknik)."
+        }
+      ],
+      "text": "Gösterip yaptırma veya örnek olay ana uygulama çerçevesini (yöntem) kurarken; beyin fırtınası, istasyon ve akvaryum sınıf içindeki somut etkileşim mekanizmalarıdır (teknik)."
+    },
+    {
+      "label": "Tam Öğrenme vs. Geleneksel Grup Karşılaştırması",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Geleneksel öğretimde başarı farkları sabit kabul edilirken, Tam Öğrenme "
+        },
+        {
+          "type": "text",
+          "text": "başarı dağılımındaki varyansı azaltmayı",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve düzeltici öğretimle herkesi ölçüt düzeyine taşımayı hedefler; başarılı olanlara ise "
+        },
+        {
+          "type": "text",
+          "text": "zenginleştirme/genişletme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (rapor, dijital oyun, karmaşık görev) sunar."
+        }
+      ],
+      "text": "Geleneksel öğretimde başarı farkları sabit kabul edilirken, Tam Öğrenme başarı dağılımındaki varyansı azaltmayı ve düzeltici öğretimle herkesi ölçüt düzeyine taşımayı hedefler; başarılı olanlara ise zenginleştirme/genişletme (rapor, dijital oyun, karmaşık görev) sunar."
+    },
+    {
+      "label": "PBL'de \"Proje\"nin Konumu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Proje kendi başına nihai amaç değil, "
+        },
+        {
+          "type": "text",
+          "text": "süreç odaklı öğrenmenin alt yapısıdır",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (Erdem & Akkoyunlu, 2002). Sonuçtaki ürün kadar araştırma, kaynak doğrulama, grup içi iş bölümü ve yansıtma süreci değerlendirilir."
+        }
+      ],
+      "text": "Proje kendi başına nihai amaç değil, süreç odaklı öğrenmenin alt yapısıdır (Erdem & Akkoyunlu, 2002). Sonuçtaki ürün kadar araştırma, kaynak doğrulama, grup içi iş bölümü ve yansıtma süreci değerlendirilir."
+    },
+    {
+      "label": "Ters Yüz Sınıfta Bloom Kayması",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Geleneksel sınıfta "
+        },
+        {
+          "type": "text",
+          "text": "hatırlama/anlama",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " sınıfta yapılırken "
+        },
+        {
+          "type": "text",
+          "text": "uygulama/analiz/değerlendirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ev ödevine bırakılır; Ters Yüz Sınıfta bu dağılım tersine çevrilir. İyileşmenin kaynağı tek başına \"video izlemek\" değil, sınıf içinde kazanılan "
+        },
+        {
+          "type": "text",
+          "text": "aktif öğrenme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " süresidir (Freeman vd., 2014; Jensen vd., 2015)."
+        }
+      ],
+      "text": "Geleneksel sınıfta hatırlama/anlama sınıfta yapılırken uygulama/analiz/değerlendirme ev ödevine bırakılır; Ters Yüz Sınıfta bu dağılım tersine çevrilir. İyileşmenin kaynağı tek başına \"video izlemek\" değil, sınıf içinde kazanılan aktif öğrenme süresidir (Freeman vd., 2014; Jensen vd., 2015)."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Tam Öğrenme Döngüsü)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir ünite sonunda yapılan izleme testinde öğrencilerin %30'u kesirlerde payda eşitlemede takılır. Öğretmen bu gruba farklı görseller ve birebir/akran desteğiyle "
+        },
+        {
+          "type": "text",
+          "text": "ek öğretim",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " verirken, ölçütü aşan öğrencilere şehir ulaşım ağı tasarımı gibi "
+        },
+        {
+          "type": "text",
+          "text": "zenginleştirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " görevi sunar; ardından ikinci izleme testiyle ustalık kontrol edilir."
+        }
+      ],
+      "text": "Bir ünite sonunda yapılan izleme testinde öğrencilerin %30'u kesirlerde payda eşitlemede takılır. Öğretmen bu gruba farklı görseller ve birebir/akran desteğiyle ek öğretim verirken, ölçütü aşan öğrencilere şehir ulaşım ağı tasarımı gibi zenginleştirme görevi sunar; ardından ikinci izleme testiyle ustalık kontrol edilir."
+    },
+    {
+      "label": "Senaryo 2 (PBL Tasarımı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Fen ve sosyal bilgiler öğretmenleri ortak bir \"Okulda Enerji ve Su Tüketimi\" projesi başlatır. Öğrenciler faturaları analiz eder, sahada ölçüm yapar, bütçe/tasarım raporu hazırlar ve sunum yapar; değerlendirme hem rapor/prototipe hem de ekip çalışması portfolyosuna dayanır."
+        }
+      ],
+      "text": "Fen ve sosyal bilgiler öğretmenleri ortak bir \"Okulda Enerji ve Su Tüketimi\" projesi başlatır. Öğrenciler faturaları analiz eder, sahada ölçüm yapar, bütçe/tasarım raporu hazırlar ve sunum yapar; değerlendirme hem rapor/prototipe hem de ekip çalışması portfolyosuna dayanır."
+    },
+    {
+      "label": "Senaryo 3 (Ters Yüz Sınıf Uygulaması)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Algoritmalar dersinde döngü sözdizimi ve kısa örnek videolar ders öncesinde paylaşılır. Sınıf saatinde ise hazır anlatım yerine çiftler halinde hata ayıklama ("
+        },
+        {
+          "type": "text",
+          "text": "code review",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), akran tartışması ve gerçek veri setiyle uygulama yapılır."
+        }
+      ],
+      "text": "Algoritmalar dersinde döngü sözdizimi ve kısa örnek videolar ders öncesinde paylaşılır. Sınıf saatinde ise hazır anlatım yerine çiftler halinde hata ayıklama (code review), akran tartışması ve gerçek veri setiyle uygulama yapılır."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tam Öğrenme'deki düzeltici/ek öğretim Vygotsky'nin "
+        },
+        {
+          "type": "text",
+          "text": "ZPD ve yapı iskelesiyle",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "; Ters Yüz Sınıf'taki ön hazırlık ise Bilişsel Yük Kuramı'ndaki "
+        },
+        {
+          "type": "text",
+          "text": "ön eğitim (pre-training)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "parçalama (segmenting)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkeleriyle örtüşür."
+        }
+      ],
+      "text": "Tam Öğrenme'deki düzeltici/ek öğretim Vygotsky'nin ZPD ve yapı iskelesiyle; Ters Yüz Sınıf'taki ön hazırlık ise Bilişsel Yük Kuramı'ndaki ön eğitim (pre-training) ve parçalama (segmenting) ilkeleriyle örtüşür.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "PBL'nin süreç–ürün bütünleşik değerlendirmesi ve çoklu zekâ/yaşam becerisi vurgusu, açık ve ekstra programın hedeflerini bir araya getirir."
+        }
+      ],
+      "text": "PBL'nin süreç–ürün bütünleşik değerlendirmesi ve çoklu zekâ/yaşam becerisi vurgusu, açık ve ekstra programın hedeflerini bir araya getirir.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (Modül 5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tam Öğrenme "
+        },
+        {
+          "type": "text",
+          "text": "biçimlendirici (izleme)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " değerlendirmenin; PBL ise "
+        },
+        {
+          "type": "text",
+          "text": "performans ve portfolyo",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " değerlendirmenin doğrudan uygulama alanıdır."
+        }
+      ],
+      "text": "Tam Öğrenme biçimlendirici (izleme) değerlendirmenin; PBL ise performans ve portfolyo değerlendirmenin doğrudan uygulama alanıdır.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Eğitim Teknolojileri (Modül 8)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ters Yüz Sınıf ve PBL, LMS/dijital araçlar ve yapay zekâ çağında proje tabanlı değerlendirme (PBA) modelleriyle doğrudan kesişir."
+        }
+      ],
+      "text": "Ters Yüz Sınıf ve PBL, LMS/dijital araçlar ve yapay zekâ çağında proje tabanlı değerlendirme (PBA) modelleriyle doğrudan kesişir.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [ÖYT] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Mastery Learning (Thomas R. Guskey & Associates)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Proje Tabanlı Öğrenme Yaklaşımı (Hatice Vatansever Bayraktar – İZÜ)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "A Field Guide for Implementing a Flipped Classroom (HAL)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Öğretim Stratejileri, Yöntemleri ve Teknikleri (Özkan Ergene)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Öğretim İlke ve Yöntemleri (Asos)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Akvaryum Tekniği (Prezi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Altı Şapkalı Düşünme Tekniği",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [ÖYT] kaynakları: Mastery Learning (Thomas R. Guskey & Associates), Proje Tabanlı Öğrenme Yaklaşımı (Hatice Vatansever Bayraktar – İZÜ), A Field Guide for Implementing a Flipped Classroom (HAL), Öğretim Stratejileri, Yöntemleri ve Teknikleri (Özkan Ergene), Öğretim İlke ve Yöntemleri (Asos), Akvaryum Tekniği (Prezi), Altı Şapkalı Düşünme Tekniği."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " AERO Mastery Learning ve Lucas PBL kaynaklarının bu sorgu turunda önizleme/bağlam sınırında kalan detayları Guskey ve İZÜ tam metinleriyle tamamlanmış; "
+        },
+        {
+          "type": "text",
+          "text": "istasyon",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "konuşma halkası",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " tekniklerinin ayrıntılı adım listeleri mevcut kaynaklardaki özet çerçeveyle sınırlandırılmıştır."
+        }
+      ],
+      "text": "Kapsam Notu: AERO Mastery Learning ve Lucas PBL kaynaklarının bu sorgu turunda önizleme/bağlam sınırında kalan detayları Guskey ve İZÜ tam metinleriyle tamamlanmış; istasyon ve konuşma halkası tekniklerinin ayrıntılı adım listeleri mevcut kaynaklardaki özet çerçeveyle sınırlandırılmıştır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-4.2] Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller.docx",
+    "title": "Öğrenme Hızından Sınıf Mimarisine: Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+    "wordCount": 2764,
+    "readingMinutes": 15,
+    "headingCount": 18,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-4-2-h-1",
+        "level": 2,
+        "text": "Aynı Sınıfta Farklı Hızlar: Geride Kalan Öğrenci Problemi"
+      },
+      {
+        "id": "lesson-4-2-h-2",
+        "level": 2,
+        "text": "Birinci Senaryo: Tam Öğrenme Modeli ile Dört Haftalık Ünitede Ustalık İnşası"
+      },
+      {
+        "id": "lesson-4-2-h-3",
+        "level": 3,
+        "text": "Dört Haftalık Döngünün Kurulması: İzleme, Düzeltme ve Zenginleştirme"
+      },
+      {
+        "id": "lesson-4-2-h-4",
+        "level": 3,
+        "text": "İstasyon Tekniğiyle Eşzamanlı Farklılaştırma"
+      },
+      {
+        "id": "lesson-4-2-h-5",
+        "level": 2,
+        "text": "İkinci Senaryo: Proje Tabanlı Öğrenme ile Gerçek Yaşam Ürününe Yolculuk"
+      },
+      {
+        "id": "lesson-4-2-h-6",
+        "level": 3,
+        "text": "Problemin Seçimi, Gezi-Gözlem ve Beyin Fırtınası"
+      },
+      {
+        "id": "lesson-4-2-h-7",
+        "level": 3,
+        "text": "Altı Şapkalı Düşünme ve Tümel (Portfolyo) Değerlendirme"
+      },
+      {
+        "id": "lesson-4-2-h-8",
+        "level": 2,
+        "text": "Üçüncü Senaryo: Ters Yüz Sınıf ile Ders Zamanının Yeniden Dağıtımı"
+      },
+      {
+        "id": "lesson-4-2-h-9",
+        "level": 3,
+        "text": "Ders Öncesi Hazırlık ve Sınıf İçi Örnek Olay"
+      },
+      {
+        "id": "lesson-4-2-h-10",
+        "level": 3,
+        "text": "Akvaryum, Konuşma Halkası ve Uygulamalı Geri Bildirim"
+      },
+      {
+        "id": "lesson-4-2-h-11",
+        "level": 2,
+        "text": "Yöntem–Teknik Ayrımı ve Çağdaş Modellerin Kalabalık Sınıflardaki Sınavı"
+      },
+      {
+        "id": "lesson-4-2-h-12",
+        "level": 3,
+        "text": "Çağdaş Modeller Kusursuz mudur?"
+      },
+      {
+        "id": "lesson-4-2-h-5e",
+        "level": 2,
+        "text": "Yapılandırmacı Döngüler, Farklılaştırma ve İşbirlikli Teknikler"
+      },
+      {
+        "id": "lesson-4-2-h-5e-sub",
+        "level": 3,
+        "text": "5E ve 7E Yapılandırmacı Öğretim Modeli"
+      },
+      {
+        "id": "lesson-4-2-h-diff",
+        "level": 3,
+        "text": "Basamaklı Öğretim (Nunley) ve Farklılaştırılmış Öğretim (Tomlinson)"
+      },
+      {
+        "id": "lesson-4-2-h-coop",
+        "level": 3,
+        "text": "İşbirlikli Öğrenme Teknikleri"
+      },
+      {
+        "id": "lesson-4-2-h-disc",
+        "level": 3,
+        "text": "Tartışma ve Aktif Katılım Teknikleri"
+      },
+      {
+        "id": "lesson-4-2-h-review",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-2-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı Sınıfta Farklı Hızlar: Geride Kalan Öğrenci Problemi"
+          }
+        ],
+        "text": "Aynı Sınıfta Farklı Hızlar: Geride Kalan Öğrenci Problemi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir ortaokul sınıfında dört haftalık yeni bir üniteye, örneğin \"Enerji Dönüşümü ve Çevre Bilinci\" konusuna başladığınızı düşünün. İlk dersin sonunda öğretmen temel kavramları tahtada anlatır ve zil çaldığında sınıftan çıkar. Aslında o kırk dakikanın sonunda sınıfın üçte biri konuyu çoktan kavramış, bir kısmı yarım yamalak not alabilmiş, birkaç öğrenci ise daha ilk kavramın ne anlama geldiğini çözemeden geride kalmıştır. Ancak geleneksel ders işleyişinde zaman sabit, hız ise tek tiptir. İkinci haftaya geçildiğinde öğretmen yeni konuyu anlatmaya devam eder; ilk haftadaki eksiğini kapatamayan öğrenci, yeni bilgiyi bağlayabileceği bir zihinsel zemin bulamadığı için biraz daha kopar. Üçüncü ve dördüncü haftanın sonunda yapılan yazılı sınavda ortaya çıkan tablo şaşırtıcı değildir: Sınıfın küçük bir bölümü çok yüksek, büyük çoğunluğu orta, bir kesimi ise başarısız notlar alır."
+          }
+        ],
+        "text": "Bir ortaokul sınıfında dört haftalık yeni bir üniteye, örneğin \"Enerji Dönüşümü ve Çevre Bilinci\" konusuna başladığınızı düşünün. İlk dersin sonunda öğretmen temel kavramları tahtada anlatır ve zil çaldığında sınıftan çıkar. Aslında o kırk dakikanın sonunda sınıfın üçte biri konuyu çoktan kavramış, bir kısmı yarım yamalak not alabilmiş, birkaç öğrenci ise daha ilk kavramın ne anlama geldiğini çözemeden geride kalmıştır. Ancak geleneksel ders işleyişinde zaman sabit, hız ise tek tiptir. İkinci haftaya geçildiğinde öğretmen yeni konuyu anlatmaya devam eder; ilk haftadaki eksiğini kapatamayan öğrenci, yeni bilgiyi bağlayabileceği bir zihinsel zemin bulamadığı için biraz daha kopar. Üçüncü ve dördüncü haftanın sonunda yapılan yazılı sınavda ortaya çıkan tablo şaşırtıcı değildir: Sınıfın küçük bir bölümü çok yüksek, büyük çoğunluğu orta, bir kesimi ise başarısız notlar alır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geleneksel eğitim anlayışı bu sonucu çoğu zaman öğrencinin \"yetenek\" veya \"çaba\" eksikliğiyle açıklar; başarı farklarını değişmez bir doğa yasası gibi kabullenir. Oysa buradaki temel sorun öğrencilerin öğrenme kapasitesi değil, öğretim tasarımının tek bir hıza ve tek bir aktarım biçimine kilitlenmesidir. Öğretmenin yalnızca düz anlatım yöntemine yaslandığı sınıflarda öğrenciler pasif dinleyici konumunda kaldıkları için kısa sürede dersten sıkılır, üst düzey bilişsel öğrenme gerçekleşmez ve farklı öğrenme hızlarına sahip bireylerin ihtiyaçları görünmez olur. Tam da bu noktada eğitim bilimleri şu soruyu sorar: Aynı sınıfın içinde farklı hızlarda ve farklı yollarla öğrenen öğrencileri geride bırakmamak için dersi nasıl yapılandırmalıyız?"
+          }
+        ],
+        "text": "Geleneksel eğitim anlayışı bu sonucu çoğu zaman öğrencinin \"yetenek\" veya \"çaba\" eksikliğiyle açıklar; başarı farklarını değişmez bir doğa yasası gibi kabullenir. Oysa buradaki temel sorun öğrencilerin öğrenme kapasitesi değil, öğretim tasarımının tek bir hıza ve tek bir aktarım biçimine kilitlenmesidir. Öğretmenin yalnızca düz anlatım yöntemine yaslandığı sınıflarda öğrenciler pasif dinleyici konumunda kaldıkları için kısa sürede dersten sıkılır, üst düzey bilişsel öğrenme gerçekleşmez ve farklı öğrenme hızlarına sahip bireylerin ihtiyaçları görünmez olur. Tam da bu noktada eğitim bilimleri şu soruyu sorar: Aynı sınıfın içinde farklı hızlarda ve farklı yollarla öğrenen öğrencileri geride bırakmamak için dersi nasıl yapılandırmalıyız?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu soruya yanıt ararken öğretim tasarımı üç katmanlı bir karar mimarisi sunar: En geniş çerçevede dersin felsefesini ve rollerini kuran "
+          },
+          {
+            "type": "text",
+            "text": "çağdaş öğrenme modelleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bu çerçeve içinde hedeflere ulaşmak için izlenen düzenli yollar olan "
+          },
+          {
+            "type": "text",
+            "text": "öğretim yöntemleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve yöntemi sınıf içinde somut etkileşimlere dönüştüren "
+          },
+          {
+            "type": "text",
+            "text": "öğretim teknikleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Şimdi aynı dört haftalık \"Enerji Dönüşümü ve Çevre Bilinci\" ünitesini üç farklı çağdaş modelin — "
+          },
+          {
+            "type": "text",
+            "text": "Tam Öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Proje Tabanlı Öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Ters Yüz Sınıf",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " — sınıf içi mimarisiyle baştan kurgulayarak bu katmanların nasıl işlediğini ve birbirinden nerede ayrıldığını adım adım görelim."
+          }
+        ],
+        "text": "Bu soruya yanıt ararken öğretim tasarımı üç katmanlı bir karar mimarisi sunar: En geniş çerçevede dersin felsefesini ve rollerini kuran çağdaş öğrenme modelleri, bu çerçeve içinde hedeflere ulaşmak için izlenen düzenli yollar olan öğretim yöntemleri ve yöntemi sınıf içinde somut etkileşimlere dönüştüren öğretim teknikleri. Şimdi aynı dört haftalık \"Enerji Dönüşümü ve Çevre Bilinci\" ünitesini üç farklı çağdaş modelin — Tam Öğrenme, Proje Tabanlı Öğrenme ve Ters Yüz Sınıf — sınıf içi mimarisiyle baştan kurgulayarak bu katmanların nasıl işlediğini ve birbirinden nerede ayrıldığını adım adım görelim."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-2-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Birinci Senaryo: Tam Öğrenme Modeli ile Dört Haftalık Ünitede Ustalık İnşası"
+          }
+        ],
+        "text": "Birinci Senaryo: Tam Öğrenme Modeli ile Dört Haftalık Ünitede Ustalık İnşası"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "John B. Carroll'un (1963) zaman temelli okul öğrenme modeli üzerine Benjamin Bloom'un (1968/1976) kurduğu ve Thomas Guskey'nin (1985/2005) uygulamada sistematize ettiği "
+          },
+          {
+            "type": "text",
+            "text": "Tam Öğrenme Modeli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "Mastery Learning",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), öğrenme hızı farklılıklarına doğrudan müdahale ederek başlar. Bloom'un temel iddiası nettir: İşin başından beri olumlu öğrenme koşulları ve yeterli zaman sağlandığında, dünyada herhangi birinin öğrenebileceği her şeyi hemen hemen herkes öğrenebilir. Geleneksel sınıfın aksine Tam Öğrenme, başarı dağılımındaki varyansı ve eşitsizliği azaltmayı, ölçüt düzeyine herkesi taşımayı hedefler. Guskey'ye göre bu modelin kalbinde iki temel öğe bulunur: hedefler, öğretim etkinlikleri ve izleme değerlendirmelerinin birbirine tam uyumunu ifade eden "
+          },
+          {
+            "type": "text",
+            "text": "öğretim hizalaması",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "instructional alignment",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ile "
+          },
+          {
+            "type": "text",
+            "text": "dönüt–düzeltme–zenginleştirme döngüsü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "John B. Carroll'un (1963) zaman temelli okul öğrenme modeli üzerine Benjamin Bloom'un (1968/1976) kurduğu ve Thomas Guskey'nin (1985/2005) uygulamada sistematize ettiği Tam Öğrenme Modeli (Mastery Learning), öğrenme hızı farklılıklarına doğrudan müdahale ederek başlar. Bloom'un temel iddiası nettir: İşin başından beri olumlu öğrenme koşulları ve yeterli zaman sağlandığında, dünyada herhangi birinin öğrenebileceği her şeyi hemen hemen herkes öğrenebilir. Geleneksel sınıfın aksine Tam Öğrenme, başarı dağılımındaki varyansı ve eşitsizliği azaltmayı, ölçüt düzeyine herkesi taşımayı hedefler. Guskey'ye göre bu modelin kalbinde iki temel öğe bulunur: hedefler, öğretim etkinlikleri ve izleme değerlendirmelerinin birbirine tam uyumunu ifade eden öğretim hizalaması (instructional alignment) ile dönüt–düzeltme–zenginleştirme döngüsü."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dört Haftalık Döngünün Kurulması: İzleme, Düzeltme ve Zenginleştirme"
+          }
+        ],
+        "text": "Dört Haftalık Döngünün Kurulması: İzleme, Düzeltme ve Zenginleştirme"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmen dört haftalık üniteyi birer veya ikişer haftalık küçük öğrenme birimlerine böler. Birinci haftanın sonunda enerji türleri ve dönüşüm ilkeleri işlendikten sonra öğrencilere not vermek için değil, öğrenme eksiklerini teşhis etmek için kısa bir "
+          },
+          {
+            "type": "text",
+            "text": "biçimlendirici (izleme) değerlendirme testi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uygulanır. Diyelim ki test sonuçları sınıfın büyük bir kısmının belirlenen ustalık ölçütüne ulaştığını, yaklaşık üçte birinin ise enerji kaybı ve verimlilik kavramlarını karıştırdığını gösterir. Geleneksel sınıfta öğretmen bu noktada bir sonraki haftanın konusuna geçer ve o grubun açığı büyümeye başlar. Tam Öğrenme sınıfında ise bir sonraki birime geçilmeden önce sınıf iki kola ayrılır."
+          }
+        ],
+        "text": "Öğretmen dört haftalık üniteyi birer veya ikişer haftalık küçük öğrenme birimlerine böler. Birinci haftanın sonunda enerji türleri ve dönüşüm ilkeleri işlendikten sonra öğrencilere not vermek için değil, öğrenme eksiklerini teşhis etmek için kısa bir biçimlendirici (izleme) değerlendirme testi uygulanır. Diyelim ki test sonuçları sınıfın büyük bir kısmının belirlenen ustalık ölçütüne ulaştığını, yaklaşık üçte birinin ise enerji kaybı ve verimlilik kavramlarını karıştırdığını gösterir. Geleneksel sınıfta öğretmen bu noktada bir sonraki haftanın konusuna geçer ve o grubun açığı büyümeye başlar. Tam Öğrenme sınıfında ise bir sonraki birime geçilmeden önce sınıf iki kola ayrılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçütü henüz karşılayamayan öğrenciler için "
+          },
+          {
+            "type": "text",
+            "text": "düzeltici (ek) öğretim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " başlatılır. Bu süreç aynı konuyu aynı sözcüklerle tekrar anlatmak değildir; öğrencinin ilk seferde anlayamadığı yolu değiştirmektir. Burada öğretmen, bir becerinin önce uzman tarafından doğru biçimde sergilenip ardından öğrencinin anında dönütle uyguladığı "
+          },
+          {
+            "type": "text",
+            "text": "gösterip yaptırma yöntemini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " devreye sokar: Bir el feneri ya da basit bir dinamo düzeneği üzerinde enerjinin ısıya ve ışığa dönüşümünü önce kendisi doğru biçimde gösterir, ardından öğrencilere düzeneği kurdurarak yanlış kurdukları bağlantılara anında müdahale edip düzeltir. Çünkü devinişsel ve uygulamalı becerilerde yanlış alışkanlıkların yerleşmesini önlemenin tek yolu anında dönüt vermektir. Aynı anda öğretmen, akran desteğinden, alternatif görsel şemalardan ya da öğrencinin kendi hızında ilerleyebileceği "
+          },
+          {
+            "type": "text",
+            "text": "programlı ve bireyselleştirilmiş öğretim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " materyallerinden yararlanır."
+          }
+        ],
+        "text": "Ölçütü henüz karşılayamayan öğrenciler için düzeltici (ek) öğretim başlatılır. Bu süreç aynı konuyu aynı sözcüklerle tekrar anlatmak değildir; öğrencinin ilk seferde anlayamadığı yolu değiştirmektir. Burada öğretmen, bir becerinin önce uzman tarafından doğru biçimde sergilenip ardından öğrencinin anında dönütle uyguladığı gösterip yaptırma yöntemini devreye sokar: Bir el feneri ya da basit bir dinamo düzeneği üzerinde enerjinin ısıya ve ışığa dönüşümünü önce kendisi doğru biçimde gösterir, ardından öğrencilere düzeneği kurdurarak yanlış kurdukları bağlantılara anında müdahale edip düzeltir. Çünkü devinişsel ve uygulamalı becerilerde yanlış alışkanlıkların yerleşmesini önlemenin tek yolu anında dönüt vermektir. Aynı anda öğretmen, akran desteğinden, alternatif görsel şemalardan ya da öğrencinin kendi hızında ilerleyebileceği programlı ve bireyselleştirilmiş öğretim materyallerinden yararlanır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İstasyon Tekniğiyle Eşzamanlı Farklılaştırma"
+          }
+        ],
+        "text": "İstasyon Tekniğiyle Eşzamanlı Farklılaştırma"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ek öğretim devam ederken ölçütü ilk seferde aşan çoğunluğun boş beklemesi veya sıkılması nasıl önlenir? Tam Öğrenme burada "
+          },
+          {
+            "type": "text",
+            "text": "zenginleştirme (genişletme) etkinliklerini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " devreye sokar. Öğretmen sınıfın bir köşesinde, öğrencilerin dönüşümlü çalışma masalarında önceki grubun bıraktığı ortak ürüne katkı sunduğu "
+          },
+          {
+            "type": "text",
+            "text": "istasyon tekniğini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kurar: Dört farklı masada enerji verimliliği üzerine afiş tasarlama, kısa öykü yazma, deney düzeneği geliştirme ve kavram özeti çıkarma görevleri yer alır. Öğrenciler bu masalar arasında dönüşümlü olarak ilerleyip önceki grubun bıraktığı ürüne katkı sunarlar. Böylece hızlı öğrenen öğrenciler hem karmaşık problem çözme ve dijital akademik oyun görevleriyle derinleşir hem de sınıfın ortak ürününe katılır. Düzeltme grubundaki öğrenciler paralel bir izleme testini başarıyla geçtikten sonra ikinci haftanın ünite birimine birlikte geçilir; dört haftanın sonunda ise eksikler birikmeden tüm sınıf temel hedeflere ulaşmış olur."
+          }
+        ],
+        "text": "Ek öğretim devam ederken ölçütü ilk seferde aşan çoğunluğun boş beklemesi veya sıkılması nasıl önlenir? Tam Öğrenme burada zenginleştirme (genişletme) etkinliklerini devreye sokar. Öğretmen sınıfın bir köşesinde, öğrencilerin dönüşümlü çalışma masalarında önceki grubun bıraktığı ortak ürüne katkı sunduğu istasyon tekniğini kurar: Dört farklı masada enerji verimliliği üzerine afiş tasarlama, kısa öykü yazma, deney düzeneği geliştirme ve kavram özeti çıkarma görevleri yer alır. Öğrenciler bu masalar arasında dönüşümlü olarak ilerleyip önceki grubun bıraktığı ürüne katkı sunarlar. Böylece hızlı öğrenen öğrenciler hem karmaşık problem çözme ve dijital akademik oyun görevleriyle derinleşir hem de sınıfın ortak ürününe katılır. Düzeltme grubundaki öğrenciler paralel bir izleme testini başarıyla geçtikten sonra ikinci haftanın ünite birimine birlikte geçilir; dört haftanın sonunda ise eksikler birikmeden tüm sınıf temel hedeflere ulaşmış olur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-2-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci Senaryo: Proje Tabanlı Öğrenme ile Gerçek Yaşam Ürününe Yolculuk"
+          }
+        ],
+        "text": "İkinci Senaryo: Proje Tabanlı Öğrenme ile Gerçek Yaşam Ürününe Yolculuk"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı dört haftalık üniteyi bu kez John Dewey, William Heard Kilpatrick ve Jerome Bruner'in görüşlerinin sentezinden doğan "
+          },
+          {
+            "type": "text",
+            "text": "Proje Tabanlı Öğrenme (PBL)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşımıyla tasarlayalım. Tam Öğrenme'de zaman ünite içi esnek düzeltme döngülerine ayrılırken ve odak \"belirlenmiş ünite hedeflerine herkesin aynı ölçütte ulaşması\" iken, PBL'de dört haftalık zamanın tamamı disiplinler arası, gerçek yaşamdan kopmayan uzun soluklu bir üretim sürecine yayılır. Bu modelde öğretmen ile öğrenci arasındaki ilişki bilgi aktarıcılıktan çıkarak bir "
+          },
+          {
+            "type": "text",
+            "text": "usta–çırak ilişkisine",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " dönüşür; proje ise kendi başına ulaşılan nihai bir süs değil, süreç odaklı öğrenmenin alt yapısıdır."
+          }
+        ],
+        "text": "Aynı dört haftalık üniteyi bu kez John Dewey, William Heard Kilpatrick ve Jerome Bruner'in görüşlerinin sentezinden doğan Proje Tabanlı Öğrenme (PBL) yaklaşımıyla tasarlayalım. Tam Öğrenme'de zaman ünite içi esnek düzeltme döngülerine ayrılırken ve odak \"belirlenmiş ünite hedeflerine herkesin aynı ölçütte ulaşması\" iken, PBL'de dört haftalık zamanın tamamı disiplinler arası, gerçek yaşamdan kopmayan uzun soluklu bir üretim sürecine yayılır. Bu modelde öğretmen ile öğrenci arasındaki ilişki bilgi aktarıcılıktan çıkarak bir usta–çırak ilişkisine dönüşür; proje ise kendi başına ulaşılan nihai bir süs değil, süreç odaklı öğrenmenin alt yapısıdır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Problemin Seçimi, Gezi-Gözlem ve Beyin Fırtınası"
+          }
+        ],
+        "text": "Problemin Seçimi, Gezi-Gözlem ve Beyin Fırtınası"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Birinci haftada öğretmen, öğrencilerin kapasitesinin çok altında veya üstünde kalmayan, onların ilgi ve yeteneklerini ortaya çıkaran bir gerçek yaşam problemi çerçevesi sunar: "
+          },
+          {
+            "type": "text",
+            "text": "\"Okul binamızdaki enerji ve su israfını dört hafta içinde nasıl ölçebilir ve azaltabiliriz?\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " Proje konusunun öğretmen tarafından onaylanmasının ve gerekli araç gereçlerin hazırlanmasının ardından öğrenciler küçük gruplara ayrılır ve "
+          },
+          {
+            "type": "text",
+            "text": "problem çözme yöntemi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "gezi-gözlem",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " çalışmalarını (gerçek yaşam güçlüklerini veri toplama, karşılaştırma ve yerinde incelemeyle çözmeye dayalı) birleştirir. Okulun elektrik panolarını, sınıf aydınlatmalarını ve su tesisatını gözlemleyerek gerçek veriler toplarlar."
+          }
+        ],
+        "text": "Birinci haftada öğretmen, öğrencilerin kapasitesinin çok altında veya üstünde kalmayan, onların ilgi ve yeteneklerini ortaya çıkaran bir gerçek yaşam problemi çerçevesi sunar: \"Okul binamızdaki enerji ve su israfını dört hafta içinde nasıl ölçebilir ve azaltabiliriz?\" Proje konusunun öğretmen tarafından onaylanmasının ve gerekli araç gereçlerin hazırlanmasının ardından öğrenciler küçük gruplara ayrılır ve problem çözme yöntemi ile gezi-gözlem çalışmalarını (gerçek yaşam güçlüklerini veri toplama, karşılaştırma ve yerinde incelemeyle çözmeye dayalı) birleştirir. Okulun elektrik panolarını, sınıf aydınlatmalarını ve su tesisatını gözlemleyerek gerçek veriler toplarlar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci haftada toplanan verilerden yola çıkarak çözüm fikirleri üretmek için sınıf içinde Alex Osborn'un (1953) geliştirdiği, erken eleştiriyi erteleyerek kısa sürede çok sayıda yaratıcı fikir üretmeye dayalı "
+          },
+          {
+            "type": "text",
+            "text": "beyin fırtınası tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uygulanır. Bu tekniğin ruhu gereği süreç iki aşamaya ayrılır: İlk aşamada öğrenciler alay veya erken eleştiri korkusu olmadan akıllarına gelen her fikri (hareket sensörlü lambalar, güneş paneli maketi, su tasarruf aparatları, farkındalık kampanyası) hızla ortaya koyar ve bu fikirler tahtaya yazılır. İkinci aşamada ise sükunet içinde eleme ve değerlendirme yapılır."
+          }
+        ],
+        "text": "İkinci haftada toplanan verilerden yola çıkarak çözüm fikirleri üretmek için sınıf içinde Alex Osborn'un (1953) geliştirdiği, erken eleştiriyi erteleyerek kısa sürede çok sayıda yaratıcı fikir üretmeye dayalı beyin fırtınası tekniği uygulanır. Bu tekniğin ruhu gereği süreç iki aşamaya ayrılır: İlk aşamada öğrenciler alay veya erken eleştiri korkusu olmadan akıllarına gelen her fikri (hareket sensörlü lambalar, güneş paneli maketi, su tasarruf aparatları, farkındalık kampanyası) hızla ortaya koyar ve bu fikirler tahtaya yazılır. İkinci aşamada ise sükunet içinde eleme ve değerlendirme yapılır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Altı Şapkalı Düşünme ve Tümel (Portfolyo) Değerlendirme"
+          }
+        ],
+        "text": "Altı Şapkalı Düşünme ve Tümel (Portfolyo) Değerlendirme"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü haftada gruplar seçtikleri çözüm önerisini uygulamaya geçmeden önce Edward de Bono'nun (1985) farklı bakış açılarını sırayla ve bilinçli biçimde işletmeye dayanan "
+          },
+          {
+            "type": "text",
+            "text": "altı şapkalı düşünme tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile kararlarını masaya yatırırlar. Her grup üyesi sırayla beyaz şapkayı takıp okulun elektrik faturası verilerine bakar; kırmızı şapkayla öğretmen ve öğrencilerin bu değişime vereceği duygusal tepkiyi tartar; siyah şapkayla maliyet ve teknik arıza risklerini sorgular; sarı şapkayla sağlanacak tasarruf ve faydaları sıralar; yeşil şapkayla yaratıcı alternatifler üretir ve mavi şapkayla dört haftalık sürecin yönetim planını netleştirir. Bu teknik, öğrencilerin tek tip düşünme kalıbına sıkışmasını önler ve dersi ölü noktalardan kurtarır."
+          }
+        ],
+        "text": "Üçüncü haftada gruplar seçtikleri çözüm önerisini uygulamaya geçmeden önce Edward de Bono'nun (1985) farklı bakış açılarını sırayla ve bilinçli biçimde işletmeye dayanan altı şapkalı düşünme tekniği ile kararlarını masaya yatırırlar. Her grup üyesi sırayla beyaz şapkayı takıp okulun elektrik faturası verilerine bakar; kırmızı şapkayla öğretmen ve öğrencilerin bu değişime vereceği duygusal tepkiyi tartar; siyah şapkayla maliyet ve teknik arıza risklerini sorgular; sarı şapkayla sağlanacak tasarruf ve faydaları sıralar; yeşil şapkayla yaratıcı alternatifler üretir ve mavi şapkayla dört haftalık sürecin yönetim planını netleştirir. Bu teknik, öğrencilerin tek tip düşünme kalıbına sıkışmasını önler ve dersi ölü noktalardan kurtarır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dördüncü haftada öğrenciler ürettikleri prototipleri, bütçe tablolarını ve farkındalık materyallerini sunarlar. Tam Öğrenme'deki biçimlendirici izleme testlerinin aksine PBL sınıflarında değerlendirme yalnızca kâğıt-kalem testleriyle yapılmaz. Öğrencinin araştırma notları, kaynak doğrulama adımları, grup içi iş bölümü, yansıtma günlükleri ve nihai ürünü "
+          },
+          {
+            "type": "text",
+            "text": "süreç ve ürünün birlikte, zaman içindeki gelişimi kanıtlayarak ele alındığı tümel (portfolyo) değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sistemiyle ölçülür. Böylece hızlı ya da yavaş öğrenen ayrımı yerine, her öğrencinin dilsel, mantıksal, uzamsal veya kinestetik farklı zekâ boyutlarıyla sürece katıldığı bir öğrenme ortamı kurulmuş olur."
+          }
+        ],
+        "text": "Dördüncü haftada öğrenciler ürettikleri prototipleri, bütçe tablolarını ve farkındalık materyallerini sunarlar. Tam Öğrenme'deki biçimlendirici izleme testlerinin aksine PBL sınıflarında değerlendirme yalnızca kâğıt-kalem testleriyle yapılmaz. Öğrencinin araştırma notları, kaynak doğrulama adımları, grup içi iş bölümü, yansıtma günlükleri ve nihai ürünü süreç ve ürünün birlikte, zaman içindeki gelişimi kanıtlayarak ele alındığı tümel (portfolyo) değerlendirme sistemiyle ölçülür. Böylece hızlı ya da yavaş öğrenen ayrımı yerine, her öğrencinin dilsel, mantıksal, uzamsal veya kinestetik farklı zekâ boyutlarıyla sürece katıldığı bir öğrenme ortamı kurulmuş olur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-2-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü Senaryo: Ters Yüz Sınıf ile Ders Zamanının Yeniden Dağıtımı"
+          }
+        ],
+        "text": "Üçüncü Senaryo: Ters Yüz Sınıf ile Ders Zamanının Yeniden Dağıtımı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Şimdi aynı dört haftalık \"Enerji Dönüşümü ve Çevre Bilinci\" ünitesini Jonathan Bergmann ve Aaron Sams'ın (2012) öncülük ettiği "
+          },
+          {
+            "type": "text",
+            "text": "Ters Yüz Sınıf (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Flipped Classroom",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " modeliyle baştan kurgulayalım. Geleneksel sınıfta bilgi aktarımı (hatırlama ve anlama basamakları) ders saatinde öğretmenin anlatımıyla yapılırken, uygulama, çözümleme ve değerlendirme gibi zorlayıcı basamaklar öğrencinin tek başına yapacağı ev ödevine bırakılır. Öğrenme hızı yavaş olan ya da evde destek bulamayan öğrenci tam da bu ödev aşamasında kilitlenir. Ters Yüz Sınıf, Bloom taksonomisinin alt basamaklarını sınıf dışına, üst basamaklarını ise sınıf içine taşıyarak bu dağılımı tersine çevirir. Flipped Learning Network’ün (FLN, 2014) tanımladığı F-L-I-P dört sütunu —Esnek ortam (Flexible environment), Öğrenme kültürü (Learning culture), Kasıtlı içerik (Intentional content) ve Profesyonel eğitimci (Professional educator)— üzerine kurulan modelde temel bilgi aktarımı ders öncesine alınır, sınıf zamanı ise tamamen aktif öğrenmeye ve bireysel dönüte ayrılır."
+          }
+        ],
+        "text": "Şimdi aynı dört haftalık \"Enerji Dönüşümü ve Çevre Bilinci\" ünitesini Jonathan Bergmann ve Aaron Sams'ın (2012) öncülük ettiği Ters Yüz Sınıf (Flipped Classroom) modeliyle baştan kurgulayalım. Geleneksel sınıfta bilgi aktarımı (hatırlama ve anlama basamakları) ders saatinde öğretmenin anlatımıyla yapılırken, uygulama, çözümleme ve değerlendirme gibi zorlayıcı basamaklar öğrencinin tek başına yapacağı ev ödevine bırakılır. Öğrenme hızı yavaş olan ya da evde destek bulamayan öğrenci tam da bu ödev aşamasında kilitlenir. Ters Yüz Sınıf, Bloom taksonomisinin alt basamaklarını sınıf dışına, üst basamaklarını ise sınıf içine taşıyarak bu dağılımı tersine çevirir. Flipped Learning Network’ün (FLN, 2014) tanımladığı F-L-I-P dört sütunu —Esnek ortam (Flexible environment), Öğrenme kültürü (Learning culture), Kasıtlı içerik (Intentional content) ve Profesyonel eğitimci (Professional educator)— üzerine kurulan modelde temel bilgi aktarımı ders öncesine alınır, sınıf zamanı ise tamamen aktif öğrenmeye ve bireysel dönüte ayrılır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ders Öncesi Hazırlık ve Sınıf İçi Örnek Olay"
+          }
+        ],
+        "text": "Ders Öncesi Hazırlık ve Sınıf İçi Örnek Olay"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenciler her haftanın başında öğretmen tarafından seçilmiş kısa videoları, okuma metinlerini veya podcastleri kendi zamanlarında ve kendi hızlarında izlerler. Yavaş öğrenen öğrenci videoyu durdurup tekrar izleyebilir, hızlı öğrenen ise temel kavramları hızla geçebilir. Böylece pazartesi günü sınıfa gelindiğinde öğretmen artık kırk dakika boyunca \"enerji nedir\" anlatmak zorunda kalmaz."
+          }
+        ],
+        "text": "Öğrenciler her haftanın başında öğretmen tarafından seçilmiş kısa videoları, okuma metinlerini veya podcastleri kendi zamanlarında ve kendi hızlarında izlerler. Yavaş öğrenen öğrenci videoyu durdurup tekrar izleyebilir, hızlı öğrenen ise temel kavramları hızla geçebilir. Böylece pazartesi günü sınıfa gelindiğinde öğretmen artık kırk dakika boyunca \"enerji nedir\" anlatmak zorunda kalmaz."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bunun yerine birinci ve ikinci haftanın ders saatlerinde, gerçek ya da gerçeğe yakın bir sorunu neden–nasıl–sonuç ilişkileriyle çözümlemeye dayalı "
+          },
+          {
+            "type": "text",
+            "text": "örnek olay inceleme yöntemi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uygulanır. Öğretmen, bir kasabanın kömür santralinden yenilenebilir enerjiye geçiş sürecinde yaşadığı ekonomik ve ekolojik krizi anlatan gerçekçi bir senaryo dağıtır. Öğrenciler ders öncesi öğrendikleri temel ilkeleri bu vakaya uygulayarak neden–nasıl–sonuç ilişkilerini çözümler ve karar seçeneklerini tartışırlar."
+          }
+        ],
+        "text": "Bunun yerine birinci ve ikinci haftanın ders saatlerinde, gerçek ya da gerçeğe yakın bir sorunu neden–nasıl–sonuç ilişkileriyle çözümlemeye dayalı örnek olay inceleme yöntemi uygulanır. Öğretmen, bir kasabanın kömür santralinden yenilenebilir enerjiye geçiş sürecinde yaşadığı ekonomik ve ekolojik krizi anlatan gerçekçi bir senaryo dağıtır. Öğrenciler ders öncesi öğrendikleri temel ilkeleri bu vakaya uygulayarak neden–nasıl–sonuç ilişkilerini çözümler ve karar seçeneklerini tartışırlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Akvaryum, Konuşma Halkası ve Uygulamalı Geri Bildirim"
+          }
+        ],
+        "text": "Akvaryum, Konuşma Halkası ve Uygulamalı Geri Bildirim"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü haftada tartışmayı derinleştirmek ve yalnızca baskın öğrencilerin konuştuğu bir ortamı önlemek için "
+          },
+          {
+            "type": "text",
+            "text": "akvaryum tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kullanılır. Sınıf iç içe iki çembere ayrılır: İç çemberdeki öğrenciler enerji politikalarının toplumsal maliyetini tartışırken, dış çemberdekiler aktif dinleyici olarak gözlem yapar, not alır ve soru hazırlar; ardından gruplar yer değiştirir. Alternatif olarak tek çemberin ortasına bir \"boş sandalye\" konur ve görüş eklemek isteyen öğrenci bu sandalyeye oturup sözünü tamamladıktan sonra yerine döner."
+          }
+        ],
+        "text": "Üçüncü haftada tartışmayı derinleştirmek ve yalnızca baskın öğrencilerin konuştuğu bir ortamı önlemek için akvaryum tekniği kullanılır. Sınıf iç içe iki çembere ayrılır: İç çemberdeki öğrenciler enerji politikalarının toplumsal maliyetini tartışırken, dış çemberdekiler aktif dinleyici olarak gözlem yapar, not alır ve soru hazırlar; ardından gruplar yer değiştirir. Alternatif olarak tek çemberin ortasına bir \"boş sandalye\" konur ve görüş eklemek isteyen öğrenci bu sandalyeye oturup sözünü tamamladıktan sonra yerine döner."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dördüncü haftada ise enerji tüketimi konusunda kişisel tutum ve sorumlulukları yargısız biçimde paylaşmak amacıyla "
+          },
+          {
+            "type": "text",
+            "text": "konuşma halkası tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " işletilir; öğrenciler duygu ve deneyimlerini çember içinde sırayla dile getirir. Eğer bu ünite bir öğretmen eğitimi dersinde işleniyor olsaydı, ters yüz edilmiş kuramsal hazırlığın ardından adaylar Dwight Allen'ın (Stanford, 1960'lar) geliştirdiği, küçültülmüş grup ve süredeki "
+          },
+          {
+            "type": "text",
+            "text": "mikro öğretim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "öğret–dönüt al–yeniden öğret",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") döngüsünü uygulayabilir ya da tehlikeli bir santral senaryosunu gerçek riskler olmadan gerçek yaşam koşullarının yapay modelini sunan güvenli bir "
+          },
+          {
+            "type": "text",
+            "text": "benzetim (simülasyon)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ortamında deneyimleyebilirlerdi. Burada temel mesele, Ters Yüz Sınıf'taki başarının sırrının tek başına \"video izlemek\" değil, ders içinde açığa çıkan o değerli aktif öğrenme ve akran/öğretmen geri bildirimi süresi olmasıdır."
+          }
+        ],
+        "text": "Dördüncü haftada ise enerji tüketimi konusunda kişisel tutum ve sorumlulukları yargısız biçimde paylaşmak amacıyla konuşma halkası tekniği işletilir; öğrenciler duygu ve deneyimlerini çember içinde sırayla dile getirir. Eğer bu ünite bir öğretmen eğitimi dersinde işleniyor olsaydı, ters yüz edilmiş kuramsal hazırlığın ardından adaylar Dwight Allen'ın (Stanford, 1960'lar) geliştirdiği, küçültülmüş grup ve süredeki mikro öğretim (öğret–dönüt al–yeniden öğret) döngüsünü uygulayabilir ya da tehlikeli bir santral senaryosunu gerçek riskler olmadan gerçek yaşam koşullarının yapay modelini sunan güvenli bir benzetim (simülasyon) ortamında deneyimleyebilirlerdi. Burada temel mesele, Ters Yüz Sınıf'taki başarının sırrının tek başına \"video izlemek\" değil, ders içinde açığa çıkan o değerli aktif öğrenme ve akran/öğretmen geri bildirimi süresi olmasıdır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu üç senaryo birlikte okunduğunda ortaya net bir tasarım farkı çıkar: Dört haftalık aynı sürede "
+          },
+          {
+            "type": "text",
+            "text": "Tam Öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " zamanı ünite içi eksikleri kapatan döngüsel bir sigortaya dönüştürürken, "
+          },
+          {
+            "type": "text",
+            "text": "Proje Tabanlı Öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " zamanı gerçek yaşam ürününe giden disiplinler arası bir araştırma yolculuğuna çevirir; "
+          },
+          {
+            "type": "text",
+            "text": "Ters Yüz Sınıf",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise zamanı mekânla takas ederek bilgi aktarımını sınıf dışına iter ve yüz yüze ders saatini tamamen üst düzey düşünme ve geri bildirime açar."
+          }
+        ],
+        "text": "Bu üç senaryo birlikte okunduğunda ortaya net bir tasarım farkı çıkar: Dört haftalık aynı sürede Tam Öğrenme zamanı ünite içi eksikleri kapatan döngüsel bir sigortaya dönüştürürken, Proje Tabanlı Öğrenme zamanı gerçek yaşam ürününe giden disiplinler arası bir araştırma yolculuğuna çevirir; Ters Yüz Sınıf ise zamanı mekânla takas ederek bilgi aktarımını sınıf dışına iter ve yüz yüze ders saatini tamamen üst düzey düşünme ve geri bildirime açar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-2-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yöntem–Teknik Ayrımı ve Çağdaş Modellerin Kalabalık Sınıflardaki Sınavı"
+          }
+        ],
+        "text": "Yöntem–Teknik Ayrımı ve Çağdaş Modellerin Kalabalık Sınıflardaki Sınavı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üç farklı senaryo üzerinden gördüğümüz bu kavramların sahada doğru uygulanabilmesi için önce sıkça karıştırılan "
+          },
+          {
+            "type": "text",
+            "text": "yöntem ile teknik ayrımını",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " netleştirmek gerekir. Öğretim stratejisi dersin en genel çerçevesini çizerken, "
+          },
+          {
+            "type": "text",
+            "text": "öğretim yöntemi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " belirli hedeflere ulaşmak için bilinçli seçilen düzenli ana yoldur: anlatım, tartışma, örnek olay, problem çözme ve gösterip yaptırma bu ana çerçeveyi kurar. "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise daha geniş olan yöntemin içindeki küçük işleri yapma biçimi, yani sınıf içi somut etkileşim mekanizmasıdır. Bir tartışma yönteminin içinde beyin fırtınası, altı şapkalı düşünme, akvaryum ya da konuşma halkası teknikleri kullanılabilir; ancak bu teknikler tek başlarına bir yöntem değildir. Benzer şekilde bir mikro öğretim veya istasyon uygulaması, içine yerleştiği yöntemin amacına hizmet eden birer uygulama aracıdır. Bu ayrım bulanıklaştığında öğretmenler teknikleri amaçsız birer sınıf içi oyuna dönüştürme riskiyle karşılaşırlar."
+          }
+        ],
+        "text": "Üç farklı senaryo üzerinden gördüğümüz bu kavramların sahada doğru uygulanabilmesi için önce sıkça karıştırılan yöntem ile teknik ayrımını netleştirmek gerekir. Öğretim stratejisi dersin en genel çerçevesini çizerken, öğretim yöntemi belirli hedeflere ulaşmak için bilinçli seçilen düzenli ana yoldur: anlatım, tartışma, örnek olay, problem çözme ve gösterip yaptırma bu ana çerçeveyi kurar. Öğretim tekniği ise daha geniş olan yöntemin içindeki küçük işleri yapma biçimi, yani sınıf içi somut etkileşim mekanizmasıdır. Bir tartışma yönteminin içinde beyin fırtınası, altı şapkalı düşünme, akvaryum ya da konuşma halkası teknikleri kullanılabilir; ancak bu teknikler tek başlarına bir yöntem değildir. Benzer şekilde bir mikro öğretim veya istasyon uygulaması, içine yerleştiği yöntemin amacına hizmet eden birer uygulama aracıdır. Bu ayrım bulanıklaştığında öğretmenler teknikleri amaçsız birer sınıf içi oyuna dönüştürme riskiyle karşılaşırlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çağdaş Modeller Kusursuz mudur?"
+          }
+        ],
+        "text": "Çağdaş Modeller Kusursuz mudur?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kâğıt üzerinde her biri son derece güçlü görünen bu üç çağdaş model, kalabalık sınıflar, sıkışık müfredat takvimi ve sosyo-ekonomik gerçeklerle karşılaştığında ciddi eleştirilere ve uygulama tuzaklarına açıktır."
+          }
+        ],
+        "text": "Kâğıt üzerinde her biri son derece güçlü görünen bu üç çağdaş model, kalabalık sınıflar, sıkışık müfredat takvimi ve sosyo-ekonomik gerçeklerle karşılaştığında ciddi eleştirilere ve uygulama tuzaklarına açıktır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tam Öğrenme Modeli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", her öğrencinin öğrenebileceği iddiasıyla eşitlikçi bir vizyon sunsa da zaman ve iş yükü açısından ağır bir bedel ödetir. Kalabalık sınıflarda her ünite için ayrı izleme testleri hazırlamak, ek öğretim materyalleri üretmek ve zenginleştirme masalarını yönetmek öğretmenin yükünü ciddi biçimde artırır. Üstelik tüm öğrencilerin aynı ölçüt seviyesine gelmesini beklemek vakit alır; yavaş öğrenen öğrencilere ayrılan düzeltme süresi iyi yönetilmediğinde, hızlı öğrenen öğrencilerin vaktinden çalındığı ve sınıf temposunun düştüğü yönünde eleştiriler ortaya çıkar."
+          }
+        ],
+        "text": "Tam Öğrenme Modeli, her öğrencinin öğrenebileceği iddiasıyla eşitlikçi bir vizyon sunsa da zaman ve iş yükü açısından ağır bir bedel ödetir. Kalabalık sınıflarda her ünite için ayrı izleme testleri hazırlamak, ek öğretim materyalleri üretmek ve zenginleştirme masalarını yönetmek öğretmenin yükünü ciddi biçimde artırır. Üstelik tüm öğrencilerin aynı ölçüt seviyesine gelmesini beklemek vakit alır; yavaş öğrenen öğrencilere ayrılan düzeltme süresi iyi yönetilmediğinde, hızlı öğrenen öğrencilerin vaktinden çalındığı ve sınıf temposunun düştüğü yönünde eleştiriler ortaya çıkar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Proje Tabanlı Öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrenciye derin öğrenme ve gerçek yaşam transferi kazandırsa da sınırları iyi çizilmediğinde en kolay dağılan modeldir. Kalabalık ve zaman kısıtlı bir programda öğretmen her gruba yeterli rehberliği sağlayamadığında, öğrenciler hedeften koparak konuda aşırı sapma ve dağılma yaşayabilirler. Ayrıca grup projelerinde iş yükünün birkaç çalışkan öğrencinin omzuna yıkılması ve değerlendirmenin yalnızca dönem sonu ürününe indirgenerek sürecin gözden kaçırılması yaygın bir uygulama sorunudur. Öğretmenin iş yükü ve sorumluluğu bu modelde de geleneksel öğretime göre katlanarak artar."
+          }
+        ],
+        "text": "Proje Tabanlı Öğrenme, öğrenciye derin öğrenme ve gerçek yaşam transferi kazandırsa da sınırları iyi çizilmediğinde en kolay dağılan modeldir. Kalabalık ve zaman kısıtlı bir programda öğretmen her gruba yeterli rehberliği sağlayamadığında, öğrenciler hedeften koparak konuda aşırı sapma ve dağılma yaşayabilirler. Ayrıca grup projelerinde iş yükünün birkaç çalışkan öğrencinin omzuna yıkılması ve değerlendirmenin yalnızca dönem sonu ürününe indirgenerek sürecin gözden kaçırılması yaygın bir uygulama sorunudur. Öğretmenin iş yükü ve sorumluluğu bu modelde de geleneksel öğretime göre katlanarak artar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ters Yüz Sınıf",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise sınıf içi aktif zamanı büyütme vaadine rağmen, ders öncesi hazırlık disiplinine ve dijital erişim eşitliğine bağımlıdır. Evde internete, bilgisayara veya sessiz bir çalışma ortamına erişemeyen öğrenciler daha ders başlamadan dezavantajlı duruma düşer. Daha da önemlisi, öğrencilerin bir kısmı ön hazırlık materyallerini izlemeden veya okumadan sınıfa geldiğinde, ders içindeki örnek olay veya akvaryum uygulamaları tıkanır; öğretmen mecburen konuyu baştan anlatmaya döner ve modelin bütün mantığı çöker. Ayrıca ders öncesi verilen videoların bilişsel yükü yönetilmeksizin uzun ve pasif kayıtlara dönüşmesi, \"dijitalleştirilmiş düz anlatım\" tuzağından öteye geçemez."
+          }
+        ],
+        "text": "Ters Yüz Sınıf ise sınıf içi aktif zamanı büyütme vaadine rağmen, ders öncesi hazırlık disiplinine ve dijital erişim eşitliğine bağımlıdır. Evde internete, bilgisayara veya sessiz bir çalışma ortamına erişemeyen öğrenciler daha ders başlamadan dezavantajlı duruma düşer. Daha da önemlisi, öğrencilerin bir kısmı ön hazırlık materyallerini izlemeden veya okumadan sınıfa geldiğinde, ders içindeki örnek olay veya akvaryum uygulamaları tıkanır; öğretmen mecburen konuyu baştan anlatmaya döner ve modelin bütün mantığı çöker. Ayrıca ders öncesi verilen videoların bilişsel yükü yönetilmeksizin uzun ve pasif kayıtlara dönüşmesi, \"dijitalleştirilmiş düz anlatım\" tuzağından öteye geçemez."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sonuç olarak hiçbir öğretim modeli veya tekniği her sınıfın, her konunun ve her koşulun tek başına kurtarıcısı değildir. Etkili öğretim tasarımı; yöntemi hedeften, tekniği sınıfın etkileşim ihtiyacından, modeli ise eldeki zaman, sınıf mevcudu ve öğrenci profilinin gerçeklerinden koparmadan bilinçli bir denge kurabilmektir."
+          }
+        ],
+        "text": "Sonuç olarak hiçbir öğretim modeli veya tekniği her sınıfın, her konunun ve her koşulun tek başına kurtarıcısı değildir. Etkili öğretim tasarımı; yöntemi hedeften, tekniği sınıfın etkileşim ihtiyacından, modeli ise eldeki zaman, sınıf mevcudu ve öğrenci profilinin gerçeklerinden koparmadan bilinçli bir denge kurabilmektir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-2-h-5e",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yapılandırmacı Döngüler, Farklılaştırma ve İşbirlikli Teknikler"
+          }
+        ],
+        "text": "Yapılandırmacı Döngüler, Farklılaştırma ve İşbirlikli Teknikler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çağdaş sınıflar yalnızca Tam Öğrenme, PBL ve Ters Yüz Sınıf ile sınırlı değildir. Sınavlarda ve sınıf içi tasarımlarda sıkça karşılaşılan dört yüksek getirili model ve teknik ailesi aşağıdadır:"
+          }
+        ],
+        "text": "Çağdaş sınıflar yalnızca Tam Öğrenme, PBL ve Ters Yüz Sınıf ile sınırlı değildir. Sınavlarda ve sınıf içi tasarımlarda sıkça karşılaşılan dört yüksek getirili model ve teknik ailesi aşağıdadır:"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-5e-sub",
+        "runs": [
+          {
+            "type": "text",
+            "text": "5E ve 7E Yapılandırmacı Öğretim Modeli"
+          }
+        ],
+        "text": "5E ve 7E Yapılandırmacı Öğretim Modeli"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "BSCS tarafından geliştirilen "
+          },
+          {
+            "type": "text",
+            "text": "5E modeli (Bybee, 1987)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrenmeyi beş ardışık evrede kurar; "
+          },
+          {
+            "type": "text",
+            "text": "Arthur Eisenkraft (2003)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise ön bilgileri görünür kılmak ve öğrenme transferini güçlendirmek için başa ve sona birer halka ekleyerek "
+          },
+          {
+            "type": "text",
+            "text": "7E modelini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " oluşturmuştur:"
+          }
+        ],
+        "text": "BSCS tarafından geliştirilen 5E modeli (Bybee, 1987), öğrenmeyi beş ardışık evrede kurar; Arthur Eisenkraft (2003) ise ön bilgileri görünür kılmak ve öğrenme transferini güçlendirmek için başa ve sona birer halka ekleyerek 7E modelini oluşturmuştur:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Teşvik Etme (Elicit — yalnızca 7E): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ön bilgileri ve kavram yanılgılarını ders başında açığa çıkarır."
+              }
+            ],
+            "text": "Teşvik Etme (Elicit — yalnızca 7E): Ön bilgileri ve kavram yanılgılarını ders başında açığa çıkarır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Girme (Engage): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Dikkat çeker, merak uyandırır ve öğrenciyi probleme bağlar."
+              }
+            ],
+            "text": "Girme (Engage): Dikkat çeker, merak uyandırır ve öğrenciyi probleme bağlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Keşfetme (Explore): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenci deney, gözlem ve etkileşimle ortak deneyim kazanır."
+              }
+            ],
+            "text": "Keşfetme (Explore): Öğrenci deney, gözlem ve etkileşimle ortak deneyim kazanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Açıklama (Explain): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenci bulgularını ifade eder; öğretmen bilimsel kavram ve terimleri netleştirir."
+              }
+            ],
+            "text": "Açıklama (Explain): Öğrenci bulgularını ifade eder; öğretmen bilimsel kavram ve terimleri netleştirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Derinleştirme (Elaborate): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yeni kavramı benzer bir probleme veya farklı bağlama uygular."
+              }
+            ],
+            "text": "Derinleştirme (Elaborate): Yeni kavramı benzer bir probleme veya farklı bağlama uygular.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değerlendirme (Evaluate): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Süreç ve sonuçtaki kavramsal gelişimi ölçer."
+              }
+            ],
+            "text": "Değerlendirme (Evaluate): Süreç ve sonuçtaki kavramsal gelişimi ölçer.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kapsamına Alma / Genişletme (Extend — yalnızca 7E): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenilen ilkenin yepyeni gerçek yaşam alanlarına transferini zorlar."
+              }
+            ],
+            "text": "Kapsamına Alma / Genişletme (Extend — yalnızca 7E): Öğrenilen ilkenin yepyeni gerçek yaşam alanlarına transferini zorlar.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-diff",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Basamaklı Öğretim (Nunley) ve Farklılaştırılmış Öğretim (Tomlinson)"
+          }
+        ],
+        "text": "Basamaklı Öğretim (Nunley) ve Farklılaştırılmış Öğretim (Tomlinson)"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Basamaklı Öğretim (Kathie Nunley): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Görevleri öğrencinin seçim yapabileceği üç zorluk katmanına ayırır: "
+              },
+              {
+                "type": "text",
+                "text": "C Basamağı",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (temel bilgi ve kavrama — tüm öğrencilerin tabanı), "
+              },
+              {
+                "type": "text",
+                "text": "B Basamağı",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (uygulama ve problem çözme), "
+              },
+              {
+                "type": "text",
+                "text": "A Basamağı",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (eleştirel düşünme, analiz ve değerlendirme). Öğrenci alt basamağı tamamlamadan üst basamağa geçmez."
+              }
+            ],
+            "text": "Basamaklı Öğretim (Kathie Nunley): Görevleri öğrencinin seçim yapabileceği üç zorluk katmanına ayırır: C Basamağı (temel bilgi ve kavrama — tüm öğrencilerin tabanı), B Basamağı (uygulama ve problem çözme), A Basamağı (eleştirel düşünme, analiz ve değerlendirme). Öğrenci alt basamağı tamamlamadan üst basamağa geçmez.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Farklılaştırılmış Öğretim (Carol Ann Tomlinson): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencilerin "
+              },
+              {
+                "type": "text",
+                "text": "hazırbulunuşluk, ilgi ve öğrenme profillerine",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " yanıt vermek için öğretimin dört unsurunu esnetir: "
+              },
+              {
+                "type": "text",
+                "text": "İçerik",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (ne/nasıl erişileceği), "
+              },
+              {
+                "type": "text",
+                "text": "Süreç",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (nasıl anlamlandırılacağı), "
+              },
+              {
+                "type": "text",
+                "text": "Ürün",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (öğrenmenin nasıl kanıtlanacağı) ve "
+              },
+              {
+                "type": "text",
+                "text": "Öğrenme Ortamı",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (fiziksel düzen ve sınıf iklimi)."
+              }
+            ],
+            "text": "Farklılaştırılmış Öğretim (Carol Ann Tomlinson): Öğrencilerin hazırbulunuşluk, ilgi ve öğrenme profillerine yanıt vermek için öğretimin dört unsurunu esnetir: İçerik (ne/nasıl erişileceği), Süreç (nasıl anlamlandırılacağı), Ürün (öğrenmenin nasıl kanıtlanacağı) ve Öğrenme Ortamı (fiziksel düzen ve sınıf iklimi).",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-coop",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İşbirlikli Öğrenme Teknikleri"
+          }
+        ],
+        "text": "İşbirlikli Öğrenme Teknikleri"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Jigsaw / Ayrılıp Birleşme (Aronson, 1978): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Heterojen “ana grup” üyeleri alt konuları paylaşır; aynı alt konuyu alanlar “uzmanlık grubunda” derinleşip ana gruba dönerek arkadaşlarına öğretir. Olumlu bağımlılık ve bireysel hesap verebilirlik yüksektir."
+              }
+            ],
+            "text": "Jigsaw / Ayrılıp Birleşme (Aronson, 1978): Heterojen “ana grup” üyeleri alt konuları paylaşır; aynı alt konuyu alanlar “uzmanlık grubunda” derinleşip ana gruba dönerek arkadaşlarına öğretir. Olumlu bağımlılık ve bireysel hesap verebilirlik yüksektir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "ÖTBB / STAD (Slavin): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenci Takımları–Başarı Bölümleri tekniğinde takım çalışması sonrası bireysel sınav yapılır; puanlar öğrencinin "
+              },
+              {
+                "type": "text",
+                "text": "kendi önceki temel puanına göre ilerlemesi",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " üzerinden takıma eklenir."
+              }
+            ],
+            "text": "ÖTBB / STAD (Slavin): Öğrenci Takımları–Başarı Bölümleri tekniğinde takım çalışması sonrası bireysel sınav yapılır; puanlar öğrencinin kendi önceki temel puanına göre ilerlemesi üzerinden takıma eklenir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Takım–Oyun–Turnuva / TOT–TGT (DeVries & Edwards; Slavin): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "ÖTBB’deki bireysel sınav yerine eşit başarı düzeyindeki öğrencilerin yarıştığı haftalık oyun/turnuva masaları kullanılır."
+              }
+            ],
+            "text": "Takım–Oyun–Turnuva / TOT–TGT (DeVries & Edwards; Slavin): ÖTBB’deki bireysel sınav yerine eşit başarı düzeyindeki öğrencilerin yarıştığı haftalık oyun/turnuva masaları kullanılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Düşün–Eşleş–Paylaş (Lyman, 1981): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenci önce bireysel düşünür, ardından eşiyle fikrini karşılaştırır ve son aşamada sınıf geneliyle paylaşır."
+              }
+            ],
+            "text": "Düşün–Eşleş–Paylaş (Lyman, 1981): Öğrenci önce bireysel düşünür, ardından eşiyle fikrini karşılaştırır ve son aşamada sınıf geneliyle paylaşır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-2-h-disc",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tartışma ve Aktif Katılım Teknikleri"
+          }
+        ],
+        "text": "Tartışma ve Aktif Katılım Teknikleri"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Köşeleme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ortak bir soruya farklı çözüm önerileri üreten öğrenciler aynı görüşteki köşelerde toplanıp argüman geliştirir ve savunur."
+              }
+            ],
+            "text": "Köşeleme: Ortak bir soruya farklı çözüm önerileri üreten öğrenciler aynı görüşteki köşelerde toplanıp argüman geliştirir ve savunur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Görüş Geliştirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "“Kesinlikle katılıyorum → Kesinlikle katılmıyorum” uçları arasında durulur; ikna olan öğrenci tartışma sırasında yer değiştirebilir."
+              }
+            ],
+            "text": "Görüş Geliştirme: “Kesinlikle katılıyorum → Kesinlikle katılmıyorum” uçları arasında durulur; ikna olan öğrenci tartışma sırasında yer değiştirebilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Panel: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "3–6 uzman veya öğrencinin samimi/sohbet havasında bir konunun farklı yönlerini dinleyiciler önünde incelemesidir."
+              }
+            ],
+            "text": "Panel: 3–6 uzman veya öğrencinin samimi/sohbet havasında bir konunun farklı yönlerini dinleyiciler önünde incelemesidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Forum: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Dinleyicilerin doğrudan soru sorup görüş bildirerek etkin katılım gösterdiği açık tartışmadır (çoğu kez paneli izler)."
+              }
+            ],
+            "text": "Forum: Dinleyicilerin doğrudan soru sorup görüş bildirerek etkin katılım gösterdiği açık tartışmadır (çoğu kez paneli izler).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sempozyum (Bilgi Şöleni): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Aynı konunun alt başlıklarını uzmanların kısa, bilimsel ve ciddi bildirilerle sunduğu oturum dizisidir."
+              }
+            ],
+            "text": "Sempozyum (Bilgi Şöleni): Aynı konunun alt başlıklarını uzmanların kısa, bilimsel ve ciddi bildirilerle sunduğu oturum dizisidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Münazara: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İki karşıt takımın tez–antitez savunması yaptığı ve jüri tarafından galibin belirlendiği yarışmalı tartışmadır."
+              }
+            ],
+            "text": "Münazara: İki karşıt takımın tez–antitez savunması yaptığı ve jüri tarafından galibin belirlendiği yarışmalı tartışmadır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Zıt Panel: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sınıf soru soran ve cevaplayan iki gruba ayrılır; konuların tekrar ve pekiştirilmesinde etkilidir."
+              }
+            ],
+            "text": "Zıt Panel: Sınıf soru soran ve cevaplayan iki gruba ayrılır; konuların tekrar ve pekiştirilmesinde etkilidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Philips 66 (Donald Phillips, 1948): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kalabalık grup altışar kişilik takımlara bölünerek belirli bir soruyu altı dakika tartışır ve ortak fikrini raporlar."
+              }
+            ],
+            "text": "Philips 66 (Donald Phillips, 1948): Kalabalık grup altışar kişilik takımlara bölünerek belirli bir soruyu altı dakika tartışır ve ortak fikrini raporlar.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-2-h-review",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yöntem vs. Teknik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Gösterip yaptırma, örnek olay ve problem çözme yöntemdir; beyin fırtınası, altı şapka, istasyon, akvaryum ve Philips 66 tekniktir."
+              }
+            ],
+            "text": "Yöntem vs. Teknik: Gösterip yaptırma, örnek olay ve problem çözme yöntemdir; beyin fırtınası, altı şapka, istasyon, akvaryum ve Philips 66 tekniktir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tam Öğrenme vs. PBL vs. Ters Yüz: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tam Öğrenme = izleme/düzeltme/zenginleştirme (Carroll–Bloom–Guskey); PBL = süreç+ürün gerçek yaşam projesi; Ters Yüz = Bloom alt basamaklar evde, üst basamaklar sınıfta (FLN F-L-I-P)."
+              }
+            ],
+            "text": "Tam Öğrenme vs. PBL vs. Ters Yüz: Tam Öğrenme = izleme/düzeltme/zenginleştirme (Carroll–Bloom–Guskey); PBL = süreç+ürün gerçek yaşam projesi; Ters Yüz = Bloom alt basamaklar evde, üst basamaklar sınıfta (FLN F-L-I-P).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "5E vs. 7E: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "7E = 5E + başa Teşvik Etme (Elicit) + sona Kapsamına Alma (Extend / transfer)."
+              }
+            ],
+            "text": "5E vs. 7E: 7E = 5E + başa Teşvik Etme (Elicit) + sona Kapsamına Alma (Extend / transfer).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Basamaklı (Nunley) vs. Farklılaştırılmış (Tomlinson): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Nunley = C–B–A zorluk basamakları; Tomlinson = içerik, süreç, ürün, öğrenme ortamı uyarlaması."
+              }
+            ],
+            "text": "Basamaklı (Nunley) vs. Farklılaştırılmış (Tomlinson): Nunley = C–B–A zorluk basamakları; Tomlinson = içerik, süreç, ürün, öğrenme ortamı uyarlaması.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Jigsaw vs. ÖTBB vs. TOT: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Jigsaw = uzmanlık grubundan ana gruba öğretim; ÖTBB = temel puana göre ilerleme sınavı; TOT = eşit düzey turnuva masaları."
+              }
+            ],
+            "text": "Jigsaw vs. ÖTBB vs. TOT: Jigsaw = uzmanlık grubundan ana gruba öğretim; ÖTBB = temel puana göre ilerleme sınavı; TOT = eşit düzey turnuva masaları.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Görüş Geliştirme vs. Köşeleme vs. Münazara: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Görüş geliştirmede yer değiştirme esnektir; köşelemede ortak çözüm köşeleri savunulur; münazarada jüri ve kazanan vardır."
+              }
+            ],
+            "text": "Görüş Geliştirme vs. Köşeleme vs. Münazara: Görüş geliştirmede yer değiştirme esnektir; köşelemede ortak çözüm köşeleri savunulur; münazarada jüri ve kazanan vardır.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

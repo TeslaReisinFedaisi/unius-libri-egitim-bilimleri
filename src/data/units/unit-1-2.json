@@ -1,0 +1,3292 @@
+{
+  "id": "1.2",
+  "slug": "1-2",
+  "domainId": "1",
+  "sourceFile": "[MODÜL-1.2] Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri.docx",
+  "fullTitle": "Ünite 1.2: Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 1.2: Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri"
+    }
+  ],
+  "title": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+  "shortTitle": "Sosyolojik, Ekonomik ve Politik Temeller",
+  "coreQuestion": "\"Eğitim toplum, ekonomi ve iktidarla nasıl etkileşir?\"",
+  "matrixTheorists": "Yapısal İşlevselcilik, Çatışmacı/Marksist (Althusser, Bourdieu, Bowles & Gintis), İnsan Sermayesi (Schultz, Becker), Neoliberalizm, Demokratik Katılım",
+  "matrixCriticalConcepts": "Dikey hareketlilik vs. toplumsal yeniden üretim; baskı vs. ideolojik aygıtlar (ISA); beşeri vs. kültürel sermaye; educare vs. educere; açık vs. gizil işlevler.",
+  "summaryExcerpt": "Bu ünite, eğitimi yalnızca sınıf içi pedagojik bir etkinlik olarak değil; toplumsal yapı, ekonomi ve siyasal iktidarla karşılıklı etkileşim içinde işleyen makro bir kurum olarak ele alır. Eğitimin sosyolojik açıdan toplumsallaştırma, tabakalaşma ve dikey hareketlilikle; ekonomik…",
+  "wordCount": 1417,
+  "readingMinutes": 8,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 5,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "1.1",
+    "3.1",
+    "6.3",
+    "7.3"
+  ],
+  "sections": [
+    {
+      "id": "1-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, eğitimi yalnızca sınıf içi pedagojik bir etkinlik olarak değil; toplumsal yapı, ekonomi ve siyasal iktidarla karşılıklı etkileşim içinde işleyen makro bir kurum olarak ele alır. Eğitimin sosyolojik açıdan toplumsallaştırma, tabakalaşma ve dikey hareketlilikle; ekonomik açıdan insan sermayesi, içsel büyüme ve neoliberal piyasa dönüşümüyle; politik açıdan ise yurttaşlık, ideoloji, yeniden üretim ve demokrasiyle kurduğu gerilimli ilişkileri ortaya koyar. Eğitim politikalarının, müfredat tercihlerinin ve eşitsizlik tartışmalarının arka planını okumak için temel analitik çerçeveyi sunar."
+            }
+          ],
+          "text": "Bu ünite, eğitimi yalnızca sınıf içi pedagojik bir etkinlik olarak değil; toplumsal yapı, ekonomi ve siyasal iktidarla karşılıklı etkileşim içinde işleyen makro bir kurum olarak ele alır. Eğitimin sosyolojik açıdan toplumsallaştırma, tabakalaşma ve dikey hareketlilikle; ekonomik açıdan insan sermayesi, içsel büyüme ve neoliberal piyasa dönüşümüyle; politik açıdan ise yurttaşlık, ideoloji, yeniden üretim ve demokrasiyle kurduğu gerilimli ilişkileri ortaya koyar. Eğitim politikalarının, müfredat tercihlerinin ve eşitsizlik tartışmalarının arka planını okumak için temel analitik çerçeveyi sunar."
+        }
+      ]
+    },
+    {
+      "id": "1-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Sosyolojisi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sociology of Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitimsel düşünce, kuram ve politikaların toplumsal kökenlerini; hem "
+            },
+            {
+              "type": "text",
+              "text": "mikro düzeyde",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (okul içi etkileşimler) hem de "
+            },
+            {
+              "type": "text",
+              "text": "makro düzeyde",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (eğitimin demografi, ekonomi, siyaset ve tabakalaşma ile ilişkisi) inceleyen disiplindir."
+            }
+          ],
+          "text": "Eğitim Sosyolojisi (Sociology of Education): Eğitimsel düşünce, kuram ve politikaların toplumsal kökenlerini; hem mikro düzeyde (okul içi etkileşimler) hem de makro düzeyde (eğitimin demografi, ekonomi, siyaset ve tabakalaşma ile ilişkisi) inceleyen disiplindir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Toplumsal Denetim / Sosyal Kontrol (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Social Control",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yeni kuşakların toplumsal normları, gelenek-görenekleri ve bunlara uyulmadığında karşılaşılacak yaptırımları eğitim yoluyla öğrenerek toplumsal düzene uyum sağlamasıdır."
+            }
+          ],
+          "text": "Toplumsal Denetim / Sosyal Kontrol (Social Control): Yeni kuşakların toplumsal normları, gelenek-görenekleri ve bunlara uyulmadığında karşılaşılacak yaptırımları eğitim yoluyla öğrenerek toplumsal düzene uyum sağlamasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Toplumsal Tabakalaşma ve Dikey Hareketlilik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Social Stratification & Vertical Mobility",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Toplumun sosyo-ekonomik statü katmanlarına ayrılmasıdır. Eğitim bir yandan aile kökenine bağlı sınıf farklarını yansıtırken, diğer yandan meslek ve statü kazandırarak bireylerin üst sınıflara yükselmesine ("
+            },
+            {
+              "type": "text",
+              "text": "dikey hareketlilik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") aracılık eder."
+            }
+          ],
+          "text": "Toplumsal Tabakalaşma ve Dikey Hareketlilik (Social Stratification & Vertical Mobility): Toplumun sosyo-ekonomik statü katmanlarına ayrılmasıdır. Eğitim bir yandan aile kökenine bağlı sınıf farklarını yansıtırken, diğer yandan meslek ve statü kazandırarak bireylerin üst sınıflara yükselmesine (dikey hareketlilik) aracılık eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İnsan / Beşeri Sermaye (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Human Capital",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 1960'larda Theodore Schultz ve Gary Becker tarafından kavramsallaştırılan; bireylerin örgün, yaygın ve işbaşında eğitim yoluyla edindikleri bilgi ve beceri birikiminin hem bireysel geliri hem de ulusal ekonomik büyümeyi artıran bir yatırım olduğunu savunan kavramdır."
+            }
+          ],
+          "text": "İnsan / Beşeri Sermaye (Human Capital): 1960'larda Theodore Schultz ve Gary Becker tarafından kavramsallaştırılan; bireylerin örgün, yaygın ve işbaşında eğitim yoluyla edindikleri bilgi ve beceri birikiminin hem bireysel geliri hem de ulusal ekonomik büyümeyi artıran bir yatırım olduğunu savunan kavramdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İçsel Büyüme Kuramları (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Endogenous Growth Theories",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Klasik iktisatta dışsal sayılan insan faktörünü ve beşeri sermayeyi, teknolojik yenilik ve uzun dönemli ekonomik büyümenin temel "
+            },
+            {
+              "type": "text",
+              "text": "içsel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " belirleyicisi kabul eden büyüme modelleridir."
+            }
+          ],
+          "text": "İçsel Büyüme Kuramları (Endogenous Growth Theories): Klasik iktisatta dışsal sayılan insan faktörünü ve beşeri sermayeyi, teknolojik yenilik ve uzun dönemli ekonomik büyümenin temel içsel belirleyicisi kabul eden büyüme modelleridir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dışsal / Sosyal Yarar (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Externalities / Social Returns of Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitimin bireysel ücret artışı dışındaki toplumsal yan etkileridir (suç ve yoksulluğun azalması, nüfus artış hızının dengelenmesi, çevre duyarlılığı, toplumsal istikrar ve sosyal sermayenin güçlenmesi)."
+            }
+          ],
+          "text": "Dışsal / Sosyal Yarar (Externalities / Social Returns of Education): Eğitimin bireysel ücret artışı dışındaki toplumsal yan etkileridir (suç ve yoksulluğun azalması, nüfus artış hızının dengelenmesi, çevre duyarlılığı, toplumsal istikrar ve sosyal sermayenin güçlenmesi)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitimin Metalaşması ve ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Homo Economicus",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Commodification of Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 1970'ler–1980'ler sonrası neoliberal politikalarla eğitimin bir kamu hizmetinden piyasada alınıp satılan bir metaya, öğrencinin ise rekabetçi \"girişimci benlik\" ve \"müşteri\" konumuna indirgenmesidir."
+            }
+          ],
+          "text": "Eğitimin Metalaşması ve Homo Economicus (Commodification of Education): 1970'ler–1980'ler sonrası neoliberal politikalarla eğitimin bir kamu hizmetinden piyasada alınıp satılan bir metaya, öğrencinin ise rekabetçi \"girişimci benlik\" ve \"müşteri\" konumuna indirgenmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kültürel ve Sosyal Sermaye (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Cultural & Social Capital",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Pierre Bourdieu'nun kavramsallaştırmasıyla, ayrıcalıklı grupların sahip olduğu kültürel birikim, dil, beğeni ve ilişki ağlarının eğitim sistemi aracılığıyla yeniden üretilerek toplumsal ayrıcalığa ve sosyal dışlanmaya dönüşmesidir."
+            }
+          ],
+          "text": "Kültürel ve Sosyal Sermaye (Cultural & Social Capital): Pierre Bourdieu'nun kavramsallaştırmasıyla, ayrıcalıklı grupların sahip olduğu kültürel birikim, dil, beğeni ve ilişki ağlarının eğitim sistemi aracılığıyla yeniden üretilerek toplumsal ayrıcalığa ve sosyal dışlanmaya dönüşmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Devletin İdeolojik Aygıtları (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ideological State Apparatuses – ISA",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Louis Althusser'e göre siyasal iktidarın açık zorlama (polis, ordu, mahkeme gibi "
+            },
+            {
+              "type": "text",
+              "text": "baskı aygıtları",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") yerine rıza üreterek egemenliğini sürdürdüğü aile, din, basın ve özellikle "
+            },
+            {
+              "type": "text",
+              "text": "okul",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " gibi kurumlardır."
+            }
+          ],
+          "text": "Devletin İdeolojik Aygıtları (Ideological State Apparatuses – ISA): Louis Althusser'e göre siyasal iktidarın açık zorlama (polis, ordu, mahkeme gibi baskı aygıtları) yerine rıza üreterek egemenliğini sürdürdüğü aile, din, basın ve özellikle okul gibi kurumlardır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Toplumsal Yeniden Üretim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Social Reproduction",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim sisteminin mevcut toplumsal işbölümünü, üretim ilişkilerini, emek gücünü (teknik beceri + iş disiplini) ve egemen ideolojiyi yeni kuşaklara aktararak statükonun devamlılığını güvence altına almasıdır."
+            }
+          ],
+          "text": "Toplumsal Yeniden Üretim (Social Reproduction): Eğitim sisteminin mevcut toplumsal işbölümünü, üretim ilişkilerini, emek gücünü (teknik beceri + iş disiplini) ve egemen ideolojiyi yeni kuşaklara aktararak statükonun devamlılığını güvence altına almasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Educare",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Educere",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Ayrımı:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Educare",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", bireyi mevcut toplumsal ve iktisadi düzene uyumlu, beceri odaklı biçimde yetiştirme/şekillendirme sürecini; "
+            },
+            {
+              "type": "text",
+              "text": "educere",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise bireyin özerkleşmesi, eleştirel özne olması ve özgürleşmesine dönük eğitim anlayışını ifade eder."
+            }
+          ],
+          "text": "Educare ve Educere Ayrımı: Educare, bireyi mevcut toplumsal ve iktisadi düzene uyumlu, beceri odaklı biçimde yetiştirme/şekillendirme sürecini; educere ise bireyin özerkleşmesi, eleştirel özne olması ve özgürleşmesine dönük eğitim anlayışını ifade eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Açık ve Gizil / Örtük İşlevler (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Manifest & Latent Functions",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitimin resmi olarak hedeflenen sonuçları (okuryazarlık, meslek kazandırma) "
+            },
+            {
+              "type": "text",
+              "text": "açık işlev",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "; doğrudan amaçlanmadan ortaya çıkan yan etkileri (akran ağı, statü aktarımı, ideolojik uyum) "
+            },
+            {
+              "type": "text",
+              "text": "gizil/örtük işlev",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "dir."
+            }
+          ],
+          "text": "Açık ve Gizil / Örtük İşlevler (Manifest & Latent Functions): Eğitimin resmi olarak hedeflenen sonuçları (okuryazarlık, meslek kazandırma) açık işlev; doğrudan amaçlanmadan ortaya çıkan yan etkileri (akran ağı, statü aktarımı, ideolojik uyum) gizil/örtük işlevdir."
+        }
+      ]
+    },
+    {
+      "id": "1-2-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Eğitimin Toplumsal, Ekonomik ve Siyasal Rolüne İlişkin Yaklaşımlar",
+              "bold": true
+            }
+          ],
+          "text": "A. Eğitimin Toplumsal, Ekonomik ve Siyasal Rolüne İlişkin Yaklaşımlar"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yaklaşım / Kuram",
+                  "bold": true
+                }
+              ],
+              "text": "Yaklaşım / Kuram"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temsilciler",
+                  "bold": true
+                }
+              ],
+              "text": "Temsilciler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Varsayım",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Varsayım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitimin Ana İşlevi",
+                  "bold": true
+                }
+              ],
+              "text": "Eğitimin Ana İşlevi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınırlılık / Eleştiri",
+                  "bold": true
+                }
+              ],
+              "text": "Sınırlılık / Eleştiri"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yapısal İşlevselcilik (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Structural Functionalism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Yapısal İşlevselcilik (Structural Functionalism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Cookson & Sadovnik, Bilton, Kendall "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(TR: Bursalıoğlu çerçevesiyle uyumlu)",
+                    "italic": true
+                  }
+                ],
+                "text": "Cookson & Sadovnik, Bilton, Kendall (TR: Bursalıoğlu çerçevesiyle uyumlu)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplum birbirini tamamlayan organlardan oluşan uyumlu bir bütündür; eğitim bu bütünün istikrarını korur."
+                  }
+                ],
+                "text": "Toplum birbirini tamamlayan organlardan oluşan uyumlu bir bütündür; eğitim bu bütünün istikrarını korur."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Entelektüel, sosyal (kültür aktarımı), ekonomik (nitelikli insan gücü) ve politik (iyi yurttaş) amaçları gerçekleştirmek; en yeteneklileri seçip statülere yerleştirmek."
+                  }
+                ],
+                "text": "Entelektüel, sosyal (kültür aktarımı), ekonomik (nitelikli insan gücü) ve politik (iyi yurttaş) amaçları gerçekleştirmek; en yeteneklileri seçip statülere yerleştirmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınıfsal eşitsizlikleri, güç ilişkilerini ve eğitimdeki ayrımcılığı \"doğal/liyakat temelli\" gibi göstererek görünmez kılması."
+                  }
+                ],
+                "text": "Sınıfsal eşitsizlikleri, güç ilişkilerini ve eğitimdeki ayrımcılığı \"doğal/liyakat temelli\" gibi göstererek görünmez kılması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çatışmacı / Marksist ve Eleştirel Yaklaşım (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Conflict & Critical Theory",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Çatışmacı / Marksist ve Eleştirel Yaklaşım (Conflict & Critical Theory)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "K. Marx, L. Althusser, S. Bowles & H. Gintis, P. Bourdieu, M. Apple, I. Ünal"
+                  }
+                ],
+                "text": "K. Marx, L. Althusser, S. Bowles & H. Gintis, P. Bourdieu, M. Apple, I. Ünal"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplum karşıt çıkarlara sahip sınıflar arası çatışmaya dayanır; okulda aktarılan bilgi tarafsız değildir."
+                  }
+                ],
+                "text": "Toplum karşıt çıkarlara sahip sınıflar arası çatışmaya dayanır; okulda aktarılan bilgi tarafsız değildir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mevcut üretim ilişkilerini ve emek gücünü "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yeniden üretmek",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", eşitsizliği "
+                  },
+                  {
+                    "type": "text",
+                    "text": "meşrulaştırmak",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve egemen ideolojiyle toplumsallaştırmak; ancak aynı zamanda özgürleştirici bir mücadele alanı kurmak."
+                  }
+                ],
+                "text": "Mevcut üretim ilişkilerini ve emek gücünü yeniden üretmek, eşitsizliği meşrulaştırmak ve egemen ideolojiyle toplumsallaştırmak; ancak aynı zamanda özgürleştirici bir mücadele alanı kurmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitimin bireysel dikey hareketlilik ve kurumsal reform kapasitesini kimi zaman fazla determinist biçimde daraltması."
+                  }
+                ],
+                "text": "Eğitimin bireysel dikey hareketlilik ve kurumsal reform kapasitesini kimi zaman fazla determinist biçimde daraltması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İnsan Sermayesi Kuramı (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Human Capital Theory",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "İnsan Sermayesi Kuramı (Human Capital Theory)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "T. Schultz, G. Becker, İçsel Büyüme Kuramcıları"
+                  }
+                ],
+                "text": "T. Schultz, G. Becker, İçsel Büyüme Kuramcıları"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Birey kendi başına bir yatırım aracıdır; eğitim harcaması tüketim değil yüksek getirili bir ekonomik yatırımdır."
+                  }
+                ],
+                "text": "Birey kendi başına bir yatırım aracıdır; eğitim harcaması tüketim değil yüksek getirili bir ekonomik yatırımdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireysel verimliliği, istihdamı ve ücreti artırmak; makro düzeyde AR-GE, teknolojik uyum ve ekonomik büyümeyi hızlandırmak."
+                  }
+                ],
+                "text": "Bireysel verimliliği, istihdamı ve ücreti artırmak; makro düzeyde AR-GE, teknolojik uyum ve ekonomik büyümeyi hızlandırmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İnsanı yalnızca üretken bir sermaye ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "homo economicus",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") olarak görmesi; kültürel, ahlaki ve yaratıcı boyutları geri plana itmesi."
+                  }
+                ],
+                "text": "İnsanı yalnızca üretken bir sermaye (homo economicus) olarak görmesi; kültürel, ahlaki ve yaratıcı boyutları geri plana itmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Neoliberal Eğitim Paradigması",
+                    "bold": true
+                  }
+                ],
+                "text": "Neoliberal Eğitim Paradigması"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1970'ler sonrası piyasa politikaları "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Eleştirel analiz: M. Apple, A. Uçkaç)",
+                    "italic": true
+                  }
+                ],
+                "text": "1970'ler sonrası piyasa politikaları (Eleştirel analiz: M. Apple, A. Uçkaç)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Zayıf devlet–güçlü piyasa; özel olan etkindir, tüketici tercihi demokrasinin ve kalitenin garantisidir."
+                  }
+                ],
+                "text": "Zayıf devlet–güçlü piyasa; özel olan etkindir, tüketici tercihi demokrasinin ve kalitenin garantisidir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitimi fayda-maliyet ekseninde piyasalaştırmak, özelleştirmek ve rekabetçi \"girişimci benlik\" yetiştirmek."
+                  }
+                ],
+                "text": "Eğitimi fayda-maliyet ekseninde piyasalaştırmak, özelleştirmek ve rekabetçi \"girişimci benlik\" yetiştirmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitimi metalaştırarak kamusal niteliği ve fırsat eşitliğini aşındırması; dışsal sosyal yararları finanse etmemesi; bilgi emperyalizmi riski."
+                  }
+                ],
+                "text": "Eğitimi metalaştırarak kamusal niteliği ve fırsat eşitliğini aşındırması; dışsal sosyal yararları finanse etmemesi; bilgi emperyalizmi riski."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Demokratik ve Sivil Katılım Yaklaşımı",
+                    "bold": true
+                  }
+                ],
+                "text": "Demokratik ve Sivil Katılım Yaklaşımı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "G. Almond & S. Verba, J. Willinsky, M. Tezcan, İ. E. Başaran"
+                  }
+                ],
+                "text": "G. Almond & S. Verba, J. Willinsky, M. Tezcan, İ. E. Başaran"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Demokrasi yalnızca bir yönetim biçimi değil, yaşanarak öğrenilen bir kültürdür."
+                  }
+                ],
+                "text": "Demokrasi yalnızca bir yönetim biçimi değil, yaşanarak öğrenilen bir kültürdür."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Açık fikirlilik, müzakere yetkinliği, seçmen sorumluluğu, insan hakları bilinci ve mevcut koşulların eleştirel analizi yoluyla aktif yurttaş yetiştirmek."
+                  }
+                ],
+                "text": "Açık fikirlilik, müzakere yetkinliği, seçmen sorumluluğu, insan hakları bilinci ve mevcut koşulların eleştirel analizi yoluyla aktif yurttaş yetiştirmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitimin tek başına demokrasiyi garanti etmemesi (yüksek eğitimli toplumların da antidemokratik rejimler üretebilmesi)."
+                  }
+                ],
+                "text": "Eğitimin tek başına demokrasiyi garanti etmemesi (yüksek eğitimli toplumların da antidemokratik rejimler üretebilmesi)."
+              }
+            ]
+          ],
+          "rowCount": 5,
+          "colCount": 5
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Türk Sosyolojisinde Eğitimin Toplumsal Temellerine Öncü Bakışlar",
+              "bold": true
+            }
+          ],
+          "text": "B. Türk Sosyolojisinde Eğitimin Toplumsal Temellerine Öncü Bakışlar"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Düşünür",
+                  "bold": true
+                }
+              ],
+              "text": "Düşünür"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Vurgu",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Vurgu"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ziya Gökalp",
+                    "bold": true
+                  }
+                ],
+                "text": "Ziya Gökalp"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitim ve kültür birliği; ulusal değerlerin ve toplumsal dayanışmanın inşası."
+                  }
+                ],
+                "text": "Eğitim ve kültür birliği; ulusal değerlerin ve toplumsal dayanışmanın inşası."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Prens Sabahattin",
+                    "bold": true
+                  }
+                ],
+                "text": "Prens Sabahattin"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireysel girişimcilik ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "teşebbüs-i şahsi",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "); girişken ve özerk birey yetiştirme."
+                  }
+                ],
+                "text": "Bireysel girişimcilik (teşebbüs-i şahsi); girişken ve özerk birey yetiştirme."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İsmail Hakkı Baltacıoğlu",
+                    "bold": true
+                  }
+                ],
+                "text": "İsmail Hakkı Baltacıoğlu"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mesleki-teknik öğretim ve bireyin gerçek toplumsal yaşama hazırlanması."
+                  }
+                ],
+                "text": "Mesleki-teknik öğretim ve bireyin gerçek toplumsal yaşama hazırlanması."
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 2
+        }
+      ]
+    },
+    {
+      "id": "1-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Fırsat Eşitliği / Dikey Hareketlilik vs. Toplumsal Yeniden Üretim:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İşlevselciler eğitimi alt sosyo-ekonomik kesimlerin meslek edinip sınıf atlamasını sağlayan bir "
+            },
+            {
+              "type": "text",
+              "text": "dikey hareketlilik asansörü",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " olarak görür. Çatışmacılar ise anne-babanın sınıfının çocuğun okul türünü (ör. alt sınıfın mesleki-teknik eğitime yönelmesi) ve başarısını belirlediğini, dolayısıyla okulun eşitsizliği azaltmak yerine "
+            },
+            {
+              "type": "text",
+              "text": "yeniden ürettiğini",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " savunur."
+            }
+          ],
+          "text": "Fırsat Eşitliği / Dikey Hareketlilik vs. Toplumsal Yeniden Üretim: İşlevselciler eğitimi alt sosyo-ekonomik kesimlerin meslek edinip sınıf atlamasını sağlayan bir dikey hareketlilik asansörü olarak görür. Çatışmacılar ise anne-babanın sınıfının çocuğun okul türünü (ör. alt sınıfın mesleki-teknik eğitime yönelmesi) ve başarısını belirlediğini, dolayısıyla okulun eşitsizliği azaltmak yerine yeniden ürettiğini savunur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Devletin Baskı Aygıtları vs. Devletin İdeolojik Aygıtları (Althusser):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Baskı aygıtları (polis, ordu, mahkeme) açık zor ve yaptırımla çalışır; ideolojik aygıtlar (okul, aile, din, medya) ise rıza ve norm içselleştirme yoluyla iktidarı sürdürür. Okul, en uzun süreli ve zorunlu kapsama sahip başat ideolojik aygıttır."
+            }
+          ],
+          "text": "Devletin Baskı Aygıtları vs. Devletin İdeolojik Aygıtları (Althusser): Baskı aygıtları (polis, ordu, mahkeme) açık zor ve yaptırımla çalışır; ideolojik aygıtlar (okul, aile, din, medya) ise rıza ve norm içselleştirme yoluyla iktidarı sürdürür. Okul, en uzun süreli ve zorunlu kapsama sahip başat ideolojik aygıttır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Beşeri Sermaye vs. Sosyal ve Kültürel Sermaye:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Beşeri sermaye",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " bireyin piyasadaki üretkenliğini artıran eğitim/beceri donanımıdır. "
+            },
+            {
+              "type": "text",
+              "text": "Sosyal ve kültürel sermaye",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise bireyin sahip olduğu toplumsal ağlar, kültürel kodlar ve medeniyet bilincidir. Eğitim tamamen piyasaya terk edildiğinde dışsal yararlar finanse edilemediği için birey salt maddi sermayeye indirgenir ve kültürel sermaye ayrıcalıklı sınıfların tekeline sıkışır."
+            }
+          ],
+          "text": "Beşeri Sermaye vs. Sosyal ve Kültürel Sermaye: Beşeri sermaye bireyin piyasadaki üretkenliğini artıran eğitim/beceri donanımıdır. Sosyal ve kültürel sermaye ise bireyin sahip olduğu toplumsal ağlar, kültürel kodlar ve medeniyet bilincidir. Eğitim tamamen piyasaya terk edildiğinde dışsal yararlar finanse edilemediği için birey salt maddi sermayeye indirgenir ve kültürel sermaye ayrıcalıklı sınıfların tekeline sıkışır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim–Demokrasi İlişkisinin Sınırı:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim siyasal katılımı ve eleştirel yurttaşlığı destekleyen güçlü bir ön koşuldur; ancak "
+            },
+            {
+              "type": "text",
+              "text": "tek başına demokratik rejimi kuramaz veya koruyamaz",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". Nazi Almanyası örneğinde olduğu gibi yüksek eğitimli toplumlar da otoriter/totaliter rejimler üretebilir; eğitim bu tür rejimlerde resmi ideolojinin yayılma aracına dönüşebilir."
+            }
+          ],
+          "text": "Eğitim–Demokrasi İlişkisinin Sınırı: Eğitim siyasal katılımı ve eleştirel yurttaşlığı destekleyen güçlü bir ön koşuldur; ancak tek başına demokratik rejimi kuramaz veya koruyamaz. Nazi Almanyası örneğinde olduğu gibi yüksek eğitimli toplumlar da otoriter/totaliter rejimler üretebilir; eğitim bu tür rejimlerde resmi ideolojinin yayılma aracına dönüşebilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Koruyucu (Muhafazakâr) İşlev vs. Değişim Öncüsü İşlev:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim bir yandan kültürel mirası ve ulusal değerleri aktararak koruyucu/tutucu bir rol oynarken, diğer yandan eleştirel düşünme ve reform yoluyla toplumsal değişimin öncüsü olma gerilimini taşır."
+            }
+          ],
+          "text": "Koruyucu (Muhafazakâr) İşlev vs. Değişim Öncüsü İşlev: Eğitim bir yandan kültürel mirası ve ulusal değerleri aktararak koruyucu/tutucu bir rol oynarken, diğer yandan eleştirel düşünme ve reform yoluyla toplumsal değişimin öncüsü olma gerilimini taşır."
+        }
+      ]
+    },
+    {
+      "id": "1-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Tabakalaşma ve Yeniden Üretim):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Aynı ilçedeki iki okuldan üst sosyo-ekonomik çevredeki okulda öğrenciler yabancı dil, sanat ve fen laboratuvarı imkanlarıyla akademik liselere yönelirken; düşük gelirli bölgedeki okulda kaynak yetersizliği nedeniyle öğrencilerin büyük bölümü erken yaşta mesleki-teknik alanlara veya işgücü piyasasına yönlendirilmektedir. İşlevselci bakış bunu \"yetenek ve işgücü dağılımı\", çatışmacı bakış ise \"sınıf kültürünün yeniden üretimi\" olarak yorumlar."
+            }
+          ],
+          "text": "Senaryo 1 (Tabakalaşma ve Yeniden Üretim): Aynı ilçedeki iki okuldan üst sosyo-ekonomik çevredeki okulda öğrenciler yabancı dil, sanat ve fen laboratuvarı imkanlarıyla akademik liselere yönelirken; düşük gelirli bölgedeki okulda kaynak yetersizliği nedeniyle öğrencilerin büyük bölümü erken yaşta mesleki-teknik alanlara veya işgücü piyasasına yönlendirilmektedir. İşlevselci bakış bunu \"yetenek ve işgücü dağılımı\", çatışmacı bakış ise \"sınıf kültürünün yeniden üretimi\" olarak yorumlar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Neoliberal Metalaşma vs. Kamusal Eğitim):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir üniversite yönetimi, felsefe ve sosyoloji gibi doğrudan piyasa getirisi düşük görülen bölümlerin kontenjanını fayda-maliyet analiziyle daraltıp yalnızca kısa vadede istihdam getiren sertifika programlarını ücretli hale getirdiğinde "
+            },
+            {
+              "type": "text",
+              "text": "neoliberal/beşeri sermaye",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " mantığıyla hareket etmiş olur. Buna karşın kamu finansmanıyla genel kültür, eleştirel düşünme ve yurttaşlık derslerini koruyan politika "
+            },
+            {
+              "type": "text",
+              "text": "kamusal hizmet ve dışsal sosyal yarar",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " anlayışını yansıtır."
+            }
+          ],
+          "text": "Senaryo 2 (Neoliberal Metalaşma vs. Kamusal Eğitim): Bir üniversite yönetimi, felsefe ve sosyoloji gibi doğrudan piyasa getirisi düşük görülen bölümlerin kontenjanını fayda-maliyet analiziyle daraltıp yalnızca kısa vadede istihdam getiren sertifika programlarını ücretli hale getirdiğinde neoliberal/beşeri sermaye mantığıyla hareket etmiş olur. Buna karşın kamu finansmanıyla genel kültür, eleştirel düşünme ve yurttaşlık derslerini koruyan politika kamusal hizmet ve dışsal sosyal yarar anlayışını yansıtır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 3 (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Educare",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " vs. ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Educere",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Gerilimi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir meslek lisesinde öğrencilere sadece atölye kurallarına uymayı, verilen talimatı eksiksiz uygulamayı ve iş disiplinini öğretmek "
+            },
+            {
+              "type": "text",
+              "text": "educare",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " boyutudur; buna ek olarak öğrencilerin iş güvenliği haklarını, yasal süreçleri ve üretim koşullarını eleştirel biçimde tartışabildiği bir ders ortamı kurmak "
+            },
+            {
+              "type": "text",
+              "text": "educere",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " alanını açmaktır."
+            }
+          ],
+          "text": "Senaryo 3 (Educare vs. Educere Gerilimi): Bir meslek lisesinde öğrencilere sadece atölye kurallarına uymayı, verilen talimatı eksiksiz uygulamayı ve iş disiplinini öğretmek educare boyutudur; buna ek olarak öğrencilerin iş güvenliği haklarını, yasal süreçleri ve üretim koşullarını eleştirel biçimde tartışabildiği bir ders ortamı kurmak educere alanını açmaktır."
+        }
+      ]
+    },
+    {
+      "id": "1-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Felsefesi (Ünite 1.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yapısal işlevselcilik ve kültür aktarımı "
+            },
+            {
+              "type": "text",
+              "text": "Esasicilik/Realizm",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ile; demokratik katılım yaklaşımı "
+            },
+            {
+              "type": "text",
+              "text": "İlerlemecilik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ile; eleştirel/özgürleştirici eğitim ("
+            },
+            {
+              "type": "text",
+              "text": "educere",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ise "
+            },
+            {
+              "type": "text",
+              "text": "Yeniden Kurmacılık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Politeknik Eğitim",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ile doğrudan örtüşür."
+            }
+          ],
+          "text": "Eğitim Felsefesi (Ünite 1.1): Yapısal işlevselcilik ve kültür aktarımı Esasicilik/Realizm ile; demokratik katılım yaklaşımı İlerlemecilik ile; eleştirel/özgürleştirici eğitim (educere) ise Yeniden Kurmacılık ve Politeknik Eğitim ile doğrudan örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İktisadi ihtiyaçlar ve siyasal ideoloji, resmi (açık) programın hedeflerini belirlerken; okul içi hiyerarşi, disiplin ve rekabet pratikleri "
+            },
+            {
+              "type": "text",
+              "text": "örtük program",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "hidden curriculum",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") aracılığıyla toplumsal yeniden üretimi gerçekleştirir."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): İktisadi ihtiyaçlar ve siyasal ideoloji, resmi (açık) programın hedeflerini belirlerken; okul içi hiyerarşi, disiplin ve rekabet pratikleri örtük program (hidden curriculum) aracılığıyla toplumsal yeniden üretimi gerçekleştirir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Yönetimi ve Politikası (Modül 7):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Neoliberal dönüşüm okul yönetiminde performans ölçütlerini, rekabeti ve \"girişimci yönetici/öğretmen\" rollerini öne çıkarırken; kamu politikaları eğitim finansmanı ve fırsat eşitliği ekseninde şekillenir."
+            }
+          ],
+          "text": "Eğitim Yönetimi ve Politikası (Modül 7): Neoliberal dönüşüm okul yönetiminde performans ölçütlerini, rekabeti ve \"girişimci yönetici/öğretmen\" rollerini öne çıkarırken; kamu politikaları eğitim finansmanı ve fırsat eşitliği ekseninde şekillenir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Rehberlik ve Kapsayıcı Eğitim (Modül 6):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sosyo-ekonomik, etnik, dilsel veya cinsiyete dayalı eşitsizliklerin okul ortamında ayrışmaya dönüşmesini engellemek, kapsayıcı eğitim ve sosyal adalet temelli rehberliğin doğrudan çalışma alanıdır."
+            }
+          ],
+          "text": "Rehberlik ve Kapsayıcı Eğitim (Modül 6): Sosyo-ekonomik, etnik, dilsel veya cinsiyete dayalı eşitsizliklerin okul ortamında ayrışmaya dönüşmesini engellemek, kapsayıcı eğitim ve sosyal adalet temelli rehberliğin doğrudan çalışma alanıdır."
+        }
+      ]
+    },
+    {
+      "id": "1-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [TEMEL] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimin Sosyolojik Temelleri (Education and Science)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Ekonomik Gelişmenin Anahtarı Olarak Eğitim: İnsan Sermayesi Kuramına Dayalı Bir Analiz (DergiPark)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim Harcamaları ve Ekonomik Büyüme İlişkisi (DergiPark)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Neoliberalizm ve Küreselleşmenin Eğitim Üzerindeki Etkisi (A. Uçkaç – Mülkiye Dergisi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Kapitalist Toplumda Eğitim: Kuram ve Gerçekliğe Genel Bir Bakış (L. I. Ünal – Praksis)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimin Demokratik Katılıma ve Demokrasiye Etkisi (M. A. Saral & S. Kaya – DergiPark)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [TEMEL] kaynakları: Eğitimin Sosyolojik Temelleri (Education and Science), Ekonomik Gelişmenin Anahtarı Olarak Eğitim: İnsan Sermayesi Kuramına Dayalı Bir Analiz (DergiPark), Eğitim Harcamaları ve Ekonomik Büyüme İlişkisi (DergiPark), Neoliberalizm ve Küreselleşmenin Eğitim Üzerindeki Etkisi (A. Uçkaç – Mülkiye Dergisi), Kapitalist Toplumda Eğitim: Kuram ve Gerçekliğe Genel Bir Bakış (L. I. Ünal – Praksis), Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS), Eğitimin Demokratik Katılıma ve Demokrasiye Etkisi (M. A. Saral & S. Kaya – DergiPark)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Türkiye özelindeki ekonometrik harcama–büyüme testlerinin teknik istatistiksel ayrıntıları ve STÖ mülakat dökümleri, ünitenin kuramsal bütünlüğünü korumak adına özet çerçevede bırakılmıştır."
+            }
+          ],
+          "text": "Kapsam Notu: Türkiye özelindeki ekonometrik harcama–büyüme testlerinin teknik istatistiksel ayrıntıları ve STÖ mülakat dökümleri, ünitenin kuramsal bütünlüğünü korumak adına özet çerçevede bırakılmıştır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "1.2-g-1",
+      "tr": "Eğitim Sosyolojisi",
+      "en": "Sociology of Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitimsel düşünce, kuram ve politikaların toplumsal kökenlerini; hem "
+        },
+        {
+          "type": "text",
+          "text": "mikro düzeyde",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (okul içi etkileşimler) hem de "
+        },
+        {
+          "type": "text",
+          "text": "makro düzeyde",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (eğitimin demografi, ekonomi, siyaset ve tabakalaşma ile ilişkisi) inceleyen disiplindir."
+        }
+      ],
+      "definitionText": "Eğitimsel düşünce, kuram ve politikaların toplumsal kökenlerini; hem mikro düzeyde (okul içi etkileşimler) hem de makro düzeyde (eğitimin demografi, ekonomi, siyaset ve tabakalaşma ile ilişkisi) inceleyen disiplindir.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "E"
+    },
+    {
+      "id": "1.2-g-2",
+      "tr": "Toplumsal Denetim / Sosyal Kontrol",
+      "en": "Social Control",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yeni kuşakların toplumsal normları, gelenek-görenekleri ve bunlara uyulmadığında karşılaşılacak yaptırımları eğitim yoluyla öğrenerek toplumsal düzene uyum sağlamasıdır."
+        }
+      ],
+      "definitionText": "Yeni kuşakların toplumsal normları, gelenek-görenekleri ve bunlara uyulmadığında karşılaşılacak yaptırımları eğitim yoluyla öğrenerek toplumsal düzene uyum sağlamasıdır.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "T"
+    },
+    {
+      "id": "1.2-g-3",
+      "tr": "Toplumsal Tabakalaşma ve Dikey Hareketlilik",
+      "en": "Social Stratification & Vertical Mobility",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Toplumun sosyo-ekonomik statü katmanlarına ayrılmasıdır. Eğitim bir yandan aile kökenine bağlı sınıf farklarını yansıtırken, diğer yandan meslek ve statü kazandırarak bireylerin üst sınıflara yükselmesine ("
+        },
+        {
+          "type": "text",
+          "text": "dikey hareketlilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") aracılık eder."
+        }
+      ],
+      "definitionText": "Toplumun sosyo-ekonomik statü katmanlarına ayrılmasıdır. Eğitim bir yandan aile kökenine bağlı sınıf farklarını yansıtırken, diğer yandan meslek ve statü kazandırarak bireylerin üst sınıflara yükselmesine (dikey hareketlilik) aracılık eder.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "T"
+    },
+    {
+      "id": "1.2-g-4",
+      "tr": "İnsan / Beşeri Sermaye",
+      "en": "Human Capital",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "1960'larda Theodore Schultz ve Gary Becker tarafından kavramsallaştırılan; bireylerin örgün, yaygın ve işbaşında eğitim yoluyla edindikleri bilgi ve beceri birikiminin hem bireysel geliri hem de ulusal ekonomik büyümeyi artıran bir yatırım olduğunu savunan kavramdır."
+        }
+      ],
+      "definitionText": "1960'larda Theodore Schultz ve Gary Becker tarafından kavramsallaştırılan; bireylerin örgün, yaygın ve işbaşında eğitim yoluyla edindikleri bilgi ve beceri birikiminin hem bireysel geliri hem de ulusal ekonomik büyümeyi artıran bir yatırım olduğunu savunan kavramdır.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "İ"
+    },
+    {
+      "id": "1.2-g-5",
+      "tr": "İçsel Büyüme Kuramları",
+      "en": "Endogenous Growth Theories",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Klasik iktisatta dışsal sayılan insan faktörünü ve beşeri sermayeyi, teknolojik yenilik ve uzun dönemli ekonomik büyümenin temel "
+        },
+        {
+          "type": "text",
+          "text": "içsel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " belirleyicisi kabul eden büyüme modelleridir."
+        }
+      ],
+      "definitionText": "Klasik iktisatta dışsal sayılan insan faktörünü ve beşeri sermayeyi, teknolojik yenilik ve uzun dönemli ekonomik büyümenin temel içsel belirleyicisi kabul eden büyüme modelleridir.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "İ"
+    },
+    {
+      "id": "1.2-g-6",
+      "tr": "Dışsal / Sosyal Yarar",
+      "en": "Externalities / Social Returns of Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitimin bireysel ücret artışı dışındaki toplumsal yan etkileridir (suç ve yoksulluğun azalması, nüfus artış hızının dengelenmesi, çevre duyarlılığı, toplumsal istikrar ve sosyal sermayenin güçlenmesi)."
+        }
+      ],
+      "definitionText": "Eğitimin bireysel ücret artışı dışındaki toplumsal yan etkileridir (suç ve yoksulluğun azalması, nüfus artış hızının dengelenmesi, çevre duyarlılığı, toplumsal istikrar ve sosyal sermayenin güçlenmesi).",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "D"
+    },
+    {
+      "id": "1.2-g-7",
+      "tr": "Eğitimin Metalaşması ve Homo Economicus",
+      "en": "Commodification of Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "1970'ler–1980'ler sonrası neoliberal politikalarla eğitimin bir kamu hizmetinden piyasada alınıp satılan bir metaya, öğrencinin ise rekabetçi \"girişimci benlik\" ve \"müşteri\" konumuna indirgenmesidir."
+        }
+      ],
+      "definitionText": "1970'ler–1980'ler sonrası neoliberal politikalarla eğitimin bir kamu hizmetinden piyasada alınıp satılan bir metaya, öğrencinin ise rekabetçi \"girişimci benlik\" ve \"müşteri\" konumuna indirgenmesidir.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "E"
+    },
+    {
+      "id": "1.2-g-8",
+      "tr": "Kültürel ve Sosyal Sermaye",
+      "en": "Cultural & Social Capital",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Pierre Bourdieu'nun kavramsallaştırmasıyla, ayrıcalıklı grupların sahip olduğu kültürel birikim, dil, beğeni ve ilişki ağlarının eğitim sistemi aracılığıyla yeniden üretilerek toplumsal ayrıcalığa ve sosyal dışlanmaya dönüşmesidir."
+        }
+      ],
+      "definitionText": "Pierre Bourdieu'nun kavramsallaştırmasıyla, ayrıcalıklı grupların sahip olduğu kültürel birikim, dil, beğeni ve ilişki ağlarının eğitim sistemi aracılığıyla yeniden üretilerek toplumsal ayrıcalığa ve sosyal dışlanmaya dönüşmesidir.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "K"
+    },
+    {
+      "id": "1.2-g-9",
+      "tr": "Devletin İdeolojik Aygıtları",
+      "en": "Ideological State Apparatuses – ISA",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Louis Althusser'e göre siyasal iktidarın açık zorlama (polis, ordu, mahkeme gibi "
+        },
+        {
+          "type": "text",
+          "text": "baskı aygıtları",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") yerine rıza üreterek egemenliğini sürdürdüğü aile, din, basın ve özellikle "
+        },
+        {
+          "type": "text",
+          "text": "okul",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " gibi kurumlardır."
+        }
+      ],
+      "definitionText": "Louis Althusser'e göre siyasal iktidarın açık zorlama (polis, ordu, mahkeme gibi baskı aygıtları) yerine rıza üreterek egemenliğini sürdürdüğü aile, din, basın ve özellikle okul gibi kurumlardır.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "D"
+    },
+    {
+      "id": "1.2-g-10",
+      "tr": "Toplumsal Yeniden Üretim",
+      "en": "Social Reproduction",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitim sisteminin mevcut toplumsal işbölümünü, üretim ilişkilerini, emek gücünü (teknik beceri + iş disiplini) ve egemen ideolojiyi yeni kuşaklara aktararak statükonun devamlılığını güvence altına almasıdır."
+        }
+      ],
+      "definitionText": "Eğitim sisteminin mevcut toplumsal işbölümünü, üretim ilişkilerini, emek gücünü (teknik beceri + iş disiplini) ve egemen ideolojiyi yeni kuşaklara aktararak statükonun devamlılığını güvence altına almasıdır.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "T"
+    },
+    {
+      "id": "1.2-g-11",
+      "tr": "Educare ve Educere Ayrımı",
+      "en": "",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Educare",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", bireyi mevcut toplumsal ve iktisadi düzene uyumlu, beceri odaklı biçimde yetiştirme/şekillendirme sürecini; "
+        },
+        {
+          "type": "text",
+          "text": "educere",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise bireyin özerkleşmesi, eleştirel özne olması ve özgürleşmesine dönük eğitim anlayışını ifade eder."
+        }
+      ],
+      "definitionText": "Educare, bireyi mevcut toplumsal ve iktisadi düzene uyumlu, beceri odaklı biçimde yetiştirme/şekillendirme sürecini; educere ise bireyin özerkleşmesi, eleştirel özne olması ve özgürleşmesine dönük eğitim anlayışını ifade eder.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "E"
+    },
+    {
+      "id": "1.2-g-12",
+      "tr": "Açık ve Gizil / Örtük İşlevler",
+      "en": "Manifest & Latent Functions",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitimin resmi olarak hedeflenen sonuçları (okuryazarlık, meslek kazandırma) "
+        },
+        {
+          "type": "text",
+          "text": "açık işlev",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "; doğrudan amaçlanmadan ortaya çıkan yan etkileri (akran ağı, statü aktarımı, ideolojik uyum) "
+        },
+        {
+          "type": "text",
+          "text": "gizil/örtük işlev",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "dir."
+        }
+      ],
+      "definitionText": "Eğitimin resmi olarak hedeflenen sonuçları (okuryazarlık, meslek kazandırma) açık işlev; doğrudan amaçlanmadan ortaya çıkan yan etkileri (akran ağı, statü aktarımı, ideolojik uyum) gizil/örtük işlevdir.",
+      "unitId": "1.2",
+      "unitTitle": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+      "domainId": "1",
+      "letter": "A"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Fırsat Eşitliği / Dikey Hareketlilik vs. Toplumsal Yeniden Üretim",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İşlevselciler eğitimi alt sosyo-ekonomik kesimlerin meslek edinip sınıf atlamasını sağlayan bir "
+        },
+        {
+          "type": "text",
+          "text": "dikey hareketlilik asansörü",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " olarak görür. Çatışmacılar ise anne-babanın sınıfının çocuğun okul türünü (ör. alt sınıfın mesleki-teknik eğitime yönelmesi) ve başarısını belirlediğini, dolayısıyla okulun eşitsizliği azaltmak yerine "
+        },
+        {
+          "type": "text",
+          "text": "yeniden ürettiğini",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " savunur."
+        }
+      ],
+      "text": "İşlevselciler eğitimi alt sosyo-ekonomik kesimlerin meslek edinip sınıf atlamasını sağlayan bir dikey hareketlilik asansörü olarak görür. Çatışmacılar ise anne-babanın sınıfının çocuğun okul türünü (ör. alt sınıfın mesleki-teknik eğitime yönelmesi) ve başarısını belirlediğini, dolayısıyla okulun eşitsizliği azaltmak yerine yeniden ürettiğini savunur."
+    },
+    {
+      "label": "Devletin Baskı Aygıtları vs. Devletin İdeolojik Aygıtları (Althusser)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Baskı aygıtları (polis, ordu, mahkeme) açık zor ve yaptırımla çalışır; ideolojik aygıtlar (okul, aile, din, medya) ise rıza ve norm içselleştirme yoluyla iktidarı sürdürür. Okul, en uzun süreli ve zorunlu kapsama sahip başat ideolojik aygıttır."
+        }
+      ],
+      "text": "Baskı aygıtları (polis, ordu, mahkeme) açık zor ve yaptırımla çalışır; ideolojik aygıtlar (okul, aile, din, medya) ise rıza ve norm içselleştirme yoluyla iktidarı sürdürür. Okul, en uzun süreli ve zorunlu kapsama sahip başat ideolojik aygıttır."
+    },
+    {
+      "label": "Beşeri Sermaye vs. Sosyal ve Kültürel Sermaye",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Beşeri sermaye",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " bireyin piyasadaki üretkenliğini artıran eğitim/beceri donanımıdır. "
+        },
+        {
+          "type": "text",
+          "text": "Sosyal ve kültürel sermaye",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise bireyin sahip olduğu toplumsal ağlar, kültürel kodlar ve medeniyet bilincidir. Eğitim tamamen piyasaya terk edildiğinde dışsal yararlar finanse edilemediği için birey salt maddi sermayeye indirgenir ve kültürel sermaye ayrıcalıklı sınıfların tekeline sıkışır."
+        }
+      ],
+      "text": "Beşeri sermaye bireyin piyasadaki üretkenliğini artıran eğitim/beceri donanımıdır. Sosyal ve kültürel sermaye ise bireyin sahip olduğu toplumsal ağlar, kültürel kodlar ve medeniyet bilincidir. Eğitim tamamen piyasaya terk edildiğinde dışsal yararlar finanse edilemediği için birey salt maddi sermayeye indirgenir ve kültürel sermaye ayrıcalıklı sınıfların tekeline sıkışır."
+    },
+    {
+      "label": "Eğitim–Demokrasi İlişkisinin Sınırı",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim siyasal katılımı ve eleştirel yurttaşlığı destekleyen güçlü bir ön koşuldur; ancak "
+        },
+        {
+          "type": "text",
+          "text": "tek başına demokratik rejimi kuramaz veya koruyamaz",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ". Nazi Almanyası örneğinde olduğu gibi yüksek eğitimli toplumlar da otoriter/totaliter rejimler üretebilir; eğitim bu tür rejimlerde resmi ideolojinin yayılma aracına dönüşebilir."
+        }
+      ],
+      "text": "Eğitim siyasal katılımı ve eleştirel yurttaşlığı destekleyen güçlü bir ön koşuldur; ancak tek başına demokratik rejimi kuramaz veya koruyamaz. Nazi Almanyası örneğinde olduğu gibi yüksek eğitimli toplumlar da otoriter/totaliter rejimler üretebilir; eğitim bu tür rejimlerde resmi ideolojinin yayılma aracına dönüşebilir."
+    },
+    {
+      "label": "Koruyucu (Muhafazakâr) İşlev vs. Değişim Öncüsü İşlev",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim bir yandan kültürel mirası ve ulusal değerleri aktararak koruyucu/tutucu bir rol oynarken, diğer yandan eleştirel düşünme ve reform yoluyla toplumsal değişimin öncüsü olma gerilimini taşır."
+        }
+      ],
+      "text": "Eğitim bir yandan kültürel mirası ve ulusal değerleri aktararak koruyucu/tutucu bir rol oynarken, diğer yandan eleştirel düşünme ve reform yoluyla toplumsal değişimin öncüsü olma gerilimini taşır."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Tabakalaşma ve Yeniden Üretim)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Aynı ilçedeki iki okuldan üst sosyo-ekonomik çevredeki okulda öğrenciler yabancı dil, sanat ve fen laboratuvarı imkanlarıyla akademik liselere yönelirken; düşük gelirli bölgedeki okulda kaynak yetersizliği nedeniyle öğrencilerin büyük bölümü erken yaşta mesleki-teknik alanlara veya işgücü piyasasına yönlendirilmektedir. İşlevselci bakış bunu \"yetenek ve işgücü dağılımı\", çatışmacı bakış ise \"sınıf kültürünün yeniden üretimi\" olarak yorumlar."
+        }
+      ],
+      "text": "Aynı ilçedeki iki okuldan üst sosyo-ekonomik çevredeki okulda öğrenciler yabancı dil, sanat ve fen laboratuvarı imkanlarıyla akademik liselere yönelirken; düşük gelirli bölgedeki okulda kaynak yetersizliği nedeniyle öğrencilerin büyük bölümü erken yaşta mesleki-teknik alanlara veya işgücü piyasasına yönlendirilmektedir. İşlevselci bakış bunu \"yetenek ve işgücü dağılımı\", çatışmacı bakış ise \"sınıf kültürünün yeniden üretimi\" olarak yorumlar."
+    },
+    {
+      "label": "Senaryo 2 (Neoliberal Metalaşma vs. Kamusal Eğitim)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir üniversite yönetimi, felsefe ve sosyoloji gibi doğrudan piyasa getirisi düşük görülen bölümlerin kontenjanını fayda-maliyet analiziyle daraltıp yalnızca kısa vadede istihdam getiren sertifika programlarını ücretli hale getirdiğinde "
+        },
+        {
+          "type": "text",
+          "text": "neoliberal/beşeri sermaye",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " mantığıyla hareket etmiş olur. Buna karşın kamu finansmanıyla genel kültür, eleştirel düşünme ve yurttaşlık derslerini koruyan politika "
+        },
+        {
+          "type": "text",
+          "text": "kamusal hizmet ve dışsal sosyal yarar",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " anlayışını yansıtır."
+        }
+      ],
+      "text": "Bir üniversite yönetimi, felsefe ve sosyoloji gibi doğrudan piyasa getirisi düşük görülen bölümlerin kontenjanını fayda-maliyet analiziyle daraltıp yalnızca kısa vadede istihdam getiren sertifika programlarını ücretli hale getirdiğinde neoliberal/beşeri sermaye mantığıyla hareket etmiş olur. Buna karşın kamu finansmanıyla genel kültür, eleştirel düşünme ve yurttaşlık derslerini koruyan politika kamusal hizmet ve dışsal sosyal yarar anlayışını yansıtır."
+    },
+    {
+      "label": "Senaryo 3 (Educare vs. Educere Gerilimi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir meslek lisesinde öğrencilere sadece atölye kurallarına uymayı, verilen talimatı eksiksiz uygulamayı ve iş disiplinini öğretmek "
+        },
+        {
+          "type": "text",
+          "text": "educare",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " boyutudur; buna ek olarak öğrencilerin iş güvenliği haklarını, yasal süreçleri ve üretim koşullarını eleştirel biçimde tartışabildiği bir ders ortamı kurmak "
+        },
+        {
+          "type": "text",
+          "text": "educere",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " alanını açmaktır."
+        }
+      ],
+      "text": "Bir meslek lisesinde öğrencilere sadece atölye kurallarına uymayı, verilen talimatı eksiksiz uygulamayı ve iş disiplinini öğretmek educare boyutudur; buna ek olarak öğrencilerin iş güvenliği haklarını, yasal süreçleri ve üretim koşullarını eleştirel biçimde tartışabildiği bir ders ortamı kurmak educere alanını açmaktır."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Eğitim Felsefesi (Ünite 1.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yapısal işlevselcilik ve kültür aktarımı "
+        },
+        {
+          "type": "text",
+          "text": "Esasicilik/Realizm",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ile; demokratik katılım yaklaşımı "
+        },
+        {
+          "type": "text",
+          "text": "İlerlemecilik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ile; eleştirel/özgürleştirici eğitim ("
+        },
+        {
+          "type": "text",
+          "text": "educere",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ise "
+        },
+        {
+          "type": "text",
+          "text": "Yeniden Kurmacılık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Politeknik Eğitim",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ile doğrudan örtüşür."
+        }
+      ],
+      "text": "Yapısal işlevselcilik ve kültür aktarımı Esasicilik/Realizm ile; demokratik katılım yaklaşımı İlerlemecilik ile; eleştirel/özgürleştirici eğitim (educere) ise Yeniden Kurmacılık ve Politeknik Eğitim ile doğrudan örtüşür.",
+      "linkedUnitIds": [
+        "1.1"
+      ]
+    },
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İktisadi ihtiyaçlar ve siyasal ideoloji, resmi (açık) programın hedeflerini belirlerken; okul içi hiyerarşi, disiplin ve rekabet pratikleri "
+        },
+        {
+          "type": "text",
+          "text": "örtük program",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "hidden curriculum",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") aracılığıyla toplumsal yeniden üretimi gerçekleştirir."
+        }
+      ],
+      "text": "İktisadi ihtiyaçlar ve siyasal ideoloji, resmi (açık) programın hedeflerini belirlerken; okul içi hiyerarşi, disiplin ve rekabet pratikleri örtük program (hidden curriculum) aracılığıyla toplumsal yeniden üretimi gerçekleştirir.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Eğitim Yönetimi ve Politikası (Modül 7)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Neoliberal dönüşüm okul yönetiminde performans ölçütlerini, rekabeti ve \"girişimci yönetici/öğretmen\" rollerini öne çıkarırken; kamu politikaları eğitim finansmanı ve fırsat eşitliği ekseninde şekillenir."
+        }
+      ],
+      "text": "Neoliberal dönüşüm okul yönetiminde performans ölçütlerini, rekabeti ve \"girişimci yönetici/öğretmen\" rollerini öne çıkarırken; kamu politikaları eğitim finansmanı ve fırsat eşitliği ekseninde şekillenir.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Rehberlik ve Kapsayıcı Eğitim (Modül 6)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sosyo-ekonomik, etnik, dilsel veya cinsiyete dayalı eşitsizliklerin okul ortamında ayrışmaya dönüşmesini engellemek, kapsayıcı eğitim ve sosyal adalet temelli rehberliğin doğrudan çalışma alanıdır."
+        }
+      ],
+      "text": "Sosyo-ekonomik, etnik, dilsel veya cinsiyete dayalı eşitsizliklerin okul ortamında ayrışmaya dönüşmesini engellemek, kapsayıcı eğitim ve sosyal adalet temelli rehberliğin doğrudan çalışma alanıdır.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [TEMEL] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimin Sosyolojik Temelleri (Education and Science)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Ekonomik Gelişmenin Anahtarı Olarak Eğitim: İnsan Sermayesi Kuramına Dayalı Bir Analiz (DergiPark)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitim Harcamaları ve Ekonomik Büyüme İlişkisi (DergiPark)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Neoliberalizm ve Küreselleşmenin Eğitim Üzerindeki Etkisi (A. Uçkaç – Mülkiye Dergisi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Kapitalist Toplumda Eğitim: Kuram ve Gerçekliğe Genel Bir Bakış (L. I. Ünal – Praksis)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimin Demokratik Katılıma ve Demokrasiye Etkisi (M. A. Saral & S. Kaya – DergiPark)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [TEMEL] kaynakları: Eğitimin Sosyolojik Temelleri (Education and Science), Ekonomik Gelişmenin Anahtarı Olarak Eğitim: İnsan Sermayesi Kuramına Dayalı Bir Analiz (DergiPark), Eğitim Harcamaları ve Ekonomik Büyüme İlişkisi (DergiPark), Neoliberalizm ve Küreselleşmenin Eğitim Üzerindeki Etkisi (A. Uçkaç – Mülkiye Dergisi), Kapitalist Toplumda Eğitim: Kuram ve Gerçekliğe Genel Bir Bakış (L. I. Ünal – Praksis), Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS), Eğitimin Demokratik Katılıma ve Demokrasiye Etkisi (M. A. Saral & S. Kaya – DergiPark)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Türkiye özelindeki ekonometrik harcama–büyüme testlerinin teknik istatistiksel ayrıntıları ve STÖ mülakat dökümleri, ünitenin kuramsal bütünlüğünü korumak adına özet çerçevede bırakılmıştır."
+        }
+      ],
+      "text": "Kapsam Notu: Türkiye özelindeki ekonometrik harcama–büyüme testlerinin teknik istatistiksel ayrıntıları ve STÖ mülakat dökümleri, ünitenin kuramsal bütünlüğünü korumak adına özet çerçevede bırakılmıştır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-1.2] Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri.docx",
+    "title": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+    "wordCount": 2309,
+    "readingMinutes": 12,
+    "headingCount": 13,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-1-2-h-1",
+        "level": 2,
+        "text": "Fırsat Eşitliği mi, Sınıfsal Ayrışma mı? Okul Kapısındaki İkilem"
+      },
+      {
+        "id": "lesson-1-2-h-2",
+        "level": 2,
+        "text": "Toplumsallaşmadan İktisadi Büyümeye: Eğitimin Neden-Sonuç Zinciri"
+      },
+      {
+        "id": "lesson-1-2-h-3",
+        "level": 3,
+        "text": "Sosyolojik Zincir: Toplumsal Denetimden Tabakalaşma ve Hareketliliğe"
+      },
+      {
+        "id": "lesson-1-2-h-4",
+        "level": 3,
+        "text": "Ekonomik Zincir: Eğitim Harcamalarından Beşeri Sermayeye ve Kalkınmaya"
+      },
+      {
+        "id": "lesson-1-2-h-5",
+        "level": 3,
+        "text": "Politik Zincir: Yurttaş İnşasından Educare – Educere Gerilimine"
+      },
+      {
+        "id": "lesson-1-2-h-6",
+        "level": 2,
+        "text": "Üçlü Münazara: Üniversite Sınavında Başarı Fırsat Eşitliği mi Sağlar, Eşitsizliği mi Yeniden Üretir?"
+      },
+      {
+        "id": "lesson-1-2-h-7",
+        "level": 3,
+        "text": "İşlevselci Cephe: Liyakat ve Dikey Hareketlilik Asansörü"
+      },
+      {
+        "id": "lesson-1-2-h-8",
+        "level": 3,
+        "text": "İnsan Sermayesi Cephesi: Verimlilik Yatırımı ve Bireysel Getiri"
+      },
+      {
+        "id": "lesson-1-2-h-9",
+        "level": 3,
+        "text": "Çatışmacı Cephe: Althusser ve Bourdieu Perspektifinden Yeniden Üretim"
+      },
+      {
+        "id": "lesson-1-2-h-10",
+        "level": 2,
+        "text": "Piyasanın Gölgesinde Eğitim: Neoliberalizm Eleştirileri ve Açık-Gizil İşlev Gerilimi"
+      },
+      {
+        "id": "lesson-1-2-h-11",
+        "level": 3,
+        "text": "Neoliberal Dönüşüm: Metalaşan Eğitim ve Homo Economicus"
+      },
+      {
+        "id": "lesson-1-2-h-12",
+        "level": 3,
+        "text": "Açık ve Gizil İşlevler Arasındaki Gerilim: Örtük Program ve Demokrasinin Sınırı"
+      },
+      {
+        "id": "lesson-1-2-h-r2-1",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-2-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Fırsat Eşitliği mi, Sınıfsal Ayrışma mı? Okul Kapısındaki İkilem"
+          }
+        ],
+        "text": "Fırsat Eşitliği mi, Sınıfsal Ayrışma mı? Okul Kapısındaki İkilem"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı büyükşehrin iki farklı mahallesinde, aynı müfredatı uygulayan iki devlet lisesi düşünün. Kentsel dönüşümle sosyo-ekonomik olarak ayrışmış bu iki bölgeden üst gelir grubunun yoğunlaştığı mahalledeki okulda, veli katkıları ve kurumsal imkânlarla yabancı dil laboratuvarları, sanat atölyeleri, tam donanımlı fen laboratuvarları ve akademik seviye sınıfları kurulmuştur; buradaki öğrencilerin neredeyse tamamı akademik liselerden üniversiteye hazırlanır. Buna karşılık yalnızca birkaç kilometre ötedeki düşük gelirli mahallenin okulunda temel kaynak yetersizliği günlük bir sorundur; okul yönetimi ve sistem pratikleri, öğrencilerin büyük bölümünü daha erken yaşta mesleki-teknik alanlara ya da doğrudan işgücü piyasasına yönlendirmeye odaklanır."
+          }
+        ],
+        "text": "Aynı büyükşehrin iki farklı mahallesinde, aynı müfredatı uygulayan iki devlet lisesi düşünün. Kentsel dönüşümle sosyo-ekonomik olarak ayrışmış bu iki bölgeden üst gelir grubunun yoğunlaştığı mahalledeki okulda, veli katkıları ve kurumsal imkânlarla yabancı dil laboratuvarları, sanat atölyeleri, tam donanımlı fen laboratuvarları ve akademik seviye sınıfları kurulmuştur; buradaki öğrencilerin neredeyse tamamı akademik liselerden üniversiteye hazırlanır. Buna karşılık yalnızca birkaç kilometre ötedeki düşük gelirli mahallenin okulunda temel kaynak yetersizliği günlük bir sorundur; okul yönetimi ve sistem pratikleri, öğrencilerin büyük bölümünü daha erken yaşta mesleki-teknik alanlara ya da doğrudan işgücü piyasasına yönlendirmeye odaklanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kağıt üzerinde her iki okul da herkese açıktır; 1739 Sayılı Millî Eğitim Temel Kanunu gibi yasal metinler maddi imkânı olmayan başarılı öğrenciler için parasız yatılılık, burs ve kredi gibi tedbirlerle "
+          },
+          {
+            "type": "text",
+            "text": "fırsat ve imkân eşitliğini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " güvence altına alır. Oysa sahadaki tablo keskin bir ikilemi gözler önüne serer: Eğitim gerçekten yoksul bir ailenin çocuğuna meslek ve statü kazandırarak sınıf atlamasını sağlayan bir "
+          },
+          {
+            "type": "text",
+            "text": "fırsat eşitliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aracı mıdır, yoksa aile kökenine bağlı ayrıcalıkları ve "
+          },
+          {
+            "type": "text",
+            "text": "sınıfsal ayrışmayı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " okul duvarları içinde yeniden üreten bir mekanizma mıdır? Bu soruya verilecek yanıt, eğitimi yalnızca sınıf içi bir öğretme-öğrenme tekniği olarak görmeyi bıraktığımız anda anlam kazanır. Çünkü okul, toplumsal yapıdan, ekonomik üretim ilişkilerinden ve siyasal iktidar mücadelelerinden bağımsız bir ada değildir; tam tersine bu üç alanın kesişim noktasında işleyen makro bir kurumdur."
+          }
+        ],
+        "text": "Kağıt üzerinde her iki okul da herkese açıktır; 1739 Sayılı Millî Eğitim Temel Kanunu gibi yasal metinler maddi imkânı olmayan başarılı öğrenciler için parasız yatılılık, burs ve kredi gibi tedbirlerle fırsat ve imkân eşitliğini güvence altına alır. Oysa sahadaki tablo keskin bir ikilemi gözler önüne serer: Eğitim gerçekten yoksul bir ailenin çocuğuna meslek ve statü kazandırarak sınıf atlamasını sağlayan bir fırsat eşitliği aracı mıdır, yoksa aile kökenine bağlı ayrıcalıkları ve sınıfsal ayrışmayı okul duvarları içinde yeniden üreten bir mekanizma mıdır? Bu soruya verilecek yanıt, eğitimi yalnızca sınıf içi bir öğretme-öğrenme tekniği olarak görmeyi bıraktığımız anda anlam kazanır. Çünkü okul, toplumsal yapıdan, ekonomik üretim ilişkilerinden ve siyasal iktidar mücadelelerinden bağımsız bir ada değildir; tam tersine bu üç alanın kesişim noktasında işleyen makro bir kurumdur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-2-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Toplumsallaşmadan İktisadi Büyümeye: Eğitimin Neden-Sonuç Zinciri"
+          }
+        ],
+        "text": "Toplumsallaşmadan İktisadi Büyümeye: Eğitimin Neden-Sonuç Zinciri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitimin toplumsal işleyişini sıfırdan kavramak için sosyolojik, ekonomik ve politik boyutları birbirinden kopuk başlıklar olarak değil, birbirini tetikleyen bir neden-sonuç zinciri içinde okumak gerekir."
+          }
+        ],
+        "text": "Eğitimin toplumsal işleyişini sıfırdan kavramak için sosyolojik, ekonomik ve politik boyutları birbirinden kopuk başlıklar olarak değil, birbirini tetikleyen bir neden-sonuç zinciri içinde okumak gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sosyolojik Zincir: Toplumsal Denetimden Tabakalaşma ve Hareketliliğe"
+          }
+        ],
+        "text": "Sosyolojik Zincir: Toplumsal Denetimden Tabakalaşma ve Hareketliliğe"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim sosyolojisi, eğitimsel düşünce ve politikaların toplumsal kökenlerini hem okul içi etkileşimleri inceleyen "
+          },
+          {
+            "type": "text",
+            "text": "mikro düzeyde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " hem de eğitimin demografi, ekonomi, siyaset ve tabakalaşma ile ilişkisini çözümleyen "
+          },
+          {
+            "type": "text",
+            "text": "makro düzeyde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ele alır. Bu makro zincirin ilk halkası "
+          },
+          {
+            "type": "text",
+            "text": "toplumsallaşma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "toplumsal denetim (sosyal kontrol)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sürecidir. Toplum varlığını sürdürebilmek için yeni kuşaklara yalnızca okuma-yazma değil, toplumsal normları, gelenek-görenekleri ve bu kurallara uyulmadığında karşılaşılacak yaptırımları da aktarmak zorundadır. Birey bu normları içselleştirerek toplumsal düzene uyum sağladığında sosyal kontrol gerçekleşir."
+          }
+        ],
+        "text": "Eğitim sosyolojisi, eğitimsel düşünce ve politikaların toplumsal kökenlerini hem okul içi etkileşimleri inceleyen mikro düzeyde hem de eğitimin demografi, ekonomi, siyaset ve tabakalaşma ile ilişkisini çözümleyen makro düzeyde ele alır. Bu makro zincirin ilk halkası toplumsallaşma ve toplumsal denetim (sosyal kontrol) sürecidir. Toplum varlığını sürdürebilmek için yeni kuşaklara yalnızca okuma-yazma değil, toplumsal normları, gelenek-görenekleri ve bu kurallara uyulmadığında karşılaşılacak yaptırımları da aktarmak zorundadır. Birey bu normları içselleştirerek toplumsal düzene uyum sağladığında sosyal kontrol gerçekleşir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak toplum homojen bir bütün değildir; ekonomik ve sosyal statü katmanlarına ayrılmış bir "
+          },
+          {
+            "type": "text",
+            "text": "toplumsal tabakalaşma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yapısına sahiptir. Eğitim bu tabakalaşma içinde iki yönlü bir etki doğurur: Bir yandan aile kökenine bağlı sınıf farklarını ve kültürel birikimi yansıtırken, diğer yandan bireylere meslek ve statü kazandırarak alt katmanlardan üst sınıflara yükselmelerine, yani "
+          },
+          {
+            "type": "text",
+            "text": "dikey hareketliliğe",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aracılık eder. Türk sosyolojisinin öncü isimleri de eğitimin bu toplumsal işlevini farklı vurgularla kurgulamıştır: Ziya Gökalp eğitimi ulusal değerlerin ve toplumsal dayanışmanın inşa edildiği bir "
+          },
+          {
+            "type": "text",
+            "text": "kültür birliği",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " aracı olarak görürken, Prens Sabahattin "
+          },
+          {
+            "type": "text",
+            "text": "teşebbüs-i şahsi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (bireysel girişimcilik) ilkesiyle girişken ve özerk birey yetiştirmeyi öne çıkarmış, İsmail Hakkı Baltacıoğlu ise mesleki-teknik öğretim ve çevrenin kalkınma merkezi olan "
+          },
+          {
+            "type": "text",
+            "text": "Topluluk Okulu",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (tarihsel örneğiyle Köy Enstitüleri) fikriyle eğitimin doğrudan gerçek toplumsal yaşama bağlanmasını savunmuştur."
+          }
+        ],
+        "text": "Ancak toplum homojen bir bütün değildir; ekonomik ve sosyal statü katmanlarına ayrılmış bir toplumsal tabakalaşma yapısına sahiptir. Eğitim bu tabakalaşma içinde iki yönlü bir etki doğurur: Bir yandan aile kökenine bağlı sınıf farklarını ve kültürel birikimi yansıtırken, diğer yandan bireylere meslek ve statü kazandırarak alt katmanlardan üst sınıflara yükselmelerine, yani dikey hareketliliğe aracılık eder. Türk sosyolojisinin öncü isimleri de eğitimin bu toplumsal işlevini farklı vurgularla kurgulamıştır: Ziya Gökalp eğitimi ulusal değerlerin ve toplumsal dayanışmanın inşa edildiği bir kültür birliği aracı olarak görürken, Prens Sabahattin teşebbüs-i şahsi (bireysel girişimcilik) ilkesiyle girişken ve özerk birey yetiştirmeyi öne çıkarmış, İsmail Hakkı Baltacıoğlu ise mesleki-teknik öğretim ve çevrenin kalkınma merkezi olan Topluluk Okulu (tarihsel örneğiyle Köy Enstitüleri) fikriyle eğitimin doğrudan gerçek toplumsal yaşama bağlanmasını savunmuştur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ekonomik Zincir: Eğitim Harcamalarından Beşeri Sermayeye ve Kalkınmaya"
+          }
+        ],
+        "text": "Ekonomik Zincir: Eğitim Harcamalarından Beşeri Sermayeye ve Kalkınmaya"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Toplumsallaşarak işbölümüne katılan birey, aynı zamanda ekonomik üretimin temel öznesine dönüşür. 1960'larda Theodore Schultz ve Gary Becker tarafından geliştirilen "
+          },
+          {
+            "type": "text",
+            "text": "İnsan (Beşeri) Sermayesi Kuramı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", eğitimin ekonomik zincirdeki yerini kökten değiştirmiştir. Bu kurama göre eğitim harcaması bir tüketim kalemi değil, bireyin kendisi üzerinde yaptığı yüksek getirili bir yatırımdır. Örgün, yaygın ve işbaşında eğitim yoluyla edinilen bilgi, beceri ve yeterlik birikimi bireyin verimliliğini artırır; artan verimlilik daha kolay istihdam ve daha yüksek ücret getirir. Makro ölçekte ise klasik iktisadın dışsal bir veri saydığı insan faktörünü teknolojik yenilik ve uzun dönemli büyümenin temel "
+          },
+          {
+            "type": "text",
+            "text": "içsel",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " belirleyicisi kabul eden "
+          },
+          {
+            "type": "text",
+            "text": "İçsel Büyüme Kuramları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", nitelikli işgücünü ve araştırma-geliştirme (AR-GE) kapasitesini ekonomik büyümenin motoru olarak konumlandırır."
+          }
+        ],
+        "text": "Toplumsallaşarak işbölümüne katılan birey, aynı zamanda ekonomik üretimin temel öznesine dönüşür. 1960'larda Theodore Schultz ve Gary Becker tarafından geliştirilen İnsan (Beşeri) Sermayesi Kuramı, eğitimin ekonomik zincirdeki yerini kökten değiştirmiştir. Bu kurama göre eğitim harcaması bir tüketim kalemi değil, bireyin kendisi üzerinde yaptığı yüksek getirili bir yatırımdır. Örgün, yaygın ve işbaşında eğitim yoluyla edinilen bilgi, beceri ve yeterlik birikimi bireyin verimliliğini artırır; artan verimlilik daha kolay istihdam ve daha yüksek ücret getirir. Makro ölçekte ise klasik iktisadın dışsal bir veri saydığı insan faktörünü teknolojik yenilik ve uzun dönemli büyümenin temel içsel belirleyicisi kabul eden İçsel Büyüme Kuramları, nitelikli işgücünü ve araştırma-geliştirme (AR-GE) kapasitesini ekonomik büyümenin motoru olarak konumlandırır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu kuramsal zincir ampirik bulgularla da desteklenmektedir. Dünya Bankası'nın 2020 verilerine göre 2018 itibarıyla dünya GSYH ortalamasının yüzde 4,52'si eğitime ayrılırken, OECD ve yüksek gelirli ülkeler 2018'de yüzde 4,93–4,99 bandında yatırım yapmış, en az gelişmiş ve düşük gelirli ülkeler ise 2018–2019 yıllarında yüzde 3,69 ile 3,44 düzeyinde kalmıştır. Türkiye özelinde 1980–2020 dönemini inceleyen ekonometrik analizler, eğitim harcamalarından kişi başı GSYH'ye doğru tek yönlü bir nedensellik bulunduğunu; 1999–2019 dönemini kapsayan bir ekonometrik çalışmada ise incelenen dönem koşullarında Millî Eğitim Bakanlığı harcamalarındaki yüzde 1’lik artışın ekonomik büyümeyle yüzde 1,32, üniversite harcamalarındaki yüzde 1’lik artışın ise yüzde 1,80 oranında ilişkili olduğu bulunmuştur."
+          }
+        ],
+        "text": "Bu kuramsal zincir ampirik bulgularla da desteklenmektedir. Dünya Bankası'nın 2020 verilerine göre 2018 itibarıyla dünya GSYH ortalamasının yüzde 4,52'si eğitime ayrılırken, OECD ve yüksek gelirli ülkeler 2018'de yüzde 4,93–4,99 bandında yatırım yapmış, en az gelişmiş ve düşük gelirli ülkeler ise 2018–2019 yıllarında yüzde 3,69 ile 3,44 düzeyinde kalmıştır. Türkiye özelinde 1980–2020 dönemini inceleyen ekonometrik analizler, eğitim harcamalarından kişi başı GSYH'ye doğru tek yönlü bir nedensellik bulunduğunu; 1999–2019 dönemini kapsayan bir ekonometrik çalışmada ise incelenen dönem koşullarında Millî Eğitim Bakanlığı harcamalarındaki yüzde 1’lik artışın ekonomik büyümeyle yüzde 1,32, üniversite harcamalarındaki yüzde 1’lik artışın ise yüzde 1,80 oranında ilişkili olduğu bulunmuştur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bununla birlikte eğitim ekonomisinde "
+          },
+          {
+            "type": "text",
+            "text": "ekonomik büyüme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "ekonomik kalkınma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ayrımını kaçırmamak gerekir. Büyüme, bir yıl içinde üretilen mal ve hizmet miktarındaki nicel artıştır; kalkınma ise bu artışın süreklilik kazanarak toplumun eğitim, sağlık ve refah düzeyini yapısal biçimde dönüştürmesidir. Eğitimin gerçek gücü yalnızca bireysel ücret artışında değil, "
+          },
+          {
+            "type": "text",
+            "text": "dışsal (sosyal) yararlarında",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ortaya çıkar: Nüfus artış hızını dengelemesi, yoksulluğu ve suç oranlarını azaltması, çevre duyarlılığını ve sağlık bilincini artırması, siyasi istikrar ve toplumsal refah üretmesi eğitimin piyasaya sığmayan toplumsal yan ürünleridir."
+          }
+        ],
+        "text": "Bununla birlikte eğitim ekonomisinde ekonomik büyüme ile ekonomik kalkınma ayrımını kaçırmamak gerekir. Büyüme, bir yıl içinde üretilen mal ve hizmet miktarındaki nicel artıştır; kalkınma ise bu artışın süreklilik kazanarak toplumun eğitim, sağlık ve refah düzeyini yapısal biçimde dönüştürmesidir. Eğitimin gerçek gücü yalnızca bireysel ücret artışında değil, dışsal (sosyal) yararlarında ortaya çıkar: Nüfus artış hızını dengelemesi, yoksulluğu ve suç oranlarını azaltması, çevre duyarlılığını ve sağlık bilincini artırması, siyasi istikrar ve toplumsal refah üretmesi eğitimin piyasaya sığmayan toplumsal yan ürünleridir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Politik Zincir: Yurttaş İnşasından "
+          },
+          {
+            "type": "text",
+            "text": "Educare",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " – "
+          },
+          {
+            "type": "text",
+            "text": "Educere",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " Gerilimine"
+          }
+        ],
+        "text": "Politik Zincir: Yurttaş İnşasından Educare – Educere Gerilimine"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ekonomik üretim ve toplumsal düzen, siyasal iktidarın meşruiyeti ve yurttaşlık bilinciyle doğrudan bağlantılıdır. Fidan ve Erden'in sınıflandırmasıyla eğitimin siyasal işlevleri üç noktada toplanır: Bireylere millî değerleri kazandırarak millet bilinci oluşturmak ve mevcut siyasal düzeni korumak, lider yetiştirmek ve bilinçli seçmen yetiştirmek. Almond ve Verba, Lipset ve Tezcan gibi düşünürlerin vurguladığı demokratik ve sivil katılım yaklaşımına göre demokrasi yalnızca bir yönetim biçimi değil, açık fikirlilik, müzakere yetkinliği, insan hakları bilinci ve eleştirel sorgulama yoluyla yaşayarak öğrenilen bir kültürdür."
+          }
+        ],
+        "text": "Ekonomik üretim ve toplumsal düzen, siyasal iktidarın meşruiyeti ve yurttaşlık bilinciyle doğrudan bağlantılıdır. Fidan ve Erden'in sınıflandırmasıyla eğitimin siyasal işlevleri üç noktada toplanır: Bireylere millî değerleri kazandırarak millet bilinci oluşturmak ve mevcut siyasal düzeni korumak, lider yetiştirmek ve bilinçli seçmen yetiştirmek. Almond ve Verba, Lipset ve Tezcan gibi düşünürlerin vurguladığı demokratik ve sivil katılım yaklaşımına göre demokrasi yalnızca bir yönetim biçimi değil, açık fikirlilik, müzakere yetkinliği, insan hakları bilinci ve eleştirel sorgulama yoluyla yaşayarak öğrenilen bir kültürdür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak tam bu noktada eğitimin politik kalbindeki temel gerilim su yüzüne çıkar. L. Işıl Ünal'ın altını çizdiği Latince kökenli "
+          },
+          {
+            "type": "text",
+            "text": "educare",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "educere",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ayrımı bu gerilimi berraklaştırır: "
+          },
+          {
+            "type": "text",
+            "text": "Educare",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", bireyi mevcut toplumsal ve iktisadi düzene uyumlu, beceri odaklı ve itaatkâr biçimde biçimlendirme sürecidir. "
+          },
+          {
+            "type": "text",
+            "text": "Educere",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ise bireyin kendi potansiyelini keşfedip özerkleşmesini, mevcut hiyerarşik ilişkileri (öğreten-öğrenen, yöneten-yönetilen) sorgulayabilen eleştirel bir özne olmasını ifade eder. Kapitalist veya aşırı merkeziyetçi sistemlerde "
+          },
+          {
+            "type": "text",
+            "text": "educare",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ağır bastığında birey yalnızca bir emek gücüne indirgenme riski taşır; yönetilen toplumsal kesimlerin yürüttüğü eğitim hakkı mücadelesi ise mevcut sistem içinde "
+          },
+          {
+            "type": "text",
+            "text": "educere",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "'ye yer açma çabasıdır."
+          }
+        ],
+        "text": "Ancak tam bu noktada eğitimin politik kalbindeki temel gerilim su yüzüne çıkar. L. Işıl Ünal'ın altını çizdiği Latince kökenli educare ve educere ayrımı bu gerilimi berraklaştırır: Educare, bireyi mevcut toplumsal ve iktisadi düzene uyumlu, beceri odaklı ve itaatkâr biçimde biçimlendirme sürecidir. Educere ise bireyin kendi potansiyelini keşfedip özerkleşmesini, mevcut hiyerarşik ilişkileri (öğreten-öğrenen, yöneten-yönetilen) sorgulayabilen eleştirel bir özne olmasını ifade eder. Kapitalist veya aşırı merkeziyetçi sistemlerde educare ağır bastığında birey yalnızca bir emek gücüne indirgenme riski taşır; yönetilen toplumsal kesimlerin yürüttüğü eğitim hakkı mücadelesi ise mevcut sistem içinde educere'ye yer açma çabasıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-2-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçlü Münazara: Üniversite Sınavında Başarı Fırsat Eşitliği mi Sağlar, Eşitsizliği mi Yeniden Üretir?"
+          }
+        ],
+        "text": "Üçlü Münazara: Üniversite Sınavında Başarı Fırsat Eşitliği mi Sağlar, Eşitsizliği mi Yeniden Üretir?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yukarıdaki neden-sonuç zinciri bizi eğitim bilimlerinin en hararetli tartışmalarından birine getirir: Türkiye'de ve dünyada milyonlarca gencin kaderini belirleyen "
+          },
+          {
+            "type": "text",
+            "text": "üniversite sınavında başarı, herkese açık bir fırsat eşitliği mi sağlar, yoksa toplumsal eşitsizliği meşru kılarak yeniden mi üretir?",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu soruyu üç ana kuramsal cephenin birbirine yanıt verdiği bir münazara zemininde inceleyelim."
+          }
+        ],
+        "text": "Yukarıdaki neden-sonuç zinciri bizi eğitim bilimlerinin en hararetli tartışmalarından birine getirir: Türkiye'de ve dünyada milyonlarca gencin kaderini belirleyen üniversite sınavında başarı, herkese açık bir fırsat eşitliği mi sağlar, yoksa toplumsal eşitsizliği meşru kılarak yeniden mi üretir? Bu soruyu üç ana kuramsal cephenin birbirine yanıt verdiği bir münazara zemininde inceleyelim."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İşlevselci Cephe: Liyakat ve Dikey Hareketlilik Asansörü"
+          }
+        ],
+        "text": "İşlevselci Cephe: Liyakat ve Dikey Hareketlilik Asansörü"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Cookson, Sadovnik, Bilton, Turner ve Lipset gibi düşünürlerin temsil ettiği "
+          },
+          {
+            "type": "text",
+            "text": "Yapısal İşlevselci",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşıma göre toplum, birbirini tamamlayan organlardan oluşan uyumlu bir bütündür. Eğitim bu bütünün istikrarını korumak için en yetenekli bireyleri seçmek ve toplumsal işbölümündeki uygun statülere yerleştirmekle ("
+          },
+          {
+            "type": "text",
+            "text": "sosyal ikame / yerleştirme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") yükümlüdür. İşlevselci cepheye göre üniversite sınavı, kimsenin soyadına, ailesinin gelirine ya da kökenine bakmayan nesnel bir eleme mekanizmasıdır. Yasal bir engel bulunmadığı sürece ortaya çıkan başarı farkları, bireylerin \"doğal yetenek\" ve \"çaba\" farklarının adil bir sonucudur. Dolayısıyla sınav, yoksul ama çalışkan bir öğrencinin tıp veya mühendislik okuyarak üst sosyo-ekonomik sınıfa yükselmesini sağlayan en güçlü "
+          },
+          {
+            "type": "text",
+            "text": "dikey hareketlilik asansörü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (bireyin alt statüden üst sosyo-ekonomik statüye geçişi) ve meritokratik (köken yerine yetenek ve çabaya dayalı) fırsat eşitliği garantisidir."
+          }
+        ],
+        "text": "Cookson, Sadovnik, Bilton, Turner ve Lipset gibi düşünürlerin temsil ettiği Yapısal İşlevselci yaklaşıma göre toplum, birbirini tamamlayan organlardan oluşan uyumlu bir bütündür. Eğitim bu bütünün istikrarını korumak için en yetenekli bireyleri seçmek ve toplumsal işbölümündeki uygun statülere yerleştirmekle (sosyal ikame / yerleştirme) yükümlüdür. İşlevselci cepheye göre üniversite sınavı, kimsenin soyadına, ailesinin gelirine ya da kökenine bakmayan nesnel bir eleme mekanizmasıdır. Yasal bir engel bulunmadığı sürece ortaya çıkan başarı farkları, bireylerin \"doğal yetenek\" ve \"çaba\" farklarının adil bir sonucudur. Dolayısıyla sınav, yoksul ama çalışkan bir öğrencinin tıp veya mühendislik okuyarak üst sosyo-ekonomik sınıfa yükselmesini sağlayan en güçlü dikey hareketlilik asansörü (bireyin alt statüden üst sosyo-ekonomik statüye geçişi) ve meritokratik (köken yerine yetenek ve çabaya dayalı) fırsat eşitliği garantisidir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İnsan Sermayesi Cephesi: Verimlilik Yatırımı ve Bireysel Getiri"
+          }
+        ],
+        "text": "İnsan Sermayesi Cephesi: Verimlilik Yatırımı ve Bireysel Getiri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İşlevselcilerin meritokrasi vurgusunu iktisadi bir zemine taşıyan "
+          },
+          {
+            "type": "text",
+            "text": "İnsan Sermayesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " cephesi (Schultz, Becker ve içsel büyüme kuramcıları), sınavı ahlaki ya da sınıfsal bir polemikten ziyade bir "
+          },
+          {
+            "type": "text",
+            "text": "yatırım ve verimlilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " denklemi olarak okur. Bu yaklaşıma göre üniversite sınavında yüksek puan almak ve nitelikli bir yükseköğretim programına yerleşmek, bireyin kendi beşeri sermayesine yaptığı en rasyonel yatırımdır. Üniversite eğitimi bireye yalnızca daha yüksek ücret ve düşük işsizlik riski kazandırmakla kalmaz; ekonominin ihtiyaç duyduğu nitelikli işgücünü ve AR-GE kapasitesini besleyerek tüm toplumun refahını büyütür. Ancak bu cephenin kendi içinden de İşlevselcilerin iyimserliğine şerh düşen kritik bir koşul yükselir: Akça ve Ela'nın vurguladığı üzere eğitimin gelir dağılımını adil biçimde iyileştirebilmesi, "
+          },
+          {
+            "type": "text",
+            "text": "eğitim fırsatlarının başlangıçta eşit dağıldığı varsayımı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " altında geçerlidir. Eğer sınava hazırlık imkânları gelir düzeyine göre farklılaşıyorsa, yatırımın getirisi de eşitsiz dağılacaktır."
+          }
+        ],
+        "text": "İşlevselcilerin meritokrasi vurgusunu iktisadi bir zemine taşıyan İnsan Sermayesi cephesi (Schultz, Becker ve içsel büyüme kuramcıları), sınavı ahlaki ya da sınıfsal bir polemikten ziyade bir yatırım ve verimlilik denklemi olarak okur. Bu yaklaşıma göre üniversite sınavında yüksek puan almak ve nitelikli bir yükseköğretim programına yerleşmek, bireyin kendi beşeri sermayesine yaptığı en rasyonel yatırımdır. Üniversite eğitimi bireye yalnızca daha yüksek ücret ve düşük işsizlik riski kazandırmakla kalmaz; ekonominin ihtiyaç duyduğu nitelikli işgücünü ve AR-GE kapasitesini besleyerek tüm toplumun refahını büyütür. Ancak bu cephenin kendi içinden de İşlevselcilerin iyimserliğine şerh düşen kritik bir koşul yükselir: Akça ve Ela'nın vurguladığı üzere eğitimin gelir dağılımını adil biçimde iyileştirebilmesi, eğitim fırsatlarının başlangıçta eşit dağıldığı varsayımı altında geçerlidir. Eğer sınava hazırlık imkânları gelir düzeyine göre farklılaşıyorsa, yatırımın getirisi de eşitsiz dağılacaktır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çatışmacı Cephe: Althusser ve Bourdieu Perspektifinden Yeniden Üretim"
+          }
+        ],
+        "text": "Çatışmacı Cephe: Althusser ve Bourdieu Perspektifinden Yeniden Üretim"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tam da bu noktada, İşlevselcilerin \"adil asansör\" ve İnsan Sermayecilerin \"rasyonel yatırım\" tezlerine "
+          },
+          {
+            "type": "text",
+            "text": "Çatışmacı (Marksist ve Weberci)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " cepheden sert bir itiraz gelir. Louis Althusser, Bowles ve Gintis ile Pierre Bourdieu'nun çizdiği çerçevede, başlangıç koşulları zaten eşit olmadığı için okul ve sınav sistemi tarafsız bir hakem olamaz. Althusser'e göre siyasal iktidar yalnızca polis, ordu ve mahkemeler gibi açık zor kullanan "
+          },
+          {
+            "type": "text",
+            "text": "Devletin Baskı Aygıtları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile değil; aile, din, basın ve özellikle en uzun süreli ve zorunlu kapsama sahip "
+          },
+          {
+            "type": "text",
+            "text": "okul",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gibi "
+          },
+          {
+            "type": "text",
+            "text": "Devletin İdeolojik Aygıtları (ISA)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aracılığıyla rıza üreterek egemenliğini sürdürür. Bowles ve Gintis'in belirttiği gibi okul, kapitalist üretim ilişkileri için hem teknik beceri hem de iş disiplini kazandırarak emek gücünü "
+          },
+          {
+            "type": "text",
+            "text": "yeniden üretir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve mevcut eşitsizliği \"başarı/başarısızlık\" söylemiyle "
+          },
+          {
+            "type": "text",
+            "text": "meşrulaştırır",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Tam da bu noktada, İşlevselcilerin \"adil asansör\" ve İnsan Sermayecilerin \"rasyonel yatırım\" tezlerine Çatışmacı (Marksist ve Weberci) cepheden sert bir itiraz gelir. Louis Althusser, Bowles ve Gintis ile Pierre Bourdieu'nun çizdiği çerçevede, başlangıç koşulları zaten eşit olmadığı için okul ve sınav sistemi tarafsız bir hakem olamaz. Althusser'e göre siyasal iktidar yalnızca polis, ordu ve mahkemeler gibi açık zor kullanan Devletin Baskı Aygıtları ile değil; aile, din, basın ve özellikle en uzun süreli ve zorunlu kapsama sahip okul gibi Devletin İdeolojik Aygıtları (ISA) aracılığıyla rıza üreterek egemenliğini sürdürür. Bowles ve Gintis'in belirttiği gibi okul, kapitalist üretim ilişkileri için hem teknik beceri hem de iş disiplini kazandırarak emek gücünü yeniden üretir ve mevcut eşitsizliği \"başarı/başarısızlık\" söylemiyle meşrulaştırır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pierre Bourdieu ise üniversite sınavının görünmez eleme mekanizmasını "
+          },
+          {
+            "type": "text",
+            "text": "kültürel sermaye",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "sosyal sermaye",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kavramlarıyla açıklar (kültürel sermaye; dil becerisi, estetik beğeni, okuma alışkanlığı ve diplomalar biçimindeki sınıf avantajlarını, sosyal sermaye ise güven ve karşılıklılık üzerinden kaynaklara erişim sağlayan ilişki ağlarını ifade eder). Üst sınıfların çocukları evde edindikleri dil becerisi, estetik beğeni, okuma alışkanlığı ve geniş sosyal ilişki ağlarıyla okula zaten önde başlar; çünkü okulun ve sınavın meşru kabul ettiği kültür, tam olarak bu ayrıcalıklı sınıfların kültürel kodlarıyla örtüşür. Alt sınıftan gelen öğrenci kendi sınıf kültürü ile okul kültürü arasındaki mesafeyi aşmaya çalışırken başarısız olduğunda, sistem bu sonucu yapısal eşitsizliğe değil öğrencinin \"yetersiz çabasına\" fatura eder."
+          }
+        ],
+        "text": "Pierre Bourdieu ise üniversite sınavının görünmez eleme mekanizmasını kültürel sermaye ve sosyal sermaye kavramlarıyla açıklar (kültürel sermaye; dil becerisi, estetik beğeni, okuma alışkanlığı ve diplomalar biçimindeki sınıf avantajlarını, sosyal sermaye ise güven ve karşılıklılık üzerinden kaynaklara erişim sağlayan ilişki ağlarını ifade eder). Üst sınıfların çocukları evde edindikleri dil becerisi, estetik beğeni, okuma alışkanlığı ve geniş sosyal ilişki ağlarıyla okula zaten önde başlar; çünkü okulun ve sınavın meşru kabul ettiği kültür, tam olarak bu ayrıcalıklı sınıfların kültürel kodlarıyla örtüşür. Alt sınıftan gelen öğrenci kendi sınıf kültürü ile okul kültürü arasındaki mesafeyi aşmaya çalışırken başarısız olduğunda, sistem bu sonucu yapısal eşitsizliğe değil öğrencinin \"yetersiz çabasına\" fatura eder."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Max Weber'in işaret ettiği gibi diplomalar ve sınav dereceleri, statü grupları arasında saygınlık ve sosyal dışlanma üreten belgelere dönüşür. L. Işıl Ünal'ın Türkiye eğitim sistemine yönelik tespitinin gösterdiği gibi, yükseköğretim öncesi kademelerde eğitime erişim yaygınlaşmış olsa bile eğitimle kazanılan toplumsal olanaklar açısından sınıflar arası eşitsizlikler derinleşmekte; eğitim kurumları etnik, dilsel, cinsiyetçi ve dini ayrımcılıkların uygulandığı, toplumsal olarak ayrışmış ve ayrışma üreten mekânlara dönüşebilmektedir. Böylece üniversite sınavı fırsat eşitliği sağlamaktan çok, başlangıçtaki sınıfsal eşitsizliği liyakat maskesi altında yeniden üretir."
+          }
+        ],
+        "text": "Max Weber'in işaret ettiği gibi diplomalar ve sınav dereceleri, statü grupları arasında saygınlık ve sosyal dışlanma üreten belgelere dönüşür. L. Işıl Ünal'ın Türkiye eğitim sistemine yönelik tespitinin gösterdiği gibi, yükseköğretim öncesi kademelerde eğitime erişim yaygınlaşmış olsa bile eğitimle kazanılan toplumsal olanaklar açısından sınıflar arası eşitsizlikler derinleşmekte; eğitim kurumları etnik, dilsel, cinsiyetçi ve dini ayrımcılıkların uygulandığı, toplumsal olarak ayrışmış ve ayrışma üreten mekânlara dönüşebilmektedir. Böylece üniversite sınavı fırsat eşitliği sağlamaktan çok, başlangıçtaki sınıfsal eşitsizliği liyakat maskesi altında yeniden üretir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-2-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Piyasanın Gölgesinde Eğitim: Neoliberalizm Eleştirileri ve Açık-Gizil İşlev Gerilimi"
+          }
+        ],
+        "text": "Piyasanın Gölgesinde Eğitim: Neoliberalizm Eleştirileri ve Açık-Gizil İşlev Gerilimi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Günümüz eğitim sistemlerini anlamak için yalnızca okul içi eşitsizliklere değil, küresel ölçekte eğitimin anlamını dönüştüren piyasa politikalarına ve okulun görünmeyen işlevlerine de bakmak gerekir."
+          }
+        ],
+        "text": "Günümüz eğitim sistemlerini anlamak için yalnızca okul içi eşitsizliklere değil, küresel ölçekte eğitimin anlamını dönüştüren piyasa politikalarına ve okulun görünmeyen işlevlerine de bakmak gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Neoliberal Dönüşüm: Metalaşan Eğitim ve "
+          },
+          {
+            "type": "text",
+            "text": "Homo Economicus",
+            "italic": true
+          }
+        ],
+        "text": "Neoliberal Dönüşüm: Metalaşan Eğitim ve Homo Economicus"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1970'lerin sonlarından itibaren küresel bir sistem olarak yerleşen "
+          },
+          {
+            "type": "text",
+            "text": "neoliberalizm",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", \"zayıf devlet–güçlü piyasa\" ve \"özel olan etkindir\" varsayımını eğitim alanına da taşımıştır. Aynur Uçkaç ve Michael Apple'ın eleştirel analizlerinde ortaya konduğu üzere, bu süreçte eğitim bir "
+          },
+          {
+            "type": "text",
+            "text": "erdemli kamu hizmeti",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " olma niteliğini yitirerek piyasada alınıp satılan bir "
+          },
+          {
+            "type": "text",
+            "text": "ticari metaya",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " dönüştürülmüştür. Toplumsal ve ekonomik kuralların piyasa düzenine ve soyut hukuk kurallarına bağlandığı "
+          },
+          {
+            "type": "text",
+            "text": "nomokrasi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşımı ve sosyal alanda rekabetçi elemeyi doğal gören "
+          },
+          {
+            "type": "text",
+            "text": "Sosyal Darwinizm",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrenciyi öğrenen bir özneden ziyade kendi geleceğine yatırım yapan rekabetçi bir "
+          },
+          {
+            "type": "text",
+            "text": "homo economicus",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (\"girişimci benlik\" ve \"müşteri\") konumuna indirger."
+          }
+        ],
+        "text": "1970'lerin sonlarından itibaren küresel bir sistem olarak yerleşen neoliberalizm, \"zayıf devlet–güçlü piyasa\" ve \"özel olan etkindir\" varsayımını eğitim alanına da taşımıştır. Aynur Uçkaç ve Michael Apple'ın eleştirel analizlerinde ortaya konduğu üzere, bu süreçte eğitim bir erdemli kamu hizmeti olma niteliğini yitirerek piyasada alınıp satılan bir ticari metaya dönüştürülmüştür. Toplumsal ve ekonomik kuralların piyasa düzenine ve soyut hukuk kurallarına bağlandığı nomokrasi yaklaşımı ve sosyal alanda rekabetçi elemeyi doğal gören Sosyal Darwinizm, öğrenciyi öğrenen bir özneden ziyade kendi geleceğine yatırım yapan rekabetçi bir homo economicus (\"girişimci benlik\" ve \"müşteri\") konumuna indirger."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu dönüşümün üç ağır bedeli vardır. İlk olarak, öğrenme sürecini yalnızca ileride gelire dönüştürülecek bir meta üretimi gibi algılayan öğrenci yaratıcılıktan uzaklaşır; felsefe, sosyoloji veya temel bilimler gibi doğrudan piyasa getirisi düşük görülen alanlar fayda-maliyet analizleriyle daraltılır. İkinci olarak, eğitim hizmeti piyasa tercihiyle finanse edildiğinde topluma yayılan "
+          },
+          {
+            "type": "text",
+            "text": "dışsal (sosyal) yararlar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " —genel kültür, medeniyet birikimi, eleştirel yurttaşlık, demokratik bilinç— finanse edilemez; birey zayıf bir kültür düzeyiyle salt maddi sermayeye indirgenir ve Bourdieu'nun uyardığı gibi sosyal sermaye ayrıcalıklı grupların tekeline sıkışarak sosyal dışlanmayı derinleştirir. Üçüncü olarak ise Woodhall'ın işaret ettiği üzere eğitimin değişim değeri üzerinden fiyatlandırılması, başat ekonomilerin kalkınmakta olan ülkeler üzerinde "
+          },
+          {
+            "type": "text",
+            "text": "bilgi emperyalizmi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kurmasının yolunu açar."
+          }
+        ],
+        "text": "Bu dönüşümün üç ağır bedeli vardır. İlk olarak, öğrenme sürecini yalnızca ileride gelire dönüştürülecek bir meta üretimi gibi algılayan öğrenci yaratıcılıktan uzaklaşır; felsefe, sosyoloji veya temel bilimler gibi doğrudan piyasa getirisi düşük görülen alanlar fayda-maliyet analizleriyle daraltılır. İkinci olarak, eğitim hizmeti piyasa tercihiyle finanse edildiğinde topluma yayılan dışsal (sosyal) yararlar —genel kültür, medeniyet birikimi, eleştirel yurttaşlık, demokratik bilinç— finanse edilemez; birey zayıf bir kültür düzeyiyle salt maddi sermayeye indirgenir ve Bourdieu'nun uyardığı gibi sosyal sermaye ayrıcalıklı grupların tekeline sıkışarak sosyal dışlanmayı derinleştirir. Üçüncü olarak ise Woodhall'ın işaret ettiği üzere eğitimin değişim değeri üzerinden fiyatlandırılması, başat ekonomilerin kalkınmakta olan ülkeler üzerinde bilgi emperyalizmi kurmasının yolunu açar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-2-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Açık ve Gizil İşlevler Arasındaki Gerilim: Örtük Program ve Demokrasinin Sınırı"
+          }
+        ],
+        "text": "Açık ve Gizil İşlevler Arasındaki Gerilim: Örtük Program ve Demokrasinin Sınırı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Neoliberal baskılar altında bile okul, yalnızca resmi belgelerde yazanları üreten tek boyutlu bir makine değildir. Sosyologlar eğitimin resmi olarak ilan edilen "
+          },
+          {
+            "type": "text",
+            "text": "açık işlevleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile amaçlanmadan veya dile getirilmeden ortaya çıkan "
+          },
+          {
+            "type": "text",
+            "text": "gizil (örtük) işlevleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasındaki gerilime dikkat çeker. Kendall eğitimin açık işlevlerini sosyalleşme, kültür aktarımı, sosyal kontrol, sosyal ikame/yerleştirme ve değişme-yenileşme olarak sıralarken; gizil işlevlerini davranışların makul sınırda tutulması, eş bulma ve kuşaklar arası farklılaşma olarak tanımlar. Çelikkaya ise açık işlevlere millî kültürü koruma, devlet adamı yetiştirme, ekonomi-teknoloji eğitimi ve seçmeyi eklerken; gizil işlevler arasına statü kazandırma, tanıdık çevresi genişletme, geçici işsizliği önleme ve huzurlu bir yaşam sağlama gibi sonuçları yerleştirir."
+          }
+        ],
+        "text": "Neoliberal baskılar altında bile okul, yalnızca resmi belgelerde yazanları üreten tek boyutlu bir makine değildir. Sosyologlar eğitimin resmi olarak ilan edilen açık işlevleri ile amaçlanmadan veya dile getirilmeden ortaya çıkan gizil (örtük) işlevleri arasındaki gerilime dikkat çeker. Kendall eğitimin açık işlevlerini sosyalleşme, kültür aktarımı, sosyal kontrol, sosyal ikame/yerleştirme ve değişme-yenileşme olarak sıralarken; gizil işlevlerini davranışların makul sınırda tutulması, eş bulma ve kuşaklar arası farklılaşma olarak tanımlar. Çelikkaya ise açık işlevlere millî kültürü koruma, devlet adamı yetiştirme, ekonomi-teknoloji eğitimi ve seçmeyi eklerken; gizil işlevler arasına statü kazandırma, tanıdık çevresi genişletme, geçici işsizliği önleme ve huzurlu bir yaşam sağlama gibi sonuçları yerleştirir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu gerilimin okul içindeki en somut taşıyıcısı "
+          },
+          {
+            "type": "text",
+            "text": "yazılı (resmî) program",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "örtük (gizli) program",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasındaki farktır. Resmî programda demokrasi, insan hakları ve eşitlik yazar; ancak Philip Jackson’ın (1968) kavramlaştırdığı, Elizabeth Vallance (1973) ile Apple ve Christian-Smith’in de ders kitapları ve okul kültürü bağlamında çözümlediği örtük program, okulun zil düzeni, sınıf içi hiyerarşi, rekabetçi not sistemi ve itaat beklentisi aracılığıyla öğrencilere mevcut toplumsal sınıf yapısına ve egemen kültüre uyum sağlamayı öğretir. Eğitim bir yandan kültürel mirası koruyan "
+          },
+          {
+            "type": "text",
+            "text": "muhafazakâr",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " bir işlev görürken, diğer yandan toplumsal değişimin öncüsü olma iddiası taşır."
+          }
+        ],
+        "text": "Bu gerilimin okul içindeki en somut taşıyıcısı yazılı (resmî) program ile örtük (gizli) program arasındaki farktır. Resmî programda demokrasi, insan hakları ve eşitlik yazar; ancak Philip Jackson’ın (1968) kavramlaştırdığı, Elizabeth Vallance (1973) ile Apple ve Christian-Smith’in de ders kitapları ve okul kültürü bağlamında çözümlediği örtük program, okulun zil düzeni, sınıf içi hiyerarşi, rekabetçi not sistemi ve itaat beklentisi aracılığıyla öğrencilere mevcut toplumsal sınıf yapısına ve egemen kültüre uyum sağlamayı öğretir. Eğitim bir yandan kültürel mirası koruyan muhafazakâr bir işlev görürken, diğer yandan toplumsal değişimin öncüsü olma iddiası taşır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Son olarak, bu ikili yapı eğitimin demokrasiyle ilişkisindeki en kritik sınırı da açıklar: Lipset ve Dewey'in belirttiği gibi yüksek eğitim düzeyi hoşgörüyü, rasyonel seçmen davranışını ve demokratik katılımı destekleyen güçlü bir ön koşuldur; ancak "
+          },
+          {
+            "type": "text",
+            "text": "eğitim tek başına demokrasiyi kuramaz ve koruyamaz",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Saral ve Kaya'nın hatırlattığı Nazi Almanyası örneğinde görüldüğü üzere, son derece eğitimli toplumlar dahi antidemokratik ve totaliter rejimler üretebilir; devlet yönetimi teknik uzmanlık gerektirdikçe eğitimli seçkinlerin karar verici konuma geçtiği "
+          },
+          {
+            "type": "text",
+            "text": "teknokrasi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " de eşit yurttaşlık ilkesiyle gerilim yaratabilir."
+          }
+        ],
+        "text": "Son olarak, bu ikili yapı eğitimin demokrasiyle ilişkisindeki en kritik sınırı da açıklar: Lipset ve Dewey'in belirttiği gibi yüksek eğitim düzeyi hoşgörüyü, rasyonel seçmen davranışını ve demokratik katılımı destekleyen güçlü bir ön koşuldur; ancak eğitim tek başına demokrasiyi kuramaz ve koruyamaz. Saral ve Kaya'nın hatırlattığı Nazi Almanyası örneğinde görüldüğü üzere, son derece eğitimli toplumlar dahi antidemokratik ve totaliter rejimler üretebilir; devlet yönetimi teknik uzmanlık gerektirdikçe eğitimli seçkinlerin karar verici konuma geçtiği teknokrasi de eşit yurttaşlık ilkesiyle gerilim yaratabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yine de eleştirel pedagojinin "
+          },
+          {
+            "type": "text",
+            "text": "görece özerklik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (okulun egemen iktidardan tamamen bağımsız olmasa da kısmi özgürlük ve direnç alanı taşıması) kavramı umutlu bir kapı aralar: Okul yalnızca yukarıdan aşağıya bir toplumsallaştırma ve yeniden üretim aygıtı değil, aynı zamanda öğretmenlerin, öğrencilerin ve velilerin "
+          },
+          {
+            "type": "text",
+            "text": "praksis",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (eleştirel düşünce ile dönüştürücü eylemin bilinçli birliği) yoluyla kendi koşullarını sorgulayıp demokratik yönde dönüştürebilecekleri canlı bir mücadele ve özgürleşme alanıdır."
+          }
+        ],
+        "text": "Yine de eleştirel pedagojinin görece özerklik (okulun egemen iktidardan tamamen bağımsız olmasa da kısmi özgürlük ve direnç alanı taşıması) kavramı umutlu bir kapı aralar: Okul yalnızca yukarıdan aşağıya bir toplumsallaştırma ve yeniden üretim aygıtı değil, aynı zamanda öğretmenlerin, öğrencilerin ve velilerin praksis (eleştirel düşünce ile dönüştürücü eylemin bilinçli birliği) yoluyla kendi koşullarını sorgulayıp demokratik yönde dönüştürebilecekleri canlı bir mücadele ve özgürleşme alanıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-2-h-r2-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yapısal İşlevselci vs. Çatışmacı Yaklaşım: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İşlevselcilik okulu liyakat ve dikey hareketlilik asansörü sayar; Çatışmacı yaklaşım (Althusser, Bourdieu, Bowles & Gintis) eşitsizlikleri meşrulaştırıp yeniden üreten bir mekanizma olarak okur."
+              }
+            ],
+            "text": "Yapısal İşlevselci vs. Çatışmacı Yaklaşım: İşlevselcilik okulu liyakat ve dikey hareketlilik asansörü sayar; Çatışmacı yaklaşım (Althusser, Bourdieu, Bowles & Gintis) eşitsizlikleri meşrulaştırıp yeniden üreten bir mekanizma olarak okur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kültürel Sermaye vs. Sosyal Sermaye: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kültürel sermaye dil becerisi, estetik beğeni, okuma alışkanlığı ve diplomadır; sosyal sermaye ise güven ve karşılıklılık üzerinden fırsatlara erişim sağlayan ilişki ağlarıdır (Bourdieu)."
+              }
+            ],
+            "text": "Kültürel Sermaye vs. Sosyal Sermaye: Kültürel sermaye dil becerisi, estetik beğeni, okuma alışkanlığı ve diplomadır; sosyal sermaye ise güven ve karşılıklılık üzerinden fırsatlara erişim sağlayan ilişki ağlarıdır (Bourdieu).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Baskı Aygıtı vs. İdeolojik Aygıt (Althusser): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Polis, ordu ve mahkeme zor kullanan baskı aygıtıdır; okul, aile, din ve basın ise rıza üreten Devletin İdeolojik Aygıtlarıdır (ISA)."
+              }
+            ],
+            "text": "Baskı Aygıtı vs. İdeolojik Aygıt (Althusser): Polis, ordu ve mahkeme zor kullanan baskı aygıtıdır; okul, aile, din ve basın ise rıza üreten Devletin İdeolojik Aygıtlarıdır (ISA).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ekonomik Büyüme vs. Kalkınma: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Büyüme GSYH’deki nicel artıştır; kalkınma ise eğitim, sağlık ve gelir dağılımındaki kalıcı yapısal iyileşmeyi içerir. "
+              },
+              {
+                "type": "text",
+                "text": "İpucu: ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "Beşeri sermaye (Schultz, Becker) eğitimi tüketim değil yatırım sayar."
+              }
+            ],
+            "text": "Ekonomik Büyüme vs. Kalkınma: Büyüme GSYH’deki nicel artıştır; kalkınma ise eğitim, sağlık ve gelir dağılımındaki kalıcı yapısal iyileşmeyi içerir. İpucu: Beşeri sermaye (Schultz, Becker) eğitimi tüketim değil yatırım sayar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Açık İşlev vs. Gizil İşlev ve Örtük Program: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Açık işlev resmi amaçtır (meslek, kültür aktarımı); gizil işlev amaçlanmayan yan sonuçtur (eş bulma, statü, işsizliği erteleme). Örtük program ise okul kültürü, zil ve hiyerarşinin sezdirmeden öğrettikleridir (Jackson, 1968; Vallance, 1973)."
+              }
+            ],
+            "text": "Açık İşlev vs. Gizil İşlev ve Örtük Program: Açık işlev resmi amaçtır (meslek, kültür aktarımı); gizil işlev amaçlanmayan yan sonuçtur (eş bulma, statü, işsizliği erteleme). Örtük program ise okul kültürü, zil ve hiyerarşinin sezdirmeden öğrettikleridir (Jackson, 1968; Vallance, 1973).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Görece Özerklik vs. Mutlak Bağımlılık: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Görece özerklik, okulun iktidardan tamamen kopuk olmasa da praksis yoluyla eleştirel dönüşüme alan açabilen kısmi özgürlüğünü ifade eder."
+              }
+            ],
+            "text": "Görece Özerklik vs. Mutlak Bağımlılık: Görece özerklik, okulun iktidardan tamamen kopuk olmasa da praksis yoluyla eleştirel dönüşüme alan açabilen kısmi özgürlüğünü ifade eder.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

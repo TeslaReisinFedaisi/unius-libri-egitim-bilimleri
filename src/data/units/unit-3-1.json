@@ -1,0 +1,4024 @@
+{
+  "id": "3.1",
+  "slug": "3-1",
+  "domainId": "3",
+  "sourceFile": "[MODÜL-3.1] Program Türleri, Temelleri ve Program Geliştirme Modelleri.docx",
+  "fullTitle": "Ünite 3.1: Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 3.1: Program Türleri, Temelleri ve Program Geliştirme Modelleri"
+    }
+  ],
+  "title": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+  "shortTitle": "Program Türleri, Temelleri ve Geliştirme Modelleri",
+  "coreQuestion": "\"Program nedir ve hangi aşamalarla tasarlanır?\"",
+  "matrixTheorists": "Posner, Tyler, Taba, Taba–Tyler (Demirel), Oliva, Saylor-Alexander-Lewis, Hunkins, Wheeler, Tanner & Tanner, Kerr, Miller & Seller, Davies, Sezgin, Mahiroğlu",
+  "matrixCriticalConcepts": "Eğitim vs. öğretim vs. ders programı; resmî vs. örtük vs. işlevsel/ihmal edilen/ekstra; Tyler (yukarıdan aşağı) vs. Taba (öğretmen/ihtiyaç odaklı); doğrusal vs. dairesel.",
+  "summaryExcerpt": "Bu ünite, eğitim bilimlerinin \"Neyi, niçin ve hangi sistematiğe göre öğreteceğiz?\" sorusuna yanıt arayan Program Geliştirme alanının kavramsal ve kuramsal mimarisini kurar. Eğitim, öğretim, ders ve örtük program arasındaki sınırları; programın dört dinamik öğe…",
+  "wordCount": 1733,
+  "readingMinutes": 10,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 10,
+  "distinctionCount": 5,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "1.1",
+    "1.2",
+    "4.3",
+    "7.2"
+  ],
+  "sections": [
+    {
+      "id": "3-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, eğitim bilimlerinin \"Neyi, niçin ve hangi sistematiğe göre öğreteceğiz?\" sorusuna yanıt arayan "
+            },
+            {
+              "type": "text",
+              "text": "Program Geliştirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " alanının kavramsal ve kuramsal mimarisini kurar. Eğitim, öğretim, ders ve örtük program arasındaki sınırları; programın dört dinamik öğesini (hedef, içerik, öğrenme-öğretme süreci, değerlendirme), temel tasarım yaklaşımlarını (konu, öğrenen, sorun merkezli) ve Ralph Tyler'dan Hilda Taba'ya, Wheeler'dan Hunkins'e ve mesleki-teknik yeterlik modellerine uzanan 14 temel program geliştirme modelini (Oliva dahil) karşılaştırmalı olarak ortaya koyar."
+            }
+          ],
+          "text": "Bu ünite, eğitim bilimlerinin \"Neyi, niçin ve hangi sistematiğe göre öğreteceğiz?\" sorusuna yanıt arayan Program Geliştirme alanının kavramsal ve kuramsal mimarisini kurar. Eğitim, öğretim, ders ve örtük program arasındaki sınırları; programın dört dinamik öğesini (hedef, içerik, öğrenme-öğretme süreci, değerlendirme), temel tasarım yaklaşımlarını (konu, öğrenen, sorun merkezli) ve Ralph Tyler'dan Hilda Taba'ya, Wheeler'dan Hunkins'e ve mesleki-teknik yeterlik modellerine uzanan 14 temel program geliştirme modelini (Oliva dahil) karşılaştırmalı olarak ortaya koyar."
+        }
+      ]
+    },
+    {
+      "id": "3-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Programı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Curriculum",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireye okul içinde ve okul dışında planlı etkinlikler yoluyla sağlanan öğrenme yaşantıları düzeneğidir. Dört temel öğeden oluşur: "
+            },
+            {
+              "type": "text",
+              "text": "hedef (amaç), içerik, öğrenme-öğretme süreci (eğitim durumları) ve ölçme-değerlendirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". Sistemin başlangıç noktası ve gidişatı belirleyen en kritik öğesi "
+            },
+            {
+              "type": "text",
+              "text": "hedefler",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "dir."
+            }
+          ],
+          "text": "Eğitim Programı (Curriculum): Bireye okul içinde ve okul dışında planlı etkinlikler yoluyla sağlanan öğrenme yaşantıları düzeneğidir. Dört temel öğeden oluşur: hedef (amaç), içerik, öğrenme-öğretme süreci (eğitim durumları) ve ölçme-değerlendirme. Sistemin başlangıç noktası ve gidişatı belirleyen en kritik öğesi hedeflerdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Programı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Instructional Program",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim programının, belirli bir ders veya bilgi alanına (örn. "
+            },
+            {
+              "type": "text",
+              "text": "Ortaokul Matematik Öğretim Programı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") odaklanan, o alandaki amaçları, içeriği ve öğretme-öğrenme yaşantılarını düzenleyen alt boyutudur."
+            }
+          ],
+          "text": "Öğretim Programı (Instructional Program): Eğitim programının, belirli bir ders veya bilgi alanına (örn. Ortaokul Matematik Öğretim Programı) odaklanan, o alandaki amaçları, içeriği ve öğretme-öğrenme yaşantılarını düzenleyen alt boyutudur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ders Programı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Course Syllabus / Lesson Plan",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir ders süresi içinde planlanan hedeflerin bireye nasıl kazandırılacağını gösteren tüm etkinliklerin yer aldığı en somut ve dar kapsamlı plandır (örn. "
+            },
+            {
+              "type": "text",
+              "text": "Ortaokul 5. Sınıf Matematik Programı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Ders Programı (Course Syllabus / Lesson Plan): Bir ders süresi içinde planlanan hedeflerin bireye nasıl kazandırılacağını gösteren tüm etkinliklerin yer aldığı en somut ve dar kapsamlı plandır (örn. Ortaokul 5. Sınıf Matematik Programı)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Resmî / Yazılı Program (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Official / Written / Explicit Curriculum",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yetkili kurumlar (MEB vb.) tarafından hazırlanan, tüm kazanım, içerik ve uygulamaları açıkça yazılı hale getirilmiş formal programdır."
+            }
+          ],
+          "text": "Resmî / Yazılı Program (Official / Written / Explicit Curriculum): Yetkili kurumlar (MEB vb.) tarafından hazırlanan, tüm kazanım, içerik ve uygulamaları açıkça yazılı hale getirilmiş formal programdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örtük / Gizil Program (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Hidden / Implicit Curriculum",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Açık ve yazılı olmayan, kasıtlı olarak tasarlanmamış, okuldaki sosyal ve psikolojik etkileşimler aracılığıyla kendiliğinden (informal) gerçekleşen öğrenmeleri kapsar. Değerler, normlar, tutumlar, itaat, uyum ve siyasal toplumsallaşma ile doğrudan ilişkilidir; yazılı programda belirsiz kalan alanları egemen kültür ve ideoloji doğrultusunda doldurur (Jackson, 1968; Vallance, 1973/1983; Apple & Christian-Smith, 1991)."
+            }
+          ],
+          "text": "Örtük / Gizil Program (Hidden / Implicit Curriculum): Açık ve yazılı olmayan, kasıtlı olarak tasarlanmamış, okuldaki sosyal ve psikolojik etkileşimler aracılığıyla kendiliğinden (informal) gerçekleşen öğrenmeleri kapsar. Değerler, normlar, tutumlar, itaat, uyum ve siyasal toplumsallaşma ile doğrudan ilişkilidir; yazılı programda belirsiz kalan alanları egemen kültür ve ideoloji doğrultusunda doldurur (Jackson, 1968; Vallance, 1973/1983; Apple & Christian-Smith, 1991)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İşlevsel, İhmal Edilen ve Ekstra Program (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Operational, Null & Extra Curriculum",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "İşlevsel (uygulamadaki) program",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " öğretmenin sınıfta gerçekten işlediği kısım; "
+            },
+            {
+              "type": "text",
+              "text": "ihmal edilen program",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " bilinçli veya bilinçsiz olarak öğretilmeyen/dışarıda bırakılan konular (Eisner, 1979); "
+            },
+            {
+              "type": "text",
+              "text": "ekstra (destekleyici) program",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise ders dışı planlı sosyal, kültürel ve sportif okul etkinlikleridir."
+            }
+          ],
+          "text": "İşlevsel, İhmal Edilen ve Ekstra Program (Operational, Null & Extra Curriculum): İşlevsel (uygulamadaki) program öğretmenin sınıfta gerçekten işlediği kısım; ihmal edilen program bilinçli veya bilinçsiz olarak öğretilmeyen/dışarıda bırakılan konular (Eisner, 1979); ekstra (destekleyici) program ise ders dışı planlı sosyal, kültürel ve sportif okul etkinlikleridir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Curriculum Development",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim programının amaç, içerik, öğrenme-öğretme süreci ve değerlendirme öğeleri arasındaki "
+            },
+            {
+              "type": "text",
+              "text": "dinamik ilişkiler bütünü",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "dür (Erişen, 1998). Yeni bir gereksinimi karşılamak veya mevcut uygulamaların yetersizliğini gidermek amacıyla teorik esasları ve uygulamalı faaliyetleri operasyonel biçimde bütünleştirir (Varış, 1988)."
+            }
+          ],
+          "text": "Program Geliştirme (Curriculum Development): Eğitim programının amaç, içerik, öğrenme-öğretme süreci ve değerlendirme öğeleri arasındaki dinamik ilişkiler bütünüdür (Erişen, 1998). Yeni bir gereksinimi karşılamak veya mevcut uygulamaların yetersizliğini gidermek amacıyla teorik esasları ve uygulamalı faaliyetleri operasyonel biçimde bütünleştirir (Varış, 1988)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Curriculum Development Model",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Gerçek bir durumun şematik temsili olarak, belirli eğitim felsefeleri ve yaklaşımlardan hareketle bir eğitim programının hangi aşamalarla ve hangi ilişkilerle tasarlanacağını öneren sistematik çerçevedir."
+            }
+          ],
+          "text": "Program Geliştirme Modeli (Curriculum Development Model): Gerçek bir durumun şematik temsili olarak, belirli eğitim felsefeleri ve yaklaşımlardan hareketle bir eğitim programının hangi aşamalarla ve hangi ilişkilerle tasarlanacağını öneren sistematik çerçevedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenme Yaşantısı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Learning Experience",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Tyler, 1949):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yalnızca dersin içeriği veya öğretmenin yaptığı etkinlik değil; "
+            },
+            {
+              "type": "text",
+              "text": "“öğrenci ile öğrencinin etkilendiği çevredeki dış şartlar arasındaki aktif etkileşim”",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "dir (Tyler, 1949/1993)."
+            }
+          ],
+          "text": "Öğrenme Yaşantısı (Learning Experience – Tyler, 1949): Yalnızca dersin içeriği veya öğretmenin yaptığı etkinlik değil; “öğrenci ile öğrencinin etkilendiği çevredeki dış şartlar arasındaki aktif etkileşim”dir (Tyler, 1949/1993)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İş ve Görev Analizi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Job & Task Analysis",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Özellikle mesleki ve teknik eğitim programlarında, bir işin öğretilebilecek temel bilme, yapma ve iş alışkanlığı elemanlarına sistematik olarak ayrıştırılmasıdır (Davies; Sezgin, 1994)."
+            }
+          ],
+          "text": "İş ve Görev Analizi (Job & Task Analysis): Özellikle mesleki ve teknik eğitim programlarında, bir işin öğretilebilecek temel bilme, yapma ve iş alışkanlığı elemanlarına sistematik olarak ayrıştırılmasıdır (Davies; Sezgin, 1994)."
+        }
+      ]
+    },
+    {
+      "id": "3-1-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Program Geliştirmenin Temelleri ve Tasarım Yaklaşımları",
+              "bold": true
+            }
+          ],
+          "text": "A. Program Geliştirmenin Temelleri ve Tasarım Yaklaşımları"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program geliştirme süreçleri beş ana kuramsal temele yaslanır: "
+            },
+            {
+              "type": "text",
+              "text": "Felsefi temel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (hedef süzgeci ve değer yönelimi), "
+            },
+            {
+              "type": "text",
+              "text": "Psikolojik temel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (gelişim düzeyine uygunluk, hazırbulunuşluk, öğrenme kuramları), "
+            },
+            {
+              "type": "text",
+              "text": "Toplumsal/Sosyolojik temel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (toplumun kültürü, beklentileri ve ideolojisi), "
+            },
+            {
+              "type": "text",
+              "text": "Tarihî temel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (önceki program deneyimlerinin birikimi) ve "
+            },
+            {
+              "type": "text",
+              "text": "Ekonomik temel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (nitelikli işgücü, beşerî sermaye ve kalkınma ihtiyacı)."
+            }
+          ],
+          "text": "Program geliştirme süreçleri beş ana kuramsal temele yaslanır: Felsefi temel (hedef süzgeci ve değer yönelimi), Psikolojik temel (gelişim düzeyine uygunluk, hazırbulunuşluk, öğrenme kuramları), Toplumsal/Sosyolojik temel (toplumun kültürü, beklentileri ve ideolojisi), Tarihî temel (önceki program deneyimlerinin birikimi) ve Ekonomik temel (nitelikli işgücü, beşerî sermaye ve kalkınma ihtiyacı)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tasarım Yaklaşımı",
+                  "bold": true
+                }
+              ],
+              "text": "Tasarım Yaklaşımı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Odak Noktası",
+                  "bold": true
+                }
+              ],
+              "text": "Odak Noktası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Özellik & Uygulama Mantığı",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Özellik & Uygulama Mantığı"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konu Merkezli Tasarımlar (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Subject-Centered",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Konu Merkezli Tasarımlar (Subject-Centered)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konu alanı / Bilgi disiplini"
+                  }
+                ],
+                "text": "Konu alanı / Bilgi disiplini"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilginin mantıksal yapısını ve akademik disiplinlerin aktarımını merkeze alır; geleneksel ve yapılandırılmış programlarda yaygındır."
+                  }
+                ],
+                "text": "Bilginin mantıksal yapısını ve akademik disiplinlerin aktarımını merkeze alır; geleneksel ve yapılandırılmış programlarda yaygındır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenen / Etkinlik Merkezli Tasarımlar (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Learner-Centered",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Öğrenen / Etkinlik Merkezli Tasarımlar (Learner-Centered)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrencinin ilgi, ihtiyaç ve yetenekleri"
+                  }
+                ],
+                "text": "Öğrencinin ilgi, ihtiyaç ve yetenekleri"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci merkezlidir; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yaparak-yaşayarak öğrenme",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (\"kişi yaşadığını öğrenir\") temeline dayanır. Yaşantı merkezli yapıda içerik anlık değişimlerle esnetilebilir."
+                  }
+                ],
+                "text": "Öğrenci merkezlidir; yaparak-yaşayarak öğrenme (\"kişi yaşadığını öğrenir\") temeline dayanır. Yaşantı merkezli yapıda içerik anlık değişimlerle esnetilebilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sorun Merkezli Tasarımlar (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Problem-Centered",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Sorun Merkezli Tasarımlar (Problem-Centered)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplum ve gerçek yaşam sorunları"
+                  }
+                ],
+                "text": "Toplum ve gerçek yaşam sorunları"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplum merkezlidir ve toplumsal kalkınmayı hedefler. Uygulama ağırlıklıdır (örn. trafik kurallarını işledikten sonra gerçek trafikte uygulama yapmak)."
+                  }
+                ],
+                "text": "Toplum merkezlidir ve toplumsal kalkınmayı hedefler. Uygulama ağırlıklıdır (örn. trafik kurallarını işledikten sonra gerçek trafikte uygulama yapmak)."
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Başlıca Program Geliştirme Modelleri Karşılaştırması (Erişen, 1998 Sentezi)",
+              "bold": true
+            }
+          ],
+          "text": "B. Başlıca Program Geliştirme Modelleri Karşılaştırması (Erişen, 1998 Sentezi)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Model",
+                  "bold": true
+                }
+              ],
+              "text": "Model"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kuramcı / Köken",
+                  "bold": true
+                }
+              ],
+              "text": "Kuramcı / Köken"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yapısal Biçim",
+                  "bold": true
+                }
+              ],
+              "text": "Yapısal Biçim"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Aşamalar ve Ayırt Edici Özellik",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Aşamalar ve Ayırt Edici Özellik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınırlılık / Eleştiri",
+                  "bold": true
+                }
+              ],
+              "text": "Sınırlılık / Eleştiri"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tyler Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Tyler Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ralph Tyler (1949, ABD)"
+                  }
+                ],
+                "text": "Ralph Tyler (1949, ABD)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Doğrusal (4 Temel Soru)"
+                  }
+                ],
+                "text": "Doğrusal (4 Temel Soru)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Amaç kaynakları: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Öğrenci, Toplum, Konu Alanı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " → Aday amaçlar → "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Felsefe ve Psikoloji süzgeçleri",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " → Kesin amaçlar → Öğrenme yaşantılarını seçme ve düzenleme → Değerlendirme. Neredeyse tüm sonraki modeller bu 4 soru etrafında şekillenmiştir."
+                  }
+                ],
+                "text": "Amaç kaynakları: Öğrenci, Toplum, Konu Alanı → Aday amaçlar → Felsefe ve Psikoloji süzgeçleri → Kesin amaçlar → Öğrenme yaşantılarını seçme ve düzenleme → Değerlendirme. Neredeyse tüm sonraki modeller bu 4 soru etrafında şekillenmiştir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değerlendirmenin yalnızca en sonda yer alması ve öğeler arası ilişkinin tek yönlü (doğrusal) kurgulanması eleştirilmiştir."
+                  }
+                ],
+                "text": "Değerlendirmenin yalnızca en sonda yer alması ve öğeler arası ilişkinin tek yönlü (doğrusal) kurgulanması eleştirilmiştir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Taba Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Taba Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hilda Taba (1962)"
+                  }
+                ],
+                "text": "Hilda Taba (1962)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tümevarımcı (7 Safha)"
+                  }
+                ],
+                "text": "Tümevarımcı (7 Safha)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Programın bizzat "
+                  },
+                  {
+                    "type": "text",
+                    "text": "uygulayıcılar (öğretmenler)",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " tarafından geliştirilmesini savunur: (1) İhtiyaç tespiti, (2) Amaçlar, (3) İçerik seçimi ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "geçerlik/anlamlılık kontrolü",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), (4) İçerik düzenleme, (5) Yaşantı seçimi, (6) Etkinlik düzenleme, (7) Değerlendirme."
+                  }
+                ],
+                "text": "Programın bizzat uygulayıcılar (öğretmenler) tarafından geliştirilmesini savunur: (1) İhtiyaç tespiti, (2) Amaçlar, (3) İçerik seçimi (geçerlik/anlamlılık kontrolü), (4) İçerik düzenleme, (5) Yaşantı seçimi, (6) Etkinlik düzenleme, (7) Değerlendirme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Program geliştirmede öğretmeni aşırı merkeze alması bazı eğitimcilerce uygulama kapasitesi açısından eleştirilmiştir."
+                  }
+                ],
+                "text": "Program geliştirmede öğretmeni aşırı merkeze alması bazı eğitimcilerce uygulama kapasitesi açısından eleştirilmiştir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Taba–Tyler Modeli (Rasyonel Planlama)",
+                    "bold": true
+                  }
+                ],
+                "text": "Taba–Tyler Modeli (Rasyonel Planlama)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ortak Sentez "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(TR: Demirel, 1994)",
+                    "italic": true
+                  }
+                ],
+                "text": "Ortak Sentez (TR: Demirel, 1994)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sistematik / Döngüsel"
+                  }
+                ],
+                "text": "Sistematik / Döngüsel"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Taba ve Tyler'ın ortak yönlerini birleştirir; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Türkiye'deki program uzmanlarının en çok etkilendiği modeldir",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ". Süreçte pekiştireç, ipucu, dönüt-düzeltme, katılım ve hazırbulunuşluğu; değerlendirmede ise "
+                  },
+                  {
+                    "type": "text",
+                    "text": "giriş–süreç–çıkış",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " bütünlüğünü vurgular."
+                  }
+                ],
+                "text": "Taba ve Tyler'ın ortak yönlerini birleştirir; Türkiye'deki program uzmanlarının en çok etkilendiği modeldir. Süreçte pekiştireç, ipucu, dönüt-düzeltme, katılım ve hazırbulunuşluğu; değerlendirmede ise giriş–süreç–çıkış bütünlüğünü vurgular."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Katı rasyonel adımlara bağlı kalındığında esnek/anlık sınıf içi ihtiyaçlara yavaş tepki verebilir."
+                  }
+                ],
+                "text": "Katı rasyonel adımlara bağlı kalındığında esnek/anlık sınıf içi ihtiyaçlara yavaş tepki verebilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Oliva Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Oliva Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Peter F. Oliva (1982/1992, ABD)"
+                  }
+                ],
+                "text": "Peter F. Oliva (1982/1992, ABD)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tümdengelimci / 12 Bileşenli Döngüsel"
+                  }
+                ],
+                "text": "Tümdengelimci / 12 Bileşenli Döngüsel"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Program alt modeli (1–4, 12: felsefi/psikolojik temel, ihtiyaç analizi, amaçlar, program değ.) ile öğretim alt modelini (5–11: tasarım, hedefler, strateji, ön ölçme seçimi, uygulama, öğretim değ.) sürekli geri beslemeyle bütünleştirir."
+                  }
+                ],
+                "text": "Program alt modeli (1–4, 12: felsefi/psikolojik temel, ihtiyaç analizi, amaçlar, program değ.) ile öğretim alt modelini (5–11: tasarım, hedefler, strateji, ön ölçme seçimi, uygulama, öğretim değ.) sürekli geri beslemeyle bütünleştirir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kapsamlı yapısı nedeniyle çok sayıda adım ve kurul koordinasyonu gerektirir; küçük ölçekli tekil dersler için ağır kalabilir."
+                  }
+                ],
+                "text": "Kapsamlı yapısı nedeniyle çok sayıda adım ve kurul koordinasyonu gerektirir; küçük ölçekli tekil dersler için ağır kalabilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Saylor, Alexander & Lewis Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Saylor, Alexander & Lewis Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Saylor, Alexander & Lewis (1981)"
+                  }
+                ],
+                "text": "Saylor, Alexander & Lewis (1981)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sistematik + Dönütlü"
+                  }
+                ],
+                "text": "Sistematik + Dönütlü"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Genel/özel amaçların belirlenmesi (4 program alanı: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "bireysel gelişme, insan ilişkileri, öğrenme becerileri, uzmanlaşma",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") → Program tasarımı → Uygulama (öğretim) → Değerlendirme (programın ve öğretmen etkinliğinin değerlendirilmesi) + Dönüt."
+                  }
+                ],
+                "text": "Genel/özel amaçların belirlenmesi (4 program alanı: bireysel gelişme, insan ilişkileri, öğrenme becerileri, uzmanlaşma) → Program tasarımı → Uygulama (öğretim) → Değerlendirme (programın ve öğretmen etkinliğinin değerlendirilmesi) + Dönüt."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dört genel alan sınıflaması her okul bağlamını tek başına kapsamayabilir (yazarlar da okulların bunlarla sınırlı olmadığını belirtir)."
+                  }
+                ],
+                "text": "Dört genel alan sınıflaması her okul bağlamını tek başına kapsamayabilir (yazarlar da okulların bunlarla sınırlı olmadığını belirtir)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hunkins Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Hunkins Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Francis Hunkins (1980)"
+                  }
+                ],
+                "text": "Francis Hunkins (1980)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dairesel (Dönüt–Düzeltmeli)",
+                    "bold": true
+                  }
+                ],
+                "text": "Dairesel (Dönüt–Düzeltmeli)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kavramsallaştırma ve yasallaştırma",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (felsefi temellerin sorgulanması) → Program tanısı → İçerik ve yaşantı seçimi → Uygulama → Değerlendirme → "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Programın Sürdürülmesi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Kavramsallaştırma ve yasallaştırma (felsefi temellerin sorgulanması) → Program tanısı → İçerik ve yaşantı seçimi → Uygulama → Değerlendirme → Programın Sürdürülmesi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Her aşamada geri dönüş gerektirdiği için zaman ve kaynak yönetimi açısından yoğun koordinasyon ister."
+                  }
+                ],
+                "text": "Her aşamada geri dönüş gerektirdiği için zaman ve kaynak yönetimi açısından yoğun koordinasyon ister."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Wheeler Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Wheeler Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "D. K. Wheeler (1967)"
+                  }
+                ],
+                "text": "D. K. Wheeler (1967)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dairesel (Döngüsel)",
+                    "bold": true
+                  }
+                ],
+                "text": "Dairesel (Döngüsel)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tyler'ın doğrusal modelini eleştirerek değerlendirmeyi tüm aşamalarla etkileşimli "
+                  },
+                  {
+                    "type": "text",
+                    "text": "dairesel",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " bir sürece dönüştürür (uzak/genel/özel amaçlar → yaşantı seçimi → içerik seçimi → düzenleme → değerlendirme)."
+                  }
+                ],
+                "text": "Tyler'ın doğrusal modelini eleştirerek değerlendirmeyi tüm aşamalarla etkileşimli dairesel bir sürece dönüştürür (uzak/genel/özel amaçlar → yaşantı seçimi → içerik seçimi → düzenleme → değerlendirme)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aşamalar arası geçişlerin uygulamada sınırlarını netleştirmek zorlaşabilir."
+                  }
+                ],
+                "text": "Aşamalar arası geçişlerin uygulamada sınırlarını netleştirmek zorlaşabilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tanner & Tanner Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Tanner & Tanner Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "D. & L. Tanner"
+                  }
+                ],
+                "text": "D. & L. Tanner"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Karşılıklı Etkileşimli"
+                  }
+                ],
+                "text": "Karşılıklı Etkileşimli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tyler'ın öğelerini benimser ama doğrusal sırayı reddeder; tüm öğeler (amaç, konu, yöntem, değerlendirme) birbirini karşılıklı etkiler ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "merkezde felsefe",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " yer alır."
+                  }
+                ],
+                "text": "Tyler'ın öğelerini benimser ama doğrusal sırayı reddeder; tüm öğeler (amaç, konu, yöntem, değerlendirme) birbirini karşılıklı etkiler ve merkezde felsefe yer alır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek düzeyde kavramsal olduğu için doğrudan operasyonel adım listesi sunmaz."
+                  }
+                ],
+                "text": "Yüksek düzeyde kavramsal olduğu için doğrudan operasyonel adım listesi sunmaz."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kerr Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Kerr Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "John Kerr (1968, İngiltere)"
+                  }
+                ],
+                "text": "John Kerr (1968, İngiltere)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "4 Etkileşimli Öğe"
+                  }
+                ],
+                "text": "4 Etkileşimli Öğe"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İngiltere'deki ilk girişimlerdendir. 4 safha: "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Amaçlar, Bilgi (güncelleştirme), Değerlendirme, Okuldaki Öğrenme Yaşantıları",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ". Herhangi bir öğeden başlanabilir (amaçlarla başlamak önerilir)."
+                  }
+                ],
+                "text": "İngiltere'deki ilk girişimlerdendir. 4 safha: Amaçlar, Bilgi (güncelleştirme), Değerlendirme, Okuldaki Öğrenme Yaşantıları. Herhangi bir öğeden başlanabilir (amaçlarla başlamak önerilir)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Araştırma–uygulama boşluğunu kapatmayı hedefler ancak uygulama adımları detaylandırılmamıştır."
+                  }
+                ],
+                "text": "Araştırma–uygulama boşluğunu kapatmayı hedefler ancak uygulama adımları detaylandırılmamıştır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Miller & Seller Modeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Miller & Seller Modeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "J. Miller & W. Seller (1985)"
+                  }
+                ],
+                "text": "J. Miller & W. Seller (1985)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yönelim Temelli"
+                  }
+                ],
+                "text": "Yönelim Temelli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yöneltme",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (felsefe, psikoloji, öğrenme kuramları, toplum) → Amaçlar → Öğrenme yaşantıları/stratejiler → Öğretim metotları (öğretmen etkinliği) → Uygulama → Değerlendirme."
+                  }
+                ],
+                "text": "Yöneltme (felsefe, psikoloji, öğrenme kuramları, toplum) → Amaçlar → Öğrenme yaşantıları/stratejiler → Öğretim metotları (öğretmen etkinliği) → Uygulama → Değerlendirme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen davranışını ve yönelimi öne çıkarır; kuramsal yönelimin pratiğe çevrilmesi öğretmen niteliğine bağlıdır."
+                  }
+                ],
+                "text": "Öğretmen davranışını ve yönelimi öne çıkarır; kuramsal yönelimin pratiğe çevrilmesi öğretmen niteliğine bağlıdır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Davies & Mesleki-Teknik / Yeterliğe Dayalı Modeller",
+                    "bold": true
+                  }
+                ],
+                "text": "Davies & Mesleki-Teknik / Yeterliğe Dayalı Modeller"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Davies; Popham vd.; Sezgin (1994); Mahiroğlu (1994)"
+                  }
+                ],
+                "text": "Davies; Popham vd.; Sezgin (1994); Mahiroğlu (1994)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sistem Yaklaşımı (Girdi–Süreç–Çıktı–Dönüt)"
+                  }
+                ],
+                "text": "Sistem Yaklaşımı (Girdi–Süreç–Çıktı–Dönüt)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İş tanımı ve iş/görev analizi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " temeldir. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Yeterliğe Dayalı Model",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ": Analiz, Tasarım, Geliştirme, Uygulama, Değerlendirme. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sezgin",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ": Uygulama öncesi değerlendirme planı. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Mahiroğlu",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ": "
+                  },
+                  {
+                    "type": "text",
+                    "text": "İş hayatı görüşleri ve mezunların izlenmesi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "İş tanımı ve iş/görev analizi temeldir. Yeterliğe Dayalı Model: Analiz, Tasarım, Geliştirme, Uygulama, Değerlendirme. Sezgin: Uygulama öncesi değerlendirme planı. Mahiroğlu: İş hayatı görüşleri ve mezunların izlenmesi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İş analizindeki en küçük eksiklik tüm sistemi bozar; genel kültür ve eleştirel yurttaşlık boyutunu daraltma riski taşır."
+                  }
+                ],
+                "text": "İş analizindeki en küçük eksiklik tüm sistemi bozar; genel kültür ve eleştirel yurttaşlık boyutunu daraltma riski taşır."
+              }
+            ]
+          ],
+          "rowCount": 11,
+          "colCount": 5
+        }
+      ]
+    },
+    {
+      "id": "3-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Programı vs. Öğretim Programı vs. Ders Programı:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kapsamları "
+            },
+            {
+              "type": "text",
+              "text": "genişten dara",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " doğru gider. "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim programı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " bir kurumun okul içi ve dışı tüm planlı etkinliklerini (rehberlik, kulüpler, dersler dahil); "
+            },
+            {
+              "type": "text",
+              "text": "öğretim programı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " belirli bir alanın (örn. Matematik) tüm sınıflardaki yapısını; "
+            },
+            {
+              "type": "text",
+              "text": "ders programı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise tek bir sınıf ve ders saatindeki (örn. 5. sınıf Matematik) uygulama planını kapsar."
+            }
+          ],
+          "text": "Eğitim Programı vs. Öğretim Programı vs. Ders Programı: Kapsamları genişten dara doğru gider. Eğitim programı bir kurumun okul içi ve dışı tüm planlı etkinliklerini (rehberlik, kulüpler, dersler dahil); öğretim programı belirli bir alanın (örn. Matematik) tüm sınıflardaki yapısını; ders programı ise tek bir sınıf ve ders saatindeki (örn. 5. sınıf Matematik) uygulama planını kapsar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tyler Modeli vs. Taba Modeli:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de benzer adımlar izler ancak "
+            },
+            {
+              "type": "text",
+              "text": "başlangıç noktası ve aktörü",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " farklıdır. "
+            },
+            {
+              "type": "text",
+              "text": "Tyler",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yukarıdan aşağıya/tümdengelimci bir mantıkla önce 3 kaynaktan (öğrenci, toplum, konu) "
+            },
+            {
+              "type": "text",
+              "text": "aday amaçları",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " çıkarıp felsefe-psikoloji süzgecinden geçirir; "
+            },
+            {
+              "type": "text",
+              "text": "Taba",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ise aşağıdan yukarıya/tümevarımcı bir mantıkla "
+            },
+            {
+              "type": "text",
+              "text": "öğretmenleri (uygulayıcıları)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " sürece dahil eder ve doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "ihtiyaçların tespitiyle",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " başlar."
+            }
+          ],
+          "text": "Tyler Modeli vs. Taba Modeli: İkisi de benzer adımlar izler ancak başlangıç noktası ve aktörü farklıdır. Tyler yukarıdan aşağıya/tümdengelimci bir mantıkla önce 3 kaynaktan (öğrenci, toplum, konu) aday amaçları çıkarıp felsefe-psikoloji süzgecinden geçirir; Taba ise aşağıdan yukarıya/tümevarımcı bir mantıkla öğretmenleri (uygulayıcıları) sürece dahil eder ve doğrudan ihtiyaçların tespitiyle başlar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Doğrusal Modeller (Tyler) vs. Dairesel / Etkileşimli Modeller (Wheeler, Hunkins, Tanner & Tanner, Kerr):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Doğrusal modellerde değerlendirme en sondadır; dairesel modellerde ise değerlendirme ve dönüt-düzeltme her aşamada işler. Özellikle "
+            },
+            {
+              "type": "text",
+              "text": "Hunkins Modeli",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", program değerlendirmeyle bitmeyip "
+            },
+            {
+              "type": "text",
+              "text": "\"programın sürdürülmesi\"",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " safhasını eklemesiyle (programın zamanla \"yamalı bohçaya\" dönmesini önlemek için) ayrışır."
+            }
+          ],
+          "text": "Doğrusal Modeller (Tyler) vs. Dairesel / Etkileşimli Modeller (Wheeler, Hunkins, Tanner & Tanner, Kerr): Doğrusal modellerde değerlendirme en sondadır; dairesel modellerde ise değerlendirme ve dönüt-düzeltme her aşamada işler. Özellikle Hunkins Modeli, program değerlendirmeyle bitmeyip \"programın sürdürülmesi\" safhasını eklemesiyle (programın zamanla \"yamalı bohçaya\" dönmesini önlemek için) ayrışır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yazılı (Resmî) Program vs. Örtük Program:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yazılı program yetkili mercilerce onaylanmış açık kazanımlardır. Örtük program ise yazılı değildir ama öğrencinin okul kültürü, öğretmen tutumu, disiplin kuralları ve sınıf iklimi yoluyla edindiği değer, itaat, rekabet veya iş birliği gibi tutumları belirler ve çoğu zaman resmî programdan daha kalıcı etki bırakır."
+            }
+          ],
+          "text": "Yazılı (Resmî) Program vs. Örtük Program: Yazılı program yetkili mercilerce onaylanmış açık kazanımlardır. Örtük program ise yazılı değildir ama öğrencinin okul kültürü, öğretmen tutumu, disiplin kuralları ve sınıf iklimi yoluyla edindiği değer, itaat, rekabet veya iş birliği gibi tutumları belirler ve çoğu zaman resmî programdan daha kalıcı etki bırakır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Genel Eğitim Modelleri vs. Mesleki-Teknik / Yeterliğe Dayalı Modeller:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Genel eğitim modelleri (Tyler, Taba, Hunkins) öğrenci, toplum ve konu alanı dengesiyle hareket ederken; mesleki-teknik modeller (Davies, Sezgin, Mahiroğlu) doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "iş tanımı ve görev analizi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile başlar ve başarısını "
+            },
+            {
+              "type": "text",
+              "text": "iş piyasası uyumu ile mezun izleme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " üzerinden ölçer."
+            }
+          ],
+          "text": "Genel Eğitim Modelleri vs. Mesleki-Teknik / Yeterliğe Dayalı Modeller: Genel eğitim modelleri (Tyler, Taba, Hunkins) öğrenci, toplum ve konu alanı dengesiyle hareket ederken; mesleki-teknik modeller (Davies, Sezgin, Mahiroğlu) doğrudan iş tanımı ve görev analizi ile başlar ve başarısını iş piyasası uyumu ile mezun izleme üzerinden ölçer."
+        }
+      ]
+    },
+    {
+      "id": "3-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Resmî Program vs. Örtük Program Çelişkisi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir okulun resmî öğretim programında \"demokratik tartışma ve eleştirel düşünme\" kazanımı açıkça yer almasına rağmen, sınıfta farklı görüş bildiren öğrencilerin sözünün kesilmesi ve yalnızca ders kitabındaki cümleyi aynen tekrar edenlerin övülmesi, "
+            },
+            {
+              "type": "text",
+              "text": "örtük programın",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " resmî programla çelişerek itaat ve ezberi pekiştirdiğini gösterir."
+            }
+          ],
+          "text": "Senaryo 1 (Resmî Program vs. Örtük Program Çelişkisi): Bir okulun resmî öğretim programında \"demokratik tartışma ve eleştirel düşünme\" kazanımı açıkça yer almasına rağmen, sınıfta farklı görüş bildiren öğrencilerin sözünün kesilmesi ve yalnızca ders kitabındaki cümleyi aynen tekrar edenlerin övülmesi, örtük programın resmî programla çelişerek itaat ve ezberi pekiştirdiğini gösterir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Taba–Tyler Süzgeciyle Yeni Bir Ders Tasarlamak):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir eğitim fakültesi \"Yapay Zekâ Okuryazarlığı\" dersi geliştirmek istediğinde; önce öğrencilerden, toplumdan ve bilişim alanından aday hedefler toplar (Tyler kaynakları), bunları kurumun eğitim felsefesi ve öğrencilerin bilişsel hazırbulunuşluk düzeyinden geçirerek eler ("
+            },
+            {
+              "type": "text",
+              "text": "felsefe ve psikoloji süzgeci",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), ardından giriş–süreç–çıkış değerlendirmesiyle dersi uygular."
+            }
+          ],
+          "text": "Senaryo 2 (Taba–Tyler Süzgeciyle Yeni Bir Ders Tasarlamak): Bir eğitim fakültesi \"Yapay Zekâ Okuryazarlığı\" dersi geliştirmek istediğinde; önce öğrencilerden, toplumdan ve bilişim alanından aday hedefler toplar (Tyler kaynakları), bunları kurumun eğitim felsefesi ve öğrencilerin bilişsel hazırbulunuşluk düzeyinden geçirerek eler (felsefe ve psikoloji süzgeci), ardından giriş–süreç–çıkış değerlendirmesiyle dersi uygular."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 3 (Mesleki Eğitimde İş Analizi ve Mezun İzleme – Mahiroğlu / Sezgin):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir meslek yüksekokulu yazılım geliştirme programını güncellerken yalnızca akademisyen görüşüyle yetinmez; sektördeki güncel iş tanımlarını analiz eder (Davies/Sezgin) ve mezunların işyerindeki performansına ilişkin işveren geri bildirimlerini toplayarak ("
+            },
+            {
+              "type": "text",
+              "text": "Mahiroğlu mezun izleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") eksik kalan yeterlikler için program amaçlarına geri döner."
+            }
+          ],
+          "text": "Senaryo 3 (Mesleki Eğitimde İş Analizi ve Mezun İzleme – Mahiroğlu / Sezgin): Bir meslek yüksekokulu yazılım geliştirme programını güncellerken yalnızca akademisyen görüşüyle yetinmez; sektördeki güncel iş tanımlarını analiz eder (Davies/Sezgin) ve mezunların işyerindeki performansına ilişkin işveren geri bildirimlerini toplayarak (Mahiroğlu mezun izleme) eksik kalan yeterlikler için program amaçlarına geri döner."
+        }
+      ]
+    },
+    {
+      "id": "3-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitimin Felsefi ve Sosyo-Politik Temelleri (Modül 1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tyler'daki "
+            },
+            {
+              "type": "text",
+              "text": "felsefe süzgeci",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", Hunkins'teki "
+            },
+            {
+              "type": "text",
+              "text": "kavramsallaştırma/yasallaştırma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve Tanner & Tanner'daki "
+            },
+            {
+              "type": "text",
+              "text": "merkezdeki felsefe",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " doğrudan Ünite 1.1'deki eğitim felsefelerine bağlanır. Örtük programın ideolojik ve toplumsal yeniden üretim işlevi ise Ünite 1.2'deki Althusser, Bourdieu ve Apple çözümlemelerinin program düzeyindeki karşılığıdır."
+            }
+          ],
+          "text": "Eğitimin Felsefi ve Sosyo-Politik Temelleri (Modül 1): Tyler'daki felsefe süzgeci, Hunkins'teki kavramsallaştırma/yasallaştırma ve Tanner & Tanner'daki merkezdeki felsefe doğrudan Ünite 1.1'deki eğitim felsefelerine bağlanır. Örtük programın ideolojik ve toplumsal yeniden üretim işlevi ise Ünite 1.2'deki Althusser, Bourdieu ve Apple çözümlemelerinin program düzeyindeki karşılığıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tyler'ın "
+            },
+            {
+              "type": "text",
+              "text": "psikoloji süzgeci",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve Taba'nın "
+            },
+            {
+              "type": "text",
+              "text": "içeriği öğrenci olgunluğuna göre düzenleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " basamağı doğrudan Piaget, Vygotsky ve Bilişsel Yük Kuramı'ndaki hazırbulunuşluk ve öğe etkileşimi ilkelerine dayanır."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Tyler'ın psikoloji süzgeci ve Taba'nın içeriği öğrenci olgunluğuna göre düzenleme basamağı doğrudan Piaget, Vygotsky ve Bilişsel Yük Kuramı'ndaki hazırbulunuşluk ve öğe etkileşimi ilkelerine dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Tasarımı (Modül 4):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yeterliğe Dayalı Program Geliştirme Modeli'nin 5 safhası ("
+            },
+            {
+              "type": "text",
+              "text": "Analiz, Tasarım, Geliştirme, Uygulama, Değerlendirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), öğretim tasarımı alanındaki "
+            },
+            {
+              "type": "text",
+              "text": "ADDIE",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " modeliyle birebir yapısal paralellik taşır."
+            }
+          ],
+          "text": "Öğretim Tasarımı (Modül 4): Yeterliğe Dayalı Program Geliştirme Modeli'nin 5 safhası (Analiz, Tasarım, Geliştirme, Uygulama, Değerlendirme), öğretim tasarımı alanındaki ADDIE modeliyle birebir yapısal paralellik taşır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Modül 5):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Programın dördüncü öğesi olan değerlendirme (özellikle Taba–Tyler'daki "
+            },
+            {
+              "type": "text",
+              "text": "giriş–süreç–çıkış",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ayrımı), ölçme alanındaki "
+            },
+            {
+              "type": "text",
+              "text": "tanılayıcı, biçimlendirici ve düzey belirleyici",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " değerlendirme türleriyle doğrudan örtüşür."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (Modül 5): Programın dördüncü öğesi olan değerlendirme (özellikle Taba–Tyler'daki giriş–süreç–çıkış ayrımı), ölçme alanındaki tanılayıcı, biçimlendirici ve düzey belirleyici değerlendirme türleriyle doğrudan örtüşür."
+        }
+      ]
+    },
+    {
+      "id": "3-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan kaynaklar:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Program Geliştirme Modelleri Üzerine Bir İnceleme (Y. Erişen, 1998 – DergiPark)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimde Program Geliştirme (GOP)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimde Bloom Taksonomisi (Kent Üni.)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "BDMS302 Eğitimde Program Geliştirme (ÇÜ)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Öğretim İlke ve Yöntemleri (Asos)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan kaynaklar: Program Geliştirme Modelleri Üzerine Bir İnceleme (Y. Erişen, 1998 – DergiPark), Eğitimde Program Geliştirme (GOP), Eğitimde Bloom Taksonomisi (Kent Üni.), BDMS302 Eğitimde Program Geliştirme (ÇÜ), Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları, Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS), Öğretim İlke ve Yöntemleri (Asos)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Posner’ın (1992) beş eşzamanlı program türü (resmî, işlevsel, örtük, ihmal edilen, ekstra), konu merkezli tasarım alt türleri ve Peter Oliva’nın (1982/1992) 12 bileşenli modeli metne dahil edilerek kuramsal bütünlük tamamlanmıştır. İhtiyaç analizi, Bloom taksonomileri ve içerik düzenleme yaklaşımları Ünite 3.2’de ele alınmaktadır."
+            }
+          ],
+          "text": "Kapsam Notu: Posner’ın (1992) beş eşzamanlı program türü (resmî, işlevsel, örtük, ihmal edilen, ekstra), konu merkezli tasarım alt türleri ve Peter Oliva’nın (1982/1992) 12 bileşenli modeli metne dahil edilerek kuramsal bütünlük tamamlanmıştır. İhtiyaç analizi, Bloom taksonomileri ve içerik düzenleme yaklaşımları Ünite 3.2’de ele alınmaktadır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "3.1-g-1",
+      "tr": "Eğitim Programı",
+      "en": "Curriculum",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireye okul içinde ve okul dışında planlı etkinlikler yoluyla sağlanan öğrenme yaşantıları düzeneğidir. Dört temel öğeden oluşur: "
+        },
+        {
+          "type": "text",
+          "text": "hedef (amaç), içerik, öğrenme-öğretme süreci (eğitim durumları) ve ölçme-değerlendirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ". Sistemin başlangıç noktası ve gidişatı belirleyen en kritik öğesi "
+        },
+        {
+          "type": "text",
+          "text": "hedefler",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "dir."
+        }
+      ],
+      "definitionText": "Bireye okul içinde ve okul dışında planlı etkinlikler yoluyla sağlanan öğrenme yaşantıları düzeneğidir. Dört temel öğeden oluşur: hedef (amaç), içerik, öğrenme-öğretme süreci (eğitim durumları) ve ölçme-değerlendirme. Sistemin başlangıç noktası ve gidişatı belirleyen en kritik öğesi hedeflerdir.",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "E"
+    },
+    {
+      "id": "3.1-g-2",
+      "tr": "Öğretim Programı",
+      "en": "Instructional Program",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitim programının, belirli bir ders veya bilgi alanına (örn. "
+        },
+        {
+          "type": "text",
+          "text": "Ortaokul Matematik Öğretim Programı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") odaklanan, o alandaki amaçları, içeriği ve öğretme-öğrenme yaşantılarını düzenleyen alt boyutudur."
+        }
+      ],
+      "definitionText": "Eğitim programının, belirli bir ders veya bilgi alanına (örn. Ortaokul Matematik Öğretim Programı) odaklanan, o alandaki amaçları, içeriği ve öğretme-öğrenme yaşantılarını düzenleyen alt boyutudur.",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "Ö"
+    },
+    {
+      "id": "3.1-g-3",
+      "tr": "Ders Programı",
+      "en": "Course Syllabus / Lesson Plan",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir ders süresi içinde planlanan hedeflerin bireye nasıl kazandırılacağını gösteren tüm etkinliklerin yer aldığı en somut ve dar kapsamlı plandır (örn. "
+        },
+        {
+          "type": "text",
+          "text": "Ortaokul 5. Sınıf Matematik Programı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Bir ders süresi içinde planlanan hedeflerin bireye nasıl kazandırılacağını gösteren tüm etkinliklerin yer aldığı en somut ve dar kapsamlı plandır (örn. Ortaokul 5. Sınıf Matematik Programı).",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "D"
+    },
+    {
+      "id": "3.1-g-4",
+      "tr": "Resmî / Yazılı Program",
+      "en": "Official / Written / Explicit Curriculum",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yetkili kurumlar (MEB vb.) tarafından hazırlanan, tüm kazanım, içerik ve uygulamaları açıkça yazılı hale getirilmiş formal programdır."
+        }
+      ],
+      "definitionText": "Yetkili kurumlar (MEB vb.) tarafından hazırlanan, tüm kazanım, içerik ve uygulamaları açıkça yazılı hale getirilmiş formal programdır.",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "R"
+    },
+    {
+      "id": "3.1-g-5",
+      "tr": "Örtük / Gizil Program",
+      "en": "Hidden / Implicit Curriculum",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Açık ve yazılı olmayan, kasıtlı olarak tasarlanmamış, okuldaki sosyal ve psikolojik etkileşimler aracılığıyla kendiliğinden (informal) gerçekleşen öğrenmeleri kapsar. Değerler, normlar, tutumlar, itaat, uyum ve siyasal toplumsallaşma ile doğrudan ilişkilidir; yazılı programda belirsiz kalan alanları egemen kültür ve ideoloji doğrultusunda doldurur (Jackson, 1968; Vallance, 1973/1983; Apple & Christian-Smith, 1991)."
+        }
+      ],
+      "definitionText": "Açık ve yazılı olmayan, kasıtlı olarak tasarlanmamış, okuldaki sosyal ve psikolojik etkileşimler aracılığıyla kendiliğinden (informal) gerçekleşen öğrenmeleri kapsar. Değerler, normlar, tutumlar, itaat, uyum ve siyasal toplumsallaşma ile doğrudan ilişkilidir; yazılı programda belirsiz kalan alanları egemen kültür ve ideoloji doğrultusunda doldurur (Jackson, 1968; Vallance, 1973/1983; Apple & Christian-Smith, 1991).",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "Ö"
+    },
+    {
+      "id": "3.1-g-6",
+      "tr": "İşlevsel, İhmal Edilen ve Ekstra Program",
+      "en": "Operational, Null & Extra Curriculum",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İşlevsel (uygulamadaki) program",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " öğretmenin sınıfta gerçekten işlediği kısım; "
+        },
+        {
+          "type": "text",
+          "text": "ihmal edilen program",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " bilinçli veya bilinçsiz olarak öğretilmeyen/dışarıda bırakılan konular (Eisner, 1979); "
+        },
+        {
+          "type": "text",
+          "text": "ekstra (destekleyici) program",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise ders dışı planlı sosyal, kültürel ve sportif okul etkinlikleridir."
+        }
+      ],
+      "definitionText": "İşlevsel (uygulamadaki) program öğretmenin sınıfta gerçekten işlediği kısım; ihmal edilen program bilinçli veya bilinçsiz olarak öğretilmeyen/dışarıda bırakılan konular (Eisner, 1979); ekstra (destekleyici) program ise ders dışı planlı sosyal, kültürel ve sportif okul etkinlikleridir.",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "İ"
+    },
+    {
+      "id": "3.1-g-7",
+      "tr": "Program Geliştirme",
+      "en": "Curriculum Development",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitim programının amaç, içerik, öğrenme-öğretme süreci ve değerlendirme öğeleri arasındaki "
+        },
+        {
+          "type": "text",
+          "text": "dinamik ilişkiler bütünü",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "dür (Erişen, 1998). Yeni bir gereksinimi karşılamak veya mevcut uygulamaların yetersizliğini gidermek amacıyla teorik esasları ve uygulamalı faaliyetleri operasyonel biçimde bütünleştirir (Varış, 1988)."
+        }
+      ],
+      "definitionText": "Eğitim programının amaç, içerik, öğrenme-öğretme süreci ve değerlendirme öğeleri arasındaki dinamik ilişkiler bütünüdür (Erişen, 1998). Yeni bir gereksinimi karşılamak veya mevcut uygulamaların yetersizliğini gidermek amacıyla teorik esasları ve uygulamalı faaliyetleri operasyonel biçimde bütünleştirir (Varış, 1988).",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "P"
+    },
+    {
+      "id": "3.1-g-8",
+      "tr": "Program Geliştirme Modeli",
+      "en": "Curriculum Development Model",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Gerçek bir durumun şematik temsili olarak, belirli eğitim felsefeleri ve yaklaşımlardan hareketle bir eğitim programının hangi aşamalarla ve hangi ilişkilerle tasarlanacağını öneren sistematik çerçevedir."
+        }
+      ],
+      "definitionText": "Gerçek bir durumun şematik temsili olarak, belirli eğitim felsefeleri ve yaklaşımlardan hareketle bir eğitim programının hangi aşamalarla ve hangi ilişkilerle tasarlanacağını öneren sistematik çerçevedir.",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "P"
+    },
+    {
+      "id": "3.1-g-9",
+      "tr": "Öğrenme Yaşantısı",
+      "en": "Learning Experience – Tyler",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yalnızca dersin içeriği veya öğretmenin yaptığı etkinlik değil; "
+        },
+        {
+          "type": "text",
+          "text": "“öğrenci ile öğrencinin etkilendiği çevredeki dış şartlar arasındaki aktif etkileşim”",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "dir (Tyler, 1949/1993)."
+        }
+      ],
+      "definitionText": "Yalnızca dersin içeriği veya öğretmenin yaptığı etkinlik değil; “öğrenci ile öğrencinin etkilendiği çevredeki dış şartlar arasındaki aktif etkileşim”dir (Tyler, 1949/1993).",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "Ö"
+    },
+    {
+      "id": "3.1-g-10",
+      "tr": "İş ve Görev Analizi",
+      "en": "Job & Task Analysis",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Özellikle mesleki ve teknik eğitim programlarında, bir işin öğretilebilecek temel bilme, yapma ve iş alışkanlığı elemanlarına sistematik olarak ayrıştırılmasıdır (Davies; Sezgin, 1994)."
+        }
+      ],
+      "definitionText": "Özellikle mesleki ve teknik eğitim programlarında, bir işin öğretilebilecek temel bilme, yapma ve iş alışkanlığı elemanlarına sistematik olarak ayrıştırılmasıdır (Davies; Sezgin, 1994).",
+      "unitId": "3.1",
+      "unitTitle": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+      "domainId": "3",
+      "letter": "İ"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Eğitim Programı vs. Öğretim Programı vs. Ders Programı",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsamları "
+        },
+        {
+          "type": "text",
+          "text": "genişten dara",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " doğru gider. "
+        },
+        {
+          "type": "text",
+          "text": "Eğitim programı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " bir kurumun okul içi ve dışı tüm planlı etkinliklerini (rehberlik, kulüpler, dersler dahil); "
+        },
+        {
+          "type": "text",
+          "text": "öğretim programı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " belirli bir alanın (örn. Matematik) tüm sınıflardaki yapısını; "
+        },
+        {
+          "type": "text",
+          "text": "ders programı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise tek bir sınıf ve ders saatindeki (örn. 5. sınıf Matematik) uygulama planını kapsar."
+        }
+      ],
+      "text": "Kapsamları genişten dara doğru gider. Eğitim programı bir kurumun okul içi ve dışı tüm planlı etkinliklerini (rehberlik, kulüpler, dersler dahil); öğretim programı belirli bir alanın (örn. Matematik) tüm sınıflardaki yapısını; ders programı ise tek bir sınıf ve ders saatindeki (örn. 5. sınıf Matematik) uygulama planını kapsar."
+    },
+    {
+      "label": "Tyler Modeli vs. Taba Modeli",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de benzer adımlar izler ancak "
+        },
+        {
+          "type": "text",
+          "text": "başlangıç noktası ve aktörü",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " farklıdır. "
+        },
+        {
+          "type": "text",
+          "text": "Tyler",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " yukarıdan aşağıya/tümdengelimci bir mantıkla önce 3 kaynaktan (öğrenci, toplum, konu) "
+        },
+        {
+          "type": "text",
+          "text": "aday amaçları",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " çıkarıp felsefe-psikoloji süzgecinden geçirir; "
+        },
+        {
+          "type": "text",
+          "text": "Taba",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ise aşağıdan yukarıya/tümevarımcı bir mantıkla "
+        },
+        {
+          "type": "text",
+          "text": "öğretmenleri (uygulayıcıları)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " sürece dahil eder ve doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "ihtiyaçların tespitiyle",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " başlar."
+        }
+      ],
+      "text": "İkisi de benzer adımlar izler ancak başlangıç noktası ve aktörü farklıdır. Tyler yukarıdan aşağıya/tümdengelimci bir mantıkla önce 3 kaynaktan (öğrenci, toplum, konu) aday amaçları çıkarıp felsefe-psikoloji süzgecinden geçirir; Taba ise aşağıdan yukarıya/tümevarımcı bir mantıkla öğretmenleri (uygulayıcıları) sürece dahil eder ve doğrudan ihtiyaçların tespitiyle başlar."
+    },
+    {
+      "label": "Doğrusal Modeller (Tyler) vs. Dairesel / Etkileşimli Modeller (Wheeler, Hunkins, Tanner & Tanner, Kerr)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Doğrusal modellerde değerlendirme en sondadır; dairesel modellerde ise değerlendirme ve dönüt-düzeltme her aşamada işler. Özellikle "
+        },
+        {
+          "type": "text",
+          "text": "Hunkins Modeli",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", program değerlendirmeyle bitmeyip "
+        },
+        {
+          "type": "text",
+          "text": "\"programın sürdürülmesi\"",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " safhasını eklemesiyle (programın zamanla \"yamalı bohçaya\" dönmesini önlemek için) ayrışır."
+        }
+      ],
+      "text": "Doğrusal modellerde değerlendirme en sondadır; dairesel modellerde ise değerlendirme ve dönüt-düzeltme her aşamada işler. Özellikle Hunkins Modeli, program değerlendirmeyle bitmeyip \"programın sürdürülmesi\" safhasını eklemesiyle (programın zamanla \"yamalı bohçaya\" dönmesini önlemek için) ayrışır."
+    },
+    {
+      "label": "Yazılı (Resmî) Program vs. Örtük Program",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yazılı program yetkili mercilerce onaylanmış açık kazanımlardır. Örtük program ise yazılı değildir ama öğrencinin okul kültürü, öğretmen tutumu, disiplin kuralları ve sınıf iklimi yoluyla edindiği değer, itaat, rekabet veya iş birliği gibi tutumları belirler ve çoğu zaman resmî programdan daha kalıcı etki bırakır."
+        }
+      ],
+      "text": "Yazılı program yetkili mercilerce onaylanmış açık kazanımlardır. Örtük program ise yazılı değildir ama öğrencinin okul kültürü, öğretmen tutumu, disiplin kuralları ve sınıf iklimi yoluyla edindiği değer, itaat, rekabet veya iş birliği gibi tutumları belirler ve çoğu zaman resmî programdan daha kalıcı etki bırakır."
+    },
+    {
+      "label": "Genel Eğitim Modelleri vs. Mesleki-Teknik / Yeterliğe Dayalı Modeller",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Genel eğitim modelleri (Tyler, Taba, Hunkins) öğrenci, toplum ve konu alanı dengesiyle hareket ederken; mesleki-teknik modeller (Davies, Sezgin, Mahiroğlu) doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "iş tanımı ve görev analizi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile başlar ve başarısını "
+        },
+        {
+          "type": "text",
+          "text": "iş piyasası uyumu ile mezun izleme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " üzerinden ölçer."
+        }
+      ],
+      "text": "Genel eğitim modelleri (Tyler, Taba, Hunkins) öğrenci, toplum ve konu alanı dengesiyle hareket ederken; mesleki-teknik modeller (Davies, Sezgin, Mahiroğlu) doğrudan iş tanımı ve görev analizi ile başlar ve başarısını iş piyasası uyumu ile mezun izleme üzerinden ölçer."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Resmî Program vs. Örtük Program Çelişkisi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir okulun resmî öğretim programında \"demokratik tartışma ve eleştirel düşünme\" kazanımı açıkça yer almasına rağmen, sınıfta farklı görüş bildiren öğrencilerin sözünün kesilmesi ve yalnızca ders kitabındaki cümleyi aynen tekrar edenlerin övülmesi, "
+        },
+        {
+          "type": "text",
+          "text": "örtük programın",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " resmî programla çelişerek itaat ve ezberi pekiştirdiğini gösterir."
+        }
+      ],
+      "text": "Bir okulun resmî öğretim programında \"demokratik tartışma ve eleştirel düşünme\" kazanımı açıkça yer almasına rağmen, sınıfta farklı görüş bildiren öğrencilerin sözünün kesilmesi ve yalnızca ders kitabındaki cümleyi aynen tekrar edenlerin övülmesi, örtük programın resmî programla çelişerek itaat ve ezberi pekiştirdiğini gösterir."
+    },
+    {
+      "label": "Senaryo 2 (Taba–Tyler Süzgeciyle Yeni Bir Ders Tasarlamak)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir eğitim fakültesi \"Yapay Zekâ Okuryazarlığı\" dersi geliştirmek istediğinde; önce öğrencilerden, toplumdan ve bilişim alanından aday hedefler toplar (Tyler kaynakları), bunları kurumun eğitim felsefesi ve öğrencilerin bilişsel hazırbulunuşluk düzeyinden geçirerek eler ("
+        },
+        {
+          "type": "text",
+          "text": "felsefe ve psikoloji süzgeci",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), ardından giriş–süreç–çıkış değerlendirmesiyle dersi uygular."
+        }
+      ],
+      "text": "Bir eğitim fakültesi \"Yapay Zekâ Okuryazarlığı\" dersi geliştirmek istediğinde; önce öğrencilerden, toplumdan ve bilişim alanından aday hedefler toplar (Tyler kaynakları), bunları kurumun eğitim felsefesi ve öğrencilerin bilişsel hazırbulunuşluk düzeyinden geçirerek eler (felsefe ve psikoloji süzgeci), ardından giriş–süreç–çıkış değerlendirmesiyle dersi uygular."
+    },
+    {
+      "label": "Senaryo 3 (Mesleki Eğitimde İş Analizi ve Mezun İzleme – Mahiroğlu / Sezgin)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir meslek yüksekokulu yazılım geliştirme programını güncellerken yalnızca akademisyen görüşüyle yetinmez; sektördeki güncel iş tanımlarını analiz eder (Davies/Sezgin) ve mezunların işyerindeki performansına ilişkin işveren geri bildirimlerini toplayarak ("
+        },
+        {
+          "type": "text",
+          "text": "Mahiroğlu mezun izleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") eksik kalan yeterlikler için program amaçlarına geri döner."
+        }
+      ],
+      "text": "Bir meslek yüksekokulu yazılım geliştirme programını güncellerken yalnızca akademisyen görüşüyle yetinmez; sektördeki güncel iş tanımlarını analiz eder (Davies/Sezgin) ve mezunların işyerindeki performansına ilişkin işveren geri bildirimlerini toplayarak (Mahiroğlu mezun izleme) eksik kalan yeterlikler için program amaçlarına geri döner."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Eğitimin Felsefi ve Sosyo-Politik Temelleri (Modül 1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tyler'daki "
+        },
+        {
+          "type": "text",
+          "text": "felsefe süzgeci",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", Hunkins'teki "
+        },
+        {
+          "type": "text",
+          "text": "kavramsallaştırma/yasallaştırma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve Tanner & Tanner'daki "
+        },
+        {
+          "type": "text",
+          "text": "merkezdeki felsefe",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " doğrudan Ünite 1.1'deki eğitim felsefelerine bağlanır. Örtük programın ideolojik ve toplumsal yeniden üretim işlevi ise Ünite 1.2'deki Althusser, Bourdieu ve Apple çözümlemelerinin program düzeyindeki karşılığıdır."
+        }
+      ],
+      "text": "Tyler'daki felsefe süzgeci, Hunkins'teki kavramsallaştırma/yasallaştırma ve Tanner & Tanner'daki merkezdeki felsefe doğrudan Ünite 1.1'deki eğitim felsefelerine bağlanır. Örtük programın ideolojik ve toplumsal yeniden üretim işlevi ise Ünite 1.2'deki Althusser, Bourdieu ve Apple çözümlemelerinin program düzeyindeki karşılığıdır.",
+      "linkedUnitIds": [
+        "1.1",
+        "1.2"
+      ]
+    },
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tyler'ın "
+        },
+        {
+          "type": "text",
+          "text": "psikoloji süzgeci",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve Taba'nın "
+        },
+        {
+          "type": "text",
+          "text": "içeriği öğrenci olgunluğuna göre düzenleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " basamağı doğrudan Piaget, Vygotsky ve Bilişsel Yük Kuramı'ndaki hazırbulunuşluk ve öğe etkileşimi ilkelerine dayanır."
+        }
+      ],
+      "text": "Tyler'ın psikoloji süzgeci ve Taba'nın içeriği öğrenci olgunluğuna göre düzenleme basamağı doğrudan Piaget, Vygotsky ve Bilişsel Yük Kuramı'ndaki hazırbulunuşluk ve öğe etkileşimi ilkelerine dayanır.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Öğretim Tasarımı (Modül 4)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yeterliğe Dayalı Program Geliştirme Modeli'nin 5 safhası ("
+        },
+        {
+          "type": "text",
+          "text": "Analiz, Tasarım, Geliştirme, Uygulama, Değerlendirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), öğretim tasarımı alanındaki "
+        },
+        {
+          "type": "text",
+          "text": "ADDIE",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " modeliyle birebir yapısal paralellik taşır."
+        }
+      ],
+      "text": "Yeterliğe Dayalı Program Geliştirme Modeli'nin 5 safhası (Analiz, Tasarım, Geliştirme, Uygulama, Değerlendirme), öğretim tasarımı alanındaki ADDIE modeliyle birebir yapısal paralellik taşır.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (Modül 5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Programın dördüncü öğesi olan değerlendirme (özellikle Taba–Tyler'daki "
+        },
+        {
+          "type": "text",
+          "text": "giriş–süreç–çıkış",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ayrımı), ölçme alanındaki "
+        },
+        {
+          "type": "text",
+          "text": "tanılayıcı, biçimlendirici ve düzey belirleyici",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " değerlendirme türleriyle doğrudan örtüşür."
+        }
+      ],
+      "text": "Programın dördüncü öğesi olan değerlendirme (özellikle Taba–Tyler'daki giriş–süreç–çıkış ayrımı), ölçme alanındaki tanılayıcı, biçimlendirici ve düzey belirleyici değerlendirme türleriyle doğrudan örtüşür.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan kaynaklar:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Program Geliştirme Modelleri Üzerine Bir İnceleme (Y. Erişen, 1998 – DergiPark)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimde Program Geliştirme (GOP)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimde Bloom Taksonomisi (Kent Üni.)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "BDMS302 Eğitimde Program Geliştirme (ÇÜ)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Öğretim İlke ve Yöntemleri (Asos)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan kaynaklar: Program Geliştirme Modelleri Üzerine Bir İnceleme (Y. Erişen, 1998 – DergiPark), Eğitimde Program Geliştirme (GOP), Eğitimde Bloom Taksonomisi (Kent Üni.), BDMS302 Eğitimde Program Geliştirme (ÇÜ), Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları, Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS), Öğretim İlke ve Yöntemleri (Asos)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Defterdeki GOP ve TEDÜ program geliştirme PDF'lerinin bazı slaytları görsel/şema ağırlıklı olduğu için Posner'ın 5'li program sınıflamasının alt detayları (ihmal edilen ve ekstra program) ile konu merkezli tasarım alt türleri (disiplin, geniş alan, korelasyon, süreç) özet düzeyde tutulmuş; metin olarak en zengin dayanak olan 13 program geliştirme modeli, örtük programın kuramsal boyutu ve ana tasarım yaklaşımları derinlemesine işlenmiştir. İhtiyaç analizi, Bloom taksonomileri ve içerik düzenleme yaklaşımları Ünite 3.2'de ele alınacaktır."
+        }
+      ],
+      "text": "Kapsam Notu: Defterdeki GOP ve TEDÜ program geliştirme PDF'lerinin bazı slaytları görsel/şema ağırlıklı olduğu için Posner'ın 5'li program sınıflamasının alt detayları (ihmal edilen ve ekstra program) ile konu merkezli tasarım alt türleri (disiplin, geniş alan, korelasyon, süreç) özet düzeyde tutulmuş; metin olarak en zengin dayanak olan 13 program geliştirme modeli, örtük programın kuramsal boyutu ve ana tasarım yaklaşımları derinlemesine işlenmiştir. İhtiyaç analizi, Bloom taksonomileri ve içerik düzenleme yaklaşımları Ünite 3.2'de ele alınacaktır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-3.1] Program Türleri, Temelleri ve Geliştirme Modelleri.docx",
+    "title": "Kâğıttan Sınıfa Eğitim Programı: Program Türleri, Temelleri ve Geliştirme Modelleri",
+    "wordCount": 1896,
+    "readingMinutes": 10,
+    "headingCount": 13,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-3-1-h-1",
+        "level": 2,
+        "text": "Kâğıt Üzerinde Kusursuz Bir Müfredat Sınıfta Neden Başkalaşır?"
+      },
+      {
+        "id": "lesson-3-1-h-2",
+        "level": 2,
+        "text": "Bir Programı Ayakta Tutan Beş Temel ve Tasarım Tercihleri"
+      },
+      {
+        "id": "lesson-3-1-h-3",
+        "level": 3,
+        "text": "Program Geliştirmenin Beş Kuramsal Dayanağı"
+      },
+      {
+        "id": "lesson-3-1-h-4",
+        "level": 3,
+        "text": "Tasarım Yaklaşımları: Bilgi mi, Öğrenci mi, Toplum mu?"
+      },
+      {
+        "id": "lesson-3-1-h-5",
+        "level": 2,
+        "text": "\"Dijital Okuryazarlık\" Programını Üç Farklı Mantıkla Tasarlamak"
+      },
+      {
+        "id": "lesson-3-1-h-6",
+        "level": 3,
+        "text": "Tyler ile Yukarıdan Aşağıya Rasyonel Tasarım"
+      },
+      {
+        "id": "lesson-3-1-h-7",
+        "level": 3,
+        "text": "Taba ile Öğretmenden Yukarıya Tümevarımcı Tasarım"
+      },
+      {
+        "id": "lesson-3-1-h-8",
+        "level": 3,
+        "text": "Wheeler ve Hunkins ile Dairesel ve Sürdürülebilir Tasarım"
+      },
+      {
+        "id": "lesson-3-1-h-9",
+        "level": 2,
+        "text": "Modellerin Hesaplaşması: Doğrusallık Eleştirisi ve Yeterlik Daralması"
+      },
+      {
+        "id": "lesson-3-1-h-10",
+        "level": 3,
+        "text": "Doğrusal Modellerin Eleştirisi ve Etkileşimli Alternatifler"
+      },
+      {
+        "id": "lesson-3-1-h-11",
+        "level": 3,
+        "text": "Yeterliğe Dayalı Modellerin Gücü ve Daralma Riski"
+      },
+      {
+        "id": "lesson-3-1-h-eval",
+        "level": 2,
+        "text": "Program Değerlendirme Modelleri"
+      },
+      {
+        "id": "lesson-3-1-h-review",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-1-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kâğıt Üzerinde Kusursuz Bir Müfredat Sınıfta Neden Başkalaşır?"
+          }
+        ],
+        "text": "Kâğıt Üzerinde Kusursuz Bir Müfredat Sınıfta Neden Başkalaşır?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kâğıt üzerinde “eleştirel düşünme” ve “demokratik tartışma” vaat eden bir müfredatı düşünün. Pazartesi sabahı öğretmen süreyi yetiştirme kaygısıyla tartışmayı atlayıp sınav tanımlarını tahtaya yazar; aykırı soru soran öğrenci susturulur, kitaptakini aynen tekrar eden ödüllendirilir. "
+          },
+          {
+            "type": "text",
+            "text": "Kusursuz görünen program sınıf kapısında neden başkalaşır?",
+            "italic": true
+          }
+        ],
+        "text": "Kâğıt üzerinde “eleştirel düşünme” ve “demokratik tartışma” vaat eden bir müfredatı düşünün. Pazartesi sabahı öğretmen süreyi yetiştirme kaygısıyla tartışmayı atlayıp sınav tanımlarını tahtaya yazar; aykırı soru soran öğrenci susturulur, kitaptakini aynen tekrar eden ödüllendirilir. Kusursuz görünen program sınıf kapısında neden başkalaşır?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Önce ölçekleri ayıralım: "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim programı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (okul içi–dışı tüm planlı yaşantılar), "
+          },
+          {
+            "type": "text",
+            "text": "öğretim programı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (belirli bir ders alanının tüm sınıflardaki yapısı) ve "
+          },
+          {
+            "type": "text",
+            "text": "ders programı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (tek sınıf ve ders saatindeki plan). Her ölçek dört dinamik öğeden oluşur: "
+          },
+          {
+            "type": "text",
+            "text": "hedef, içerik, öğrenme-öğretme süreci ve değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; belirleyici başlangıç noktası "
+          },
+          {
+            "type": "text",
+            "text": "hedeflerdir",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Önce ölçekleri ayıralım: Eğitim programı (okul içi–dışı tüm planlı yaşantılar), öğretim programı (belirli bir ders alanının tüm sınıflardaki yapısı) ve ders programı (tek sınıf ve ders saatindeki plan). Her ölçek dört dinamik öğeden oluşur: hedef, içerik, öğrenme-öğretme süreci ve değerlendirme; belirleyici başlangıç noktası hedeflerdir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "George Posner (1992)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", okulda tek bir belge değil, eşzamanlı işleyen "
+          },
+          {
+            "type": "text",
+            "text": "beş program türü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bulunduğunu gösterir:"
+          }
+        ],
+        "text": "George Posner (1992), okulda tek bir belge değil, eşzamanlı işleyen beş program türü bulunduğunu gösterir:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Resmî (Yazılı) Program: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yetkili kurumca yayımlanan formal kazanım metinleridir."
+              }
+            ],
+            "text": "Resmî (Yazılı) Program: Yetkili kurumca yayımlanan formal kazanım metinleridir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İşlevsel (Uygulamadaki) Program: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretmenin sınıfta gerçekten işlediği ve ölçtüğü kısımdır."
+              }
+            ],
+            "text": "İşlevsel (Uygulamadaki) Program: Öğretmenin sınıfta gerçekten işlediği ve ölçtüğü kısımdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İhmal Edilen Program: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bilinçli ya da bilinçsiz dışarıda bırakılan konu ve becerilerdir (Eisner, 1979)."
+              }
+            ],
+            "text": "İhmal Edilen Program: Bilinçli ya da bilinçsiz dışarıda bırakılan konu ve becerilerdir (Eisner, 1979).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ekstra (Destekleyici) Program: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ders saatleri dışındaki planlı kulüp, spor ve kültür etkinlikleridir."
+              }
+            ],
+            "text": "Ekstra (Destekleyici) Program: Ders saatleri dışındaki planlı kulüp, spor ve kültür etkinlikleridir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örtük (Gizil) Program: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yazılı olmayan iklim, disiplin ve öğretmen tutumuyla kendiliğinden aktarılan değer, itaat ve uyum öğrenmeleridir (Jackson, 1968; Vallance, 1973/1983; Apple & Christian-Smith, 1991)."
+              }
+            ],
+            "text": "Örtük (Gizil) Program: Yazılı olmayan iklim, disiplin ve öğretmen tutumuyla kendiliğinden aktarılan değer, itaat ve uyum öğrenmeleridir (Jackson, 1968; Vallance, 1973/1983; Apple & Christian-Smith, 1991).",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-1-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir Programı Ayakta Tutan Beş Temel ve Tasarım Tercihleri"
+          }
+        ],
+        "text": "Bir Programı Ayakta Tutan Beş Temel ve Tasarım Tercihleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir programın yalnızca kâğıt üzerinde kalmayıp gerçek bir gereksinime yanıt verebilmesi için "
+          },
+          {
+            "type": "text",
+            "text": "program geliştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sürecinin dinamik bir bütün olarak işletilmesi gerekir. Yavuz Erişen'in tanımladığı şekliyle program geliştirme, eğitim programının amaç, içerik, öğrenme-öğretme süreci ve değerlendirme öğeleri arasındaki dinamik ilişkiler bütünüdür; Fatma Varış'ın yaklaşımıyla da yeni bir gereksinimi karşılamak veya mevcut uygulamaların yetersizliğini gidermek amacıyla teorik esasları ve uygulamalı faaliyetleri operasyonel biçimde bütünleştirir. Bu bütünü inşa ederken program geliştiriciler beş ana kuramsal temele yaslanmak zorundadır."
+          }
+        ],
+        "text": "Bir programın yalnızca kâğıt üzerinde kalmayıp gerçek bir gereksinime yanıt verebilmesi için program geliştirme sürecinin dinamik bir bütün olarak işletilmesi gerekir. Yavuz Erişen'in tanımladığı şekliyle program geliştirme, eğitim programının amaç, içerik, öğrenme-öğretme süreci ve değerlendirme öğeleri arasındaki dinamik ilişkiler bütünüdür; Fatma Varış'ın yaklaşımıyla da yeni bir gereksinimi karşılamak veya mevcut uygulamaların yetersizliğini gidermek amacıyla teorik esasları ve uygulamalı faaliyetleri operasyonel biçimde bütünleştirir. Bu bütünü inşa ederken program geliştiriciler beş ana kuramsal temele yaslanmak zorundadır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-1-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Geliştirmenin Beş Kuramsal Dayanağı"
+          }
+        ],
+        "text": "Program Geliştirmenin Beş Kuramsal Dayanağı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İlk dayanak olan "
+          },
+          {
+            "type": "text",
+            "text": "felsefi temel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", programın en başında \"Nasıl bir insan ve nasıl bir toplum istiyoruz?\" sorusunu yanıtlayarak aday hedefleri süzen bir değer filtresi görevi görür. İkinci dayanak "
+          },
+          {
+            "type": "text",
+            "text": "psikolojik temel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir; seçilen hedeflerin öğrencinin gelişim düzeyine, hazırbulunuşluğuna ve öğrenme kuramlarının ortaya koyduğu zihinsel süreçlere uygun olup olmadığını denetler. Üçüncü dayanak olan "
+          },
+          {
+            "type": "text",
+            "text": "toplumsal (sosyolojik) temel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", toplumun kültürel değerlerini, beklentilerini ve mevcut siyasal-ideolojik dinamikleri programa taşır; Sönmez'in ve Gutek'in belirttiği gibi okul, yurttaşa devletin ve toplumun değerlerini kazandıran bir kurum olarak işlev görür. Dördüncü dayanak "
+          },
+          {
+            "type": "text",
+            "text": "tarihî temel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", geçmişte uygulanan programların başarılarından ve başarısızlıklarından süzülen birikimi bugünkü kararlara katar. Beşinci dayanak ise "
+          },
+          {
+            "type": "text",
+            "text": "ekonomik temel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir; toplumun ve iş piyasasının ihtiyaç duyduğu nitelikli işgücünü, beşerî sermayeyi ve kalkınma hedeflerini program tasarımına yansıtır."
+          }
+        ],
+        "text": "İlk dayanak olan felsefi temel, programın en başında \"Nasıl bir insan ve nasıl bir toplum istiyoruz?\" sorusunu yanıtlayarak aday hedefleri süzen bir değer filtresi görevi görür. İkinci dayanak psikolojik temeldir; seçilen hedeflerin öğrencinin gelişim düzeyine, hazırbulunuşluğuna ve öğrenme kuramlarının ortaya koyduğu zihinsel süreçlere uygun olup olmadığını denetler. Üçüncü dayanak olan toplumsal (sosyolojik) temel, toplumun kültürel değerlerini, beklentilerini ve mevcut siyasal-ideolojik dinamikleri programa taşır; Sönmez'in ve Gutek'in belirttiği gibi okul, yurttaşa devletin ve toplumun değerlerini kazandıran bir kurum olarak işlev görür. Dördüncü dayanak tarihî temel, geçmişte uygulanan programların başarılarından ve başarısızlıklarından süzülen birikimi bugünkü kararlara katar. Beşinci dayanak ise ekonomik temeldir; toplumun ve iş piyasasının ihtiyaç duyduğu nitelikli işgücünü, beşerî sermayeyi ve kalkınma hedeflerini program tasarımına yansıtır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-1-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tasarım Yaklaşımları: Bilgi mi, Öğrenci mi, Toplum mu?"
+          }
+        ],
+        "text": "Tasarım Yaklaşımları: Bilgi mi, Öğrenci mi, Toplum mu?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu beş temel üzerine kurulan programlar, merkeze neyi aldıklarına göre üç ana "
+          },
+          {
+            "type": "text",
+            "text": "tasarım yaklaşımına",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ayrılır:"
+          }
+        ],
+        "text": "Bu beş temel üzerine kurulan programlar, merkeze neyi aldıklarına göre üç ana tasarım yaklaşımına ayrılır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Konu Merkezli Tasarımlar (",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Subject-Centered",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bilginin mantıksal yapısını ve akademik disiplinlerin düzenli aktarımını esas alır. Alt türleri: "
+              },
+              {
+                "type": "text",
+                "text": "konu, disiplin, geniş alan, korelasyon (ilişkili)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "süreç",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " tasarımlarıdır."
+              }
+            ],
+            "text": "Konu Merkezli Tasarımlar (Subject-Centered): Bilginin mantıksal yapısını ve akademik disiplinlerin düzenli aktarımını esas alır. Alt türleri: konu, disiplin, geniş alan, korelasyon (ilişkili) ve süreç tasarımlarıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğrenen (Etkinlik) Merkezli Tasarımlar (",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Learner-Centered",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin ilgi, ihtiyaç ve yeteneklerini merkeze alır; “kişi yaşadığını öğrenir” ilkesiyle yaparak-yaşayarak öğrenmeyi savunur. Yaşantı merkezli kurguda içerik anlık esnetilebilir."
+              }
+            ],
+            "text": "Öğrenen (Etkinlik) Merkezli Tasarımlar (Learner-Centered): Öğrencinin ilgi, ihtiyaç ve yeteneklerini merkeze alır; “kişi yaşadığını öğrenir” ilkesiyle yaparak-yaşayarak öğrenmeyi savunur. Yaşantı merkezli kurguda içerik anlık esnetilebilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sorun Merkezli Tasarımlar (",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Problem-Centered",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Odağı toplumun gerçek yaşam sorunlarına ve toplumsal kalkınmaya taşır; örneğin trafik kurallarını gerçek trafik ortamında uygulamalı öğretir."
+              }
+            ],
+            "text": "Sorun Merkezli Tasarımlar (Problem-Centered): Odağı toplumun gerçek yaşam sorunlarına ve toplumsal kalkınmaya taşır; örneğin trafik kurallarını gerçek trafik ortamında uygulamalı öğretir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-1-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Dijital Okuryazarlık\" Programını Üç Farklı Mantıkla Tasarlamak"
+          }
+        ],
+        "text": "\"Dijital Okuryazarlık\" Programını Üç Farklı Mantıkla Tasarlamak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir program geliştirme modeli, belirli eğitim felsefeleri ve yaklaşımlardan hareketle programın hangi aşamalarla ve hangi iç ilişkilerle tasarlanacağını gösteren şematik bir temsildir. Soyut aşama isimlerini ezberlemek yerine, okullara yeni eklenecek bir "
+          },
+          {
+            "type": "text",
+            "text": "\"Dijital Okuryazarlık\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " programını üç büyük modelin mantığıyla sıfırdan tasarlamak, her modelin karar mekanizmasını ve sınıfa yansımasını somut biçimde görmemizi sağlar."
+          }
+        ],
+        "text": "Bir program geliştirme modeli, belirli eğitim felsefeleri ve yaklaşımlardan hareketle programın hangi aşamalarla ve hangi iç ilişkilerle tasarlanacağını gösteren şematik bir temsildir. Soyut aşama isimlerini ezberlemek yerine, okullara yeni eklenecek bir \"Dijital Okuryazarlık\" programını üç büyük modelin mantığıyla sıfırdan tasarlamak, her modelin karar mekanizmasını ve sınıfa yansımasını somut biçimde görmemizi sağlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-1-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tyler ile Yukarıdan Aşağıya Rasyonel Tasarım"
+          }
+        ],
+        "text": "Tyler ile Yukarıdan Aşağıya Rasyonel Tasarım"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Günümüzde bilinen neredeyse tüm program geliştirme modellerinin etrafında şekillendiği Ralph Tyler (1949) modeli, süreci dört temel soruyla çerçeveler: Okul hangi eğitimsel amaçları gerçekleştirmek istiyor, bu amaçlar için hangi eğitim yaşantıları kazandırılmalı, bu yaşantılar nasıl etkili düzenlenmeli ve amaçlara ne ölçüde ulaşıldığı nasıl değerlendirilmelidir?"
+          }
+        ],
+        "text": "Günümüzde bilinen neredeyse tüm program geliştirme modellerinin etrafında şekillendiği Ralph Tyler (1949) modeli, süreci dört temel soruyla çerçeveler: Okul hangi eğitimsel amaçları gerçekleştirmek istiyor, bu amaçlar için hangi eğitim yaşantıları kazandırılmalı, bu yaşantılar nasıl etkili düzenlenmeli ve amaçlara ne ölçüde ulaşıldığı nasıl değerlendirilmelidir?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "“Dijital Okuryazarlık” programını Tyler mantığıyla tasarlayan bir komisyon, işe üç amaç kaynağından —"
+          },
+          {
+            "type": "text",
+            "text": "öğrenci, toplum ve konu alanı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "— aday hedefler toplayarak başlar. Bu hedefler doğrudan programa girmez; önce "
+          },
+          {
+            "type": "text",
+            "text": "felsefe ve psikoloji süzgeçlerinden",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geçirilir. Eleştirel yurttaşlık felsefesi dar teknik hedefleri elerken, psikoloji süzgeci ilkokul düzeyine uygun olmayan karmaşık algoritma hedeflerini ayıklar."
+          }
+        ],
+        "text": "“Dijital Okuryazarlık” programını Tyler mantığıyla tasarlayan bir komisyon, işe üç amaç kaynağından —öğrenci, toplum ve konu alanı— aday hedefler toplayarak başlar. Bu hedefler doğrudan programa girmez; önce felsefe ve psikoloji süzgeçlerinden geçirilir. Eleştirel yurttaşlık felsefesi dar teknik hedefleri elerken, psikoloji süzgeci ilkokul düzeyine uygun olmayan karmaşık algoritma hedeflerini ayıklar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kesinleşen amaçların ardından öğrenme yaşantıları seçilir ve düzenlenir. Tyler’a göre "
+          },
+          {
+            "type": "text",
+            "text": "öğrenme yaşantısı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " içerik ya da anlatım değil, "
+          },
+          {
+            "type": "text",
+            "text": "“öğrenci ile çevresindeki dış şartlar arasındaki aktif etkileşim”",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "dir. Son aşamada objektif araçlarla amaçlara ulaşma düzeyi ölçülür ve süreç kapatılır."
+          }
+        ],
+        "text": "Kesinleşen amaçların ardından öğrenme yaşantıları seçilir ve düzenlenir. Tyler’a göre öğrenme yaşantısı içerik ya da anlatım değil, “öğrenci ile çevresindeki dış şartlar arasındaki aktif etkileşim”dir. Son aşamada objektif araçlarla amaçlara ulaşma düzeyi ölçülür ve süreç kapatılır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-1-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Taba ile Öğretmenden Yukarıya Tümevarımcı Tasarım"
+          }
+        ],
+        "text": "Taba ile Öğretmenden Yukarıya Tümevarımcı Tasarım"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hilda Taba (1962), Tyler'ın adımlarına benzer bir mantık izlese de karar yetkisinin yönünü kökten tersine çevirir. Taba'ya göre program, yukarıdaki uzmanlar tarafından yazılıp öğretmene teslim edilmemeli; bizzat "
+          },
+          {
+            "type": "text",
+            "text": "uygulayıcılar, yani öğretmenler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tarafından tümevarımcı bir süreçle geliştirilmelidir."
+          }
+        ],
+        "text": "Hilda Taba (1962), Tyler'ın adımlarına benzer bir mantık izlese de karar yetkisinin yönünü kökten tersine çevirir. Taba'ya göre program, yukarıdaki uzmanlar tarafından yazılıp öğretmene teslim edilmemeli; bizzat uygulayıcılar, yani öğretmenler tarafından tümevarımcı bir süreçle geliştirilmelidir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı \"Dijital Okuryazarlık\" programı Taba'nın yedi safhasıyla ele alındığında ilk adım doğrudan sınıf öğretmenlerinin öğrencilerin somut ihtiyaçlarını tespit etmesiyle başlar. Öğretmenler, sınıflarındaki öğrencilerin dijital güvenlik ve bilgi doğrulama ihtiyaçlarını gözlemleyip ikinci safhada okulun genel amaçlarından somut öğrenci davranışlarına inen hedefleri yazarlar. Üçüncü safhada Taba'nın özgün uyarısı devreye girer: İçerik yalnızca amaçlara göre seçilmekle kalmaz, seçilen içeriğin bilimsel "
+          },
+          {
+            "type": "text",
+            "text": "geçerlik ve anlamlılığı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " da bizzat kontrol edilir. Dördüncü safhada öğretmenler, seçilen dijital okuryazarlık içeriğini kendi öğrencilerinin olgunluk düzeyine, akademik başarısına ve ilgilerine göre sıralar. Beşinci safhada içeriğin öğrenciyle etkileşime gireceği öğretim metotları, altıncı safhada ise bu metotlara uygun somut öğrenme etkinlikleri düzenlenir. Yedinci safhada ise hem öğretmenlerin hem de öğrencilerin dikkate aldığı bir değerlendirmeyle amaçların ne oranda gerçekleştiği saptanır. Görüldüğü gibi Tyler'da merkezde uzman komisyon ve süzgeçler varken, Taba'da tasarımcı da uygulayıcı da sınıftaki öğretmendir."
+          }
+        ],
+        "text": "Aynı \"Dijital Okuryazarlık\" programı Taba'nın yedi safhasıyla ele alındığında ilk adım doğrudan sınıf öğretmenlerinin öğrencilerin somut ihtiyaçlarını tespit etmesiyle başlar. Öğretmenler, sınıflarındaki öğrencilerin dijital güvenlik ve bilgi doğrulama ihtiyaçlarını gözlemleyip ikinci safhada okulun genel amaçlarından somut öğrenci davranışlarına inen hedefleri yazarlar. Üçüncü safhada Taba'nın özgün uyarısı devreye girer: İçerik yalnızca amaçlara göre seçilmekle kalmaz, seçilen içeriğin bilimsel geçerlik ve anlamlılığı da bizzat kontrol edilir. Dördüncü safhada öğretmenler, seçilen dijital okuryazarlık içeriğini kendi öğrencilerinin olgunluk düzeyine, akademik başarısına ve ilgilerine göre sıralar. Beşinci safhada içeriğin öğrenciyle etkileşime gireceği öğretim metotları, altıncı safhada ise bu metotlara uygun somut öğrenme etkinlikleri düzenlenir. Yedinci safhada ise hem öğretmenlerin hem de öğrencilerin dikkate aldığı bir değerlendirmeyle amaçların ne oranda gerçekleştiği saptanır. Görüldüğü gibi Tyler'da merkezde uzman komisyon ve süzgeçler varken, Taba'da tasarımcı da uygulayıcı da sınıftaki öğretmendir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-1-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Wheeler ve Hunkins ile Dairesel ve Sürdürülebilir Tasarım"
+          }
+        ],
+        "text": "Wheeler ve Hunkins ile Dairesel ve Sürdürülebilir Tasarım"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tyler ve Taba modelleri adım adım ilerleyen bir çizgi izlerken, D. K. Wheeler (1967) ve Francis Hunkins (1980) program geliştirmenin tek yönlü bir hat olamayacağını savunarak süreci "
+          },
+          {
+            "type": "text",
+            "text": "dairesel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bir yapıya taşır."
+          }
+        ],
+        "text": "Tyler ve Taba modelleri adım adım ilerleyen bir çizgi izlerken, D. K. Wheeler (1967) ve Francis Hunkins (1980) program geliştirmenin tek yönlü bir hat olamayacağını savunarak süreci dairesel bir yapıya taşır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Wheeler, Tyler'ın dört sorusunu ve mantığını korur ancak değerlendirmeyi en sonda bekleyen bir yargıç olmaktan çıkarıp tüm aşamalarla etkileşimli beş adımlı bir döngüye yerleştirir. \"Dijital Okuryazarlık\" programı Wheeler'a göre tasarlandığında önce uzak, genel ve özel amaçlar belirlenir; ardından öğrenme yaşantıları ve içerik seçilir, düzenlenir ve her adım sürekli değerlendirme döngüsüyle birbirini besler."
+          }
+        ],
+        "text": "Wheeler, Tyler'ın dört sorusunu ve mantığını korur ancak değerlendirmeyi en sonda bekleyen bir yargıç olmaktan çıkarıp tüm aşamalarla etkileşimli beş adımlı bir döngüye yerleştirir. \"Dijital Okuryazarlık\" programı Wheeler'a göre tasarlandığında önce uzak, genel ve özel amaçlar belirlenir; ardından öğrenme yaşantıları ve içerik seçilir, düzenlenir ve her adım sürekli değerlendirme döngüsüyle birbirini besler."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Francis Hunkins ise bu daireselliği daha da ileri taşır ve \"Dijital Okuryazarlık\" tasarımına iki belirleyici halka ekler. İlk aşama olan "
+          },
+          {
+            "type": "text",
+            "text": "kavramsallaştırma ve yasallaştırma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " safhasında ekip doğrudan felsefi soruları masaya yatırarak programın meşruiyet ve değer zeminini sorgular; ardından program tanısı, içerik seçimi, yaşantı seçimi, uygulama ve değerlendirme gelir. Hunkins'in en çarpıcı farkı dönüt-düzeltme mekanizmasının her aşamada çalışmasıdır: İçerik seçiminde seçilen bir dijital aracın öğrencilere uygun olmadığı fark edildiğinde süreç sona kadar bekletilmez; hemen bir önceki tanı aşamasına ya da en başa dönülüp düzeltme yapılır. Üstelik Hunkins modelinde süreç değerlendirmeyle de bitmez; en sona "
+          },
+          {
+            "type": "text",
+            "text": "programın sürdürülmesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " safhası eklenir. Çünkü Hunkins'e göre sürekli güncellenip sürdürülmeyen bir program, hızla değişen dijital dünya karşısında birkaç yıl içinde ya ortadan kalkar ya da birbiriyle uyumsuz eklemelerden oluşan bir \"yamalı bohça\" hâlini alır."
+          }
+        ],
+        "text": "Francis Hunkins ise bu daireselliği daha da ileri taşır ve \"Dijital Okuryazarlık\" tasarımına iki belirleyici halka ekler. İlk aşama olan kavramsallaştırma ve yasallaştırma safhasında ekip doğrudan felsefi soruları masaya yatırarak programın meşruiyet ve değer zeminini sorgular; ardından program tanısı, içerik seçimi, yaşantı seçimi, uygulama ve değerlendirme gelir. Hunkins'in en çarpıcı farkı dönüt-düzeltme mekanizmasının her aşamada çalışmasıdır: İçerik seçiminde seçilen bir dijital aracın öğrencilere uygun olmadığı fark edildiğinde süreç sona kadar bekletilmez; hemen bir önceki tanı aşamasına ya da en başa dönülüp düzeltme yapılır. Üstelik Hunkins modelinde süreç değerlendirmeyle de bitmez; en sona programın sürdürülmesi safhası eklenir. Çünkü Hunkins'e göre sürekli güncellenip sürdürülmeyen bir program, hızla değişen dijital dünya karşısında birkaç yıl içinde ya ortadan kalkar ya da birbiriyle uyumsuz eklemelerden oluşan bir \"yamalı bohça\" hâlini alır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-1-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Modellerin Hesaplaşması: Doğrusallık Eleştirisi ve Yeterlik Daralması"
+          }
+        ],
+        "text": "Modellerin Hesaplaşması: Doğrusallık Eleştirisi ve Yeterlik Daralması"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program geliştirme literatürüne bakıldığında, bu modellerin birbirine yönelttiği eleştiriler aslında eğitimin doğasına dair iki büyük gerilimi açığa çıkarır: Süreç esnekliği gerilimi ve insan yetiştirme vizyonunun daralma riski."
+          }
+        ],
+        "text": "Program geliştirme literatürüne bakıldığında, bu modellerin birbirine yönelttiği eleştiriler aslında eğitimin doğasına dair iki büyük gerilimi açığa çıkarır: Süreç esnekliği gerilimi ve insan yetiştirme vizyonunun daralma riski."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-1-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Doğrusal Modellerin Eleştirisi ve Etkileşimli Alternatifler"
+          }
+        ],
+        "text": "Doğrusal Modellerin Eleştirisi ve Etkileşimli Alternatifler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tyler modeli alanın kurucu iskeleti olsa da, değerlendirmeyi yalnızca sürecin en sonuna koyması ve öğeler arasındaki ilişkiyi tek yönlü, doğrusal bir hat olarak kurgulaması nedeniyle ciddi biçimde eleştirilmiştir. Gerçek sınıf yaşamında amaçlar sabit kalıp diğer öğeleri tek taraflı biçimde belirlemez. Tanner ve Tanner'ın vurguladığı gibi amaçlar başlangıç noktası olsa da program süreci içinde konulardan, yöntemlerden ve değerlendirme bulgularından etkilenerek yeniden şekillenir; bu nedenle öğeler arasındaki ilişki karşılıklı olmalı ve bu ağın tam merkezinde "
+          },
+          {
+            "type": "text",
+            "text": "felsefe",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yer almalıdır. İngiltere'deki ilk girişimlerden John Kerr (1968) de amaçlar, bilgi, değerlendirme ve okuldaki öğrenme yaşantıları arasındaki karşılıklı etkileşime dikkat çekerek herhangi bir öğeden başlanabileceğini savunur ve özellikle \"bilgi\" safhasında alan bilgisinin sürekli güncellenerek araştırma ile uygulama arasındaki boşluğun kapatılmasını şart koşar."
+          }
+        ],
+        "text": "Tyler modeli alanın kurucu iskeleti olsa da, değerlendirmeyi yalnızca sürecin en sonuna koyması ve öğeler arasındaki ilişkiyi tek yönlü, doğrusal bir hat olarak kurgulaması nedeniyle ciddi biçimde eleştirilmiştir. Gerçek sınıf yaşamında amaçlar sabit kalıp diğer öğeleri tek taraflı biçimde belirlemez. Tanner ve Tanner'ın vurguladığı gibi amaçlar başlangıç noktası olsa da program süreci içinde konulardan, yöntemlerden ve değerlendirme bulgularından etkilenerek yeniden şekillenir; bu nedenle öğeler arasındaki ilişki karşılıklı olmalı ve bu ağın tam merkezinde felsefe yer almalıdır. İngiltere'deki ilk girişimlerden John Kerr (1968) de amaçlar, bilgi, değerlendirme ve okuldaki öğrenme yaşantıları arasındaki karşılıklı etkileşime dikkat çekerek herhangi bir öğeden başlanabileceğini savunur ve özellikle \"bilgi\" safhasında alan bilgisinin sürekli güncellenerek araştırma ile uygulama arasındaki boşluğun kapatılmasını şart koşar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Saylor, Alexander ve Lewis (1981) ",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "genel ve özel amaçları dört program alanıyla (bireysel gelişme, insan ilişkileri, öğrenme becerileri, uzmanlaşma) ilişkilendirip dönütü değerlendirmenin parçası kılsa da bu dört alanın her okul bağlamını tek başına kapsamayabileceğini belirtir. "
+          },
+          {
+            "type": "text",
+            "text": "Miller ve Seller (1985) ",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "ise yöneltme safhasında felsefe, psikoloji ve toplumu merkeze alıp doğrudan yaşantılara ve metotlara geçer; ancak içerik boyutuna ayrı başlık açmaması eleştirilir."
+          }
+        ],
+        "text": "Saylor, Alexander ve Lewis (1981) genel ve özel amaçları dört program alanıyla (bireysel gelişme, insan ilişkileri, öğrenme becerileri, uzmanlaşma) ilişkilendirip dönütü değerlendirmenin parçası kılsa da bu dört alanın her okul bağlamını tek başına kapsamayabileceğini belirtir. Miller ve Seller (1985) ise yöneltme safhasında felsefe, psikoloji ve toplumu merkeze alıp doğrudan yaşantılara ve metotlara geçer; ancak içerik boyutuna ayrı başlık açmaması eleştirilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Taba’nın öğretmeni merkeze alan yaklaşımı demokratik bulunsa da öğretmenlerin teknik tasarım kapasitesi ve iş yükü açısından eleştirilmiştir. Türkiye’deki program uzmanlarının en çok etkilendiği "
+          },
+          {
+            "type": "text",
+            "text": "Taba–Tyler (Rasyonel Planlama; Türkiye'de Demirel, 1994)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sentezi ise süreçte pekiştireç, ipucu, dönüt-düzeltme, katılım ve hazırbulunuşluğu dikkate alır; değerlendirmeyi "
+          },
+          {
+            "type": "text",
+            "text": "giriş–süreç–çıkış",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bütünlüğüne yayar."
+          }
+        ],
+        "text": "Taba’nın öğretmeni merkeze alan yaklaşımı demokratik bulunsa da öğretmenlerin teknik tasarım kapasitesi ve iş yükü açısından eleştirilmiştir. Türkiye’deki program uzmanlarının en çok etkilendiği Taba–Tyler (Rasyonel Planlama; Türkiye'de Demirel, 1994) sentezi ise süreçte pekiştireç, ipucu, dönüt-düzeltme, katılım ve hazırbulunuşluğu dikkate alır; değerlendirmeyi giriş–süreç–çıkış bütünlüğüne yayar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Buna ek olarak "
+          },
+          {
+            "type": "text",
+            "text": "Peter Oliva (1982/1992)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geliştirdiği "
+          },
+          {
+            "type": "text",
+            "text": "12 bileşenli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tümdengelimci ve döngüsel modelde, "
+          },
+          {
+            "type": "text",
+            "text": "program alt modeli",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (1–4 ve 12. bileşenler: temeller, ihtiyaç analizi, amaçlar, program değerlendirmesi) ile "
+          },
+          {
+            "type": "text",
+            "text": "öğretim alt modelini",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (5–11. bileşenler: tasarım, hedefler, strateji, ön ölçme seçimi, uygulama, öğretim değerlendirmesi) sürekli geri beslemeyle bütünleştirir."
+          }
+        ],
+        "text": "Buna ek olarak Peter Oliva (1982/1992) geliştirdiği 12 bileşenli tümdengelimci ve döngüsel modelde, program alt modeli (1–4 ve 12. bileşenler: temeller, ihtiyaç analizi, amaçlar, program değerlendirmesi) ile öğretim alt modelini (5–11. bileşenler: tasarım, hedefler, strateji, ön ölçme seçimi, uygulama, öğretim değerlendirmesi) sürekli geri beslemeyle bütünleştirir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-1-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yeterliğe Dayalı Modellerin Gücü ve Daralma Riski"
+          }
+        ],
+        "text": "Yeterliğe Dayalı Modellerin Gücü ve Daralma Riski"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Genel eğitim modellerinden mesleki ve teknik eğitim alanına geçildiğinde tasarım mantığı kökten değişir. Davies, Popham ve arkadaşları ile Türkiye'de Sezgin ve Mahiroğlu tarafından temsil edilen "
+          },
+          {
+            "type": "text",
+            "text": "yeterliğe dayalı ve mesleki-teknik modeller",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bütün öğeleri birbirine bağlı olarak çalışan sistem yaklaşımını (girdi, süreç, çıktı ve geri besleme) temel alır; analiz, tasarım, geliştirme, uygulama ve değerlendirme safhalarıyla işleyen yapıyı doğrudan "
+          },
+          {
+            "type": "text",
+            "text": "iş tanımı ve iş/görev analizi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile başlatır. Bir mesleğin öğretilebilecek temel bilme, yapma ve iş alışkanlığı elemanlarına ayrıştırılması, özellikle Sezgin'in modelinde değerlendirmenin daha öğretim düzenlenmeden planlanması ve Mahiroğlu'nun modelinde iş hayatı görüşleri ile mezunların izlenmesinin sisteme geri besleme olarak bağlanması, eğitime yüksek bir işlevsellik ve piyasa uyumu kazandırır."
+          }
+        ],
+        "text": "Genel eğitim modellerinden mesleki ve teknik eğitim alanına geçildiğinde tasarım mantığı kökten değişir. Davies, Popham ve arkadaşları ile Türkiye'de Sezgin ve Mahiroğlu tarafından temsil edilen yeterliğe dayalı ve mesleki-teknik modeller, bütün öğeleri birbirine bağlı olarak çalışan sistem yaklaşımını (girdi, süreç, çıktı ve geri besleme) temel alır; analiz, tasarım, geliştirme, uygulama ve değerlendirme safhalarıyla işleyen yapıyı doğrudan iş tanımı ve iş/görev analizi ile başlatır. Bir mesleğin öğretilebilecek temel bilme, yapma ve iş alışkanlığı elemanlarına ayrıştırılması, özellikle Sezgin'in modelinde değerlendirmenin daha öğretim düzenlenmeden planlanması ve Mahiroğlu'nun modelinde iş hayatı görüşleri ile mezunların izlenmesinin sisteme geri besleme olarak bağlanması, eğitime yüksek bir işlevsellik ve piyasa uyumu kazandırır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ne var ki bu yüksek teknik verimlilik iki ciddi riski beraberinde getirir. İlki "
+          },
+          {
+            "type": "text",
+            "text": "yöntemsel kırılganlıktır",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ": Davies ve Sezgin modellerinde tüm amaç, içerik ve ölçütler iş analizine dayandığından, başlangıç analizindeki en küçük eksiklik tüm sistemi bozar."
+          }
+        ],
+        "text": "Ne var ki bu yüksek teknik verimlilik iki ciddi riski beraberinde getirir. İlki yöntemsel kırılganlıktır: Davies ve Sezgin modellerinde tüm amaç, içerik ve ölçütler iş analizine dayandığından, başlangıç analizindeki en küçük eksiklik tüm sistemi bozar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkincisi "
+          },
+          {
+            "type": "text",
+            "text": "pedagojik daralma riskidir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Program yalnızca iş piyasasının dar teknik görevlerine kilitlendiğinde genel kültür, eleştirel düşünme ve demokratik yurttaşlık ihmal edilen programın gölgesinde kalır. İyi bir program geliştirici yalnızca adımların tutarlılığına değil, modelin sınıfta yaratacağı örtük iklime ve hangi değerleri görünür kıldığına da eleştirel bakmalıdır."
+          }
+        ],
+        "text": "İkincisi pedagojik daralma riskidir. Program yalnızca iş piyasasının dar teknik görevlerine kilitlendiğinde genel kültür, eleştirel düşünme ve demokratik yurttaşlık ihmal edilen programın gölgesinde kalır. İyi bir program geliştirici yalnızca adımların tutarlılığına değil, modelin sınıfta yaratacağı örtük iklime ve hangi değerleri görünür kıldığına da eleştirel bakmalıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-1-h-eval",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Değerlendirme Modelleri"
+          }
+        ],
+        "text": "Program Değerlendirme Modelleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Programın uygulamadaki etkililiğine veri temelli karar verebilmek için farklı değerlendirme yaklaşımları geliştirilmiştir. En çok karşılaşılan altı temel model şöyledir:"
+          }
+        ],
+        "text": "Programın uygulamadaki etkililiğine veri temelli karar verebilmek için farklı değerlendirme yaklaşımları geliştirilmiştir. En çok karşılaşılan altı temel model şöyledir:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tyler Hedefe Dayalı Model (1949/1950): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Önceden yazılmış amaçlara öğrencilerin ne ölçüde ulaştığını ön test–son testle karşılaştırır. Ölçülebilir ve yalındır; ancak beklenmeyen yan ürünleri ve süreç içi aksaklıkları gözden kaçırabilir."
+              }
+            ],
+            "text": "Tyler Hedefe Dayalı Model (1949/1950): Önceden yazılmış amaçlara öğrencilerin ne ölçüde ulaştığını ön test–son testle karşılaştırır. Ölçülebilir ve yalındır; ancak beklenmeyen yan ürünleri ve süreç içi aksaklıkları gözden kaçırabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Stufflebeam CIPP Modeli (1966/1971): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yöneticilerin karar alma sürecini besleyen dört boyutlu sistemdir: "
+              },
+              {
+                "type": "text",
+                "text": "Bağlam (Context)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ihtiyaçları, "
+              },
+              {
+                "type": "text",
+                "text": "Girdi (Input)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " kaynak ve stratejileri, "
+              },
+              {
+                "type": "text",
+                "text": "Süreç (Process)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " uygulama aksaklıklarını, "
+              },
+              {
+                "type": "text",
+                "text": "Ürün (Product)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ise çıktıları değerlendirir."
+              }
+            ],
+            "text": "Stufflebeam CIPP Modeli (1966/1971): Yöneticilerin karar alma sürecini besleyen dört boyutlu sistemdir: Bağlam (Context) ihtiyaçları, Girdi (Input) kaynak ve stratejileri, Süreç (Process) uygulama aksaklıklarını, Ürün (Product) ise çıktıları değerlendirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Stake Uygunluk–Olasılık (Countenance, 1967) & İhtiyaca Cevap Verici Model (1975): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Programı "
+              },
+              {
+                "type": "text",
+                "text": "girdi (öncüller), süreç (işlemler) ve çıktılar",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " boyutlarında hem betimleme hem yargılama matrisiyle inceler; 1975’teki "
+              },
+              {
+                "type": "text",
+                "text": "İhtiyaca Cevap Verici (Responsive)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " yaklaşımda katı hedefler yerine paydaşların güncel beklenti ve sorunlarına odaklanır."
+              }
+            ],
+            "text": "Stake Uygunluk–Olasılık (Countenance, 1967) & İhtiyaca Cevap Verici Model (1975): Programı girdi (öncüller), süreç (işlemler) ve çıktılar boyutlarında hem betimleme hem yargılama matrisiyle inceler; 1975’teki İhtiyaca Cevap Verici (Responsive) yaklaşımda katı hedefler yerine paydaşların güncel beklenti ve sorunlarına odaklanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Metfessel–Michael Modeli (1967): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tyler’ın hedefe dayalı mantığını genişleterek yalnızca kâğıt-kalem testleri yerine "
+              },
+              {
+                "type": "text",
+                "text": "çoklu ölçme araçları",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ile geniş paydaş katılımını (öğretmen, öğrenci, veli, uzman) sekiz aşamalı bir çerçevede birleştirir."
+              }
+            ],
+            "text": "Metfessel–Michael Modeli (1967): Tyler’ın hedefe dayalı mantığını genişleterek yalnızca kâğıt-kalem testleri yerine çoklu ölçme araçları ile geniş paydaş katılımını (öğretmen, öğrenci, veli, uzman) sekiz aşamalı bir çerçevede birleştirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Provus Farklar Yaklaşımı (Discrepancy, 1969): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Önceden belirlenen "
+              },
+              {
+                "type": "text",
+                "text": "standartlar",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ile gerçekleşen "
+              },
+              {
+                "type": "text",
+                "text": "performans",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " arasındaki farkı saptar; bu farka göre programın sürdürülmesi, düzeltilmesi veya sonlandırılması kararını üretir."
+              }
+            ],
+            "text": "Provus Farklar Yaklaşımı (Discrepancy, 1969): Önceden belirlenen standartlar ile gerçekleşen performans arasındaki farkı saptar; bu farka göre programın sürdürülmesi, düzeltilmesi veya sonlandırılması kararını üretir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eisner Eğitsel Eleştiri ve Uzmanlık Modeli (1979): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Nicel puanlar yerine sanat eleştirisi geleneğine dayalı nitel değerlendirmedir. "
+              },
+              {
+                "type": "text",
+                "text": "Eğitsel uzmanlık (connoisseurship)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " sınıftaki ince ayrıntıları fark etme sanatı; "
+              },
+              {
+                "type": "text",
+                "text": "eğitsel eleştiri (criticism)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ise bu gözlemleri başkalarının anlayacağı biçimde açıklama sanatıdır."
+              }
+            ],
+            "text": "Eisner Eğitsel Eleştiri ve Uzmanlık Modeli (1979): Nicel puanlar yerine sanat eleştirisi geleneğine dayalı nitel değerlendirmedir. Eğitsel uzmanlık (connoisseurship) sınıftaki ince ayrıntıları fark etme sanatı; eğitsel eleştiri (criticism) ise bu gözlemleri başkalarının anlayacağı biçimde açıklama sanatıdır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-1-h-review",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eğitim vs. Öğretim vs. Ders Programı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Genişten dara gider — okul içi/dışı tüm etkinlikler → bir alanın tüm sınıfları → tek sınıf ve ders saati planı."
+              }
+            ],
+            "text": "Eğitim vs. Öğretim vs. Ders Programı: Genişten dara gider — okul içi/dışı tüm etkinlikler → bir alanın tüm sınıfları → tek sınıf ve ders saati planı.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Posner’ın 5 Türü: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Resmî (yazılı) · İşlevsel (işlenen) · Örtük (kültür/iklim) · İhmal Edilen (atlanan, Eisner) · Ekstra (ders dışı planlı)."
+              }
+            ],
+            "text": "Posner’ın 5 Türü: Resmî (yazılı) · İşlevsel (işlenen) · Örtük (kültür/iklim) · İhmal Edilen (atlanan, Eisner) · Ekstra (ders dışı planlı).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tyler vs. Taba vs. Demirel: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tyler yukarıdan aşağıya uzman/süzgeç odaklı; Taba aşağıdan yukarıya öğretmen/ihtiyaç odaklı; Demirel (Taba–Tyler) giriş–süreç–çıkış değerlendirmeli sentez."
+              }
+            ],
+            "text": "Tyler vs. Taba vs. Demirel: Tyler yukarıdan aşağıya uzman/süzgeç odaklı; Taba aşağıdan yukarıya öğretmen/ihtiyaç odaklı; Demirel (Taba–Tyler) giriş–süreç–çıkış değerlendirmeli sentez.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Doğrusal vs. Dairesel Modeller: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tyler’da değerlendirme sondadır; Wheeler ve Hunkins’te her aşamadadır. Hunkins “programın sürdürülmesi” halkasıyla ayrılır."
+              }
+            ],
+            "text": "Doğrusal vs. Dairesel Modeller: Tyler’da değerlendirme sondadır; Wheeler ve Hunkins’te her aşamadadır. Hunkins “programın sürdürülmesi” halkasıyla ayrılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Oliva (12 Bileşen) & Mesleki Modeller: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Oliva program ve öğretim alt modellerini birleştirir; Davies/Sezgin/Mahiroğlu doğrudan iş ve görev analiziyle başlar."
+              }
+            ],
+            "text": "Oliva (12 Bileşen) & Mesleki Modeller: Oliva program ve öğretim alt modellerini birleştirir; Davies/Sezgin/Mahiroğlu doğrudan iş ve görev analiziyle başlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "CIPP vs. Provus vs. Stake vs. Eisner: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Karar alma/4 boyut → CIPP; standart–performans farkı → Provus; betimleme–yargılama/paydaş → Stake; nitel sanat eleştirisi → Eisner."
+              }
+            ],
+            "text": "CIPP vs. Provus vs. Stake vs. Eisner: Karar alma/4 boyut → CIPP; standart–performans farkı → Provus; betimleme–yargılama/paydaş → Stake; nitel sanat eleştirisi → Eisner.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

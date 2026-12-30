@@ -1,0 +1,4970 @@
+{
+  "id": "3.2",
+  "slug": "3-2",
+  "domainId": "3",
+  "sourceFile": "[MODÜL-3.2] İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları.docx",
+  "fullTitle": "Ünite 3.2: İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 3.2: İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları"
+    }
+  ],
+  "title": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+  "shortTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme",
+  "coreQuestion": "\"İhtiyaç nasıl saptanır, hedefler ve içerik nasıl sıralanır?\"",
+  "matrixTheorists": "Delphi, Progel (DACUM), Meslek-İş Analizi; Orijinal/Yenilenmiş Bloom, Krathwohl (duyuşsal), Simpson (psikomotor), EDTAKS (Semerci)",
+  "matrixCriticalConcepts": "Delphi (yüz yüze değil) vs. Progel vs. İş Analizi; Bloom'da 2. boyut (biliş üstü bilgi) ve 5–6. basamak değişimi (Yaratma zirvede); piramitsel vs. çekirdek içerik.",
+  "summaryExcerpt": "Bu ünite, program geliştirme sürecinin operasyonel omurgasını oluşturan üç temel aşamayı inceler: programın gerekçesini ortaya koyan İhtiyaç Analizi (Belirleme) Teknikleri, hedefleri basitten karmaşığa aşamalı olarak sınıflandıran Eğitim Taksonomileri (Orijinal ve Yenilenmiş…",
+  "wordCount": 1710,
+  "readingMinutes": 9,
+  "tableCount": 4,
+  "mathCount": 7,
+  "glossaryCount": 10,
+  "distinctionCount": 5,
+  "scenarioCount": 9,
+  "relatedUnitIds": [
+    "2.2",
+    "2.3",
+    "3.1",
+    "4.1",
+    "5.1",
+    "8.1"
+  ],
+  "sections": [
+    {
+      "id": "3-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, program geliştirme sürecinin operasyonel omurgasını oluşturan üç temel aşamayı inceler: programın gerekçesini ortaya koyan "
+            },
+            {
+              "type": "text",
+              "text": "İhtiyaç Analizi (Belirleme) Teknikleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", hedefleri basitten karmaşığa aşamalı olarak sınıflandıran "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim Taksonomileri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (Orijinal ve Yenilenmiş Bloom, Krathwohl Duyuşsal, Simpson Psikomotor ve Semerci'nin Eleştirel Düşünme Taksonomisi – EDTAKS) ile seçilen bilginin nasıl yapılandırılacağını belirleyen "
+            },
+            {
+              "type": "text",
+              "text": "İçerik Düzenleme Yaklaşımları",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". Eğitim programının en kritik başlangıç öğesi olan hedeflerin doğru belirlenmesi ve içeriğin bu hedeflere uygun biçimde örgütlenmesi, sonraki öğretim ve ölçme kararlarının tamamını doğrudan yönlendirir."
+            }
+          ],
+          "text": "Bu ünite, program geliştirme sürecinin operasyonel omurgasını oluşturan üç temel aşamayı inceler: programın gerekçesini ortaya koyan İhtiyaç Analizi (Belirleme) Teknikleri, hedefleri basitten karmaşığa aşamalı olarak sınıflandıran Eğitim Taksonomileri (Orijinal ve Yenilenmiş Bloom, Krathwohl Duyuşsal, Simpson Psikomotor ve Semerci'nin Eleştirel Düşünme Taksonomisi – EDTAKS) ile seçilen bilginin nasıl yapılandırılacağını belirleyen İçerik Düzenleme Yaklaşımları. Eğitim programının en kritik başlangıç öğesi olan hedeflerin doğru belirlenmesi ve içeriğin bu hedeflere uygun biçimde örgütlenmesi, sonraki öğretim ve ölçme kararlarının tamamını doğrudan yönlendirir."
+        }
+      ]
+    },
+    {
+      "id": "3-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İhtiyaç Belirleme / Analizi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Needs Assessment / Analysis",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim programının hedeflerini gerçekçi biçimde saptamak amacıyla, mevcut durum ile olması gereken (istendik) durum arasındaki farkı veya yeni ortaya çıkan toplumsal/mesleki gereksinimleri veri temelli olarak tespit etme sürecidir."
+            }
+          ],
+          "text": "İhtiyaç Belirleme / Analizi (Needs Assessment / Analysis): Eğitim programının hedeflerini gerçekçi biçimde saptamak amacıyla, mevcut durum ile olması gereken (istendik) durum arasındaki farkı veya yeni ortaya çıkan toplumsal/mesleki gereksinimleri veri temelli olarak tespit etme sürecidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Delphi Tekniği (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Delphi Technique",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Alan uzmanlarının bir araya getirilmeden ("
+            },
+            {
+              "type": "text",
+              "text": "prima-donna",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " / baskın kişi etkisini önlemek için) ardışık anketler yoluyla gelecekteki standartlar ve ortak eğilimler üzerinde uzlaşmasını sağlayan ihtiyaç belirleme tekniğidir."
+            }
+          ],
+          "text": "Delphi Tekniği (Delphi Technique): Alan uzmanlarının bir araya getirilmeden (prima-donna / baskın kişi etkisini önlemek için) ardışık anketler yoluyla gelecekteki standartlar ve ortak eğilimler üzerinde uzlaşmasını sağlayan ihtiyaç belirleme tekniğidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Progel / DACUM (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Developing A Curriculum",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Mesleki eğitim programları geliştirmek amacıyla, meslekte deneyimli uzmanlarla işin yapıldığı ortamda yüz yüze ve kısa sürede mesleğin tanımını ve beceri adımlarını çıkarma tekniğidir."
+            }
+          ],
+          "text": "Progel / DACUM (Developing A Curriculum): Mesleki eğitim programları geliştirmek amacıyla, meslekte deneyimli uzmanlarla işin yapıldığı ortamda yüz yüze ve kısa sürede mesleğin tanımını ve beceri adımlarını çıkarma tekniğidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Meslek–İş Analizi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Job / Task Analysis",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir mesleğin gerektirdiği özelliklerin bilişsel, duyuşsal ve devinişsel (psikomotor) boyutlarda deneyimli uzmanlarla ayrıntılı olarak çözümlenmesidir; Progel'e göre daha kapsamlıdır ve daha uzun sürer."
+            }
+          ],
+          "text": "Meslek–İş Analizi (Job / Task Analysis): Bir mesleğin gerektirdiği özelliklerin bilişsel, duyuşsal ve devinişsel (psikomotor) boyutlarda deneyimli uzmanlarla ayrıntılı olarak çözümlenmesidir; Progel'e göre daha kapsamlıdır ve daha uzun sürer."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hedef Taksonomisi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Taxonomy of Educational Objectives",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenme amaçlarını ve düşünme süreçlerini basitten karmaşığa doğru hiyerarşik (aşamalı) biçimde sınıflandıran sistematik yapıdır; bir üst basamağa geçebilmek için alt basamakların tamamlanmış olması beklenir."
+            }
+          ],
+          "text": "Hedef Taksonomisi (Taxonomy of Educational Objectives): Öğrenme amaçlarını ve düşünme süreçlerini basitten karmaşığa doğru hiyerarşik (aşamalı) biçimde sınıflandıran sistematik yapıdır; bir üst basamağa geçebilmek için alt basamakların tamamlanmış olması beklenir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Biliş Üstü Bilgi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Metacognitive Knowledge",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireyin kendi bilişsel süreçleri, stratejileri ve öğrenme biçimi hakkındaki bilgisidir; Yenilenmiş Bloom Taksonomisi'nin orijinal tek boyutlu yapısını "
+            },
+            {
+              "type": "text",
+              "text": "iki boyutlu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " hale getiren en kritik eklemedir."
+            }
+          ],
+          "text": "Biliş Üstü Bilgi (Metacognitive Knowledge): Bireyin kendi bilişsel süreçleri, stratejileri ve öğrenme biçimi hakkındaki bilgisidir; Yenilenmiş Bloom Taksonomisi'nin orijinal tek boyutlu yapısını iki boyutlu hale getiren en kritik eklemedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Duyuşsal Alan (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Affective Domain",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Krathwohl vd.):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireyin ilgileri, tutumları, değerleri, gönüllü katılımı ve bunları kişilik haline getirmesiyle ilgili öğrenme alanıdır ("
+            },
+            {
+              "type": "text",
+              "text": "Alma → Tepkide Bulunma → Değer Verme → Örgütleme → Kişilik Haline Getirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Duyuşsal Alan (Affective Domain – Krathwohl vd.): Bireyin ilgileri, tutumları, değerleri, gönüllü katılımı ve bunları kişilik haline getirmesiyle ilgili öğrenme alanıdır (Alma → Tepkide Bulunma → Değer Verme → Örgütleme → Kişilik Haline Getirme)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Psikomotor / Devinişsel Alan (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Psychomotor Domain",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Simpson, 1972 / Harrow):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Zihin–kas koordinasyonuna dayalı motor becerilerin "
+            },
+            {
+              "type": "text",
+              "text": "Algılama → Kurulma → Kılavuzla Yapma → Mekanizma (Beceri) → Karmaşık Açık Tepki → Uyarlama → Yaratma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " şeklindeki 7 aşamalı gelişim alanıdır."
+            }
+          ],
+          "text": "Psikomotor / Devinişsel Alan (Psychomotor Domain – Simpson, 1972 / Harrow): Zihin–kas koordinasyonuna dayalı motor becerilerin Algılama → Kurulma → Kılavuzla Yapma → Mekanizma (Beceri) → Karmaşık Açık Tepki → Uyarlama → Yaratma şeklindeki 7 aşamalı gelişim alanıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eleştirel Düşünme Taksonomisi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "EDTAKS",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Çetin Semerci, 2019):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bilişsel, duyuşsal, psikomotor ve sezgisel alanların tümünde kullanılabilen; "
+            },
+            {
+              "type": "text",
+              "text": "Hissetme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "'den "
+            },
+            {
+              "type": "text",
+              "text": "Karar Verme ve Özgünlüğe",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " uzanan 6 toplamlı aşamalı ("
+            },
+            {
+              "type": "math",
+              "latex": "a,\\; a+b,\\; \\dots,\\; a+b+c+d+e+f"
+            },
+            {
+              "type": "text",
+              "text": ") eleştirel düşünme sınıflamasıdır."
+            }
+          ],
+          "text": "Eleştirel Düşünme Taksonomisi (EDTAKS – Çetin Semerci, 2019): Bilişsel, duyuşsal, psikomotor ve sezgisel alanların tümünde kullanılabilen; Hissetme'den Karar Verme ve Özgünlüğe uzanan 6 toplamlı aşamalı (a,\\; a+b,\\; \\dots,\\; a+b+c+d+e+f) eleştirel düşünme sınıflamasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İçerik Düzenleme Yaklaşımı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Content Organization Approach",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Seçilen konu, kavram ve ilkelerin program içinde hangi mantıksal sıra, önkoşul ilişkisi ve uzmanlaşma yapısıyla (modüler, piramitsel, çekirdek, konu ağı–proje, sorgulama merkezli vb.) yerleştirileceğini belirleyen tasarım biçimidir."
+            }
+          ],
+          "text": "İçerik Düzenleme Yaklaşımı (Content Organization Approach): Seçilen konu, kavram ve ilkelerin program içinde hangi mantıksal sıra, önkoşul ilişkisi ve uzmanlaşma yapısıyla (modüler, piramitsel, çekirdek, konu ağı–proje, sorgulama merkezli vb.) yerleştirileceğini belirleyen tasarım biçimidir."
+        }
+      ]
+    },
+    {
+      "id": "3-2-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Başlıca İhtiyaç Belirleme Teknikleri",
+              "bold": true
+            }
+          ],
+          "text": "A. Başlıca İhtiyaç Belirleme Teknikleri"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "(Diğer teknikler: Gözlem, Görüşme, Kaynak Tarama, Grup Toplantıları, Ölçme Araçları ve Testler)",
+              "italic": true
+            }
+          ],
+          "text": "(Diğer teknikler: Gözlem, Görüşme, Kaynak Tarama, Grup Toplantıları, Ölçme Araçları ve Testler)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Teknik",
+                  "bold": true
+                }
+              ],
+              "text": "Teknik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Amaç ve Kullanım Alanı",
+                  "bold": true
+                }
+              ],
+              "text": "Amaç ve Kullanım Alanı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulama Biçimi",
+                  "bold": true
+                }
+              ],
+              "text": "Uygulama Biçimi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Güçlü Yön / Sınırlılık",
+                  "bold": true
+                }
+              ],
+              "text": "Güçlü Yön / Sınırlılık"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Delphi Tekniği",
+                    "bold": true
+                  }
+                ],
+                "text": "Delphi Tekniği"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gelecek standartlarını belirlemek, uzman görüşlerinden ortak eğilim ve uzlaşma çıkarmak."
+                  }
+                ],
+                "text": "Gelecek standartlarını belirlemek, uzman görüşlerinden ortak eğilim ve uzlaşma çıkarmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Alan uzmanları "
+                  },
+                  {
+                    "type": "text",
+                    "text": "bir araya getirilmez",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; anket turlarıyla uzlaşma aranır."
+                  }
+                ],
+                "text": "Alan uzmanları bir araya getirilmez; anket turlarıyla uzlaşma aranır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Avantaj:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Maliyeti düşüktür, "
+                  },
+                  {
+                    "type": "text",
+                    "text": "prima-donna",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (baskın uzman) etkisini yok eder. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sınırlılık:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Uzun zaman alır."
+                  }
+                ],
+                "text": "Avantaj: Maliyeti düşüktür, prima-donna (baskın uzman) etkisini yok eder. Sınırlılık: Uzun zaman alır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Progel (DACUM)",
+                    "bold": true
+                  }
+                ],
+                "text": "Progel (DACUM)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mesleki programlarda meslek tanımı ve temel beceri adımlarını çıkarmak."
+                  }
+                ],
+                "text": "Mesleki programlarda meslek tanımı ve temel beceri adımlarını çıkarmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Deneyimli meslek uzmanlarıyla işin yapıldığı ortamda "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yüz yüze",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " çalışılır."
+                  }
+                ],
+                "text": "Deneyimli meslek uzmanlarıyla işin yapıldığı ortamda yüz yüze çalışılır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Avantaj:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Kısa sürede ve pratik biçimde uygulanır. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sınırlılık:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Meslek-iş analizi kadar derinlemesine ayrıntı sunmaz."
+                  }
+                ],
+                "text": "Avantaj: Kısa sürede ve pratik biçimde uygulanır. Sınırlılık: Meslek-iş analizi kadar derinlemesine ayrıntı sunmaz."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Meslek–İş Analizi",
+                    "bold": true
+                  }
+                ],
+                "text": "Meslek–İş Analizi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bir mesleğin tüm görev ve özelliklerini "
+                  },
+                  {
+                    "type": "text",
+                    "text": "bilişsel, duyuşsal ve devinişsel",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " boyutlarıyla ortaya koymak."
+                  }
+                ],
+                "text": "Bir mesleğin tüm görev ve özelliklerini bilişsel, duyuşsal ve devinişsel boyutlarıyla ortaya koymak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Alanında deneyimli uzmanlarla sistematik ve çok boyutlu çözümleme yapılır."
+                  }
+                ],
+                "text": "Alanında deneyimli uzmanlarla sistematik ve çok boyutlu çözümleme yapılır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Avantaj:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Çok ayrıntılı ve kapsamlıdır. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sınırlılık:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Progel'e göre belirgin biçimde daha uzun sürer."
+                  }
+                ],
+                "text": "Avantaj: Çok ayrıntılı ve kapsamlıdır. Sınırlılık: Progel'e göre belirgin biçimde daha uzun sürer."
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Orijinal Bloom vs. Yenilenmiş Bloom Taksonomisi (Bilişsel Alan)",
+              "bold": true
+            }
+          ],
+          "text": "B. Orijinal Bloom vs. Yenilenmiş Bloom Taksonomisi (Bilişsel Alan)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut / Basamak",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut / Basamak"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Orijinal Bloom Taksonomisi (1956)",
+                  "bold": true
+                }
+              ],
+              "text": "Orijinal Bloom Taksonomisi (1956)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yenilenmiş Bloom Taksonomisi (Anderson & Krathwohl, 2001)",
+                  "bold": true
+                }
+              ],
+              "text": "Yenilenmiş Bloom Taksonomisi (Anderson & Krathwohl, 2001)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Değişim Gerekçesi",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Değişim Gerekçesi"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yapı & Form",
+                    "bold": true
+                  }
+                ],
+                "text": "Yapı & Form"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tek boyutlu; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "isim",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " formu"
+                  }
+                ],
+                "text": "Tek boyutlu; isim formu"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İki boyutlu",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "Biliş Üstü Bilgi",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " eklendi); "
+                  },
+                  {
+                    "type": "text",
+                    "text": "fiil",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " formu"
+                  }
+                ],
+                "text": "İki boyutlu (Biliş Üstü Bilgi eklendi); fiil formu"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Güncel bilişsel süreçleri ve üstbilişi kapsamak; eyleme dönük kazanım yazmak."
+                  }
+                ],
+                "text": "Güncel bilişsel süreçleri ve üstbilişi kapsamak; eyleme dönük kazanım yazmak."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Basamak",
+                    "bold": true
+                  }
+                ],
+                "text": "1. Basamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilgi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (hatırlama/yoklama)"
+                  }
+                ],
+                "text": "Bilgi (hatırlama/yoklama)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hatırlama",
+                    "bold": true
+                  }
+                ],
+                "text": "Hatırlama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilginin pasif depolanması yerine zihinden çağrılması vurgulanır."
+                  }
+                ],
+                "text": "Bilginin pasif depolanması yerine zihinden çağrılması vurgulanır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2. Basamak",
+                    "bold": true
+                  }
+                ],
+                "text": "2. Basamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kavrama",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (ilişkilendirme, özetleme, karşılaştırma)"
+                  }
+                ],
+                "text": "Kavrama (ilişkilendirme, özetleme, karşılaştırma)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Anlama",
+                    "bold": true
+                  }
+                ],
+                "text": "Anlama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Daha kapsayıcı ve doğrudan bilişsel süreç ifadesi."
+                  }
+                ],
+                "text": "Daha kapsayıcı ve doğrudan bilişsel süreç ifadesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "3. Basamak",
+                    "bold": true
+                  }
+                ],
+                "text": "3. Basamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uygulama",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (yeni durumlara/problemlere aktarma)"
+                  }
+                ],
+                "text": "Uygulama (yeni durumlara/problemlere aktarma)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uygulama",
+                    "bold": true
+                  }
+                ],
+                "text": "Uygulama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konumu ve işlevi korunmuştur."
+                  }
+                ],
+                "text": "Konumu ve işlevi korunmuştur."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "4. Basamak",
+                    "bold": true
+                  }
+                ],
+                "text": "4. Basamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Analiz",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (alt unsurlara ayırma, neden-sonuç)"
+                  }
+                ],
+                "text": "Analiz (alt unsurlara ayırma, neden-sonuç)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çözümleme (Analiz)",
+                    "bold": true
+                  }
+                ],
+                "text": "Çözümleme (Analiz)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yapısal ayrıştırma süreci fiil odaklı netleştirilmiştir."
+                  }
+                ],
+                "text": "Yapısal ayrıştırma süreci fiil odaklı netleştirilmiştir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "5. Basamak",
+                    "bold": true
+                  }
+                ],
+                "text": "5. Basamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sentez",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (yeni ürün/form oluşturma)"
+                  }
+                ],
+                "text": "Sentez (yeni ürün/form oluşturma)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değerlendirme",
+                    "bold": true
+                  }
+                ],
+                "text": "Değerlendirme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sentez/yaratmanın değerlendirmeden daha zor olduğu kabulüyle 5. ve 6. basamak "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yer değiştirmiştir",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Sentez/yaratmanın değerlendirmeden daha zor olduğu kabulüyle 5. ve 6. basamak yer değiştirmiştir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6. Basamak",
+                    "bold": true
+                  }
+                ],
+                "text": "6. Basamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değerlendirme",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (iç ve dış ölçütlerle yargılama)"
+                  }
+                ],
+                "text": "Değerlendirme (iç ve dış ölçütlerle yargılama)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yaratma",
+                    "bold": true
+                  }
+                ],
+                "text": "Yaratma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Özgün ürün ve üst düzey üretken düşünme zirveye yerleştirilmiştir."
+                  }
+                ],
+                "text": "Özgün ürün ve üst düzey üretken düşünme zirveye yerleştirilmiştir."
+              }
+            ]
+          ],
+          "rowCount": 7,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "C. Duyuşsal, Psikomotor ve Eleştirel Düşünme Taksonomileri",
+              "bold": true
+            }
+          ],
+          "text": "C. Duyuşsal, Psikomotor ve Eleştirel Düşünme Taksonomileri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Taksonomi",
+                  "bold": true
+                }
+              ],
+              "text": "Taksonomi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Basamaklar (Alttan Üste)",
+                  "bold": true
+                }
+              ],
+              "text": "Basamaklar (Alttan Üste)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Özellik / Örnek Göstergeler",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Özellik / Örnek Göstergeler"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Duyuşsal Alan (Krathwohl vd., 1964)",
+                    "bold": true
+                  }
+                ],
+                "text": "Duyuşsal Alan (Krathwohl vd., 1964)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Alma → 2. Tepkide Bulunma → 3. Değer Verme → 4. Örgütleme → 5. Kişilik Haline Getirme"
+                  }
+                ],
+                "text": "1. Alma → 2. Tepkide Bulunma → 3. Değer Verme → 4. Örgütleme → 5. Kişilik Haline Getirme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Farkına varma ve dinlemeden ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "Alma",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), razı olma/gönüllü katılıma ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "Tepki",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), değer yükleme ve sadakate ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "Değer Verme",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), değer sistemini kurup "
+                  },
+                  {
+                    "type": "text",
+                    "text": "içselleştirmeye",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "Kişilik Haline Getirme",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") uzanır."
+                  }
+                ],
+                "text": "Farkına varma ve dinlemeden (Alma), razı olma/gönüllü katılıma (Tepki), değer yükleme ve sadakate (Değer Verme), değer sistemini kurup içselleştirmeye (Kişilik Haline Getirme) uzanır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Psikomotor Alan (Simpson, 1972)",
+                    "bold": true
+                  }
+                ],
+                "text": "Psikomotor Alan (Simpson, 1972)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Algılama (Uyarılma) → 2. Kurulma → 3. Kılavuzla Yapma → 4. Mekanizma (Beceri) → 5. Karmaşık Açık Tepki → 6. Duruma Uydurma → 7. Yaratma"
+                  }
+                ],
+                "text": "1. Algılama (Uyarılma) → 2. Kurulma → 3. Kılavuzla Yapma → 4. Mekanizma (Beceri) → 5. Karmaşık Açık Tepki → 6. Duruma Uydurma → 7. Yaratma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Duyusal farkındalık ve hazırlıktan, taklit/yönergeyle uygulamaya, otomatikleşmiş beceriye, karmaşık uzmanlığa, yeni duruma uyarlamaya ve özgün hareket/ürün üretmeye ilerler (bazı Türkçe uyarlamalarda 5. basamak birleştirilerek 6 basamaklı verilir)."
+                  }
+                ],
+                "text": "Duyusal farkındalık ve hazırlıktan, taklit/yönergeyle uygulamaya, otomatikleşmiş beceriye, karmaşık uzmanlığa, yeni duruma uyarlamaya ve özgün hareket/ürün üretmeye ilerler (bazı Türkçe uyarlamalarda 5. basamak birleştirilerek 6 basamaklı verilir)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eleştirel Düşünme – EDTAKS",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Semerci, 2019b)",
+                    "italic": true
+                  }
+                ],
+                "text": "Eleştirel Düşünme – EDTAKS (Semerci, 2019b)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Hisset ("
+                  },
+                  {
+                    "type": "math",
+                    "latex": "a"
+                  },
+                  {
+                    "type": "text",
+                    "text": ") → 2. Doğru bilgiye ulaş ("
+                  },
+                  {
+                    "type": "math",
+                    "latex": "a+b"
+                  },
+                  {
+                    "type": "text",
+                    "text": ") → 3. Yöntem/etkinlik kullan ("
+                  },
+                  {
+                    "type": "math",
+                    "latex": "a+b+c"
+                  },
+                  {
+                    "type": "text",
+                    "text": ") → 4. Çıkarım yap ve sınıfla ("
+                  },
+                  {
+                    "type": "math",
+                    "latex": "a+b+c+d"
+                  },
+                  {
+                    "type": "text",
+                    "text": ") → 5. Öz düzenleme ve öz değerlendirme ("
+                  },
+                  {
+                    "type": "math",
+                    "latex": "a+b+c+d+e"
+                  },
+                  {
+                    "type": "text",
+                    "text": ") → 6. Karar ver ve özgünlük ("
+                  },
+                  {
+                    "type": "math",
+                    "latex": "a+b+c+d+e+f"
+                  },
+                  {
+                    "type": "text",
+                    "text": ")"
+                  }
+                ],
+                "text": "1. Hisset (a) → 2. Doğru bilgiye ulaş (a+b) → 3. Yöntem/etkinlik kullan (a+b+c) → 4. Çıkarım yap ve sınıfla (a+b+c+d) → 5. Öz düzenleme ve öz değerlendirme (a+b+c+d+e) → 6. Karar ver ve özgünlük (a+b+c+d+e+f)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplamlı (kümülatif)",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " yapıdadır; üst basamak alt basamakları içerir ve ölçer. 3. basamakta beyin fırtınası/6 şapka gibi teknikler ve Nosich standartları ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "açıklık, doğruluk, alaka, yeterlilik, derinlik, genişlik, kesinlik",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") işe koşulur."
+                  }
+                ],
+                "text": "Toplamlı (kümülatif) yapıdadır; üst basamak alt basamakları içerir ve ölçer. 3. basamakta beyin fırtınası/6 şapka gibi teknikler ve Nosich standartları (açıklık, doğruluk, alaka, yeterlilik, derinlik, genişlik, kesinlik) işe koşulur."
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ek Not:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Çağdaş eğitim literatüründe Bloom dışındaki diğer önemli taksonomiler arasında "
+            },
+            {
+              "type": "text",
+              "text": "SOLO",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Marzano'nun Yeni Taksonomisi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Fink",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Webb'in Bilgi Derinliği (DOK)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Gagné",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "MATH",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "ECRIF",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Harrow Psikomotor",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " taksonomileri yer alır."
+            }
+          ],
+          "text": "Ek Not: Çağdaş eğitim literatüründe Bloom dışındaki diğer önemli taksonomiler arasında SOLO, Marzano'nun Yeni Taksonomisi, Fink, Webb'in Bilgi Derinliği (DOK), Gagné, MATH, ECRIF ve Harrow Psikomotor taksonomileri yer alır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "D. İçerik Düzenleme Yaklaşımları",
+              "bold": true
+            }
+          ],
+          "text": "D. İçerik Düzenleme Yaklaşımları"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yaklaşım",
+                  "bold": true
+                }
+              ],
+              "text": "Yaklaşım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Önkoşul & Esneklik",
+                  "bold": true
+                }
+              ],
+              "text": "Önkoşul & Esneklik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Yapı ve Kullanım Örneği",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Yapı ve Kullanım Örneği"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Doğrusal Yaklaşım",
+                    "bold": true
+                  }
+                ],
+                "text": "Doğrusal Yaklaşım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıkı ön koşul zinciri; düşük esneklik."
+                  }
+                ],
+                "text": "Sıkı ön koşul zinciri; düşük esneklik."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konular ardışık ve aşamalı dizilir; bir ünite tamamlanmadan diğerine geçilmez (örn. matematikte temel aritmetik → cebir)."
+                  }
+                ],
+                "text": "Konular ardışık ve aşamalı dizilir; bir ünite tamamlanmadan diğerine geçilmez (örn. matematikte temel aritmetik → cebir)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sarmal Yaklaşım",
+                    "bold": true
+                  }
+                ],
+                "text": "Sarmal Yaklaşım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tekrarlı derinleşme; orta esneklik."
+                  }
+                ],
+                "text": "Tekrarlı derinleşme; orta esneklik."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Geçmiş konular düzenli aralıklarla yeniden ele alınır ve her dönüşte kapsam genişletilir (Bruner; örn. dil ve fen bilimleri)."
+                  }
+                ],
+                "text": "Geçmiş konular düzenli aralıklarla yeniden ele alınır ve her dönüşte kapsam genişletilir (Bruner; örn. dil ve fen bilimleri)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Modüler Yaklaşım",
+                    "bold": true
+                  }
+                ],
+                "text": "Modüler Yaklaşım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ön koşul ilişkisi yoktur",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; yüksek esneklik."
+                  }
+                ],
+                "text": "Ön koşul ilişkisi yoktur; yüksek esneklik."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İçerik birbirinden bağımsız bütünlere (modüllere) bölünür; öğrenci parçaları "
+                  },
+                  {
+                    "type": "text",
+                    "text": "istediği sırayla",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " öğrenebilir."
+                  }
+                ],
+                "text": "İçerik birbirinden bağımsız bütünlere (modüllere) bölünür; öğrenci parçaları istediği sırayla öğrenebilir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Piramitsel Yaklaşım",
+                    "bold": true
+                  }
+                ],
+                "text": "Piramitsel Yaklaşım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Katı ve esnek değil; alan baştan bellidir."
+                  }
+                ],
+                "text": "Katı ve esnek değil; alan baştan bellidir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlk yıl ortak tabanlı dersler, sonraki yıllarda giderek daralan kapsam ve artan ayrıntıyla "
+                  },
+                  {
+                    "type": "text",
+                    "text": "tek bir alanda uzmanlaşma",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (örn. Mühendislik eğitimi)."
+                  }
+                ],
+                "text": "İlk yıl ortak tabanlı dersler, sonraki yıllarda giderek daralan kapsam ve artan ayrıntıyla tek bir alanda uzmanlaşma (örn. Mühendislik eğitimi)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çekirdek Yaklaşım",
+                    "bold": true
+                  }
+                ],
+                "text": "Çekirdek Yaklaşım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ortak taban sonrası "
+                  },
+                  {
+                    "type": "text",
+                    "text": "öğrenci seçimine açık",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " esnek uzmanlaşma."
+                  }
+                ],
+                "text": "Ortak taban sonrası öğrenci seçimine açık esnek uzmanlaşma."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlk yıl ortak tabanlı dersler alınır, ardından öğrenci ilerleyeceği alanı kendi seçer; yandal/çift anadal ile "
+                  },
+                  {
+                    "type": "text",
+                    "text": "birden fazla alanda",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " uzmanlaşılabilir (örn. Tıp eğitimi)."
+                  }
+                ],
+                "text": "İlk yıl ortak tabanlı dersler alınır, ardından öğrenci ilerleyeceği alanı kendi seçer; yandal/çift anadal ile birden fazla alanda uzmanlaşılabilir (örn. Tıp eğitimi)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konu Ağı–Proje Merkezli",
+                    "bold": true
+                  }
+                ],
+                "text": "Konu Ağı–Proje Merkezli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıra/takvim öğretmende, üretim öğrencide."
+                  }
+                ],
+                "text": "Sıra/takvim öğretmende, üretim öğrencide."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen konu sırasını ve sunum tarihini belirler; içerik öğrencilerce bireysel veya grupla hazırlanıp sunulur (örn. ders içi öğrenci sunuları)."
+                  }
+                ],
+                "text": "Öğretmen konu sırasını ve sunum tarihini belirler; içerik öğrencilerce bireysel veya grupla hazırlanıp sunulur (örn. ders içi öğrenci sunuları)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sorgulama Merkezli",
+                    "bold": true
+                  }
+                ],
+                "text": "Sorgulama Merkezli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En yüksek esneklik; içerik önceden sabitlenmez."
+                  }
+                ],
+                "text": "En yüksek esneklik; içerik önceden sabitlenmez."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen sınıfa girdiğinde içeriği "
+                  },
+                  {
+                    "type": "text",
+                    "text": "öğrenciyle birlikte",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " oluşturur ve anlık değişimlerle esnetir; yaşantı merkezli tasarıma uygundur, yüksek öğretmen donanımı gerektirir."
+                  }
+                ],
+                "text": "Öğretmen sınıfa girdiğinde içeriği öğrenciyle birlikte oluşturur ve anlık değişimlerle esnetir; yaşantı merkezli tasarıma uygundur, yüksek öğretmen donanımı gerektirir."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tematik Yaklaşım",
+                    "bold": true
+                  }
+                ],
+                "text": "Tematik Yaklaşım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Disiplinler arası; tema odaklı esneklik."
+                  }
+                ],
+                "text": "Disiplinler arası; tema odaklı esneklik."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Merkezde ortak bir tema belirlenir; farklı derslerin konuları bu tema etrafında ilişkilendirilir (doğası gereği sarmal yapıyı da taşır)."
+                  }
+                ],
+                "text": "Merkezde ortak bir tema belirlenir; farklı derslerin konuları bu tema etrafında ilişkilendirilir (doğası gereği sarmal yapıyı da taşır)."
+              }
+            ]
+          ],
+          "rowCount": 8,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "3-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Delphi vs. Progel (DACUM) vs. Meslek–İş Analizi:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Üçü de uzmanlarla yürütülür. "
+            },
+            {
+              "type": "text",
+              "text": "Delphi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "'de uzmanlar "
+            },
+            {
+              "type": "text",
+              "text": "bir araya getirilmez",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (baskın kişi/"
+            },
+            {
+              "type": "text",
+              "text": "prima-donna",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " etkisini önlemek için anketle uzlaşma); "
+            },
+            {
+              "type": "text",
+              "text": "Progel (DACUM)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "'da uzmanlar iş ortamında "
+            },
+            {
+              "type": "text",
+              "text": "yüz yüze",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " gelir ve "
+            },
+            {
+              "type": "text",
+              "text": "kısa sürede",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " beceri adımlarını çıkarır; "
+            },
+            {
+              "type": "text",
+              "text": "Meslek–İş Analizi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ise çok daha "
+            },
+            {
+              "type": "text",
+              "text": "ayrıntılı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " biçimde bilişsel, duyuşsal ve devinişsel tüm özellikleri çözer ve daha uzun sürer."
+            }
+          ],
+          "text": "Delphi vs. Progel (DACUM) vs. Meslek–İş Analizi: Üçü de uzmanlarla yürütülür. Delphi'de uzmanlar bir araya getirilmez (baskın kişi/prima-donna etkisini önlemek için anketle uzlaşma); Progel (DACUM)'da uzmanlar iş ortamında yüz yüze gelir ve kısa sürede beceri adımlarını çıkarır; Meslek–İş Analizi ise çok daha ayrıntılı biçimde bilişsel, duyuşsal ve devinişsel tüm özellikleri çözer ve daha uzun sürer."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Orijinal Bloom vs. Yenilenmiş Bloom:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " En kritik iki fark: (1) Tek boyutluluktan "
+            },
+            {
+              "type": "text",
+              "text": "iki boyutluluğa",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Biliş Üstü Bilgi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " eklenmesi) geçiş ve isimlerden fiillere dönüş; (2) Eski taksonomide en üstte "
+            },
+            {
+              "type": "text",
+              "text": "Değerlendirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (5. Sentez, 6. Değerlendirme) varken, yeni taksonomide en üstte "
+            },
+            {
+              "type": "text",
+              "text": "Yaratma",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (5. Değerlendirme, 6. Yaratma) yer alır."
+            }
+          ],
+          "text": "Orijinal Bloom vs. Yenilenmiş Bloom: En kritik iki fark: (1) Tek boyutluluktan iki boyutluluğa (Biliş Üstü Bilgi eklenmesi) geçiş ve isimlerden fiillere dönüş; (2) Eski taksonomide en üstte Değerlendirme (5. Sentez, 6. Değerlendirme) varken, yeni taksonomide en üstte Yaratma (5. Değerlendirme, 6. Yaratma) yer alır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İç Ölçütlerle vs. Dış Ölçütlerle Değerlendirme (Bloom):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir bilgi bütününün "
+            },
+            {
+              "type": "text",
+              "text": "kendi temel sayıltı ve örgütleme ilkeleriyle tutarlılığını",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yoklamak "
+            },
+            {
+              "type": "text",
+              "text": "iç ölçütlerle değerlendirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; açıkladığı gerçek alanın dış özellikleriyle tutarlılığını yoklamak ise "
+            },
+            {
+              "type": "text",
+              "text": "dış ölçütlerle değerlendirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "dir."
+            }
+          ],
+          "text": "İç Ölçütlerle vs. Dış Ölçütlerle Değerlendirme (Bloom): Bir bilgi bütününün kendi temel sayıltı ve örgütleme ilkeleriyle tutarlılığını yoklamak iç ölçütlerle değerlendirme; açıkladığı gerçek alanın dış özellikleriyle tutarlılığını yoklamak ise dış ölçütlerle değerlendirmedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Piramitsel Yaklaşım vs. Çekirdek Yaklaşım:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de ilk yıl ortak tabanlı derslerle başlar. Ancak "
+            },
+            {
+              "type": "text",
+              "text": "Piramitsel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımda öğrencinin uzmanlaşacağı alan "
+            },
+            {
+              "type": "text",
+              "text": "baştan bellidir",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", dersler "
+            },
+            {
+              "type": "text",
+              "text": "esnek değildir",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "tek alanda",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " derinleşilir (kapsam daralır, ayrıntı artar). "
+            },
+            {
+              "type": "text",
+              "text": "Çekirdek",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımda ise ortak temel sonrası öğrenci uzmanlaşacağı alanı "
+            },
+            {
+              "type": "text",
+              "text": "kendisi seçer",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve yandal/çift anadal gibi yollarla "
+            },
+            {
+              "type": "text",
+              "text": "birden fazla alanda",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " uzmanlaşabilir."
+            }
+          ],
+          "text": "Piramitsel Yaklaşım vs. Çekirdek Yaklaşım: İkisi de ilk yıl ortak tabanlı derslerle başlar. Ancak Piramitsel yaklaşımda öğrencinin uzmanlaşacağı alan baştan bellidir, dersler esnek değildir ve tek alanda derinleşilir (kapsam daralır, ayrıntı artar). Çekirdek yaklaşımda ise ortak temel sonrası öğrenci uzmanlaşacağı alanı kendisi seçer ve yandal/çift anadal gibi yollarla birden fazla alanda uzmanlaşabilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Konu Ağı–Proje Merkezli vs. Sorgulama Merkezli Yaklaşım:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Konu ağı–proje",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımında konu sırası ve sunum takvimi öğretmen tarafından önceden belirlenir, öğrenci içeriği hazırlayıp sunar. "
+            },
+            {
+              "type": "text",
+              "text": "Sorgulama merkezli",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımda ise içerik önceden hiç hazırlanmaz; sınıf içinde öğrenciyle birlikte anlık olarak yapılandırılır."
+            }
+          ],
+          "text": "Konu Ağı–Proje Merkezli vs. Sorgulama Merkezli Yaklaşım: Konu ağı–proje yaklaşımında konu sırası ve sunum takvimi öğretmen tarafından önceden belirlenir, öğrenci içeriği hazırlayıp sunar. Sorgulama merkezli yaklaşımda ise içerik önceden hiç hazırlanmaz; sınıf içinde öğrenciyle birlikte anlık olarak yapılandırılır."
+        }
+      ]
+    },
+    {
+      "id": "3-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (İhtiyaç Analizi Seçimi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir üniversite 10 yıl sonraki \"Yapay Zekâ ve Eğitim\" müfredat standartlarını belirlemek için farklı şehirlerdeki akademisyenlerin birbirini etkilemeden görüş bildirmesini istiyorsa "
+            },
+            {
+              "type": "text",
+              "text": "Delphi Tekniği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " kullanır. Buna karşın bir meslek odası \"Elektrikli Araç Bakım Teknisyeni\" kursu için ustaları atölyede toplayıp iki günde beceri listesi çıkaracaksa "
+            },
+            {
+              "type": "text",
+              "text": "Progel (DACUM)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " tekniğini seçer."
+            }
+          ],
+          "text": "Senaryo 1 (İhtiyaç Analizi Seçimi): Bir üniversite 10 yıl sonraki \"Yapay Zekâ ve Eğitim\" müfredat standartlarını belirlemek için farklı şehirlerdeki akademisyenlerin birbirini etkilemeden görüş bildirmesini istiyorsa Delphi Tekniği kullanır. Buna karşın bir meslek odası \"Elektrikli Araç Bakım Teknisyeni\" kursu için ustaları atölyede toplayıp iki günde beceri listesi çıkaracaksa Progel (DACUM) tekniğini seçer."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Aynı Konuda Yenilenmiş Bloom Basamakları — Konu: \"Eğitimde Bilişsel Yük\"):",
+              "bold": true
+            }
+          ],
+          "text": "Senaryo 2 (Aynı Konuda Yenilenmiş Bloom Basamakları — Konu: \"Eğitimde Bilişsel Yük\"):"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hatırlama:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Üç bilişsel yük türünün adını sayar."
+            }
+          ],
+          "text": "Hatırlama: Üç bilişsel yük türünün adını sayar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Anlama:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Bölünmüş dikkat ile gereksizlik etkisi arasındaki farkı kendi cümleleriyle açıklar."
+            }
+          ],
+          "text": "Anlama: Bölünmüş dikkat ile gereksizlik etkisi arasındaki farkı kendi cümleleriyle açıklar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Verilen kalabalık bir ders slaytını gereksiz yükten arındırarak yeniden düzenler."
+            }
+          ],
+          "text": "Uygulama: Verilen kalabalık bir ders slaytını gereksiz yükten arındırarak yeniden düzenler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Çözümleme (Analiz):",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Bir öğretim materyalindeki başarısızlığın hangi bilişsel yük kaynağından doğduğunu öğelerine ayırır."
+            }
+          ],
+          "text": "Çözümleme (Analiz): Bir öğretim materyalindeki başarısızlığın hangi bilişsel yük kaynağından doğduğunu öğelerine ayırır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Değerlendirme:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " İki farklı e-öğrenme modülünü Bilişsel Yük Kuramı ölçütlerine göre eleştirip gerekçeli karar verir."
+            }
+          ],
+          "text": "Değerlendirme: İki farklı e-öğrenme modülünü Bilişsel Yük Kuramı ölçütlerine göre eleştirip gerekçeli karar verir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaratma:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Acemi programlama öğrencileri için rehberliği azaltma ilkesine dayalı özgün bir öğretim modülü tasarlar."
+            }
+          ],
+          "text": "Yaratma: Acemi programlama öğrencileri için rehberliği azaltma ilkesine dayalı özgün bir öğretim modülü tasarlar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 3 (İçerik Düzenleme Karşılaştırması):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir açıköğretim platformunun birbirinden bağımsız 8 farklı sertifika ünitesini öğrencinin istediği sırayla bitirmesine izin vermesi "
+            },
+            {
+              "type": "text",
+              "text": "Modüler Yaklaşım",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "; bir tıp fakültesinin ilk yıllarda temel tıp derslerini ortak okutup ardından öğrencilere farklı uzmanlık alanları seçtirmesi "
+            },
+            {
+              "type": "text",
+              "text": "Çekirdek Yaklaşım",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "dır."
+            }
+          ],
+          "text": "Senaryo 3 (İçerik Düzenleme Karşılaştırması): Bir açıköğretim platformunun birbirinden bağımsız 8 farklı sertifika ünitesini öğrencinin istediği sırayla bitirmesine izin vermesi Modüler Yaklaşım; bir tıp fakültesinin ilk yıllarda temel tıp derslerini ortak okutup ardından öğrencilere farklı uzmanlık alanları seçtirmesi Çekirdek Yaklaşımdır."
+        }
+      ]
+    },
+    {
+      "id": "3-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Modül 5):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bloom ve EDTAKS taksonomileri, sınav sorularının bilişsel düzeyini belirleyen "
+            },
+            {
+              "type": "text",
+              "text": "belirtke tablosunun",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "table of specifications",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") temel sütunudur. Hiyerarşik yapı gereği üst basamağı ölçen geçerli bir soru, alt basamaklardaki yeterliği de dolaylı olarak yoklar."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (Modül 5): Bloom ve EDTAKS taksonomileri, sınav sorularının bilişsel düzeyini belirleyen belirtke tablosunun (table of specifications) temel sütunudur. Hiyerarşik yapı gereği üst basamağı ölçen geçerli bir soru, alt basamaklardaki yeterliği de dolaylı olarak yoklar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim İlke ve Yöntemleri (Modül 4):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " EDTAKS'ın 3. basamağında vurgulanan "
+            },
+            {
+              "type": "text",
+              "text": "beyin fırtınası, altı şapka ve soru-cevap",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " gibi teknikler doğrudan ÖYT alanının uygulama araçlarıdır; "
+            },
+            {
+              "type": "text",
+              "text": "sorgulama merkezli",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " içerik düzenleme ise araştırma-inceleme stratejisiyle örtüşür."
+            }
+          ],
+          "text": "Öğretim İlke ve Yöntemleri (Modül 4): EDTAKS'ın 3. basamağında vurgulanan beyin fırtınası, altı şapka ve soru-cevap gibi teknikler doğrudan ÖYT alanının uygulama araçlarıdır; sorgulama merkezli içerik düzenleme ise araştırma-inceleme stratejisiyle örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yenilenmiş Bloom'a eklenen "
+            },
+            {
+              "type": "text",
+              "text": "biliş üstü bilgi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (üstbiliş) ve EDTAKS'ın 5. basamağındaki "
+            },
+            {
+              "type": "text",
+              "text": "öz düzenleme / öz değerlendirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " doğrudan Ünite 2.2–2.3'teki Bandura (öz-düzenleme) ve Bilgiyi İşleme Kuramı'na bağlanır."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Yenilenmiş Bloom'a eklenen biliş üstü bilgi (üstbiliş) ve EDTAKS'ın 5. basamağındaki öz düzenleme / öz değerlendirme doğrudan Ünite 2.2–2.3'teki Bandura (öz-düzenleme) ve Bilgiyi İşleme Kuramı'na bağlanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme Modelleri (Ünite 3.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İhtiyaç belirleme (Taba'nın 1. safhası; Davies ve Sezgin'in iş/görev analizi) ile hedef–içerik ilişkisi, Ünite 3.1'deki tüm modellerin ilk üç operasyonel basamağının uygulama karşılığıdır."
+            }
+          ],
+          "text": "Program Geliştirme Modelleri (Ünite 3.1): İhtiyaç belirleme (Taba'nın 1. safhası; Davies ve Sezgin'in iş/görev analizi) ile hedef–içerik ilişkisi, Ünite 3.1'deki tüm modellerin ilk üç operasyonel basamağının uygulama karşılığıdır."
+        }
+      ]
+    },
+    {
+      "id": "3-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [PROGRAM] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimde Program Geliştirme (GOP)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimde Bloom Taksonomisi (Kent Üni.)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Program Geliştirme – Öğretme-Öğrenme Merkezi (TEDÜ)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim Taksonomileri (E. Yeşilyurt ed. & Ç. Semerci – Bartın Üni.)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [PROGRAM] kaynakları: Eğitimde Program Geliştirme (GOP), Eğitimde Bloom Taksonomisi (Kent Üni.), Program Geliştirme – Öğretme-Öğrenme Merkezi (TEDÜ), Eğitim Taksonomileri (E. Yeşilyurt ed. & Ç. Semerci – Bartın Üni.)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "İhtiyaç belirleme yaklaşımları (Farklar, Demokratik, Analitik, Betimsel), 3 uzman tekniği (Delphi, Progel/DACUM, Meslek–İş Analizi), Orijinal ve Yenilenmiş Bloom (Anderson & Krathwohl, 2001 — 4 bilgi boyutu dahil), Krathwohl (1964), Simpson’ın (1972) özgün 7 basamaklı psikomotor modeli, Semerci’nin (2019) EDTAKS taksonomisi ve 8 içerik düzenleme yaklaşımı birlikte bütünleştirilmiştir."
+            }
+          ],
+          "text": "Kapsam Notu: İhtiyaç belirleme yaklaşımları (Farklar, Demokratik, Analitik, Betimsel), 3 uzman tekniği (Delphi, Progel/DACUM, Meslek–İş Analizi), Orijinal ve Yenilenmiş Bloom (Anderson & Krathwohl, 2001 — 4 bilgi boyutu dahil), Krathwohl (1964), Simpson’ın (1972) özgün 7 basamaklı psikomotor modeli, Semerci’nin (2019) EDTAKS taksonomisi ve 8 içerik düzenleme yaklaşımı birlikte bütünleştirilmiştir."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "3.2-g-1",
+      "tr": "İhtiyaç Belirleme / Analizi",
+      "en": "Needs Assessment / Analysis",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitim programının hedeflerini gerçekçi biçimde saptamak amacıyla, mevcut durum ile olması gereken (istendik) durum arasındaki farkı veya yeni ortaya çıkan toplumsal/mesleki gereksinimleri veri temelli olarak tespit etme sürecidir."
+        }
+      ],
+      "definitionText": "Eğitim programının hedeflerini gerçekçi biçimde saptamak amacıyla, mevcut durum ile olması gereken (istendik) durum arasındaki farkı veya yeni ortaya çıkan toplumsal/mesleki gereksinimleri veri temelli olarak tespit etme sürecidir.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "İ"
+    },
+    {
+      "id": "3.2-g-2",
+      "tr": "Delphi Tekniği",
+      "en": "Delphi Technique",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Alan uzmanlarının bir araya getirilmeden ("
+        },
+        {
+          "type": "text",
+          "text": "prima-donna",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " / baskın kişi etkisini önlemek için) ardışık anketler yoluyla gelecekteki standartlar ve ortak eğilimler üzerinde uzlaşmasını sağlayan ihtiyaç belirleme tekniğidir."
+        }
+      ],
+      "definitionText": "Alan uzmanlarının bir araya getirilmeden (prima-donna / baskın kişi etkisini önlemek için) ardışık anketler yoluyla gelecekteki standartlar ve ortak eğilimler üzerinde uzlaşmasını sağlayan ihtiyaç belirleme tekniğidir.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "D"
+    },
+    {
+      "id": "3.2-g-3",
+      "tr": "Progel / DACUM",
+      "en": "Developing A Curriculum",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Mesleki eğitim programları geliştirmek amacıyla, meslekte deneyimli uzmanlarla işin yapıldığı ortamda yüz yüze ve kısa sürede mesleğin tanımını ve beceri adımlarını çıkarma tekniğidir."
+        }
+      ],
+      "definitionText": "Mesleki eğitim programları geliştirmek amacıyla, meslekte deneyimli uzmanlarla işin yapıldığı ortamda yüz yüze ve kısa sürede mesleğin tanımını ve beceri adımlarını çıkarma tekniğidir.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "P"
+    },
+    {
+      "id": "3.2-g-4",
+      "tr": "Meslek–İş Analizi",
+      "en": "Job / Task Analysis",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir mesleğin gerektirdiği özelliklerin bilişsel, duyuşsal ve devinişsel (psikomotor) boyutlarda deneyimli uzmanlarla ayrıntılı olarak çözümlenmesidir; Progel'e göre daha kapsamlıdır ve daha uzun sürer."
+        }
+      ],
+      "definitionText": "Bir mesleğin gerektirdiği özelliklerin bilişsel, duyuşsal ve devinişsel (psikomotor) boyutlarda deneyimli uzmanlarla ayrıntılı olarak çözümlenmesidir; Progel'e göre daha kapsamlıdır ve daha uzun sürer.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "M"
+    },
+    {
+      "id": "3.2-g-5",
+      "tr": "Hedef Taksonomisi",
+      "en": "Taxonomy of Educational Objectives",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenme amaçlarını ve düşünme süreçlerini basitten karmaşığa doğru hiyerarşik (aşamalı) biçimde sınıflandıran sistematik yapıdır; bir üst basamağa geçebilmek için alt basamakların tamamlanmış olması beklenir."
+        }
+      ],
+      "definitionText": "Öğrenme amaçlarını ve düşünme süreçlerini basitten karmaşığa doğru hiyerarşik (aşamalı) biçimde sınıflandıran sistematik yapıdır; bir üst basamağa geçebilmek için alt basamakların tamamlanmış olması beklenir.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "H"
+    },
+    {
+      "id": "3.2-g-6",
+      "tr": "Biliş Üstü Bilgi",
+      "en": "Metacognitive Knowledge",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin kendi bilişsel süreçleri, stratejileri ve öğrenme biçimi hakkındaki bilgisidir; Yenilenmiş Bloom Taksonomisi'nin orijinal tek boyutlu yapısını "
+        },
+        {
+          "type": "text",
+          "text": "iki boyutlu",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " hale getiren en kritik eklemedir."
+        }
+      ],
+      "definitionText": "Bireyin kendi bilişsel süreçleri, stratejileri ve öğrenme biçimi hakkındaki bilgisidir; Yenilenmiş Bloom Taksonomisi'nin orijinal tek boyutlu yapısını iki boyutlu hale getiren en kritik eklemedir.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "B"
+    },
+    {
+      "id": "3.2-g-7",
+      "tr": "Duyuşsal Alan",
+      "en": "Affective Domain – Krathwohl vd.",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin ilgileri, tutumları, değerleri, gönüllü katılımı ve bunları kişilik haline getirmesiyle ilgili öğrenme alanıdır ("
+        },
+        {
+          "type": "text",
+          "text": "Alma → Tepkide Bulunma → Değer Verme → Örgütleme → Kişilik Haline Getirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Bireyin ilgileri, tutumları, değerleri, gönüllü katılımı ve bunları kişilik haline getirmesiyle ilgili öğrenme alanıdır (Alma → Tepkide Bulunma → Değer Verme → Örgütleme → Kişilik Haline Getirme).",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "D"
+    },
+    {
+      "id": "3.2-g-8",
+      "tr": "Psikomotor / Devinişsel Alan",
+      "en": "Psychomotor Domain – Simpson / Harrow",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Zihin–kas koordinasyonuna dayalı motor becerilerin "
+        },
+        {
+          "type": "text",
+          "text": "Algılama → Kurulma → Kılavuzla Yapma → Mekanizma (Beceri) → Karmaşık Açık Tepki → Uyarlama → Yaratma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " şeklindeki 7 aşamalı gelişim alanıdır (Simpson, 1972)."
+        }
+      ],
+      "definitionText": "Zihin–kas koordinasyonuna dayalı motor becerilerin Algılama → Kurulma → Kılavuzla Yapma → Mekanizma (Beceri) → Karmaşık Açık Tepki → Uyarlama → Yaratma şeklindeki 7 aşamalı gelişim alanıdır (Simpson, 1972).",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "P"
+    },
+    {
+      "id": "3.2-g-9",
+      "tr": "Eleştirel Düşünme Taksonomisi",
+      "en": "EDTAKS – Çetin Semerci",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bilişsel, duyuşsal, psikomotor ve sezgisel alanların tümünde kullanılabilen; "
+        },
+        {
+          "type": "text",
+          "text": "Hissetme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "'den "
+        },
+        {
+          "type": "text",
+          "text": "Karar Verme ve Özgünlüğe",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " uzanan 6 toplamlı aşamalı ("
+        },
+        {
+          "type": "math",
+          "latex": "a,\\; a+b,\\; \\dots,\\; a+b+c+d+e+f"
+        },
+        {
+          "type": "text",
+          "text": ") eleştirel düşünme sınıflamasıdır."
+        }
+      ],
+      "definitionText": "Bilişsel, duyuşsal, psikomotor ve sezgisel alanların tümünde kullanılabilen; Hissetme'den Karar Verme ve Özgünlüğe uzanan 6 toplamlı aşamalı (a,\\; a+b,\\; \\dots,\\; a+b+c+d+e+f) eleştirel düşünme sınıflamasıdır.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "E"
+    },
+    {
+      "id": "3.2-g-10",
+      "tr": "İçerik Düzenleme Yaklaşımı",
+      "en": "Content Organization Approach",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Seçilen konu, kavram ve ilkelerin program içinde hangi mantıksal sıra, önkoşul ilişkisi ve uzmanlaşma yapısıyla (modüler, piramitsel, çekirdek, konu ağı–proje, sorgulama merkezli vb.) yerleştirileceğini belirleyen tasarım biçimidir."
+        }
+      ],
+      "definitionText": "Seçilen konu, kavram ve ilkelerin program içinde hangi mantıksal sıra, önkoşul ilişkisi ve uzmanlaşma yapısıyla (modüler, piramitsel, çekirdek, konu ağı–proje, sorgulama merkezli vb.) yerleştirileceğini belirleyen tasarım biçimidir.",
+      "unitId": "3.2",
+      "unitTitle": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+      "domainId": "3",
+      "letter": "İ"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Delphi vs. Progel (DACUM) vs. Meslek–İş Analizi",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Üçü de uzmanlarla yürütülür. "
+        },
+        {
+          "type": "text",
+          "text": "Delphi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "'de uzmanlar "
+        },
+        {
+          "type": "text",
+          "text": "bir araya getirilmez",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (baskın kişi/"
+        },
+        {
+          "type": "text",
+          "text": "prima-donna",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " etkisini önlemek için anketle uzlaşma); "
+        },
+        {
+          "type": "text",
+          "text": "Progel (DACUM)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "'da uzmanlar iş ortamında "
+        },
+        {
+          "type": "text",
+          "text": "yüz yüze",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " gelir ve "
+        },
+        {
+          "type": "text",
+          "text": "kısa sürede",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " beceri adımlarını çıkarır; "
+        },
+        {
+          "type": "text",
+          "text": "Meslek–İş Analizi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ise çok daha "
+        },
+        {
+          "type": "text",
+          "text": "ayrıntılı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " biçimde bilişsel, duyuşsal ve devinişsel tüm özellikleri çözer ve daha uzun sürer."
+        }
+      ],
+      "text": "Üçü de uzmanlarla yürütülür. Delphi'de uzmanlar bir araya getirilmez (baskın kişi/prima-donna etkisini önlemek için anketle uzlaşma); Progel (DACUM)'da uzmanlar iş ortamında yüz yüze gelir ve kısa sürede beceri adımlarını çıkarır; Meslek–İş Analizi ise çok daha ayrıntılı biçimde bilişsel, duyuşsal ve devinişsel tüm özellikleri çözer ve daha uzun sürer."
+    },
+    {
+      "label": "Orijinal Bloom vs. Yenilenmiş Bloom",
+      "runs": [
+        {
+          "type": "text",
+          "text": "En kritik iki fark: (1) Tek boyutluluktan "
+        },
+        {
+          "type": "text",
+          "text": "iki boyutluluğa",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "Biliş Üstü Bilgi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " eklenmesi) geçiş ve isimlerden fiillere dönüş; (2) Eski taksonomide en üstte "
+        },
+        {
+          "type": "text",
+          "text": "Değerlendirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (5. Sentez, 6. Değerlendirme) varken, yeni taksonomide en üstte "
+        },
+        {
+          "type": "text",
+          "text": "Yaratma",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (5. Değerlendirme, 6. Yaratma) yer alır."
+        }
+      ],
+      "text": "En kritik iki fark: (1) Tek boyutluluktan iki boyutluluğa (Biliş Üstü Bilgi eklenmesi) geçiş ve isimlerden fiillere dönüş; (2) Eski taksonomide en üstte Değerlendirme (5. Sentez, 6. Değerlendirme) varken, yeni taksonomide en üstte Yaratma (5. Değerlendirme, 6. Yaratma) yer alır."
+    },
+    {
+      "label": "İç Ölçütlerle vs. Dış Ölçütlerle Değerlendirme (Bloom)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir bilgi bütününün "
+        },
+        {
+          "type": "text",
+          "text": "kendi temel sayıltı ve örgütleme ilkeleriyle tutarlılığını",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yoklamak "
+        },
+        {
+          "type": "text",
+          "text": "iç ölçütlerle değerlendirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; açıkladığı gerçek alanın dış özellikleriyle tutarlılığını yoklamak ise "
+        },
+        {
+          "type": "text",
+          "text": "dış ölçütlerle değerlendirme",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "dir."
+        }
+      ],
+      "text": "Bir bilgi bütününün kendi temel sayıltı ve örgütleme ilkeleriyle tutarlılığını yoklamak iç ölçütlerle değerlendirme; açıkladığı gerçek alanın dış özellikleriyle tutarlılığını yoklamak ise dış ölçütlerle değerlendirmedir."
+    },
+    {
+      "label": "Piramitsel Yaklaşım vs. Çekirdek Yaklaşım",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de ilk yıl ortak tabanlı derslerle başlar. Ancak "
+        },
+        {
+          "type": "text",
+          "text": "Piramitsel",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımda öğrencinin uzmanlaşacağı alan "
+        },
+        {
+          "type": "text",
+          "text": "baştan bellidir",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", dersler "
+        },
+        {
+          "type": "text",
+          "text": "esnek değildir",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "tek alanda",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " derinleşilir (kapsam daralır, ayrıntı artar). "
+        },
+        {
+          "type": "text",
+          "text": "Çekirdek",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımda ise ortak temel sonrası öğrenci uzmanlaşacağı alanı "
+        },
+        {
+          "type": "text",
+          "text": "kendisi seçer",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve yandal/çift anadal gibi yollarla "
+        },
+        {
+          "type": "text",
+          "text": "birden fazla alanda",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " uzmanlaşabilir."
+        }
+      ],
+      "text": "İkisi de ilk yıl ortak tabanlı derslerle başlar. Ancak Piramitsel yaklaşımda öğrencinin uzmanlaşacağı alan baştan bellidir, dersler esnek değildir ve tek alanda derinleşilir (kapsam daralır, ayrıntı artar). Çekirdek yaklaşımda ise ortak temel sonrası öğrenci uzmanlaşacağı alanı kendisi seçer ve yandal/çift anadal gibi yollarla birden fazla alanda uzmanlaşabilir."
+    },
+    {
+      "label": "Konu Ağı–Proje Merkezli vs. Sorgulama Merkezli Yaklaşım",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Konu ağı–proje",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımında konu sırası ve sunum takvimi öğretmen tarafından önceden belirlenir, öğrenci içeriği hazırlayıp sunar. "
+        },
+        {
+          "type": "text",
+          "text": "Sorgulama merkezli",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımda ise içerik önceden hiç hazırlanmaz; sınıf içinde öğrenciyle birlikte anlık olarak yapılandırılır."
+        }
+      ],
+      "text": "Konu ağı–proje yaklaşımında konu sırası ve sunum takvimi öğretmen tarafından önceden belirlenir, öğrenci içeriği hazırlayıp sunar. Sorgulama merkezli yaklaşımda ise içerik önceden hiç hazırlanmaz; sınıf içinde öğrenciyle birlikte anlık olarak yapılandırılır."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (İhtiyaç Analizi Seçimi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir üniversite 10 yıl sonraki \"Yapay Zekâ ve Eğitim\" müfredat standartlarını belirlemek için farklı şehirlerdeki akademisyenlerin birbirini etkilemeden görüş bildirmesini istiyorsa "
+        },
+        {
+          "type": "text",
+          "text": "Delphi Tekniği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " kullanır. Buna karşın bir meslek odası \"Elektrikli Araç Bakım Teknisyeni\" kursu için ustaları atölyede toplayıp iki günde beceri listesi çıkaracaksa "
+        },
+        {
+          "type": "text",
+          "text": "Progel (DACUM)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " tekniğini seçer."
+        }
+      ],
+      "text": "Bir üniversite 10 yıl sonraki \"Yapay Zekâ ve Eğitim\" müfredat standartlarını belirlemek için farklı şehirlerdeki akademisyenlerin birbirini etkilemeden görüş bildirmesini istiyorsa Delphi Tekniği kullanır. Buna karşın bir meslek odası \"Elektrikli Araç Bakım Teknisyeni\" kursu için ustaları atölyede toplayıp iki günde beceri listesi çıkaracaksa Progel (DACUM) tekniğini seçer."
+    },
+    {
+      "label": "Senaryo 2 (Aynı Konuda Yenilenmiş Bloom Basamakları — Konu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "\"Eğitimde Bilişsel Yük\"):",
+          "bold": true
+        }
+      ],
+      "text": "\"Eğitimde Bilişsel Yük\"):"
+    },
+    {
+      "label": "Hatırlama",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Üç bilişsel yük türünün adını sayar."
+        }
+      ],
+      "text": "Üç bilişsel yük türünün adını sayar."
+    },
+    {
+      "label": "Anlama",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bölünmüş dikkat ile gereksizlik etkisi arasındaki farkı kendi cümleleriyle açıklar."
+        }
+      ],
+      "text": "Bölünmüş dikkat ile gereksizlik etkisi arasındaki farkı kendi cümleleriyle açıklar."
+    },
+    {
+      "label": "Uygulama",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Verilen kalabalık bir ders slaytını gereksiz yükten arındırarak yeniden düzenler."
+        }
+      ],
+      "text": "Verilen kalabalık bir ders slaytını gereksiz yükten arındırarak yeniden düzenler."
+    },
+    {
+      "label": "Çözümleme (Analiz)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir öğretim materyalindeki başarısızlığın hangi bilişsel yük kaynağından doğduğunu öğelerine ayırır."
+        }
+      ],
+      "text": "Bir öğretim materyalindeki başarısızlığın hangi bilişsel yük kaynağından doğduğunu öğelerine ayırır."
+    },
+    {
+      "label": "Değerlendirme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İki farklı e-öğrenme modülünü Bilişsel Yük Kuramı ölçütlerine göre eleştirip gerekçeli karar verir."
+        }
+      ],
+      "text": "İki farklı e-öğrenme modülünü Bilişsel Yük Kuramı ölçütlerine göre eleştirip gerekçeli karar verir."
+    },
+    {
+      "label": "Yaratma",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Acemi programlama öğrencileri için rehberliği azaltma ilkesine dayalı özgün bir öğretim modülü tasarlar."
+        }
+      ],
+      "text": "Acemi programlama öğrencileri için rehberliği azaltma ilkesine dayalı özgün bir öğretim modülü tasarlar."
+    },
+    {
+      "label": "Senaryo 3 (İçerik Düzenleme Karşılaştırması)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir açıköğretim platformunun birbirinden bağımsız 8 farklı sertifika ünitesini öğrencinin istediği sırayla bitirmesine izin vermesi "
+        },
+        {
+          "type": "text",
+          "text": "Modüler Yaklaşım",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "; bir tıp fakültesinin ilk yıllarda temel tıp derslerini ortak okutup ardından öğrencilere farklı uzmanlık alanları seçtirmesi "
+        },
+        {
+          "type": "text",
+          "text": "Çekirdek Yaklaşım",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "dır."
+        }
+      ],
+      "text": "Bir açıköğretim platformunun birbirinden bağımsız 8 farklı sertifika ünitesini öğrencinin istediği sırayla bitirmesine izin vermesi Modüler Yaklaşım; bir tıp fakültesinin ilk yıllarda temel tıp derslerini ortak okutup ardından öğrencilere farklı uzmanlık alanları seçtirmesi Çekirdek Yaklaşımdır."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Ölçme ve Değerlendirme (Modül 5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bloom ve EDTAKS taksonomileri, sınav sorularının bilişsel düzeyini belirleyen "
+        },
+        {
+          "type": "text",
+          "text": "belirtke tablosunun",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ("
+        },
+        {
+          "type": "text",
+          "text": "table of specifications",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") temel sütunudur. Hiyerarşik yapı gereği üst basamağı ölçen geçerli bir soru, alt basamaklardaki yeterliği de dolaylı olarak yoklar."
+        }
+      ],
+      "text": "Bloom ve EDTAKS taksonomileri, sınav sorularının bilişsel düzeyini belirleyen belirtke tablosunun (table of specifications) temel sütunudur. Hiyerarşik yapı gereği üst basamağı ölçen geçerli bir soru, alt basamaklardaki yeterliği de dolaylı olarak yoklar.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Öğretim İlke ve Yöntemleri (Modül 4)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "EDTAKS'ın 3. basamağında vurgulanan "
+        },
+        {
+          "type": "text",
+          "text": "beyin fırtınası, altı şapka ve soru-cevap",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " gibi teknikler doğrudan ÖYT alanının uygulama araçlarıdır; "
+        },
+        {
+          "type": "text",
+          "text": "sorgulama merkezli",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " içerik düzenleme ise araştırma-inceleme stratejisiyle örtüşür."
+        }
+      ],
+      "text": "EDTAKS'ın 3. basamağında vurgulanan beyin fırtınası, altı şapka ve soru-cevap gibi teknikler doğrudan ÖYT alanının uygulama araçlarıdır; sorgulama merkezli içerik düzenleme ise araştırma-inceleme stratejisiyle örtüşür.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yenilenmiş Bloom'a eklenen "
+        },
+        {
+          "type": "text",
+          "text": "biliş üstü bilgi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (üstbiliş) ve EDTAKS'ın 5. basamağındaki "
+        },
+        {
+          "type": "text",
+          "text": "öz düzenleme / öz değerlendirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " doğrudan Ünite 2.2–2.3'teki Bandura (öz-düzenleme) ve Bilgiyi İşleme Kuramı'na bağlanır."
+        }
+      ],
+      "text": "Yenilenmiş Bloom'a eklenen biliş üstü bilgi (üstbiliş) ve EDTAKS'ın 5. basamağındaki öz düzenleme / öz değerlendirme doğrudan Ünite 2.2–2.3'teki Bandura (öz-düzenleme) ve Bilgiyi İşleme Kuramı'na bağlanır.",
+      "linkedUnitIds": [
+        "2.2",
+        "2.3"
+      ]
+    },
+    {
+      "label": "Program Geliştirme Modelleri (Ünite 3.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İhtiyaç belirleme (Taba'nın 1. safhası; Davies ve Sezgin'in iş/görev analizi) ile hedef–içerik ilişkisi, Ünite 3.1'deki tüm modellerin ilk üç operasyonel basamağının uygulama karşılığıdır."
+        }
+      ],
+      "text": "İhtiyaç belirleme (Taba'nın 1. safhası; Davies ve Sezgin'in iş/görev analizi) ile hedef–içerik ilişkisi, Ünite 3.1'deki tüm modellerin ilk üç operasyonel basamağının uygulama karşılığıdır.",
+      "linkedUnitIds": [
+        "3.1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [PROGRAM] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimde Program Geliştirme (GOP)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimde Bloom Taksonomisi (Kent Üni.)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Program Geliştirme – Öğretme-Öğrenme Merkezi (TEDÜ)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitim Taksonomileri (E. Yeşilyurt ed. & Ç. Semerci – Bartın Üni.)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [PROGRAM] kaynakları: Eğitimde Program Geliştirme (GOP), Eğitimde Bloom Taksonomisi (Kent Üni.), Program Geliştirme – Öğretme-Öğrenme Merkezi (TEDÜ), Eğitim Taksonomileri (E. Yeşilyurt ed. & Ç. Semerci – Bartın Üni.)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " GOP ve TEDÜ kaynaklarında ihtiyaç belirleme yaklaşımlarının (Farklar, Demokratik, Analitik, Betimsel) ve içerik düzenlemede ilk iki yaklaşımın (Doğrusal ve Sarmal programlama) yer aldığı bazı slaytlar görsel tabanlı olduğu için metin katmanından doğrudan çekilememiştir; bu nedenle ünitede metin olarak tam doğrulanan 3 temel ihtiyaç belirleme tekniği, 5 içerik düzenleme yaklaşımı ve tüm taksonomi çerçeveleri derinleştirilmiştir."
+        }
+      ],
+      "text": "Kapsam Notu: GOP ve TEDÜ kaynaklarında ihtiyaç belirleme yaklaşımlarının (Farklar, Demokratik, Analitik, Betimsel) ve içerik düzenlemede ilk iki yaklaşımın (Doğrusal ve Sarmal programlama) yer aldığı bazı slaytlar görsel tabanlı olduğu için metin katmanından doğrudan çekilememiştir; bu nedenle ünitede metin olarak tam doğrulanan 3 temel ihtiyaç belirleme tekniği, 5 içerik düzenleme yaklaşımı ve tüm taksonomi çerçeveleri derinleştirilmiştir."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-3.2] İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme.docx",
+    "title": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+    "wordCount": 2633,
+    "readingMinutes": 14,
+    "headingCount": 10,
+    "tableCount": 0,
+    "mathCount": 6,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-3-2-h-1",
+        "level": 2,
+        "text": "İyi Yazılmamış Bir Kazanımın Bedeli: Öğretim ve Ölçme Nasıl Bozulur?"
+      },
+      {
+        "id": "lesson-3-2-h-2",
+        "level": 2,
+        "text": "İhtiyaç Analizi: Delphi ve Progel (DACUM) Arasında Stratejik Seçim"
+      },
+      {
+        "id": "lesson-3-2-h-3",
+        "level": 3,
+        "text": "Uzmanlarla Yürütülen Üç Yol: Delphi, Progel (DACUM) ve Meslek–İş Analizi"
+      },
+      {
+        "id": "lesson-3-2-h-4",
+        "level": 2,
+        "text": "Hedef Yazım Atölyesi ve İçerik Düzenleme Yaklaşımları"
+      },
+      {
+        "id": "lesson-3-2-h-5",
+        "level": 3,
+        "text": "Tek Bir Konuyu Üç Alanda İnşa Etmek: Veri Okuryazarlığı ve Grafik Hazırlama Atölyesi"
+      },
+      {
+        "id": "lesson-3-2-h-6",
+        "level": 3,
+        "text": "Seçilen İçeriği Nasıl Örgütmeli? İçerik Düzenleme Yaklaşımları"
+      },
+      {
+        "id": "lesson-3-2-h-7",
+        "level": 2,
+        "text": "Kuramların Hesaplaşması: İki Bloom ve İki Uzmanlaşma Modeli"
+      },
+      {
+        "id": "lesson-3-2-h-8",
+        "level": 3,
+        "text": "Orijinal Bloom ile Yenilenmiş Bloom Arasındaki Kopuş ve Gerilim"
+      },
+      {
+        "id": "lesson-3-2-h-9",
+        "level": 3,
+        "text": "Piramitsel ve Çekirdek Yaklaşımlar: Erken Sabitleme mi, Esnek Uzmanlaşma mı?"
+      },
+      {
+        "id": "lesson-3-2-h-review",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-2-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İyi Yazılmamış Bir Kazanımın Bedeli: Öğretim ve Ölçme Nasıl Bozulur?"
+          }
+        ],
+        "text": "İyi Yazılmamış Bir Kazanımın Bedeli: Öğretim ve Ölçme Nasıl Bozulur?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yeni atanmış bir öğretmenin dönem başında ders planını açtığını ve programda şu ifadeyle karşılaştığını düşünün: "
+          },
+          {
+            "type": "text",
+            "text": "\"Öğrenciler veri grafiklerini ve temel kavramları iyi öğrenir.\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " İlk bakışta masum, hatta kapsayıcı görünen bu cümle, aslında hem öğretimi hem de ölçmeyi baştan kilitleyen bir tasarım hatasıdır. Çünkü \"iyi öğrenmek\" gözlemlenebilir, ölçülebilir ve zihinsel düzeyi belirlenmiş bir eylem değildir. Öğretmen sınıfa girdiğinde ne kadar derine ineceğini bilemez: Öğrencilerden yalnızca grafik türlerinin adını saymalarını mı beklemelidir, yoksa bir gazetedeki yanıltıcı grafiği eleştirmelerini mi, yoksa ham veriden sıfırdan kendi grafiklerini üretmelerini mi?"
+          }
+        ],
+        "text": "Yeni atanmış bir öğretmenin dönem başında ders planını açtığını ve programda şu ifadeyle karşılaştığını düşünün: \"Öğrenciler veri grafiklerini ve temel kavramları iyi öğrenir.\" İlk bakışta masum, hatta kapsayıcı görünen bu cümle, aslında hem öğretimi hem de ölçmeyi baştan kilitleyen bir tasarım hatasıdır. Çünkü \"iyi öğrenmek\" gözlemlenebilir, ölçülebilir ve zihinsel düzeyi belirlenmiş bir eylem değildir. Öğretmen sınıfa girdiğinde ne kadar derine ineceğini bilemez: Öğrencilerden yalnızca grafik türlerinin adını saymalarını mı beklemelidir, yoksa bir gazetedeki yanıltıcı grafiği eleştirmelerini mi, yoksa ham veriden sıfırdan kendi grafiklerini üretmelerini mi?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kazanım muğlak bırakıldığında ortaya çıkan ilk sorun "
+          },
+          {
+            "type": "text",
+            "text": "öğretim sürecinin yönsüzleşmesidir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Öğretmen, öğrencinin hangi düzeyde yeterlik kazanacağını göremediği için en güvenli ve en kolay yola sapar: tanım ezberletir, birkaç şablon örnek çözer ve dersi kapatır. İkinci ve daha yıkıcı sorun ise "
+          },
+          {
+            "type": "text",
+            "text": "ölçme ve değerlendirme aşamasında",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " patlak verir. Program geliştirme literatürünün açıkça vurguladığı üzere, hedef ile ölçme birbirini doğrudan belirler; hedef–soru dengesini kuran belirtke tablosu (table of specifications) aracılığıyla sağlanan ölçme kapsam geçerliği, hedeflenen bilişsel yeterlik düzeylerinin sınanmasına bağlıdır. Eğer öğretmen derste öğrencilere grafik yorumlama üzerine konuşmuş ama kazanımın sınırı belirsiz olduğu için sınavda yalnızca "
+          },
+          {
+            "type": "text",
+            "text": "\"Sütun grafiği nedir?\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gibi hatırlama düzeyinde sorular sormuşsa, hedef ile ölçme arasındaki bağ kopar. Sınavdan yüksek not alan bir öğrenci gerçekte grafiği analiz edemiyor, düşük not alan bir başka öğrenci ise yalnızca ezber tanımı unuttuğu için başarısız sayılıyor olabilir."
+          }
+        ],
+        "text": "Kazanım muğlak bırakıldığında ortaya çıkan ilk sorun öğretim sürecinin yönsüzleşmesidir. Öğretmen, öğrencinin hangi düzeyde yeterlik kazanacağını göremediği için en güvenli ve en kolay yola sapar: tanım ezberletir, birkaç şablon örnek çözer ve dersi kapatır. İkinci ve daha yıkıcı sorun ise ölçme ve değerlendirme aşamasında patlak verir. Program geliştirme literatürünün açıkça vurguladığı üzere, hedef ile ölçme birbirini doğrudan belirler; hedef–soru dengesini kuran belirtke tablosu (table of specifications) aracılığıyla sağlanan ölçme kapsam geçerliği, hedeflenen bilişsel yeterlik düzeylerinin sınanmasına bağlıdır. Eğer öğretmen derste öğrencilere grafik yorumlama üzerine konuşmuş ama kazanımın sınırı belirsiz olduğu için sınavda yalnızca \"Sütun grafiği nedir?\" gibi hatırlama düzeyinde sorular sormuşsa, hedef ile ölçme arasındaki bağ kopar. Sınavdan yüksek not alan bir öğrenci gerçekte grafiği analiz edemiyor, düşük not alan bir başka öğrenci ise yalnızca ezber tanımı unuttuğu için başarısız sayılıyor olabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üstelik bu kopukluk yalnızca tek bir sınavla sınırlı kalmaz; kazanım, öğretim faaliyetleri, ölçme, ölçüt, değerlendirme, dönüt ve program içi düzenlemelerden oluşan döngüyü bütünüyle bozar. İyi işleyen bir program geliştirme sürecinde önce "
+          },
+          {
+            "type": "text",
+            "text": "\"Neye ihtiyaç var?\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sorusu veri temelli tekniklerle yanıtlanır, ardından bu ihtiyaçlar "
+          },
+          {
+            "type": "text",
+            "text": "taksonomik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak basitten karmaşığa doğru ölçülebilir hedeflere dönüştürülür ve son olarak bu hedeflere ulaştıracak "
+          },
+          {
+            "type": "text",
+            "text": "içerik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tutarlı bir mantıkla örgütlenir. Bu üç halka birbirine sıkı sıkıya bağlıdır; biri zayıf kurulduğunda diğer ikisi de işlevini yitirir."
+          }
+        ],
+        "text": "Üstelik bu kopukluk yalnızca tek bir sınavla sınırlı kalmaz; kazanım, öğretim faaliyetleri, ölçme, ölçüt, değerlendirme, dönüt ve program içi düzenlemelerden oluşan döngüyü bütünüyle bozar. İyi işleyen bir program geliştirme sürecinde önce \"Neye ihtiyaç var?\" sorusu veri temelli tekniklerle yanıtlanır, ardından bu ihtiyaçlar taksonomik olarak basitten karmaşığa doğru ölçülebilir hedeflere dönüştürülür ve son olarak bu hedeflere ulaştıracak içerik tutarlı bir mantıkla örgütlenir. Bu üç halka birbirine sıkı sıkıya bağlıdır; biri zayıf kurulduğunda diğer ikisi de işlevini yitirir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-2-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İhtiyaç Analizi: Delphi ve Progel (DACUM) Arasında Stratejik Seçim"
+          }
+        ],
+        "text": "İhtiyaç Analizi: Delphi ve Progel (DACUM) Arasında Stratejik Seçim"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir eğitim programının hedeflerini masa başında tahmin ederek yazmak yerine gerçekçi biçimde saptayabilmek için önce "
+          },
+          {
+            "type": "text",
+            "text": "mevcut durum ile olması gereken (istendik) durum arasındaki farkı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " veya yeni ortaya çıkan toplumsal ve mesleki gereksinimleri tespit etmek gerekir. Eğitimde program geliştirme kaynakları bu noktada dört temel ihtiyaç belirleme yaklaşımından söz eder: hedeflenen durum ile mevcut durum arasındaki açığı inceleyen "
+          },
+          {
+            "type": "text",
+            "text": "farklar yaklaşımı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", toplumun veya baskın grupların çoğunluk eğilimlerini esas alan "
+          },
+          {
+            "type": "text",
+            "text": "demokratik yaklaşım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", gelecekteki yönelimleri ve olası değişimleri öngörmeye çalışan "
+          },
+          {
+            "type": "text",
+            "text": "analitik yaklaşım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile bir nesnenin ya da durumun yokluğunun doğuracağı sonuçları betimleyen "
+          },
+          {
+            "type": "text",
+            "text": "betimsel yaklaşım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Örneğin 20 kişilik bir sınıfa 40 öğrencinin kayıt yaptırması üzerine hedeflerin ve öğrenme yaşantılarının nasıl yeniden kurulacağını aramak farklar yaklaşımının alanına girerken; bilgisayarlı ve bilgisayarsız sınıflardaki başarıyı kıyaslayarak sınıflarda bilgisayar bulunup bulunmaması gerektiğine karar vermek mevcut ile olması gereken arasındaki etkiyi sınamaya dayanır."
+          }
+        ],
+        "text": "Bir eğitim programının hedeflerini masa başında tahmin ederek yazmak yerine gerçekçi biçimde saptayabilmek için önce mevcut durum ile olması gereken (istendik) durum arasındaki farkı veya yeni ortaya çıkan toplumsal ve mesleki gereksinimleri tespit etmek gerekir. Eğitimde program geliştirme kaynakları bu noktada dört temel ihtiyaç belirleme yaklaşımından söz eder: hedeflenen durum ile mevcut durum arasındaki açığı inceleyen farklar yaklaşımı, toplumun veya baskın grupların çoğunluk eğilimlerini esas alan demokratik yaklaşım, gelecekteki yönelimleri ve olası değişimleri öngörmeye çalışan analitik yaklaşım ile bir nesnenin ya da durumun yokluğunun doğuracağı sonuçları betimleyen betimsel yaklaşım. Örneğin 20 kişilik bir sınıfa 40 öğrencinin kayıt yaptırması üzerine hedeflerin ve öğrenme yaşantılarının nasıl yeniden kurulacağını aramak farklar yaklaşımının alanına girerken; bilgisayarlı ve bilgisayarsız sınıflardaki başarıyı kıyaslayarak sınıflarda bilgisayar bulunup bulunmaması gerektiğine karar vermek mevcut ile olması gereken arasındaki etkiyi sınamaya dayanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak yaklaşımı seçmek tek başına yetmez; sahadan veriyi hangi "
+          },
+          {
+            "type": "text",
+            "text": "teknikle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " toplayacağınız da en az onun kadar belirleyicidir. Gözlem, görüşme, kaynak tarama, grup toplantıları ve testler günlük ihtiyaç analizlerinde sıkça kullanılsa da, özellikle yeni standartların belirleneceği veya mesleki yeterliklerin çıkarılacağı kritik durumlarda uzman görüşüne dayalı üç teknik öne çıkar: "
+          },
+          {
+            "type": "text",
+            "text": "Delphi Tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Progel (DACUM)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Meslek–İş Analizi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Bu üçü arasında yapılacak yanlış bir tercih, ya haftalarca sürecek gereksiz bir zaman kaybına ya da yüzeysel bir beceri listesine yol açar."
+          }
+        ],
+        "text": "Ancak yaklaşımı seçmek tek başına yetmez; sahadan veriyi hangi teknikle toplayacağınız da en az onun kadar belirleyicidir. Gözlem, görüşme, kaynak tarama, grup toplantıları ve testler günlük ihtiyaç analizlerinde sıkça kullanılsa da, özellikle yeni standartların belirleneceği veya mesleki yeterliklerin çıkarılacağı kritik durumlarda uzman görüşüne dayalı üç teknik öne çıkar: Delphi Tekniği, Progel (DACUM) ve Meslek–İş Analizi. Bu üçü arasında yapılacak yanlış bir tercih, ya haftalarca sürecek gereksiz bir zaman kaybına ya da yüzeysel bir beceri listesine yol açar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-2-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Uzmanlarla Yürütülen Üç Yol: Delphi, Progel (DACUM) ve Meslek–İş Analizi"
+          }
+        ],
+        "text": "Uzmanlarla Yürütülen Üç Yol: Delphi, Progel (DACUM) ve Meslek–İş Analizi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu stratejik seçimi somut iki kurumsal senaryo üzerinden okumak aralarındaki farkı netleştirir. İlk senaryoda bir üniversitenin, önümüzdeki 10 yılın "
+          },
+          {
+            "type": "text",
+            "text": "\"Yapay Zekâ ve Eğitim\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " müfredat standartlarını belirlemek istediğini düşünün. Alan henüz hızla dönüşmektedir, kesinleşmiş bir meslek pratiği yoktur ve görüşüne başvurulacak akademisyenler farklı şehirlerde yaşamaktadır. Daha da önemlisi, bu uzmanlar aynı toplantı odasına alındığında akademik unvanı yüksek veya sesi gür çıkan bir uzmanın diğerlerini gölgede bırakması —yani literatürde "
+          },
+          {
+            "type": "text",
+            "text": "prima-donna",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "(baskın uzman) etkisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak adlandırılan durum— kaçınılmazdır. İşte böyle bir durumda doğru tercih "
+          },
+          {
+            "type": "text",
+            "text": "Delphi Tekniği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir. Delphi'de alan uzmanları kesinlikle yüz yüze bir araya getirilmez; bunun yerine birbirini izleyen anket turları yürütülerek ortak eğilimler ve gelecek standartları üzerinde uzlaşma aranır. Uzmanların seyahat ve konaklama gideri olmadığı için "
+          },
+          {
+            "type": "text",
+            "text": "maliyeti düşüktür",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve baskın kişiliklerin grup kararını yönlendirmesi engellenir; buna karşılık anketlerin gidip gelmesi ve analiz edilmesi "
+          },
+          {
+            "type": "text",
+            "text": "uzun zaman alır",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Bu stratejik seçimi somut iki kurumsal senaryo üzerinden okumak aralarındaki farkı netleştirir. İlk senaryoda bir üniversitenin, önümüzdeki 10 yılın \"Yapay Zekâ ve Eğitim\" müfredat standartlarını belirlemek istediğini düşünün. Alan henüz hızla dönüşmektedir, kesinleşmiş bir meslek pratiği yoktur ve görüşüne başvurulacak akademisyenler farklı şehirlerde yaşamaktadır. Daha da önemlisi, bu uzmanlar aynı toplantı odasına alındığında akademik unvanı yüksek veya sesi gür çıkan bir uzmanın diğerlerini gölgede bırakması —yani literatürde prima-donna (baskın uzman) etkisi olarak adlandırılan durum— kaçınılmazdır. İşte böyle bir durumda doğru tercih Delphi Tekniğidir. Delphi'de alan uzmanları kesinlikle yüz yüze bir araya getirilmez; bunun yerine birbirini izleyen anket turları yürütülerek ortak eğilimler ve gelecek standartları üzerinde uzlaşma aranır. Uzmanların seyahat ve konaklama gideri olmadığı için maliyeti düşüktür ve baskın kişiliklerin grup kararını yönlendirmesi engellenir; buna karşılık anketlerin gidip gelmesi ve analiz edilmesi uzun zaman alır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci senaryoda ise bir meslek odasının, piyasada acil ihtiyaç duyulan "
+          },
+          {
+            "type": "text",
+            "text": "\"Elektrikli Araç Bakım Teknisyeni\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sertifika programını hızla açmak istediğini varsayalım. Burada 10 yıl sonrasının soyut standartlarını kestirmek değil, bugün atölyede yapılan işin tanımını ve somut beceri adımlarını çıkarmak gerekmektedir. Eğer bu iş için Delphi kullanılırsa süreç aylarca uzar ve atölye pratiğinin ince ayrıntıları anket kâğıtlarında kaybolur. Bunun yerine seçilmesi gereken teknik "
+          },
+          {
+            "type": "text",
+            "text": "Progel (DACUM)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "'dır. Mesleki eğitim programları geliştirmek amacıyla tasarlanan Progel'de, meslekte deneyimli ustalar ve uzmanlar "
+          },
+          {
+            "type": "text",
+            "text": "işin yapıldığı ortamda yüz yüze",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bir araya getirilir ve kısa sürede (örneğin birkaç günlük yoğun bir atölye çalışmasıyla) mesleğin tanımı ile temel beceri adımları çıkarılır. Progel son derece pratik ve hızlıdır; ancak mesleğin tüm zihinsel, duygusal ve motor inceliklerini derinlemesine çözümlemek yerine operasyonel beceri adımlarına odaklanır."
+          }
+        ],
+        "text": "İkinci senaryoda ise bir meslek odasının, piyasada acil ihtiyaç duyulan \"Elektrikli Araç Bakım Teknisyeni\" sertifika programını hızla açmak istediğini varsayalım. Burada 10 yıl sonrasının soyut standartlarını kestirmek değil, bugün atölyede yapılan işin tanımını ve somut beceri adımlarını çıkarmak gerekmektedir. Eğer bu iş için Delphi kullanılırsa süreç aylarca uzar ve atölye pratiğinin ince ayrıntıları anket kâğıtlarında kaybolur. Bunun yerine seçilmesi gereken teknik Progel (DACUM)'dır. Mesleki eğitim programları geliştirmek amacıyla tasarlanan Progel'de, meslekte deneyimli ustalar ve uzmanlar işin yapıldığı ortamda yüz yüze bir araya getirilir ve kısa sürede (örneğin birkaç günlük yoğun bir atölye çalışmasıyla) mesleğin tanımı ile temel beceri adımları çıkarılır. Progel son derece pratik ve hızlıdır; ancak mesleğin tüm zihinsel, duygusal ve motor inceliklerini derinlemesine çözümlemek yerine operasyonel beceri adımlarına odaklanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğer kurumun zaman kısıtı yoksa ve söz konusu mesleğin yalnızca adım listesini değil, gerektirdiği özellikleri "
+          },
+          {
+            "type": "text",
+            "text": "bilişsel, duyuşsal ve devinişsel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tüm boyutlarıyla en ince ayrıntısına kadar ortaya koymak istiyorsa, bu kez "
+          },
+          {
+            "type": "text",
+            "text": "Meslek–İş Analizi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " devreye girer. Alanında deneyimli uzmanlarla yürütülen Meslek–İş Analizi, Progel'e kıyasla çok daha ayrıntılı ve kapsamlı bir çözümleme sunar; fakat doğal olarak "
+          },
+          {
+            "type": "text",
+            "text": "Progel'den belirgin biçimde daha uzun sürer",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Dolayısıyla ihtiyaç analizinde kural basittir: Geleceğin belirsiz standartlarında uzlaşmak ve grup baskısını sıfırlamak için Delphi; sahadaki mesleki becerileri iş ortamında hızla çıkarmak için Progel (DACUM); bir mesleğin tüm davranış alanlarındaki derin anatomisini çıkarmak içinse Meslek–İş Analizi seçilir."
+          }
+        ],
+        "text": "Eğer kurumun zaman kısıtı yoksa ve söz konusu mesleğin yalnızca adım listesini değil, gerektirdiği özellikleri bilişsel, duyuşsal ve devinişsel tüm boyutlarıyla en ince ayrıntısına kadar ortaya koymak istiyorsa, bu kez Meslek–İş Analizi devreye girer. Alanında deneyimli uzmanlarla yürütülen Meslek–İş Analizi, Progel'e kıyasla çok daha ayrıntılı ve kapsamlı bir çözümleme sunar; fakat doğal olarak Progel'den belirgin biçimde daha uzun sürer. Dolayısıyla ihtiyaç analizinde kural basittir: Geleceğin belirsiz standartlarında uzlaşmak ve grup baskısını sıfırlamak için Delphi; sahadaki mesleki becerileri iş ortamında hızla çıkarmak için Progel (DACUM); bir mesleğin tüm davranış alanlarındaki derin anatomisini çıkarmak içinse Meslek–İş Analizi seçilir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-2-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hedef Yazım Atölyesi ve İçerik Düzenleme Yaklaşımları"
+          }
+        ],
+        "text": "Hedef Yazım Atölyesi ve İçerik Düzenleme Yaklaşımları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İhtiyaç analiziyle neyin eksik olduğu saptandıktan sonra sıra, başta sözünü ettiğimiz o muğlak ifadelerden kurtulup "
+          },
+          {
+            "type": "text",
+            "text": "ölçülebilir, aşamalı ve davranışa dönük hedefler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yazmaya gelir. Taksonomi, öğrenme amaçlarını ve düşünme süreçlerini basitten karmaşığa doğru hiyerarşik olarak sınıflandıran sistemdir; mantığı gereği üst basamaktaki bir hedefe ulaşabilmek için alt basamakların tamamlanmış olması beklenir. Ancak gerçek bir öğrenme süreci yalnızca zihinsel işlemlerden ibaret değildir. Bloom'un üçlü sınıflaması öğrenmeyi "
+          },
+          {
+            "type": "text",
+            "text": "bilişsel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "duyuşsal",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "psikomotor (devinişsel)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " alanlara ayırır; konuların bu üç boyuttaki yoğunlukları değişse de öğrenmeler arasında yatay ve dikey geçişlilik vardır."
+          }
+        ],
+        "text": "İhtiyaç analiziyle neyin eksik olduğu saptandıktan sonra sıra, başta sözünü ettiğimiz o muğlak ifadelerden kurtulup ölçülebilir, aşamalı ve davranışa dönük hedefler yazmaya gelir. Taksonomi, öğrenme amaçlarını ve düşünme süreçlerini basitten karmaşığa doğru hiyerarşik olarak sınıflandıran sistemdir; mantığı gereği üst basamaktaki bir hedefe ulaşabilmek için alt basamakların tamamlanmış olması beklenir. Ancak gerçek bir öğrenme süreci yalnızca zihinsel işlemlerden ibaret değildir. Bloom'un üçlü sınıflaması öğrenmeyi bilişsel, duyuşsal ve psikomotor (devinişsel) alanlara ayırır; konuların bu üç boyuttaki yoğunlukları değişse de öğrenmeler arasında yatay ve dikey geçişlilik vardır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-2-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tek Bir Konuyu Üç Alanda İnşa Etmek: Veri Okuryazarlığı ve Grafik Hazırlama Atölyesi"
+          }
+        ],
+        "text": "Tek Bir Konuyu Üç Alanda İnşa Etmek: Veri Okuryazarlığı ve Grafik Hazırlama Atölyesi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Soyut basamak isimlerini ezberlemek yerine, tek bir somut ders konusunu — "
+          },
+          {
+            "type": "text",
+            "text": "\"Veri Okuryazarlığı ve Grafik Hazırlama\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " konusunu— alıp onu hem Yenilenmiş Bloom'un altı bilişsel basamağında hem de duyuşsal ve psikomotor alanlarda nasıl kazanımlara dönüştüreceğimizi adım adım görelim."
+          }
+        ],
+        "text": "Soyut basamak isimlerini ezberlemek yerine, tek bir somut ders konusunu — \"Veri Okuryazarlığı ve Grafik Hazırlama\" konusunu— alıp onu hem Yenilenmiş Bloom'un altı bilişsel basamağında hem de duyuşsal ve psikomotor alanlarda nasıl kazanımlara dönüştüreceğimizi adım adım görelim."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bilişsel alanda",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Anderson ve Krathwohl'un (2001) Yenilenmiş Bloom Taksonomisi ilk üç basamağı alt düzey düşünme becerileri (LOTS), son üç basamağı ise üst düzey düşünme becerileri (HOTS) olarak konumlandırır. Atölyemizde konunun basitten karmaşığa tırmanışı şöyle kurulur:"
+          },
+          {
+            "type": "text",
+            "text": " Model, bilişsel süreç boyutunun yanında dört kategorili bir "
+          },
+          {
+            "type": "text",
+            "text": "Bilgi Boyutu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tanımlar: "
+          },
+          {
+            "type": "text",
+            "text": "olgusal bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (temel terim ve ayrıntılar), "
+          },
+          {
+            "type": "text",
+            "text": "kavramsal bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (ilkeler, sınıflamalar, kuramlar), "
+          },
+          {
+            "type": "text",
+            "text": "işlemsel bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (yöntem, teknik ve algoritma uygulama) ve "
+          },
+          {
+            "type": "text",
+            "text": "biliş üstü bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (bireyin kendi öğrenme strateji ve sınırlarına ilişkin farkındalığı)."
+          }
+        ],
+        "text": "Bilişsel alanda Anderson ve Krathwohl'un (2001) Yenilenmiş Bloom Taksonomisi ilk üç basamağı alt düzey düşünme becerileri (LOTS), son üç basamağı ise üst düzey düşünme becerileri (HOTS) olarak konumlandırır. Atölyemizde konunun basitten karmaşığa tırmanışı şöyle kurulur: Model, bilişsel süreç boyutunun yanında dört kategorili bir Bilgi Boyutu tanımlar: olgusal bilgi (temel terim ve ayrıntılar), kavramsal bilgi (ilkeler, sınıflamalar, kuramlar), işlemsel bilgi (yöntem, teknik ve algoritma uygulama) ve biliş üstü bilgi (bireyin kendi öğrenme strateji ve sınırlarına ilişkin farkındalığı)."
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hatırlama:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenci, temel grafik türlerinin (sütun, çizgi, pasta) adını ve netür veriler için kullanıldığını listeler. Burada pasif bir depolamadan ziyade bilginin zihinden çağrılması söz konusudur."
+              }
+            ],
+            "text": "Hatırlama: Öğrenci, temel grafik türlerinin (sütun, çizgi, pasta) adını ve netür veriler için kullanıldığını listeler. Burada pasif bir depolamadan ziyade bilginin zihinden çağrılması söz konusudur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Anlama:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenci, verilen bir sütun grafiğinin gösterdiği ana eğilimi ve iki veri grubu arasındaki farkı kendi cümleleriyle özetler; yani bilgiyi özünü yitirmeden yorumlar."
+              }
+            ],
+            "text": "Anlama: Öğrenci, verilen bir sütun grafiğinin gösterdiği ana eğilimi ve iki veri grubu arasındaki farkı kendi cümleleriyle özetler; yani bilgiyi özünü yitirmeden yorumlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uygulama:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenci, kendisine verilen ham sınıf yoklama veya harcama tablosunu kullanarak uygun ölçekle doğru bir sütun grafiği çizer; öğrenilen ilkeyi yeni bir duruma aktarır."
+              }
+            ],
+            "text": "Uygulama: Öğrenci, kendisine verilen ham sınıf yoklama veya harcama tablosunu kullanarak uygun ölçekle doğru bir sütun grafiği çizer; öğrenilen ilkeyi yeni bir duruma aktarır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çözümleme (Analiz):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenci, medyada yer alan iki farklı grafiği inceleyerek eksen başlangıçlarının kesilmesi veya orantısız ölçek kullanımı gibi veri yanlılıklarını ve yapısal hataları öğelerine ayırır."
+              }
+            ],
+            "text": "Çözümleme (Analiz): Öğrenci, medyada yer alan iki farklı grafiği inceleyerek eksen başlangıçlarının kesilmesi veya orantısız ölçek kullanımı gibi veri yanlılıklarını ve yapısal hataları öğelerine ayırır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değerlendirme:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenci, aynı veri setini sunan iki farklı e-öğrenme veya haber grafiğini doğruluk, açıklık ve hedef kitleye uygunluk ölçütlerine göre eleştirip hangisinin daha güvenilir olduğuna gerekçeli olarak karar verir."
+              }
+            ],
+            "text": "Değerlendirme: Öğrenci, aynı veri setini sunan iki farklı e-öğrenme veya haber grafiğini doğruluk, açıklık ve hedef kitleye uygunluk ölçütlerine göre eleştirip hangisinin daha güvenilir olduğuna gerekçeli olarak karar verir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yaratma:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenci, karmaşık bir okul veya çevre verisini farklı paydaşların (öğrenciler, veliler ve yöneticiler) anlayabileceği biçimde bir araya getirerek özgün bir görselleştirme ve sunum tasarımı üretir."
+              }
+            ],
+            "text": "Yaratma: Öğrenci, karmaşık bir okul veya çevre verisini farklı paydaşların (öğrenciler, veliler ve yöneticiler) anlayabileceği biçimde bir araya getirerek özgün bir görselleştirme ve sunum tasarımı üretir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak öğrenci grafiği zihinsel olarak analiz edebilse bile, verilere karşı dürüst davranmayı umursamıyorsa öğrenme eksik kalır. "
+          },
+          {
+            "type": "text",
+            "text": "Krathwohl, Bloom ve Masia'nın (1964) Duyuşsal Alan Taksonomisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tutum, ilgi, değer ve gönüllü katılımla ilgilidir; en zor öğretilen ve ölçülen alandır. Aynı veri okuryazarlığı konusu beş basamakta şöyle ilerler:"
+          }
+        ],
+        "text": "Ancak öğrenci grafiği zihinsel olarak analiz edebilse bile, verilere karşı dürüst davranmayı umursamıyorsa öğrenme eksik kalır. Krathwohl, Bloom ve Masia'nın (1964) Duyuşsal Alan Taksonomisi tutum, ilgi, değer ve gönüllü katılımla ilgilidir; en zor öğretilen ve ölçülen alandır. Aynı veri okuryazarlığı konusu beş basamakta şöyle ilerler:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Alma: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Veri grafiğinin kaynağını fark eder ve dikkatle dinler."
+              }
+            ],
+            "text": "Alma: Veri grafiğinin kaynağını fark eder ve dikkatle dinler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tepkide Bulunma: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Grafik tartışmasına gönüllü katılıp soru sorar."
+              }
+            ],
+            "text": "Tepkide Bulunma: Grafik tartışmasına gönüllü katılıp soru sorar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değer Verme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Veri doğruluğunu araştırmaya zaman ayırır, bilimsel kanıta önem atfeder."
+              }
+            ],
+            "text": "Değer Verme: Veri doğruluğunu araştırmaya zaman ayırır, bilimsel kanıta önem atfeder.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örgütleme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yanıltıcı grafikle karşılaştığında dürüst sunum ilkelerini değer sistemiyle birleştirip savunur."
+              }
+            ],
+            "text": "Örgütleme: Yanıltıcı grafikle karşılaştığında dürüst sunum ilkelerini değer sistemiyle birleştirip savunur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kişilik Haline Getirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Her alanda kanıtsız iddialar yerine doğrulanmış veriye göre hareket etmeyi yaşam biçimine dönüştürür."
+              }
+            ],
+            "text": "Kişilik Haline Getirme: Her alanda kanıtsız iddialar yerine doğrulanmış veriye göre hareket etmeyi yaşam biçimine dönüştürür.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü ayak olan "
+          },
+          {
+            "type": "text",
+            "text": "Simpson'un (1972) Psikomotor (Devinişsel) Alan Taksonomisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise zihin–kas koordinasyonuna dayalı motor becerileri özgün hâliyle "
+          },
+          {
+            "type": "text",
+            "text": "yedi basamakta",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aşamalandırır (bazı Türkçe uyarlamalarda 5. basamak birleştirilerek altı basamaklı gösterilir). Veri okuryazarlığı ve grafik hazırlama atölyesinde öğrenci önce grafik aracını, cetveli veya veri yazılımı arayüzünü duyularıyla fark eder ("
+          },
+          {
+            "type": "text",
+            "text": "1. Algılama / Uyarılma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") ve çizim/kodlama için zihinsel–bedensel olarak hazır hâle gelir ("
+          },
+          {
+            "type": "text",
+            "text": "2. Kurulma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "). Ardından kılavuzu veya öğretmeni taklit edip deneme-yanılmayla ilk grafiğini oluşturur ("
+          },
+          {
+            "type": "text",
+            "text": "3. Kılavuzla Yapma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "). Tekrarlarla yardım almaksızın güvenle grafik üretebildiğinde "
+          },
+          {
+            "type": "text",
+            "text": "4. Mekanizma (Beceri Haline Getirme)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " basamağına; karmaşık veri setlerini hızlı, hatasız ve en az enerjiyle görselleştirdiğinde "
+          },
+          {
+            "type": "text",
+            "text": "5. Karmaşık Açık Tepki",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " basamağına ulaşır. Bozuk veya beklenmedik bir veri formatını yeni koşula göre uyarladığında "
+          },
+          {
+            "type": "text",
+            "text": "6. Duruma Uydurma (Uyarlama)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", tamamen özgün yeni bir etkileşimli görselleştirme tekniği ürettiğinde ise "
+          },
+          {
+            "type": "text",
+            "text": "7. Yaratma (Özgünleştirme)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " basamağına erişmiş olur."
+          }
+        ],
+        "text": "Üçüncü ayak olan Simpson'un (1972) Psikomotor (Devinişsel) Alan Taksonomisi ise zihin–kas koordinasyonuna dayalı motor becerileri özgün hâliyle yedi basamakta aşamalandırır (bazı Türkçe uyarlamalarda 5. basamak birleştirilerek altı basamaklı gösterilir). Veri okuryazarlığı ve grafik hazırlama atölyesinde öğrenci önce grafik aracını, cetveli veya veri yazılımı arayüzünü duyularıyla fark eder (1. Algılama / Uyarılma) ve çizim/kodlama için zihinsel–bedensel olarak hazır hâle gelir (2. Kurulma). Ardından kılavuzu veya öğretmeni taklit edip deneme-yanılmayla ilk grafiğini oluşturur (3. Kılavuzla Yapma). Tekrarlarla yardım almaksızın güvenle grafik üretebildiğinde 4. Mekanizma (Beceri Haline Getirme) basamağına; karmaşık veri setlerini hızlı, hatasız ve en az enerjiyle görselleştirdiğinde 5. Karmaşık Açık Tepki basamağına ulaşır. Bozuk veya beklenmedik bir veri formatını yeni koşula göre uyarladığında 6. Duruma Uydurma (Uyarlama), tamamen özgün yeni bir etkileşimli görselleştirme tekniği ürettiğinde ise 7. Yaratma (Özgünleştirme) basamağına erişmiş olur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu üç alanın yanında, Çetin Semerci'nin (2019) geliştirdiği "
+          },
+          {
+            "type": "text",
+            "text": "Eleştirel Düşünme Taksonomisi (EDTAKS)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gibi çağdaş modellerin de altını çizmek gerekir. EDTAKS bilişsel, duyuşsal, psikomotor ve sezgisel alanların tümünde kullanılabilen "
+          },
+          {
+            "type": "text",
+            "text": "toplamlı (kümülatif)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bir yapıdadır: "
+          },
+          {
+            "type": "text",
+            "text": "Hissetme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "a"
+          },
+          {
+            "type": "text",
+            "text": ") ile başlar; "
+          },
+          {
+            "type": "text",
+            "text": "doğru bilgiye ulaşma",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "a+b"
+          },
+          {
+            "type": "text",
+            "text": "), "
+          },
+          {
+            "type": "text",
+            "text": "yöntem veya etkinlik kullanma",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "a+b+c"
+          },
+          {
+            "type": "text",
+            "text": "), "
+          },
+          {
+            "type": "text",
+            "text": "çıkarımlar yapıp sınıflama",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "a+b+c+d"
+          },
+          {
+            "type": "text",
+            "text": "), "
+          },
+          {
+            "type": "text",
+            "text": "öz düzenleme ve öz değerlendirme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "a+b+c+d+e"
+          },
+          {
+            "type": "text",
+            "text": ") üzerinden "
+          },
+          {
+            "type": "text",
+            "text": "karar verme ve özgünlük",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "a+b+c+d+e+f"
+          },
+          {
+            "type": "text",
+            "text": ") basamağına ulaşır. Üstelik üçüncü aşamada beyin fırtınası veya altı şapkalı düşünme gibi tekniklerle birlikte açıklık, doğruluk, alaka, yeterlilik, derinlik, genişlik ve kesinlik gibi düşünme standartlarını işe koşarak tek bir konunun yalnızca zihinde değil, yansıtıcı ve etik bir bütünlük içinde işlenmesini sağlar."
+          }
+        ],
+        "text": "Bu üç alanın yanında, Çetin Semerci'nin (2019) geliştirdiği Eleştirel Düşünme Taksonomisi (EDTAKS) gibi çağdaş modellerin de altını çizmek gerekir. EDTAKS bilişsel, duyuşsal, psikomotor ve sezgisel alanların tümünde kullanılabilen toplamlı (kümülatif) bir yapıdadır: Hissetme (a) ile başlar; doğru bilgiye ulaşma (a+b), yöntem veya etkinlik kullanma (a+b+c), çıkarımlar yapıp sınıflama (a+b+c+d), öz düzenleme ve öz değerlendirme (a+b+c+d+e) üzerinden karar verme ve özgünlük (a+b+c+d+e+f) basamağına ulaşır. Üstelik üçüncü aşamada beyin fırtınası veya altı şapkalı düşünme gibi tekniklerle birlikte açıklık, doğruluk, alaka, yeterlilik, derinlik, genişlik ve kesinlik gibi düşünme standartlarını işe koşarak tek bir konunun yalnızca zihinde değil, yansıtıcı ve etik bir bütünlük içinde işlenmesini sağlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-2-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Seçilen İçeriği Nasıl Örgütmeli? İçerik Düzenleme Yaklaşımları"
+          }
+        ],
+        "text": "Seçilen İçeriği Nasıl Örgütmeli? İçerik Düzenleme Yaklaşımları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hedefler bu titizlikle yazıldıktan sonra \"Neler öğretilecek ve hangi sırayla sunulacak?\" sorusu gündeme gelir. İçerik, öğrencilerin hedefe ulaşmasında aracılık etmek üzere seçilen ve düzenlenen bilgilerdir; bu nedenle hem hedeflere hem de aynı yaş grubunda bile ilgi, yetenek, zekâ düzeyi ve psikolojik özellikleri farklılaşan "
+          },
+          {
+            "type": "text",
+            "text": "öğrenci düzeyine (bireysel farklara)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uygun olmalıdır. Seçilen konuların program içine yerleştirilmesinde ise öğretim tasarımının karakterini belirleyen sekiz temel içerik düzenleme yaklaşımı kullanılır:"
+          }
+        ],
+        "text": "Hedefler bu titizlikle yazıldıktan sonra \"Neler öğretilecek ve hangi sırayla sunulacak?\" sorusu gündeme gelir. İçerik, öğrencilerin hedefe ulaşmasında aracılık etmek üzere seçilen ve düzenlenen bilgilerdir; bu nedenle hem hedeflere hem de aynı yaş grubunda bile ilgi, yetenek, zekâ düzeyi ve psikolojik özellikleri farklılaşan öğrenci düzeyine (bireysel farklara) uygun olmalıdır. Seçilen konuların program içine yerleştirilmesinde ise öğretim tasarımının karakterini belirleyen sekiz temel içerik düzenleme yaklaşımı kullanılır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Doğrusal Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bilgilerin ardışık, aşamalı, sıralı ve birbirinin "
+              },
+              {
+                "type": "text",
+                "text": "ön koşulu",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " olacak biçimde dizilmesidir. Bir ünite tamamen bitirilmeden diğerine geçilmez; yakından uzağa, somuttan soyuta ve basitten karmaşığa ilkeleri sıkı biçimde uygulanır. Önkoşul zincirinin sıkı olduğu ve bir ünite tamamlanmadan diğerine geçilemeyen alanlarda belirgindir."
+              }
+            ],
+            "text": "Doğrusal Yaklaşım: Bilgilerin ardışık, aşamalı, sıralı ve birbirinin ön koşulu olacak biçimde dizilmesidir. Bir ünite tamamen bitirilmeden diğerine geçilmez; yakından uzağa, somuttan soyuta ve basitten karmaşığa ilkeleri sıkı biçimde uygulanır. Önkoşul zincirinin sıkı olduğu ve bir ünite tamamlanmadan diğerine geçilemeyen alanlarda belirgindir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sarmal Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Geçmiş konuların unutulmasını önlemek için eski konular sık sık tekrar edilir ve her tekrarda üzerine yeni konular eklenerek kapsam giderek genişletilir. Eski ile yeni arasında sürekli bağ kurulması bilginin kalıcılığını artırır."
+              }
+            ],
+            "text": "Sarmal Yaklaşım: Geçmiş konuların unutulmasını önlemek için eski konular sık sık tekrar edilir ve her tekrarda üzerine yeni konular eklenerek kapsam giderek genişletilir. Eski ile yeni arasında sürekli bağ kurulması bilginin kalıcılığını artırır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Modüler Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İçerik birbirinden tamamen bağımsız bütünlere (modüllere) bölünür ve parçalar arasında "
+              },
+              {
+                "type": "text",
+                "text": "hiçbir ön koşul ilişkisi bulunmaz",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ". Her ders veya modül kendi içinde bütündür; dolayısıyla öğrenci, örneğin bir açıköğretim veya sertifika programındaki 8 farklı üniteyi "
+              },
+              {
+                "type": "text",
+                "text": "istediği sırayla",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " öğrenebilir."
+              }
+            ],
+            "text": "Modüler Yaklaşım: İçerik birbirinden tamamen bağımsız bütünlere (modüllere) bölünür ve parçalar arasında hiçbir ön koşul ilişkisi bulunmaz. Her ders veya modül kendi içinde bütündür; dolayısıyla öğrenci, örneğin bir açıköğretim veya sertifika programındaki 8 farklı üniteyi istediği sırayla öğrenebilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Piramitsel Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İlk yıl tüm öğrencilere ortak tabanlı dersler verilir; sonraki yıllarda ise kapsam giderek daralır, ayrıntı artar ve öğrenci baştan belirlenmiş "
+              },
+              {
+                "type": "text",
+                "text": "tek bir alanda",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " derinleşerek uzmanlaşır. Mühendislik eğitimi bu katı yapının tipik örneğidir."
+              }
+            ],
+            "text": "Piramitsel Yaklaşım: İlk yıl tüm öğrencilere ortak tabanlı dersler verilir; sonraki yıllarda ise kapsam giderek daralır, ayrıntı artar ve öğrenci baştan belirlenmiş tek bir alanda derinleşerek uzmanlaşır. Mühendislik eğitimi bu katı yapının tipik örneğidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çekirdek Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İlk yıl yine ortak tabanlı (çekirdek) dersler alınır; ancak sonrasında öğrenci hangi alanda ilerleyeceğini "
+              },
+              {
+                "type": "text",
+                "text": "kendisi seçer",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " ve yandal ya da çift anadal gibi uygulamalarla "
+              },
+              {
+                "type": "text",
+                "text": "birden fazla alanda",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " uzmanlaşabilir. Tıp eğitimi veya esnek lisans programları buna örnek verilebilir."
+              }
+            ],
+            "text": "Çekirdek Yaklaşım: İlk yıl yine ortak tabanlı (çekirdek) dersler alınır; ancak sonrasında öğrenci hangi alanda ilerleyeceğini kendisi seçer ve yandal ya da çift anadal gibi uygulamalarla birden fazla alanda uzmanlaşabilir. Tıp eğitimi veya esnek lisans programları buna örnek verilebilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Konu Ağı–Proje Merkezli Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğretmen konu sırasını ve her konunun hangi tarihte sunulacağını önceden belirler; ancak içeriğin kendisi öğrenciler tarafından bireysel veya grupla çalışılarak hazırlanır ve sınıfa sunulur. Üniversite derslerindeki öğrenci seminerleri ve sunuları bu modelin doğrudan karşılığıdır."
+              }
+            ],
+            "text": "Konu Ağı–Proje Merkezli Yaklaşım: Öğretmen konu sırasını ve her konunun hangi tarihte sunulacağını önceden belirler; ancak içeriğin kendisi öğrenciler tarafından bireysel veya grupla çalışılarak hazırlanır ve sınıfa sunulur. Üniversite derslerindeki öğrenci seminerleri ve sunuları bu modelin doğrudan karşılığıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sorgulama Merkezli Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İçerik önceden hiç hazırlanmaz; öğretmen sınıfa girdiğinde konuları "
+              },
+              {
+                "type": "text",
+                "text": "öğrenciyle birlikte",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " oluşturur ve öğrencinin özelliklerine göre anlık değişimlerle içeriği esnetir. Yaşantı merkezli tasarıma en uygun olan bu yaklaşım, yüksek esnekliğine karşılık öğretmenin çok donanımlı olmasını gerektirir."
+              }
+            ],
+            "text": "Sorgulama Merkezli Yaklaşım: İçerik önceden hiç hazırlanmaz; öğretmen sınıfa girdiğinde konuları öğrenciyle birlikte oluşturur ve öğrencinin özelliklerine göre anlık değişimlerle içeriği esnetir. Yaşantı merkezli tasarıma en uygun olan bu yaklaşım, yüksek esnekliğine karşılık öğretmenin çok donanımlı olmasını gerektirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tematik Yaklaşım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Merkezde tek bir ortak tema belirlenir ve Fen, Türkçe, Matematik, Sosyal Bilgiler, Sanat ve Beden Eğitimi gibi farklı derslerin konuları bu tema etrafında ilişkilendirilir. Disiplinler arası çalışmayı sağlarken doğası gereği sarmal yaklaşımı da içinde barındırır."
+              }
+            ],
+            "text": "Tematik Yaklaşım: Merkezde tek bir ortak tema belirlenir ve Fen, Türkçe, Matematik, Sosyal Bilgiler, Sanat ve Beden Eğitimi gibi farklı derslerin konuları bu tema etrafında ilişkilendirilir. Disiplinler arası çalışmayı sağlarken doğası gereği sarmal yaklaşımı da içinde barındırır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-2-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kuramların Hesaplaşması: İki Bloom ve İki Uzmanlaşma Modeli"
+          }
+        ],
+        "text": "Kuramların Hesaplaşması: İki Bloom ve İki Uzmanlaşma Modeli"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program geliştirme tekniklerini ve taksonomi basamaklarını bilmek uygulayıcı olmak için başlangıçtır; ancak nitelikli bir eğitimci hangi aracın neyi dışarıda bıraktığını da görebilmelidir. Bu ünitenin kuramsal omurgasında iki büyük karşıtlık, yüzeysel benzerlikler nedeniyle hem sınavlarda hem de gerçek program tasarımlarında sıkça birbirine karıştırılır ve ciddi pedagojik tartışmalar doğurur."
+          }
+        ],
+        "text": "Program geliştirme tekniklerini ve taksonomi basamaklarını bilmek uygulayıcı olmak için başlangıçtır; ancak nitelikli bir eğitimci hangi aracın neyi dışarıda bıraktığını da görebilmelidir. Bu ünitenin kuramsal omurgasında iki büyük karşıtlık, yüzeysel benzerlikler nedeniyle hem sınavlarda hem de gerçek program tasarımlarında sıkça birbirine karıştırılır ve ciddi pedagojik tartışmalar doğurur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-2-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Orijinal Bloom ile Yenilenmiş Bloom Arasındaki Kopuş ve Gerilim"
+          }
+        ],
+        "text": "Orijinal Bloom ile Yenilenmiş Bloom Arasındaki Kopuş ve Gerilim"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1956 tarihli Orijinal Bloom Taksonomisi yıllarca öğretim tasarımının temel taşı olmuşsa da zamanla üst düzey bilişsel bilgileri tam ifade edememesi, güncel meselelerle bağdaştırılamaması ve değerlendirme basamağında yaşanan belirsizlikler nedeniyle Anderson ve Krathwohl (2001) tarafından revize edilmiştir. Bu revizyon yalnızca birkaç kelimenin eş anlamlısıyla değiştirilmesi değildir; altında üç köklü epistemolojik kırılma yatar."
+          }
+        ],
+        "text": "1956 tarihli Orijinal Bloom Taksonomisi yıllarca öğretim tasarımının temel taşı olmuşsa da zamanla üst düzey bilişsel bilgileri tam ifade edememesi, güncel meselelerle bağdaştırılamaması ve değerlendirme basamağında yaşanan belirsizlikler nedeniyle Anderson ve Krathwohl (2001) tarafından revize edilmiştir. Bu revizyon yalnızca birkaç kelimenin eş anlamlısıyla değiştirilmesi değildir; altında üç köklü epistemolojik kırılma yatar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İlk kırılma, yapının "
+          },
+          {
+            "type": "text",
+            "text": "tek boyutluluktan iki boyutluluğa",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " taşınmasıdır. Orijinal taksonominin kurulduğu yıllarda pek bilinmeyen "
+          },
+          {
+            "type": "text",
+            "text": "biliş üstü bilgi (üstbiliş)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kavramı bilgi boyutuna eklenmiştir. Bu sayede yeni model yalnızca \"öğrenci neyi biliyor ve hangi işlemi yapıyor?\" sorusunu değil, \"öğrenci kendi öğrenme stratejilerinin ve bilişsel sınırlarının ne kadar farkında?\" sorusunu da tasarıma dahil etmiştir. İkinci kırılma, "
+          },
+          {
+            "type": "text",
+            "text": "isim formundan fiil formuna",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geçiştir. Eski yapıdaki "
+          },
+          {
+            "type": "text",
+            "text": "Bilgi, Kavrama, Analiz",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gibi durağan isimler; "
+          },
+          {
+            "type": "text",
+            "text": "Hatırlama, Anlama, Çözümleme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gibi aktif eylem fiillerine dönüştürülmüştür (Uygulama basamağı yerini korumuştur). Bu değişiklik, bilginin öğrencinin zihninde pasif biçimde depolanan bir nesne değil, aktif olarak çağrılan, örüntülenen ve kullanılan bir süreç olduğunu vurgular."
+          }
+        ],
+        "text": "İlk kırılma, yapının tek boyutluluktan iki boyutluluğa taşınmasıdır. Orijinal taksonominin kurulduğu yıllarda pek bilinmeyen biliş üstü bilgi (üstbiliş) kavramı bilgi boyutuna eklenmiştir. Bu sayede yeni model yalnızca \"öğrenci neyi biliyor ve hangi işlemi yapıyor?\" sorusunu değil, \"öğrenci kendi öğrenme stratejilerinin ve bilişsel sınırlarının ne kadar farkında?\" sorusunu da tasarıma dahil etmiştir. İkinci kırılma, isim formundan fiil formuna geçiştir. Eski yapıdaki Bilgi, Kavrama, Analiz gibi durağan isimler; Hatırlama, Anlama, Çözümleme gibi aktif eylem fiillerine dönüştürülmüştür (Uygulama basamağı yerini korumuştur). Bu değişiklik, bilginin öğrencinin zihninde pasif biçimde depolanan bir nesne değil, aktif olarak çağrılan, örüntülenen ve kullanılan bir süreç olduğunu vurgular."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üçüncü ve en çok tartışılan kırılma ise zirvedeki iki basamağın yer değiştirmesidir. Orijinal Bloom’da 5. basamak "
+          },
+          {
+            "type": "text",
+            "text": "Sentez",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", 6. basamak "
+          },
+          {
+            "type": "text",
+            "text": "Değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " idi. Yeni taksonomide özgün bir ürün üretmenin var olanı ölçütlere göre yargılamaktan daha karmaşık olduğu kabul edilmiş; 5. basamağa "
+          },
+          {
+            "type": "text",
+            "text": "Değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", zirveye "
+          },
+          {
+            "type": "text",
+            "text": "Yaratma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yerleştirilmiştir."
+          }
+        ],
+        "text": "Üçüncü ve en çok tartışılan kırılma ise zirvedeki iki basamağın yer değiştirmesidir. Orijinal Bloom’da 5. basamak Sentez, 6. basamak Değerlendirme idi. Yeni taksonomide özgün bir ürün üretmenin var olanı ölçütlere göre yargılamaktan daha karmaşık olduğu kabul edilmiş; 5. basamağa Değerlendirme, zirveye Yaratma yerleştirilmiştir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yine de orijinal Bloom’un Değerlendirme ayrımı geçerliliğini korur: Bir bilgi bütününün kendi iç tutarlılığını sınamak "
+          },
+          {
+            "type": "text",
+            "text": "iç ölçütlerle değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", açıkladığı gerçek dünyayla uyumunu sınamak ise "
+          },
+          {
+            "type": "text",
+            "text": "dış ölçütlerle değerlendirmedir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". İkisi ayrılmadığında kendi içinde tutarlı ama gerçeklikle bağdaşmayan kurgular “yüksek başarı” sayılabilir."
+          }
+        ],
+        "text": "Yine de orijinal Bloom’un Değerlendirme ayrımı geçerliliğini korur: Bir bilgi bütününün kendi iç tutarlılığını sınamak iç ölçütlerle değerlendirme, açıkladığı gerçek dünyayla uyumunu sınamak ise dış ölçütlerle değerlendirmedir. İkisi ayrılmadığında kendi içinde tutarlı ama gerçeklikle bağdaşmayan kurgular “yüksek başarı” sayılabilir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-2-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Piramitsel ve Çekirdek Yaklaşımlar: Erken Sabitleme mi, Esnek Uzmanlaşma mı?"
+          }
+        ],
+        "text": "Piramitsel ve Çekirdek Yaklaşımlar: Erken Sabitleme mi, Esnek Uzmanlaşma mı?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İçerik düzenleme yaklaşımları içinde en sık karıştırılan ikili ise "
+          },
+          {
+            "type": "text",
+            "text": "Piramitsel Yaklaşım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "Çekirdek Yaklaşım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dır. Karışıklığın nedeni her ikisinin de ilk yıl "
+          },
+          {
+            "type": "text",
+            "text": "ortak tabanlı derslerle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " başlamasıdır. Ancak ilk yılın kapısından çıkıldığı anda iki model birbirine taban tabana zıt iki eğitim felsefesine ayrılır."
+          }
+        ],
+        "text": "İçerik düzenleme yaklaşımları içinde en sık karıştırılan ikili ise Piramitsel Yaklaşım ile Çekirdek Yaklaşımdır. Karışıklığın nedeni her ikisinin de ilk yıl ortak tabanlı derslerle başlamasıdır. Ancak ilk yılın kapısından çıkıldığı anda iki model birbirine taban tabana zıt iki eğitim felsefesine ayrılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Piramitsel yaklaşımda",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " öğrencinin ilerleyeceği uzmanlaşma alanı daha programın en başında bellidir; dersler esnek değildir ve yıllar ilerledikçe kapsam daralırken ayrıntı artar. Bu yapı, öğrenciyi tek bir mesleki veya akademik kulvarda hızla derinleştirir; ancak bireysel ilgilerin zamanla değişebileceği gerçeğini ve disiplinler arası geçiş ihtiyacını dışarıda bırakır. Erken yaşta veya ilk yılda yanlış kulvara giren bir öğrenci için piramitsel sistem katı bir daralmaya dönüşebilir."
+          }
+        ],
+        "text": "Piramitsel yaklaşımda öğrencinin ilerleyeceği uzmanlaşma alanı daha programın en başında bellidir; dersler esnek değildir ve yıllar ilerledikçe kapsam daralırken ayrıntı artar. Bu yapı, öğrenciyi tek bir mesleki veya akademik kulvarda hızla derinleştirir; ancak bireysel ilgilerin zamanla değişebileceği gerçeğini ve disiplinler arası geçiş ihtiyacını dışarıda bırakır. Erken yaşta veya ilk yılda yanlış kulvara giren bir öğrenci için piramitsel sistem katı bir daralmaya dönüşebilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Çekirdek yaklaşımda",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise ortak temel (çekirdek) tamamlandıktan sonra direksiyon öğrenciye verilir: Öğrenci uzmanlaşacağı alanı "
+          },
+          {
+            "type": "text",
+            "text": "kendisi seçer",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve yandal ya da çift anadal gibi mekanizmalarla "
+          },
+          {
+            "type": "text",
+            "text": "birden fazla alanda",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uzmanlaşabilir. Bu esneklik öğrencinin özerkliğini ve çok yönlülüğünü desteklerken, eğer çekirdek dersler yeterince güçlü kurulmazsa veya rehberlik mekanizması zayıf kalırsa uzmanlaşmanın yüzeyselleşmesi riskini taşır. Benzer bir gerilim, konu sırasını ve takvimini öğretmenin belirleyip üretimi öğrenciye bırakan "
+          },
+          {
+            "type": "text",
+            "text": "Konu Ağı–Proje Merkezli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşım ile içeriğin sınıfta öğrenciyle birlikte sıfırdan kurulduğu "
+          },
+          {
+            "type": "text",
+            "text": "Sorgulama Merkezli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşım arasında da görülür: İlki yapı ve takvim güvenliği sağlarken, ikincisi en yüksek esnekliği sunar fakat öğretmenin alan hakimiyeti ve anlık yönetim becerisi zayıfsa ders kolayca dağılabilir. Program geliştirme, tam da bu nedenle hazır reçeteler uygulamak değil; hedefin, öğrencinin ve bağlamın gerektirdiği en doğru dengeyi kurma sanatıdır."
+          }
+        ],
+        "text": "Çekirdek yaklaşımda ise ortak temel (çekirdek) tamamlandıktan sonra direksiyon öğrenciye verilir: Öğrenci uzmanlaşacağı alanı kendisi seçer ve yandal ya da çift anadal gibi mekanizmalarla birden fazla alanda uzmanlaşabilir. Bu esneklik öğrencinin özerkliğini ve çok yönlülüğünü desteklerken, eğer çekirdek dersler yeterince güçlü kurulmazsa veya rehberlik mekanizması zayıf kalırsa uzmanlaşmanın yüzeyselleşmesi riskini taşır. Benzer bir gerilim, konu sırasını ve takvimini öğretmenin belirleyip üretimi öğrenciye bırakan Konu Ağı–Proje Merkezli yaklaşım ile içeriğin sınıfta öğrenciyle birlikte sıfırdan kurulduğu Sorgulama Merkezli yaklaşım arasında da görülür: İlki yapı ve takvim güvenliği sağlarken, ikincisi en yüksek esnekliği sunar fakat öğretmenin alan hakimiyeti ve anlık yönetim becerisi zayıfsa ders kolayca dağılabilir. Program geliştirme, tam da bu nedenle hazır reçeteler uygulamak değil; hedefin, öğrencinin ve bağlamın gerektirdiği en doğru dengeyi kurma sanatıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-2-h-review",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Delphi vs. Progel vs. Meslek–İş Analizi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Delphi’de uzmanlar yüz yüze gelmez (prima-donna etkisini önler); Progel (DACUM) iş ortamında hızlı ve yüz yüzedir; Meslek–İş Analizi üç alanı da en ayrıntılı inceler ve uzun sürer."
+              }
+            ],
+            "text": "Delphi vs. Progel vs. Meslek–İş Analizi: Delphi’de uzmanlar yüz yüze gelmez (prima-donna etkisini önler); Progel (DACUM) iş ortamında hızlı ve yüz yüzedir; Meslek–İş Analizi üç alanı da en ayrıntılı inceler ve uzun sürer.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Orijinal vs. Yenilenmiş Bloom (2001): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tek boyut/isim → iki boyut (4 bilgi boyutu: olgusal, kavramsal, işlemsel, biliş üstü)/fiil. Zirvede Değerlendirme yerine Yaratma (5. Değerlendirme, 6. Yaratma)."
+              }
+            ],
+            "text": "Orijinal vs. Yenilenmiş Bloom (2001): Tek boyut/isim → iki boyut (4 bilgi boyutu: olgusal, kavramsal, işlemsel, biliş üstü)/fiil. Zirvede Değerlendirme yerine Yaratma (5. Değerlendirme, 6. Yaratma).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İç Ölçüt vs. Dış Ölçüt: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İç ölçüt = kendi mantıksal tutarlılığı; dış ölçüt = gerçek dünya ve evrensel ilkelerle uyumu."
+              }
+            ],
+            "text": "İç Ölçüt vs. Dış Ölçüt: İç ölçüt = kendi mantıksal tutarlılığı; dış ölçüt = gerçek dünya ve evrensel ilkelerle uyumu.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Simpson (1972) Psikomotor: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Özgün hâliyle 7 basamak — Algılama, Kurulma, Kılavuzla Yapma, Mekanizma, Karmaşık Açık Tepki, Uyarlama, Yaratma."
+              }
+            ],
+            "text": "Simpson (1972) Psikomotor: Özgün hâliyle 7 basamak — Algılama, Kurulma, Kılavuzla Yapma, Mekanizma, Karmaşık Açık Tepki, Uyarlama, Yaratma.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Piramitsel vs. Çekirdek İçerik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İkisi de ilk yıl ortaktır; Piramitselde uzmanlık baştan sabit ve esnek değil, Çekirdekte öğrenci kendi seçer ve yandal/çift anadal yapabilir."
+              }
+            ],
+            "text": "Piramitsel vs. Çekirdek İçerik: İkisi de ilk yıl ortaktır; Piramitselde uzmanlık baştan sabit ve esnek değil, Çekirdekte öğrenci kendi seçer ve yandal/çift anadal yapabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Konu Ağı–Proje vs. Sorgulama Merkezli: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İlkinde sıra/takvim öğretmendedir ve içerik önceden planlanır; ikincisinde içerik sınıfta öğrenciyle anlık kurulur."
+              }
+            ],
+            "text": "Konu Ağı–Proje vs. Sorgulama Merkezli: İlkinde sıra/takvim öğretmendedir ve içerik önceden planlanır; ikincisinde içerik sınıfta öğrenciyle anlık kurulur.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

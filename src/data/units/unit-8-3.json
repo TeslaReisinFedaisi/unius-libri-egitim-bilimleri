@@ -1,0 +1,4342 @@
+{
+  "id": "8.3",
+  "slug": "8-3",
+  "domainId": "8",
+  "sourceFile": "[MODÜL-8.3] Eğitimde Bilimsel Araştırma Desenleri_ Nicel, Nitel ve Karma Yöntemler (Creswell).docx",
+  "fullTitle": "Ünite 8.3: Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 8.3: Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)"
+    }
+  ],
+  "title": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+  "shortTitle": "Eğitimde Bilimsel Araştırma Desenleri",
+  "coreQuestion": "\"Eğitimdeki kuram ve uygulamalar bilimsel olarak nasıl sınanır?\"",
+  "matrixTheorists": "Creswell (4 Dünya Görüşü, Nicel, Nitel, Karma Yöntemler)",
+  "matrixCriticalConcepts": "Karma vs. çoklu yöntem; fenomenoloji (yaşanmış öz) vs. durum çalışması (sınırlı sistem); sıralı açıklayıcı (NİCEL→nitel) vs. keşfedici (NİTEL→nicel); gerçek vs. yarı deneysel.",
+  "summaryExcerpt": "Bu ünite, eğitim bilimlerinde bilimsel bilgi üretme sürecinin metodolojik çerçevesini John W. Creswell'in (Research Design: Qualitative, Quantitative, and Mixed Methods Approaches) üçlü tasarım mimarisi üzerinden kurar. Bir araştırmanın yalnızca veri toplama tekniğinden değil;…",
+  "wordCount": 1130,
+  "readingMinutes": 6,
+  "tableCount": 3,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 4,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "1.1",
+    "5.1",
+    "8.1",
+    "8.2"
+  ],
+  "sections": [
+    {
+      "id": "8-3-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, eğitim bilimlerinde bilimsel bilgi üretme sürecinin metodolojik çerçevesini John W. Creswell'in ("
+            },
+            {
+              "type": "text",
+              "text": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") üçlü tasarım mimarisi üzerinden kurar. Bir araştırmanın yalnızca veri toplama tekniğinden değil; "
+            },
+            {
+              "type": "text",
+              "text": "felsefi dünya görüşü",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "araştırma stratejisi (deseni)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "araştırma yöntemlerinin",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " birbirini tutarlı biçimde tamamlamasından oluştuğunu ortaya koyarak "
+            },
+            {
+              "type": "text",
+              "text": "Nicel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Nitel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Karma Yöntem",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " desenlerini karşılaştırmalı olarak inceler. Eğitim bilimleri müfredatındaki kuramların nasıl test edildiğini, sınıf içi olguların nasıl derinlemesine anlaşıldığını ve karma yöntemlerle bulguların nasıl güçlendirildiğini açıklar."
+            }
+          ],
+          "text": "Bu ünite, eğitim bilimlerinde bilimsel bilgi üretme sürecinin metodolojik çerçevesini John W. Creswell'in (Research Design: Qualitative, Quantitative, and Mixed Methods Approaches) üçlü tasarım mimarisi üzerinden kurar. Bir araştırmanın yalnızca veri toplama tekniğinden değil; felsefi dünya görüşü, araştırma stratejisi (deseni) ve araştırma yöntemlerinin birbirini tutarlı biçimde tamamlamasından oluştuğunu ortaya koyarak Nicel, Nitel ve Karma Yöntem desenlerini karşılaştırmalı olarak inceler. Eğitim bilimleri müfredatındaki kuramların nasıl test edildiğini, sınıf içi olguların nasıl derinlemesine anlaşıldığını ve karma yöntemlerle bulguların nasıl güçlendirildiğini açıklar."
+        }
+      ]
+    },
+    {
+      "id": "8-3-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Araştırma Deseni (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Research Design",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Araştırma sorusunun belirlenmesinden verilerin toplanıp yorumlanmasına kadar uzanan, araştırmanın felsefi dünya görüşünü, stratejisini ve yöntemlerini bütünleştiren genel plan ve çerçevedir."
+            }
+          ],
+          "text": "Araştırma Deseni (Research Design): Araştırma sorusunun belirlenmesinden verilerin toplanıp yorumlanmasına kadar uzanan, araştırmanın felsefi dünya görüşünü, stratejisini ve yöntemlerini bütünleştiren genel plan ve çerçevedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Felsefi Dünya Görüşü (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Philosophical Worldview",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Araştırmacının çalışmaya getirdiği temel inançlar ve bilim anlayışıdır. Creswell dört ana dünya görüşü tanımlar: "
+            },
+            {
+              "type": "text",
+              "text": "Postpozitivizm",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Sosyal Yapılandırmacılık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Savunucu/Katılımcı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Advocacy/Participatory",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Pragmatizm",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Felsefi Dünya Görüşü (Philosophical Worldview): Araştırmacının çalışmaya getirdiği temel inançlar ve bilim anlayışıdır. Creswell dört ana dünya görüşü tanımlar: Postpozitivizm, Sosyal Yapılandırmacılık, Savunucu/Katılımcı (Advocacy/Participatory) ve Pragmatizm."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Nicel Araştırma (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Quantitative Research",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kuramları nesnel olarak test etmek amacıyla değişkenler arasındaki ilişkileri sayısal veriler ve istatistiksel yöntemlerle inceleyen tümdengelimci yaklaşımdır."
+            }
+          ],
+          "text": "Nicel Araştırma (Quantitative Research): Kuramları nesnel olarak test etmek amacıyla değişkenler arasındaki ilişkileri sayısal veriler ve istatistiksel yöntemlerle inceleyen tümdengelimci yaklaşımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Nitel Araştırma (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Qualitative Research",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireylerin veya grupların bir toplumsal ya da insani soruna yükledikleri anlamları doğal ortamda, esnek sorularla ve tümevarımcı biçimde keşfeden yaklaşımdır."
+            }
+          ],
+          "text": "Nitel Araştırma (Qualitative Research): Bireylerin veya grupların bir toplumsal ya da insani soruna yükledikleri anlamları doğal ortamda, esnek sorularla ve tümevarımcı biçimde keşfeden yaklaşımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Karma Yöntem Araştırması (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Mixed Methods Research",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tek bir yöntemin sınırlılıklarını aşmak ve araştırma problemini daha kapsamlı kavramak için hem nicel hem nitel verilerin aynı çalışmada toplanıp "
+            },
+            {
+              "type": "text",
+              "text": "bütünleştirildiği (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "entegrasyon",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yaklaşımdır."
+            }
+          ],
+          "text": "Karma Yöntem Araştırması (Mixed Methods Research): Tek bir yöntemin sınırlılıklarını aşmak ve araştırma problemini daha kapsamlı kavramak için hem nicel hem nitel verilerin aynı çalışmada toplanıp bütünleştirildiği (entegrasyon) yaklaşımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tarama / Betimsel Desen (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Survey Design",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir evreni temsil eden örneklemden nicel veri toplayarak eğilim, tutum veya görüşleri betimlemeyi amaçlayan nicel desendir."
+            }
+          ],
+          "text": "Tarama / Betimsel Desen (Survey Design): Bir evreni temsil eden örneklemden nicel veri toplayarak eğilim, tutum veya görüşleri betimlemeyi amaçlayan nicel desendir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Deneysel Desen (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Experimental Design",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Belirli bir müdahale/uygulamanın (bağımsız değişken) bir çıktı (bağımlı değişken) üzerindeki nedensel etkisini kontrol koşulları altında test eden nicel desendir ("
+            },
+            {
+              "type": "text",
+              "text": "gerçek deneysel, yarı deneysel, tek denekli",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Deneysel Desen (Experimental Design): Belirli bir müdahale/uygulamanın (bağımsız değişken) bir çıktı (bağımlı değişken) üzerindeki nedensel etkisini kontrol koşulları altında test eden nicel desendir (gerçek deneysel, yarı deneysel, tek denekli)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Olgubilim / Fenomenoloji (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Phenomenology",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireylerin belirli bir olguya (ör. tükenmişlik, göç, yapay zekâ kaygısı) ilişkin "
+            },
+            {
+              "type": "text",
+              "text": "yaşanmış deneyimlerinin özünü",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " betimleyen nitel desendir."
+            }
+          ],
+          "text": "Olgubilim / Fenomenoloji (Phenomenology): Bireylerin belirli bir olguya (ör. tükenmişlik, göç, yapay zekâ kaygısı) ilişkin yaşanmış deneyimlerinin özünü betimleyen nitel desendir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gömülü Kuram (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Grounded Theory",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Araştırmacının doğrudan katılımcıların görüş ve süreç verilerinden hareketle bir süreç, eylem veya etkileşim hakkında yeni bir "
+            },
+            {
+              "type": "text",
+              "text": "kuram geliştirdiği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " nitel desendir."
+            }
+          ],
+          "text": "Gömülü Kuram (Grounded Theory): Araştırmacının doğrudan katılımcıların görüş ve süreç verilerinden hareketle bir süreç, eylem veya etkileşim hakkında yeni bir kuram geliştirdiği nitel desendir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Etnografi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ethnography",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir kültür grubunun ortak davranış, dil ve inanç kalıplarını doğal ortamında uzun süreli gözlem ve katılımcı etkileşimle inceleyen nitel desendir."
+            }
+          ],
+          "text": "Etnografi (Ethnography): Bir kültür grubunun ortak davranış, dil ve inanç kalıplarını doğal ortamında uzun süreli gözlem ve katılımcı etkileşimle inceleyen nitel desendir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Durum Çalışması (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Case Study",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sınırları belirli bir sistemi (bir okul, sınıf, program veya birey) çoklu veri kaynaklarıyla (gözlem, görüşme, doküman) derinlemesine inceleyen nitel desendir."
+            }
+          ],
+          "text": "Durum Çalışması (Case Study): Sınırları belirli bir sistemi (bir okul, sınıf, program veya birey) çoklu veri kaynaklarıyla (gözlem, görüşme, doküman) derinlemesine inceleyen nitel desendir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Anlatı Araştırması (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Narrative Research",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireylerin yaşam öykülerini kronolojik bir akışla derleyip araştırmacının yorumuyla yeniden kurgulayan nitel desendir."
+            }
+          ],
+          "text": "Anlatı Araştırması (Narrative Research): Bireylerin yaşam öykülerini kronolojik bir akışla derleyip araştırmacının yorumuyla yeniden kurgulayan nitel desendir."
+        }
+      ]
+    },
+    {
+      "id": "8-3-tables-3",
+      "kind": "tables",
+      "title": "3. Felsefi Dünya Görüşleri ve Araştırma Desenleri Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Felsefi Dünya Görüşleri ve Araştırma Desenleri Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Dört Temel Felsefi Dünya Görüşü (Creswell)",
+              "bold": true
+            }
+          ],
+          "text": "A. Dört Temel Felsefi Dünya Görüşü (Creswell)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dünya Görüşü",
+                  "bold": true
+                }
+              ],
+              "text": "Dünya Görüşü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Bilim / Bilgi Varsayımı",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Bilim / Bilgi Varsayımı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "En Sık Eşleştiği Yaklaşım",
+                  "bold": true
+                }
+              ],
+              "text": "En Sık Eşleştiği Yaklaşım"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Postpozitivizm (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Postpositivism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Postpozitivizm (Postpositivism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Nedensellik, indirgemecilik, deneysel gözlem, ölçme ve kuram doğrulama/yanlışlama."
+                  }
+                ],
+                "text": "Nedensellik, indirgemecilik, deneysel gözlem, ölçme ve kuram doğrulama/yanlışlama."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Nicel Araştırma",
+                    "bold": true
+                  }
+                ],
+                "text": "Nicel Araştırma"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sosyal Yapılandırmacılık (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Social Constructivism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Sosyal Yapılandırmacılık (Social Constructivism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Anlam özneldir; bireyler deneyimlerinden çoklu ve toplumsal olarak anlam inşa eder."
+                  }
+                ],
+                "text": "Anlam özneldir; bireyler deneyimlerinden çoklu ve toplumsal olarak anlam inşa eder."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Nitel Araştırma",
+                    "bold": true
+                  }
+                ],
+                "text": "Nitel Araştırma"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Savunucu / Katılımcı — güncel adıyla Dönüştürücü (Advocacy / Transformative)"
+                  }
+                ],
+                "text": "Savunucu / Katılımcı — güncel adıyla Dönüştürücü (Advocacy / Transformative)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilgi, güç ve toplumsal adaletle bağlantılıdır; marjinal grupların güçlenmesini ve değişimi hedefler."
+                  }
+                ],
+                "text": "Bilgi, güç ve toplumsal adaletle bağlantılıdır; marjinal grupların güçlenmesini ve değişimi hedefler."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Nitel (ve dönüştürücü Karma)",
+                    "bold": true
+                  }
+                ],
+                "text": "Nitel (ve dönüştürücü Karma)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Pragmatizm (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Pragmatism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Pragmatizm (Pragmatism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tek bir felsefi sisteme bağlı değildir; \"Araştırma problemi için en iyi ne işe yarar?\" sorusuna odaklanır."
+                  }
+                ],
+                "text": "Tek bir felsefi sisteme bağlı değildir; \"Araştırma problemi için en iyi ne işe yarar?\" sorusuna odaklanır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Karma Yöntem Araştırması",
+                    "bold": true
+                  }
+                ],
+                "text": "Karma Yöntem Araştırması"
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Nicel, Nitel ve Karma Yöntem Araştırmalarının Karşılaştırılması",
+              "bold": true
+            }
+          ],
+          "text": "B. Nicel, Nitel ve Karma Yöntem Araştırmalarının Karşılaştırılması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Nicel Araştırma",
+                  "bold": true
+                }
+              ],
+              "text": "Nicel Araştırma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Nitel Araştırma",
+                  "bold": true
+                }
+              ],
+              "text": "Nitel Araştırma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Karma Yöntem Araştırması",
+                  "bold": true
+                }
+              ],
+              "text": "Karma Yöntem Araştırması"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Amaç",
+                    "bold": true
+                  }
+                ],
+                "text": "Temel Amaç"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değişkenler arası ilişkileri ve kuramları "
+                  },
+                  {
+                    "type": "text",
+                    "text": "ölçmek, test etmek ve genellemek",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Değişkenler arası ilişkileri ve kuramları ölçmek, test etmek ve genellemek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Anlamları, deneyimleri ve bağlamı "
+                  },
+                  {
+                    "type": "text",
+                    "text": "derinlemesine keşfetmek ve yorumlamak",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Anlamları, deneyimleri ve bağlamı derinlemesine keşfetmek ve yorumlamak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Nicel genellenebilirlik ile nitel derinliği "
+                  },
+                  {
+                    "type": "text",
+                    "text": "bütünleştirerek",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " daha güçlü anlayış üretmek."
+                  }
+                ],
+                "text": "Nicel genellenebilirlik ile nitel derinliği bütünleştirerek daha güçlü anlayış üretmek."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Akıl Yürütme",
+                    "bold": true
+                  }
+                ],
+                "text": "Akıl Yürütme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ağırlıklı "
+                  },
+                  {
+                    "type": "text",
+                    "text": "tümdengelim",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (kuram → hipotez → veri)."
+                  }
+                ],
+                "text": "Ağırlıklı tümdengelim (kuram → hipotez → veri)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ağırlıklı "
+                  },
+                  {
+                    "type": "text",
+                    "text": "tümevarım",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (veri → kod/tema → örüntü/kuram)."
+                  }
+                ],
+                "text": "Ağırlıklı tümevarım (veri → kod/tema → örüntü/kuram)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hem tümdengelim hem tümevarım birlikte."
+                  }
+                ],
+                "text": "Hem tümdengelim hem tümevarım birlikte."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Veri Türü & Araçlar",
+                    "bold": true
+                  }
+                ],
+                "text": "Veri Türü & Araçlar"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sayısal veriler, kapalı uçlu ölçekler, başarı testleri, yapılandırılmış gözlem."
+                  }
+                ],
+                "text": "Sayısal veriler, kapalı uçlu ölçekler, başarı testleri, yapılandırılmış gözlem."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Metin, görsel, ses; açık uçlu görüşme, katılımcı gözlem, doküman analizi."
+                  }
+                ],
+                "text": "Metin, görsel, ses; açık uçlu görüşme, katılımcı gözlem, doküman analizi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sayısal ve sözel verilerin planlı biçimde bir arada toplanması."
+                  }
+                ],
+                "text": "Sayısal ve sözel verilerin planlı biçimde bir arada toplanması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başlıca Desenler",
+                    "bold": true
+                  }
+                ],
+                "text": "Başlıca Desenler"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tarama (Survey)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Deneysel (Gerçek/Yarı)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Korelasyonel / Nedensel Karşılaştırmalı",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Tarama (Survey), Deneysel (Gerçek/Yarı), Korelasyonel / Nedensel Karşılaştırmalı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Fenomenoloji",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Gömülü Kuram",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Etnografi",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Durum Çalışması",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Anlatı",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Fenomenoloji, Gömülü Kuram, Etnografi, Durum Çalışması, Anlatı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıralı Açıklayıcı (NİCEL→nitel)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sıralı Keşfedici (NİTEL→nicel)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Yakınsayan / Eşzamanlı Üçgenleme (NİCEL+NİTEL)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Gömülü",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Dönüştürücü",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Sıralı Açıklayıcı (NİCEL→nitel), Sıralı Keşfedici (NİTEL→nicel), Yakınsayan / Eşzamanlı Üçgenleme (NİCEL+NİTEL), Gömülü, Dönüştürücü."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Analiz & Raporlama",
+                    "bold": true
+                  }
+                ],
+                "text": "Analiz & Raporlama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İstatistiksel testler (t-testi, ANOVA, MANOVA, regresyon, korelasyon); nesnel/üçüncü şahıs dili."
+                  }
+                ],
+                "text": "İstatistiksel testler (t-testi, ANOVA, MANOVA, regresyon, korelasyon); nesnel/üçüncü şahıs dili."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kodlama, kategori ve tema çıkarma; betimsel, yorumlayıcı ve katılımcı alıntılı anlatım."
+                  }
+                ],
+                "text": "Kodlama, kategori ve tema çıkarma; betimsel, yorumlayıcı ve katılımcı alıntılı anlatım."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İki veri türünün "
+                  },
+                  {
+                    "type": "text",
+                    "text": "entegrasyonu",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (birleştirme, bağlama veya gömme)."
+                  }
+                ],
+                "text": "İki veri türünün entegrasyonu (birleştirme, bağlama veya gömme)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Güçlü Yön / Sınırlılık",
+                    "bold": true
+                  }
+                ],
+                "text": "Güçlü Yön / Sınırlılık"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Büyük örneklemlerle genelleme sağlar; ancak bağlam ve bireysel anlamı kaçırabilir."
+                  }
+                ],
+                "text": "Büyük örneklemlerle genelleme sağlar; ancak bağlam ve bireysel anlamı kaçırabilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Zengin bağlamsal derinlik sunar; ancak genellenebilirliği sınırlıdır ve zaman alıcıdır."
+                  }
+                ],
+                "text": "Zengin bağlamsal derinlik sunar; ancak genellenebilirliği sınırlıdır ve zaman alıcıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En kapsamlı tabloyu verir; ancak yüksek zaman, kaynak ve iki yönteme de hâkimiyet gerektirir."
+                  }
+                ],
+                "text": "En kapsamlı tabloyu verir; ancak yüksek zaman, kaynak ve iki yönteme de hâkimiyet gerektirir."
+              }
+            ]
+          ],
+          "rowCount": 6,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "C. Temel Karma Yöntem Desenleri (Creswell, 2008)",
+              "bold": true
+            }
+          ],
+          "text": "C. Temel Karma Yöntem Desenleri (Creswell, 2008)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Karma Desen",
+                  "bold": true
+                }
+              ],
+              "text": "Karma Desen"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulama Sırası ve Ağırlık",
+                  "bold": true
+                }
+              ],
+              "text": "Uygulama Sırası ve Ağırlık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Kullanım Amacı",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Kullanım Amacı"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıralı Açıklayıcı (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sequential Explanatory",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Sıralı Açıklayıcı (Sequential Explanatory)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "NİCEL → nitel",
+                    "bold": true
+                  }
+                ],
+                "text": "NİCEL → nitel"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlk aşamadaki nicel istatistiksel bulguları (veya beklenmedik uç sonuçları) nitel görüşmelerle "
+                  },
+                  {
+                    "type": "text",
+                    "text": "açıklamak ve derinleştirmek",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "İlk aşamadaki nicel istatistiksel bulguları (veya beklenmedik uç sonuçları) nitel görüşmelerle açıklamak ve derinleştirmek."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıralı Keşfedici (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sequential Exploratory",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Sıralı Keşfedici (Sequential Exploratory)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "NİTEL → nicel",
+                    "bold": true
+                  }
+                ],
+                "text": "NİTEL → nicel"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Nitel keşiften yola çıkarak bir "
+                  },
+                  {
+                    "type": "text",
+                    "text": "ölçme aracı/anket geliştirmek",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " veya nitel bulguları büyük örneklemde test etmek."
+                  }
+                ],
+                "text": "Nitel keşiften yola çıkarak bir ölçme aracı/anket geliştirmek veya nitel bulguları büyük örneklemde test etmek."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yakınsayan / Eşzamanlı Üçgenleme (Convergent / Concurrent Triangulation)"
+                  }
+                ],
+                "text": "Yakınsayan / Eşzamanlı Üçgenleme (Convergent / Concurrent Triangulation)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "NİCEL + NİTEL (eş zamanlı)",
+                    "bold": true
+                  }
+                ],
+                "text": "NİCEL + NİTEL (eş zamanlı)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İki veri türünü aynı anda toplayıp birbirini doğrulamak, çelişkileri saptamak ve çapraz doğrulama yapmak."
+                  }
+                ],
+                "text": "İki veri türünü aynı anda toplayıp birbirini doğrulamak, çelişkileri saptamak ve çapraz doğrulama yapmak."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eşzamanlı Gömülü (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Concurrent Embedded",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Eşzamanlı Gömülü (Concurrent Embedded)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İkincil veri birincil desenin içine gömülür"
+                  }
+                ],
+                "text": "İkincil veri birincil desenin içine gömülür"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Baskın bir nicel (veya nitel) çalışmanın içinde belirli bir alt soruyu diğer yöntemle desteklemek."
+                  }
+                ],
+                "text": "Baskın bir nicel (veya nitel) çalışmanın içinde belirli bir alt soruyu diğer yöntemle desteklemek."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "8-3-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Karma Yöntem vs. Çoklu Yöntem:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir çalışmada hem anket hem deney kullanmak ("
+            },
+            {
+              "type": "text",
+              "text": "ikisi de nicel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") veya hem görüşme hem doküman kullanmak ("
+            },
+            {
+              "type": "text",
+              "text": "ikisi de nitel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") karma yöntem değildir. "
+            },
+            {
+              "type": "text",
+              "text": "Karma yöntem",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " için mutlaka "
+            },
+            {
+              "type": "text",
+              "text": "hem nicel hem nitel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " verilerin toplanıp sonuç aşamasında "
+            },
+            {
+              "type": "text",
+              "text": "bütünleştirilmesi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " gerekir."
+            }
+          ],
+          "text": "Karma Yöntem vs. Çoklu Yöntem: Bir çalışmada hem anket hem deney kullanmak (ikisi de nicel) veya hem görüşme hem doküman kullanmak (ikisi de nitel) karma yöntem değildir. Karma yöntem için mutlaka hem nicel hem nitel verilerin toplanıp sonuç aşamasında bütünleştirilmesi gerekir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Fenomenoloji vs. Durum Çalışması:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Fenomenoloji",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", katılımcıların ortak bir "
+            },
+            {
+              "type": "text",
+              "text": "olgudaki yaşanmış deneyiminin özüne",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " odaklanır (\"Tükenmişlik deneyimi nasıldır?\"). "
+            },
+            {
+              "type": "text",
+              "text": "Durum Çalışması",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise sınırları belirli bir "
+            },
+            {
+              "type": "text",
+              "text": "sistemin/olayın bütününe",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (\"X okulunun uzaktan eğitime geçiş süreci\") odaklanır."
+            }
+          ],
+          "text": "Fenomenoloji vs. Durum Çalışması: Fenomenoloji, katılımcıların ortak bir olgudaki yaşanmış deneyiminin özüne odaklanır (\"Tükenmişlik deneyimi nasıldır?\"). Durum Çalışması ise sınırları belirli bir sistemin/olayın bütününe (\"X okulunun uzaktan eğitime geçiş süreci\") odaklanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sıralı Açıklayıcı vs. Sıralı Keşfedici Desen:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Açıklayıcı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " desen "
+            },
+            {
+              "type": "text",
+              "text": "nicel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile başlar ve nitel ile açıklar ("
+            },
+            {
+              "type": "text",
+              "text": "NİCEL → nitel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "). "
+            },
+            {
+              "type": "text",
+              "text": "Keşfedici",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " desen "
+            },
+            {
+              "type": "text",
+              "text": "nitel",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile başlar ve nicel ile test eder/ölçeğe dönüştürür ("
+            },
+            {
+              "type": "text",
+              "text": "NİTEL → nicel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Sıralı Açıklayıcı vs. Sıralı Keşfedici Desen: Açıklayıcı desen nicel ile başlar ve nitel ile açıklar (NİCEL → nitel). Keşfedici desen nitel ile başlar ve nicel ile test eder/ölçeğe dönüştürür (NİTEL → nicel)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yarı Deneysel vs. Gerçek Deneysel Desen:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Gerçek deneysel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " desende katılımcılar deney ve kontrol gruplarına "
+            },
+            {
+              "type": "text",
+              "text": "yansız atama (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "random assignment",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile dağıtılır. Eğitim ortamında hazır sınıfların bozulamadığı durumlarda yansız atama yapılamadığından "
+            },
+            {
+              "type": "text",
+              "text": "yarı deneysel desen",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " kullanılır."
+            }
+          ],
+          "text": "Yarı Deneysel vs. Gerçek Deneysel Desen: Gerçek deneysel desende katılımcılar deney ve kontrol gruplarına yansız atama (random assignment) ile dağıtılır. Eğitim ortamında hazır sınıfların bozulamadığı durumlarda yansız atama yapılamadığından yarı deneysel desen kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "8-3-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Eğitim Araştırması Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Eğitim Araştırması Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Yarı Deneysel + Çoklu Değişkenli Nicel Tasarım):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir araştırmacı, programlamaya yeni başlayan üniversite öğrencilerine \"çözümlü örnek\", \"geriye doğru azaltma\" ve \"doğrudan problem çözme\" tasarımlarını hazır üç sınıf grubunda uygular; ön test–son test akademik başarı, transfer ve bilişsel yük puanlarını "
+            },
+            {
+              "type": "text",
+              "text": "ANOVA/MANOVA",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile karşılaştırır."
+            }
+          ],
+          "text": "Senaryo 1 (Yarı Deneysel + Çoklu Değişkenli Nicel Tasarım): Bir araştırmacı, programlamaya yeni başlayan üniversite öğrencilerine \"çözümlü örnek\", \"geriye doğru azaltma\" ve \"doğrudan problem çözme\" tasarımlarını hazır üç sınıf grubunda uygular; ön test–son test akademik başarı, transfer ve bilişsel yük puanlarını ANOVA/MANOVA ile karşılaştırır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Sıralı Açıklayıcı Karma Desen – NİCEL → nitel):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen adaylarının yapay zekâ sohbet botu bağımlılığı ve eleştirel düşünme eğilimleri önce geniş bir örneklemde ölçeklerle ölçülür ("
+            },
+            {
+              "type": "text",
+              "text": "nicel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "); ardından çok yüksek veya çok düşük puan alan öğrencilerle yarı yapılandırılmış görüşmeler yapılarak bu ilişkinin nedenleri derinlemesine açıklanır ("
+            },
+            {
+              "type": "text",
+              "text": "nitel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Senaryo 2 (Sıralı Açıklayıcı Karma Desen – NİCEL → nitel): Öğretmen adaylarının yapay zekâ sohbet botu bağımlılığı ve eleştirel düşünme eğilimleri önce geniş bir örneklemde ölçeklerle ölçülür (nicel); ardından çok yüksek veya çok düşük puan alan öğrencilerle yarı yapılandırılmış görüşmeler yapılarak bu ilişkinin nedenleri derinlemesine açıklanır (nitel)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 3 (Durum Çalışması – Nitel):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir ilkokulda kapsayıcı eğitim destek modelinin bir dönem boyunca nasıl işlediği; sınıf gözlemleri, BEP dosyalarının incelenmesi ve öğretmen-veli-yönetici görüşmeleriyle çoklu veri kaynağı kullanılarak analiz edilir."
+            }
+          ],
+          "text": "Senaryo 3 (Durum Çalışması – Nitel): Bir ilkokulda kapsayıcı eğitim destek modelinin bir dönem boyunca nasıl işlediği; sınıf gözlemleri, BEP dosyalarının incelenmesi ve öğretmen-veli-yönetici görüşmeleriyle çoklu veri kaynağı kullanılarak analiz edilir."
+        }
+      ]
+    },
+    {
+      "id": "8-3-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Modül 5):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Nicel araştırmalarda kullanılan ölçek ve testlerin "
+            },
+            {
+              "type": "text",
+              "text": "geçerlik",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (kapsam, yapı, ölçüt) ve "
+            },
+            {
+              "type": "text",
+              "text": "güvenirliği",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (KR-20/21, Cronbach alfa, test-tekrar test) doğrudan bilimsel sonuçların doğruluğunu belirler."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (Modül 5): Nicel araştırmalarda kullanılan ölçek ve testlerin geçerlik (kapsam, yapı, ölçüt) ve güvenirliği (KR-20/21, Cronbach alfa, test-tekrar test) doğrudan bilimsel sonuçların doğruluğunu belirler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Teknolojileri ve Öğrenme Analitikleri (Ünite 8.1 & 8.2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " LMS log verileriyle yapılan tahmin ve nedensel çıkarım çalışmaları "
+            },
+            {
+              "type": "text",
+              "text": "nicel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " veri madenciliği mantığıyla; öğrenci deneyimlerini inceleyen CoI içerik/transkript analizleri ise "
+            },
+            {
+              "type": "text",
+              "text": "nitel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " veya "
+            },
+            {
+              "type": "text",
+              "text": "karma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " yöntemlerle yürütülür."
+            }
+          ],
+          "text": "Eğitim Teknolojileri ve Öğrenme Analitikleri (Ünite 8.1 & 8.2): LMS log verileriyle yapılan tahmin ve nedensel çıkarım çalışmaları nicel veri madenciliği mantığıyla; öğrenci deneyimlerini inceleyen CoI içerik/transkript analizleri ise nitel veya karma yöntemlerle yürütülür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitimin Temelleri (Modül 1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Postpozitivist paradigma nicel ölçme ve "
+            },
+            {
+              "type": "text",
+              "text": "Esasicilik/Realizm",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ile; yapılandırmacı ve savunucu/katılımcı dünya görüşleri ise "
+            },
+            {
+              "type": "text",
+              "text": "İlerlemecilik/Yeniden Kurmacılık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve eleştirel pedagojiyle epistemolojik olarak örtüşür."
+            }
+          ],
+          "text": "Eğitimin Temelleri (Modül 1): Postpozitivist paradigma nicel ölçme ve Esasicilik/Realizm ile; yapılandırmacı ve savunucu/katılımcı dünya görüşleri ise İlerlemecilik/Yeniden Kurmacılık ve eleştirel pedagojiyle epistemolojik olarak örtüşür."
+        }
+      ]
+    },
+    {
+      "id": "8-3-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu modül, eğitim bilimleri bütün konular defterindeki [ARAŞTIRMA-EDTECH] Research design: Qualitative, quantitative, and mixed methods approaches (John W. Creswell) kaynağı temel alınarak hazırlanmıştır."
+            }
+          ],
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki [ARAŞTIRMA-EDTECH] Research design: Qualitative, quantitative, and mixed methods approaches (John W. Creswell) kaynağı temel alınarak hazırlanmıştır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Defterdeki version-nueva-Creswell-2008-Research-Design.pdf dosyasından bu oturumda otomatik metin katmanı parçaları döndürülemediği için ünite içeriği, Creswell'in standart "
+            },
+            {
+              "type": "text",
+              "text": "Research Design",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " çerçevesindeki (dört dünya görüşü, nicel/nitel/karma desen sınıflaması ve temel karma yöntem stratejileri) yerleşik kuramsal yapı doğrultusunda oluşturulmuştur."
+            }
+          ],
+          "text": "Kapsam Notu: Defterdeki version-nueva-Creswell-2008-Research-Design.pdf dosyasından bu oturumda otomatik metin katmanı parçaları döndürülemediği için ünite içeriği, Creswell'in standart Research Design çerçevesindeki (dört dünya görüşü, nicel/nitel/karma desen sınıflaması ve temel karma yöntem stratejileri) yerleşik kuramsal yapı doğrultusunda oluşturulmuştur."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "8.3-g-1",
+      "tr": "Araştırma Deseni",
+      "en": "Research Design",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Araştırma sorusunun belirlenmesinden verilerin toplanıp yorumlanmasına kadar uzanan, araştırmanın felsefi dünya görüşünü, stratejisini ve yöntemlerini bütünleştiren genel plan ve çerçevedir."
+        }
+      ],
+      "definitionText": "Araştırma sorusunun belirlenmesinden verilerin toplanıp yorumlanmasına kadar uzanan, araştırmanın felsefi dünya görüşünü, stratejisini ve yöntemlerini bütünleştiren genel plan ve çerçevedir.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "A"
+    },
+    {
+      "id": "8.3-g-2",
+      "tr": "Felsefi Dünya Görüşü",
+      "en": "Philosophical Worldview",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Araştırmacının çalışmaya getirdiği temel inançlar ve bilim anlayışıdır. Creswell dört ana dünya görüşü tanımlar: "
+        },
+        {
+          "type": "text",
+          "text": "Postpozitivizm",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Sosyal Yapılandırmacılık",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Savunucu/Katılımcı (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Advocacy/Participatory",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "Pragmatizm",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Araştırmacının çalışmaya getirdiği temel inançlar ve bilim anlayışıdır. Creswell dört ana dünya görüşü tanımlar: Postpozitivizm, Sosyal Yapılandırmacılık, Savunucu/Katılımcı (Advocacy/Participatory) ve Pragmatizm.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "F"
+    },
+    {
+      "id": "8.3-g-3",
+      "tr": "Nicel Araştırma",
+      "en": "Quantitative Research",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Kuramları nesnel olarak test etmek amacıyla değişkenler arasındaki ilişkileri sayısal veriler ve istatistiksel yöntemlerle inceleyen tümdengelimci yaklaşımdır."
+        }
+      ],
+      "definitionText": "Kuramları nesnel olarak test etmek amacıyla değişkenler arasındaki ilişkileri sayısal veriler ve istatistiksel yöntemlerle inceleyen tümdengelimci yaklaşımdır.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "N"
+    },
+    {
+      "id": "8.3-g-4",
+      "tr": "Nitel Araştırma",
+      "en": "Qualitative Research",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireylerin veya grupların bir toplumsal ya da insani soruna yükledikleri anlamları doğal ortamda, esnek sorularla ve tümevarımcı biçimde keşfeden yaklaşımdır."
+        }
+      ],
+      "definitionText": "Bireylerin veya grupların bir toplumsal ya da insani soruna yükledikleri anlamları doğal ortamda, esnek sorularla ve tümevarımcı biçimde keşfeden yaklaşımdır.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "N"
+    },
+    {
+      "id": "8.3-g-5",
+      "tr": "Karma Yöntem Araştırması",
+      "en": "Mixed Methods Research",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tek bir yöntemin sınırlılıklarını aşmak ve araştırma problemini daha kapsamlı kavramak için hem nicel hem nitel verilerin aynı çalışmada toplanıp "
+        },
+        {
+          "type": "text",
+          "text": "bütünleştirildiği (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "entegrasyon",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " yaklaşımdır."
+        }
+      ],
+      "definitionText": "Tek bir yöntemin sınırlılıklarını aşmak ve araştırma problemini daha kapsamlı kavramak için hem nicel hem nitel verilerin aynı çalışmada toplanıp bütünleştirildiği (entegrasyon) yaklaşımdır.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "K"
+    },
+    {
+      "id": "8.3-g-6",
+      "tr": "Tarama / Betimsel Desen",
+      "en": "Survey Design",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir evreni temsil eden örneklemden nicel veri toplayarak eğilim, tutum veya görüşleri betimlemeyi amaçlayan nicel desendir."
+        }
+      ],
+      "definitionText": "Bir evreni temsil eden örneklemden nicel veri toplayarak eğilim, tutum veya görüşleri betimlemeyi amaçlayan nicel desendir.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "T"
+    },
+    {
+      "id": "8.3-g-7",
+      "tr": "Deneysel Desen",
+      "en": "Experimental Design",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Belirli bir müdahale/uygulamanın (bağımsız değişken) bir çıktı (bağımlı değişken) üzerindeki nedensel etkisini kontrol koşulları altında test eden nicel desendir ("
+        },
+        {
+          "type": "text",
+          "text": "gerçek deneysel, yarı deneysel, tek denekli",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Belirli bir müdahale/uygulamanın (bağımsız değişken) bir çıktı (bağımlı değişken) üzerindeki nedensel etkisini kontrol koşulları altında test eden nicel desendir (gerçek deneysel, yarı deneysel, tek denekli).",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "D"
+    },
+    {
+      "id": "8.3-g-8",
+      "tr": "Olgubilim / Fenomenoloji",
+      "en": "Phenomenology",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireylerin belirli bir olguya (ör. tükenmişlik, göç, yapay zekâ kaygısı) ilişkin "
+        },
+        {
+          "type": "text",
+          "text": "yaşanmış deneyimlerinin özünü",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " betimleyen nitel desendir."
+        }
+      ],
+      "definitionText": "Bireylerin belirli bir olguya (ör. tükenmişlik, göç, yapay zekâ kaygısı) ilişkin yaşanmış deneyimlerinin özünü betimleyen nitel desendir.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "O"
+    },
+    {
+      "id": "8.3-g-9",
+      "tr": "Gömülü Kuram",
+      "en": "Grounded Theory",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Araştırmacının doğrudan katılımcıların görüş ve süreç verilerinden hareketle bir süreç, eylem veya etkileşim hakkında yeni bir "
+        },
+        {
+          "type": "text",
+          "text": "kuram geliştirdiği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " nitel desendir."
+        }
+      ],
+      "definitionText": "Araştırmacının doğrudan katılımcıların görüş ve süreç verilerinden hareketle bir süreç, eylem veya etkileşim hakkında yeni bir kuram geliştirdiği nitel desendir.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "G"
+    },
+    {
+      "id": "8.3-g-10",
+      "tr": "Etnografi",
+      "en": "Ethnography",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir kültür grubunun ortak davranış, dil ve inanç kalıplarını doğal ortamında uzun süreli gözlem ve katılımcı etkileşimle inceleyen nitel desendir."
+        }
+      ],
+      "definitionText": "Bir kültür grubunun ortak davranış, dil ve inanç kalıplarını doğal ortamında uzun süreli gözlem ve katılımcı etkileşimle inceleyen nitel desendir.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "E"
+    },
+    {
+      "id": "8.3-g-11",
+      "tr": "Durum Çalışması",
+      "en": "Case Study",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Sınırları belirli bir sistemi (bir okul, sınıf, program veya birey) çoklu veri kaynaklarıyla (gözlem, görüşme, doküman) derinlemesine inceleyen nitel desendir."
+        }
+      ],
+      "definitionText": "Sınırları belirli bir sistemi (bir okul, sınıf, program veya birey) çoklu veri kaynaklarıyla (gözlem, görüşme, doküman) derinlemesine inceleyen nitel desendir.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "D"
+    },
+    {
+      "id": "8.3-g-12",
+      "tr": "Anlatı Araştırması",
+      "en": "Narrative Research",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireylerin yaşam öykülerini kronolojik bir akışla derleyip araştırmacının yorumuyla yeniden kurgulayan nitel desendir."
+        }
+      ],
+      "definitionText": "Bireylerin yaşam öykülerini kronolojik bir akışla derleyip araştırmacının yorumuyla yeniden kurgulayan nitel desendir.",
+      "unitId": "8.3",
+      "unitTitle": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+      "domainId": "8",
+      "letter": "A"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Karma Yöntem vs. Çoklu Yöntem",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir çalışmada hem anket hem deney kullanmak ("
+        },
+        {
+          "type": "text",
+          "text": "ikisi de nicel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") veya hem görüşme hem doküman kullanmak ("
+        },
+        {
+          "type": "text",
+          "text": "ikisi de nitel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") karma yöntem değildir. "
+        },
+        {
+          "type": "text",
+          "text": "Karma yöntem",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " için mutlaka "
+        },
+        {
+          "type": "text",
+          "text": "hem nicel hem nitel",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " verilerin toplanıp sonuç aşamasında "
+        },
+        {
+          "type": "text",
+          "text": "bütünleştirilmesi",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " gerekir."
+        }
+      ],
+      "text": "Bir çalışmada hem anket hem deney kullanmak (ikisi de nicel) veya hem görüşme hem doküman kullanmak (ikisi de nitel) karma yöntem değildir. Karma yöntem için mutlaka hem nicel hem nitel verilerin toplanıp sonuç aşamasında bütünleştirilmesi gerekir."
+    },
+    {
+      "label": "Fenomenoloji vs. Durum Çalışması",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Fenomenoloji",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", katılımcıların ortak bir "
+        },
+        {
+          "type": "text",
+          "text": "olgudaki yaşanmış deneyiminin özüne",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " odaklanır (\"Tükenmişlik deneyimi nasıldır?\"). "
+        },
+        {
+          "type": "text",
+          "text": "Durum Çalışması",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise sınırları belirli bir "
+        },
+        {
+          "type": "text",
+          "text": "sistemin/olayın bütününe",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (\"X okulunun uzaktan eğitime geçiş süreci\") odaklanır."
+        }
+      ],
+      "text": "Fenomenoloji, katılımcıların ortak bir olgudaki yaşanmış deneyiminin özüne odaklanır (\"Tükenmişlik deneyimi nasıldır?\"). Durum Çalışması ise sınırları belirli bir sistemin/olayın bütününe (\"X okulunun uzaktan eğitime geçiş süreci\") odaklanır."
+    },
+    {
+      "label": "Sıralı Açıklayıcı vs. Sıralı Keşfedici Desen",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Açıklayıcı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " desen "
+        },
+        {
+          "type": "text",
+          "text": "nicel",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile başlar ve nitel ile açıklar ("
+        },
+        {
+          "type": "text",
+          "text": "NİCEL → nitel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "). "
+        },
+        {
+          "type": "text",
+          "text": "Keşfedici",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " desen "
+        },
+        {
+          "type": "text",
+          "text": "nitel",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile başlar ve nicel ile test eder/ölçeğe dönüştürür ("
+        },
+        {
+          "type": "text",
+          "text": "NİTEL → nicel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "text": "Açıklayıcı desen nicel ile başlar ve nitel ile açıklar (NİCEL → nitel). Keşfedici desen nitel ile başlar ve nicel ile test eder/ölçeğe dönüştürür (NİTEL → nicel)."
+    },
+    {
+      "label": "Yarı Deneysel vs. Gerçek Deneysel Desen",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Gerçek deneysel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " desende katılımcılar deney ve kontrol gruplarına "
+        },
+        {
+          "type": "text",
+          "text": "yansız atama (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "random assignment",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile dağıtılır. Eğitim ortamında hazır sınıfların bozulamadığı durumlarda yansız atama yapılamadığından "
+        },
+        {
+          "type": "text",
+          "text": "yarı deneysel desen",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " kullanılır."
+        }
+      ],
+      "text": "Gerçek deneysel desende katılımcılar deney ve kontrol gruplarına yansız atama (random assignment) ile dağıtılır. Eğitim ortamında hazır sınıfların bozulamadığı durumlarda yansız atama yapılamadığından yarı deneysel desen kullanılır."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Yarı Deneysel + Çoklu Değişkenli Nicel Tasarım)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir araştırmacı, programlamaya yeni başlayan üniversite öğrencilerine \"çözümlü örnek\", \"geriye doğru azaltma\" ve \"doğrudan problem çözme\" tasarımlarını hazır üç sınıf grubunda uygular; ön test–son test akademik başarı, transfer ve bilişsel yük puanlarını "
+        },
+        {
+          "type": "text",
+          "text": "ANOVA/MANOVA",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile karşılaştırır."
+        }
+      ],
+      "text": "Bir araştırmacı, programlamaya yeni başlayan üniversite öğrencilerine \"çözümlü örnek\", \"geriye doğru azaltma\" ve \"doğrudan problem çözme\" tasarımlarını hazır üç sınıf grubunda uygular; ön test–son test akademik başarı, transfer ve bilişsel yük puanlarını ANOVA/MANOVA ile karşılaştırır."
+    },
+    {
+      "label": "Senaryo 2 (Sıralı Açıklayıcı Karma Desen – NİCEL → nitel)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen adaylarının yapay zekâ sohbet botu bağımlılığı ve eleştirel düşünme eğilimleri önce geniş bir örneklemde ölçeklerle ölçülür ("
+        },
+        {
+          "type": "text",
+          "text": "nicel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "); ardından çok yüksek veya çok düşük puan alan öğrencilerle yarı yapılandırılmış görüşmeler yapılarak bu ilişkinin nedenleri derinlemesine açıklanır ("
+        },
+        {
+          "type": "text",
+          "text": "nitel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "text": "Öğretmen adaylarının yapay zekâ sohbet botu bağımlılığı ve eleştirel düşünme eğilimleri önce geniş bir örneklemde ölçeklerle ölçülür (nicel); ardından çok yüksek veya çok düşük puan alan öğrencilerle yarı yapılandırılmış görüşmeler yapılarak bu ilişkinin nedenleri derinlemesine açıklanır (nitel)."
+    },
+    {
+      "label": "Senaryo 3 (Durum Çalışması – Nitel)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir ilkokulda kapsayıcı eğitim destek modelinin bir dönem boyunca nasıl işlediği; sınıf gözlemleri, BEP dosyalarının incelenmesi ve öğretmen-veli-yönetici görüşmeleriyle çoklu veri kaynağı kullanılarak analiz edilir."
+        }
+      ],
+      "text": "Bir ilkokulda kapsayıcı eğitim destek modelinin bir dönem boyunca nasıl işlediği; sınıf gözlemleri, BEP dosyalarının incelenmesi ve öğretmen-veli-yönetici görüşmeleriyle çoklu veri kaynağı kullanılarak analiz edilir."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Ölçme ve Değerlendirme (Modül 5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Nicel araştırmalarda kullanılan ölçek ve testlerin "
+        },
+        {
+          "type": "text",
+          "text": "geçerlik",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (kapsam, yapı, ölçüt) ve "
+        },
+        {
+          "type": "text",
+          "text": "güvenirliği",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (KR-20/21, Cronbach alfa, test-tekrar test) doğrudan bilimsel sonuçların doğruluğunu belirler."
+        }
+      ],
+      "text": "Nicel araştırmalarda kullanılan ölçek ve testlerin geçerlik (kapsam, yapı, ölçüt) ve güvenirliği (KR-20/21, Cronbach alfa, test-tekrar test) doğrudan bilimsel sonuçların doğruluğunu belirler.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Eğitim Teknolojileri ve Öğrenme Analitikleri (Ünite 8.1 & 8.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "LMS log verileriyle yapılan tahmin ve nedensel çıkarım çalışmaları "
+        },
+        {
+          "type": "text",
+          "text": "nicel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " veri madenciliği mantığıyla; öğrenci deneyimlerini inceleyen CoI içerik/transkript analizleri ise "
+        },
+        {
+          "type": "text",
+          "text": "nitel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " veya "
+        },
+        {
+          "type": "text",
+          "text": "karma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " yöntemlerle yürütülür."
+        }
+      ],
+      "text": "LMS log verileriyle yapılan tahmin ve nedensel çıkarım çalışmaları nicel veri madenciliği mantığıyla; öğrenci deneyimlerini inceleyen CoI içerik/transkript analizleri ise nitel veya karma yöntemlerle yürütülür.",
+      "linkedUnitIds": [
+        "8.1",
+        "8.2"
+      ]
+    },
+    {
+      "label": "Eğitimin Temelleri (Modül 1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Postpozitivist paradigma nicel ölçme ve "
+        },
+        {
+          "type": "text",
+          "text": "Esasicilik/Realizm",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ile; yapılandırmacı ve savunucu/katılımcı dünya görüşleri ise "
+        },
+        {
+          "type": "text",
+          "text": "İlerlemecilik/Yeniden Kurmacılık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve eleştirel pedagojiyle epistemolojik olarak örtüşür."
+        }
+      ],
+      "text": "Postpozitivist paradigma nicel ölçme ve Esasicilik/Realizm ile; yapılandırmacı ve savunucu/katılımcı dünya görüşleri ise İlerlemecilik/Yeniden Kurmacılık ve eleştirel pedagojiyle epistemolojik olarak örtüşür.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bu modül, eğitim bilimleri bütün konular defterindeki [ARAŞTIRMA-EDTECH] Research design: Qualitative, quantitative, and mixed methods approaches (John W. Creswell) kaynağı temel alınarak hazırlanmıştır."
+        }
+      ],
+      "text": "Bu modül, eğitim bilimleri bütün konular defterindeki [ARAŞTIRMA-EDTECH] Research design: Qualitative, quantitative, and mixed methods approaches (John W. Creswell) kaynağı temel alınarak hazırlanmıştır."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": false,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Defterdeki version-nueva-Creswell-2008-Research-Design.pdf dosyasından bu oturumda otomatik metin katmanı parçaları döndürülemediği için ünite içeriği, Creswell'in standart "
+        },
+        {
+          "type": "text",
+          "text": "Research Design",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " çerçevesindeki (dört dünya görüşü, nicel/nitel/karma desen sınıflaması ve temel karma yöntem stratejileri) yerleşik kuramsal yapı doğrultusunda oluşturulmuştur."
+        }
+      ],
+      "text": "Kapsam Notu: Defterdeki version-nueva-Creswell-2008-Research-Design.pdf dosyasından bu oturumda otomatik metin katmanı parçaları döndürülemediği için ünite içeriği, Creswell'in standart Research Design çerçevesindeki (dört dünya görüşü, nicel/nitel/karma desen sınıflaması ve temel karma yöntem stratejileri) yerleşik kuramsal yapı doğrultusunda oluşturulmuştur."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-8.3] Eğitimde Bilimsel Araştırma Desenleri.docx",
+    "title": "Aynı Soru, Üç Farklı Bilim Anlayışı: Eğitimde Nicel, Nitel ve Karma Araştırma Desenleri",
+    "wordCount": 2800,
+    "readingMinutes": 14,
+    "headingCount": 15,
+    "tableCount": 0,
+    "mathCount": 16,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-8-3-h-1",
+        "level": 2,
+        "text": "\"Yapay Zekâ Öğrenmeyi Artırıyor mu?\" Sorusuna İki Araştırmacının Zıt Yaklaşımı"
+      },
+      {
+        "id": "lesson-8-3-h-2",
+        "level": 2,
+        "text": "Yöntemin Arkasındaki Görünmez Pusula: Dört Felsefi Dünya Görüşü"
+      },
+      {
+        "id": "lesson-8-3-h-3",
+        "level": 3,
+        "text": "Postpozitivizm ve Nesnel Yasaların İzinde Ölçme"
+      },
+      {
+        "id": "lesson-8-3-h-4",
+        "level": 3,
+        "text": "Sosyal Yapılandırmacılık ve Çoklu Anlamların Keşfi"
+      },
+      {
+        "id": "lesson-8-3-h-5",
+        "level": 3,
+        "text": "Savunucu/Katılımcı Dünya Görüşü ve Dönüşüm Gündemi"
+      },
+      {
+        "id": "lesson-8-3-h-6",
+        "level": 3,
+        "text": "Pragmatizm ve \"Problemi Ne Çözer?\" Özgürlüğü"
+      },
+      {
+        "id": "lesson-8-3-h-7",
+        "level": 2,
+        "text": "Tek Problem, Üç Tasarım: Yapay Zekâ ve Öğrenme Sorusunu Desenlere Dönüştürmek"
+      },
+      {
+        "id": "lesson-8-3-h-8",
+        "level": 3,
+        "text": "Nicel Tasarım: Yarı Deneysel ve Tarama Desenleri"
+      },
+      {
+        "id": "lesson-8-3-h-9",
+        "level": 3,
+        "text": "Nitel Tasarım: Fenomenoloji ve Durum Çalışması"
+      },
+      {
+        "id": "lesson-8-3-h-10",
+        "level": 3,
+        "text": "Karma Tasarım: Sıralı Açımlayıcı ve Sıralı Keşfedici Stratejiler"
+      },
+      {
+        "id": "lesson-8-3-h-11",
+        "level": 2,
+        "text": "Metodolojik Tuzaklar ve Eleştirel Sınırlar"
+      },
+      {
+        "id": "lesson-8-3-h-12",
+        "level": 3,
+        "text": "Karma Yöntem mi, Çoklu Yöntem mi?"
+      },
+      {
+        "id": "lesson-8-3-h-13",
+        "level": 3,
+        "text": "Fenomenoloji ile Durum Çalışmasının Keskin Sınırı"
+      },
+      {
+        "id": "lesson-8-3-h-14",
+        "level": 3,
+        "text": "Eğitimde Gerçek Deneysel ile Yarı Deneysel Desen Gerilimi"
+      },
+      {
+        "id": "lesson-8-3-h-15",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-3-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Yapay Zekâ Öğrenmeyi Artırıyor mu?\" Sorusuna İki Araştırmacının Zıt Yaklaşımı"
+          }
+        ],
+        "text": "\"Yapay Zekâ Öğrenmeyi Artırıyor mu?\" Sorusuna İki Araştırmacının Zıt Yaklaşımı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir eğitim fakültesinin koridorunda aynı güncelliğe ve öneme sahip tek bir sorunun tartışıldığını düşünelim: "
+          },
+          {
+            "type": "text",
+            "text": "\"Yapay zekâ araçları öğrenmeyi artırıyor mu?\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " İlk bakışta bu sorunun tek bir bilimsel cevabı olması gerektiği sanılır. Oysa aynı soruyu masaya yatıran iki akademisyenden ilki, hemen ertesi hafta iki ayrı lise şubesi seçip birine yapay zekâ destekli ders tasarımı uygularken diğerini kontrol grubu olarak ayırır, dönem başında ve sonunda öğrencilere standart başarı testleri dağıtır ve elindeki puanları istatistiksel anlamlılık testlerine sokar. İkinci araştırmacı ise hiçbir test veya ölçek hazırlamaz; bunun yerine yapay zekâ aracını ödevlerinde ve ders çalışmalarında aktif olarak kullanan on iki öğrenciyle birer saatlik açık uçlu görüşmeler yapar, onların ekran başındaki tereddütlerini, araçtan aldıkları yanıtları nasıl sorguladıklarını ya da ne zaman \"bilişsel kısayola\" saptıklarını kendi kelimelerinden dinler."
+          }
+        ],
+        "text": "Bir eğitim fakültesinin koridorunda aynı güncelliğe ve öneme sahip tek bir sorunun tartışıldığını düşünelim: \"Yapay zekâ araçları öğrenmeyi artırıyor mu?\" İlk bakışta bu sorunun tek bir bilimsel cevabı olması gerektiği sanılır. Oysa aynı soruyu masaya yatıran iki akademisyenden ilki, hemen ertesi hafta iki ayrı lise şubesi seçip birine yapay zekâ destekli ders tasarımı uygularken diğerini kontrol grubu olarak ayırır, dönem başında ve sonunda öğrencilere standart başarı testleri dağıtır ve elindeki puanları istatistiksel anlamlılık testlerine sokar. İkinci araştırmacı ise hiçbir test veya ölçek hazırlamaz; bunun yerine yapay zekâ aracını ödevlerinde ve ders çalışmalarında aktif olarak kullanan on iki öğrenciyle birer saatlik açık uçlu görüşmeler yapar, onların ekran başındaki tereddütlerini, araçtan aldıkları yanıtları nasıl sorguladıklarını ya da ne zaman \"bilişsel kısayola\" saptıklarını kendi kelimelerinden dinler."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İki araştırmacının da amacı bilimsel bilgi üretmektir; ancak ellerindeki veriler, kurdukları sorular ve ulaştıkları sonuçlar bambaşka dünyalara aittir. Birincisi, değişkenler arasındaki nedensel etkiyi ölçerek genellenebilir bir yasa veya örüntü yakalamaya çalışırken; ikincisi, rakamların ardındaki insan deneyimini, anlamlandırma biçimlerini ve bağlamı görünür kılmaya odaklanır. John W. Creswell'in "
+          },
+          {
+            "type": "text",
+            "text": "Research Design",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " çerçevesinde ortaya koyduğu üzere, bu ayrım yalnızca \"kim anket sever, kim mülakat sever?\" biçiminde basit bir teknik tercih değildir. Bir araştırmanın tasarımı, üç temel bileşenin birbirine kenetlenmesinden doğar: araştırmacının çalışmaya getirdiği "
+          },
+          {
+            "type": "text",
+            "text": "felsefi dünya görüşü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bu görüşle uyumlu "
+          },
+          {
+            "type": "text",
+            "text": "araştırma stratejisi (desen)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve stratejiyi sahada eyleme döken "
+          },
+          {
+            "type": "text",
+            "text": "araştırma yöntemleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (veri toplama, analiz ve yorumlama adımları)."
+          }
+        ],
+        "text": "İki araştırmacının da amacı bilimsel bilgi üretmektir; ancak ellerindeki veriler, kurdukları sorular ve ulaştıkları sonuçlar bambaşka dünyalara aittir. Birincisi, değişkenler arasındaki nedensel etkiyi ölçerek genellenebilir bir yasa veya örüntü yakalamaya çalışırken; ikincisi, rakamların ardındaki insan deneyimini, anlamlandırma biçimlerini ve bağlamı görünür kılmaya odaklanır. John W. Creswell'in Research Design çerçevesinde ortaya koyduğu üzere, bu ayrım yalnızca \"kim anket sever, kim mülakat sever?\" biçiminde basit bir teknik tercih değildir. Bir araştırmanın tasarımı, üç temel bileşenin birbirine kenetlenmesinden doğar: araştırmacının çalışmaya getirdiği felsefi dünya görüşü, bu görüşle uyumlu araştırma stratejisi (desen) ve stratejiyi sahada eyleme döken araştırma yöntemleri (veri toplama, analiz ve yorumlama adımları)."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırma tasarımını belirleyen etkenler de bu üçlü yapının üzerinde yükselir. Creswell'e göre hangi yaklaşımın seçileceği yalnızca araştırmacının kişisel eğitim geçmişine ya da çalışmayı okuyacak akademik ve uygulamacı kitleye değil, doğrudan "
+          },
+          {
+            "type": "text",
+            "text": "araştırma probleminin doğasına",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bağlıdır. Eğer problem, bir sonucu etkileyen etmenleri saptamayı, bir müdahalenin etkililiğini ölçmeyi veya en güçlü yordayıcıları bulmayı gerektiriyorsa nicel yaklaşım öne çıkar. Buna karşılık olgu henüz yeterince araştırılmamışsa, hangi değişkenlerin önemli olduğu henüz bilinmiyorsa ya da mevcut kuramlar belirli bir gruba uymuyorsa nitel yaklaşım zorunlu hâle gelir. Ne nicel ne de nitel yaklaşımın tek başına yeterli kaldığı, hem genellenebilir sayısal örüntülere hem de derin bağlamsal açıklamalara ihtiyaç duyulan durumlarda ise karma yöntem devreye girer."
+          }
+        ],
+        "text": "Araştırma tasarımını belirleyen etkenler de bu üçlü yapının üzerinde yükselir. Creswell'e göre hangi yaklaşımın seçileceği yalnızca araştırmacının kişisel eğitim geçmişine ya da çalışmayı okuyacak akademik ve uygulamacı kitleye değil, doğrudan araştırma probleminin doğasına bağlıdır. Eğer problem, bir sonucu etkileyen etmenleri saptamayı, bir müdahalenin etkililiğini ölçmeyi veya en güçlü yordayıcıları bulmayı gerektiriyorsa nicel yaklaşım öne çıkar. Buna karşılık olgu henüz yeterince araştırılmamışsa, hangi değişkenlerin önemli olduğu henüz bilinmiyorsa ya da mevcut kuramlar belirli bir gruba uymuyorsa nitel yaklaşım zorunlu hâle gelir. Ne nicel ne de nitel yaklaşımın tek başına yeterli kaldığı, hem genellenebilir sayısal örüntülere hem de derin bağlamsal açıklamalara ihtiyaç duyulan durumlarda ise karma yöntem devreye girer."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-3-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yöntemin Arkasındaki Görünmez Pusula: Dört Felsefi Dünya Görüşü"
+          }
+        ],
+        "text": "Yöntemin Arkasındaki Görünmez Pusula: Dört Felsefi Dünya Görüşü"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırmacıların çoğunlukla raporların giriş bölümünde açıkça yazmadıkları ama attıkları her adımı sessizce yöneten bir pusula vardır: "
+          },
+          {
+            "type": "text",
+            "text": "felsefi dünya görüşü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (diğer adlarıyla paradigma, epistemoloji ve ontoloji). Guba'nın \"eyleme rehberlik eden temel inançlar bütünü\" olarak tanımladığı bu dünya görüşleri, araştırmacının disiplin geleneğinden, danışmanlarının yaklaşımından ve geçmiş saha deneyimlerinden beslenir. Creswell, eğitim ve sosyal bilimlerdeki tasarım tercihlerini biçimlendiren dört ana dünya görüşü tanımlar: "
+          },
+          {
+            "type": "text",
+            "text": "postpozitivizm",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "sosyal yapılandırmacılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", savunucu/katılımcı yaklaşım (Creswell ve Creswell'in 2014/2018 sonrası güncel baskılarında Dönüştürücü / Transformative dünya görüşü olarak adlandırılmıştır) ve pragmatizm."
+          }
+        ],
+        "text": "Araştırmacıların çoğunlukla raporların giriş bölümünde açıkça yazmadıkları ama attıkları her adımı sessizce yöneten bir pusula vardır: felsefi dünya görüşü (diğer adlarıyla paradigma, epistemoloji ve ontoloji). Guba'nın \"eyleme rehberlik eden temel inançlar bütünü\" olarak tanımladığı bu dünya görüşleri, araştırmacının disiplin geleneğinden, danışmanlarının yaklaşımından ve geçmiş saha deneyimlerinden beslenir. Creswell, eğitim ve sosyal bilimlerdeki tasarım tercihlerini biçimlendiren dört ana dünya görüşü tanımlar: postpozitivizm, sosyal yapılandırmacılık, savunucu/katılımcı yaklaşım (Creswell ve Creswell'in 2014/2018 sonrası güncel baskılarında Dönüştürücü / Transformative dünya görüşü olarak adlandırılmıştır) ve pragmatizm."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Postpozitivizm ve Nesnel Yasaların İzinde Ölçme"
+          }
+        ],
+        "text": "Postpozitivizm ve Nesnel Yasaların İzinde Ölçme"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geleneksel nicel araştırmaların omurgasını oluşturan postpozitivizm, klasik pozitivizmin \"insan davranışları hakkında mutlak ve şaşmaz hakikatlere ulaşabiliriz\" iddiasını reddederek doğmuştur. Postpozitivist araştırmacı, insan ve eğitim olgularını incelerken yüzde yüz kesinliğe ulaşılamayacağını kabul eder; ancak yine de dış dünyada araştırmacıdan bağımsız, ölçülebilir bir gerçeklik bulunduğu varsayımıyla hareket eder. Bu dünya görüşünün temelinde dört belirleyici ilke yatar:"
+          }
+        ],
+        "text": "Geleneksel nicel araştırmaların omurgasını oluşturan postpozitivizm, klasik pozitivizmin \"insan davranışları hakkında mutlak ve şaşmaz hakikatlere ulaşabiliriz\" iddiasını reddederek doğmuştur. Postpozitivist araştırmacı, insan ve eğitim olgularını incelerken yüzde yüz kesinliğe ulaşılamayacağını kabul eder; ancak yine de dış dünyada araştırmacıdan bağımsız, ölçülebilir bir gerçeklik bulunduğu varsayımıyla hareket eder. Bu dünya görüşünün temelinde dört belirleyici ilke yatar:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Belirlenimcilik (",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Determination",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Olayların ve çıktıların belirli nedenler tarafından belirlendiği kabul edilir; bu nedenle eğitimde bir müdahalenin başarıyı nasıl etkilediği neden-sonuç zinciri içinde aranır."
+              }
+            ],
+            "text": "Belirlenimcilik (Determination): Olayların ve çıktıların belirli nedenler tarafından belirlendiği kabul edilir; bu nedenle eğitimde bir müdahalenin başarıyı nasıl etkilediği neden-sonuç zinciri içinde aranır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İndirgemecilik (",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Reductionism",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Karmaşık eğitim olguları, test edilebilir küçük parçalara, yani ölçülebilir değişkenlere, hipotezlere ve araştırma sorularına indirgenir."
+              }
+            ],
+            "text": "İndirgemecilik (Reductionism): Karmaşık eğitim olguları, test edilebilir küçük parçalara, yani ölçülebilir değişkenlere, hipotezlere ve araştırma sorularına indirgenir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Görgül Gözlem ve Ölçme:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bilgi, dış dünyadaki nesnel gerçekliğin standart araçlarla, sayılarla ve yanlılıktan arındırılmış biçimde gözlenip ölçülmesiyle üretilir."
+              }
+            ],
+            "text": "Görgül Gözlem ve Ölçme: Bilgi, dış dünyadaki nesnel gerçekliğin standart araçlarla, sayılarla ve yanlılıktan arındırılmış biçimde gözlenip ölçülmesiyle üretilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kuram Doğrulama / Yanlışlama:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Araştırmacı kuram üretmekle değil, mevcut bir kuramı veya açıklamayı veri toplayarak doğrulamak ya da çürütmekle (tümdengelimci sınama) ilgilenir."
+              }
+            ],
+            "text": "Kuram Doğrulama / Yanlışlama: Araştırmacı kuram üretmekle değil, mevcut bir kuramı veya açıklamayı veri toplayarak doğrulamak ya da çürütmekle (tümdengelimci sınama) ilgilenir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sosyal Yapılandırmacılık ve Çoklu Anlamların Keşfi"
+          }
+        ],
+        "text": "Sosyal Yapılandırmacılık ve Çoklu Anlamların Keşfi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Nitel araştırmaların ana felsefi zemini olan sosyal yapılandırmacılık, postpozitivizmin \"tek ve nesnel gerçeklik\" kabulünü tersine çevirir. Bu yaklaşıma göre bireyler yaşadıkları dünyayı anlamlandırmaya çalışırken kendi deneyimlerine dayalı "
+          },
+          {
+            "type": "text",
+            "text": "öznel anlamlar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " inşa ederler. Bu anlamlar tekil ve değişmez değildir; aksine son derece çeşitlidir ve kişiden kişiye farklılık gösterir. Dolayısıyla araştırmacı, karmaşıklığı birkaç değişkene indirgemek yerine, görüşlerin çokluğunu ve katılımcıların içinde bulunduğu toplumsal ve tarihsel bağlamı anlamaya odaklanır."
+          }
+        ],
+        "text": "Nitel araştırmaların ana felsefi zemini olan sosyal yapılandırmacılık, postpozitivizmin \"tek ve nesnel gerçeklik\" kabulünü tersine çevirir. Bu yaklaşıma göre bireyler yaşadıkları dünyayı anlamlandırmaya çalışırken kendi deneyimlerine dayalı öznel anlamlar inşa ederler. Bu anlamlar tekil ve değişmez değildir; aksine son derece çeşitlidir ve kişiden kişiye farklılık gösterir. Dolayısıyla araştırmacı, karmaşıklığı birkaç değişkene indirgemek yerine, görüşlerin çokluğunu ve katılımcıların içinde bulunduğu toplumsal ve tarihsel bağlamı anlamaya odaklanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yapılandırmacı bir çalışmada sorular olabildiğince açık ve geniştir ki katılımcılar kendi anlam dünyalarını kurabilsinler. Araştırmacı, tıpkı nesnel bir laboratuvar gözlemcisi gibi kenarda durduğunu iddia etmez; kendi kişisel, kültürel ve tarihsel konumunun yorumlama sürecini nasıl şekillendirdiğini açıkça kabul eder ve bunu raporuna yansıtır (düşünümsellik / reflexivity). Akıl yürütme yönü tümdengelimden "
+          },
+          {
+            "type": "text",
+            "text": "tümevarıma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " döner: araştırmacı baştan bir kuramı test etmek yerine, sahadan topladığı verilerden örüntüler, temalar ve yeni bir kuram veya anlam çerçevesi inşa eder."
+          }
+        ],
+        "text": "Yapılandırmacı bir çalışmada sorular olabildiğince açık ve geniştir ki katılımcılar kendi anlam dünyalarını kurabilsinler. Araştırmacı, tıpkı nesnel bir laboratuvar gözlemcisi gibi kenarda durduğunu iddia etmez; kendi kişisel, kültürel ve tarihsel konumunun yorumlama sürecini nasıl şekillendirdiğini açıkça kabul eder ve bunu raporuna yansıtır (düşünümsellik / reflexivity). Akıl yürütme yönü tümdengelimden tümevarıma döner: araştırmacı baştan bir kuramı test etmek yerine, sahadan topladığı verilerden örüntüler, temalar ve yeni bir kuram veya anlam çerçevesi inşa eder."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Savunucu/Katılımcı Dünya Görüşü ve Dönüşüm Gündemi"
+          }
+        ],
+        "text": "Savunucu/Katılımcı Dünya Görüşü ve Dönüşüm Gündemi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bazı araştırmacılar için \"dünyayı ölçmek\" de \"anlamları betimlemek\" de yeterli değildir; çünkü bilgi üretimi güç ilişkilerinden ve toplumsal eşitsizliklerden bağımsız değildir. 1980'ler ve 1990'larda postpozitivistlerin yapısal yasalarının marjinalleştirilmiş grupların gerçekliğine uymadığını, yapılandırmacıların ise eylem gündemi üretmekte yetersiz kaldığını savunan düşünürlerin geliştirdiği "
+          },
+          {
+            "type": "text",
+            "text": "savunucu/katılımcı (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "advocacy/participatory",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " dünya görüşü, araştırmayı doğrudan politik bir değişim ve reform gündemine bağlar."
+          }
+        ],
+        "text": "Bazı araştırmacılar için \"dünyayı ölçmek\" de \"anlamları betimlemek\" de yeterli değildir; çünkü bilgi üretimi güç ilişkilerinden ve toplumsal eşitsizliklerden bağımsız değildir. 1980'ler ve 1990'larda postpozitivistlerin yapısal yasalarının marjinalleştirilmiş grupların gerçekliğine uymadığını, yapılandırmacıların ise eylem gündemi üretmekte yetersiz kaldığını savunan düşünürlerin geliştirdiği savunucu/katılımcı (advocacy/participatory) dünya görüşü, araştırmayı doğrudan politik bir değişim ve reform gündemine bağlar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu yaklaşımda odak noktası güçlendirme ("
+          },
+          {
+            "type": "text",
+            "text": "empowerment",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), eşitsizlik, baskı ve dışlanma gibi toplumsal sorunlardır. Araştırmacı, katılımcıları \"üzerinde veri toplanan nesneler\" olarak görmez; araştırma sorularını belirlemekten verileri yorumlamaya kadar tüm süreci katılımcılarla iş birliği içinde yürütür. Örneğin yapay zekâ araçlarının eğitimde fırsat eşitliğini nasıl etkilediğini inceleyen savunucu/katılımcı bir araştırmacı, yalnızca ortalama puanlara değil, dijital erişim imkânı kısıtlı ya da özel gereksinimli öğrencilerin sesini duyurmaya ve bu eşitsizliği giderecek kurumsal bir eylem planı çıkarmaya yönelir."
+          }
+        ],
+        "text": "Bu yaklaşımda odak noktası güçlendirme (empowerment), eşitsizlik, baskı ve dışlanma gibi toplumsal sorunlardır. Araştırmacı, katılımcıları \"üzerinde veri toplanan nesneler\" olarak görmez; araştırma sorularını belirlemekten verileri yorumlamaya kadar tüm süreci katılımcılarla iş birliği içinde yürütür. Örneğin yapay zekâ araçlarının eğitimde fırsat eşitliğini nasıl etkilediğini inceleyen savunucu/katılımcı bir araştırmacı, yalnızca ortalama puanlara değil, dijital erişim imkânı kısıtlı ya da özel gereksinimli öğrencilerin sesini duyurmaya ve bu eşitsizliği giderecek kurumsal bir eylem planı çıkarmaya yönelir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pragmatizm ve \"Problemi Ne Çözer?\" Özgürlüğü"
+          }
+        ],
+        "text": "Pragmatizm ve \"Problemi Ne Çözer?\" Özgürlüğü"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Karma yöntem araştırmalarının felsefi dayanağı olan pragmatizm, \"gerçeklik tek ve nesnel midir, yoksa zihinde mi inşa edilir?\" tartışmasını bir kenara bırakır. Cherryholmes ve Rorty'nin vurguladığı pragmatik çizgide araştırmacı, tek bir felsefi sistemin kurallarına hapsolmak yerine "
+          },
+          {
+            "type": "text",
+            "text": "\"eylemlerin sonuçlarına\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "\"araştırma problemini en iyi neyin çözeceğine\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " odaklanır."
+          }
+        ],
+        "text": "Karma yöntem araştırmalarının felsefi dayanağı olan pragmatizm, \"gerçeklik tek ve nesnel midir, yoksa zihinde mi inşa edilir?\" tartışmasını bir kenara bırakır. Cherryholmes ve Rorty'nin vurguladığı pragmatik çizgide araştırmacı, tek bir felsefi sistemin kurallarına hapsolmak yerine \"eylemlerin sonuçlarına\" ve \"araştırma problemini en iyi neyin çözeceğine\" odaklanır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pragmatist için hakikat, o anda ve o bağlamda işe yarayandır. Dünya mutlak bir birlik içinde görülmediği için araştırmacı veri toplama ve analizde yöntem seçme özgürlüğüne sahiptir; hem sayısal hem sözel yöntemleri aynı araştırma şemsiyesi altında kullanabilir. Bununla birlikte pragmatizm, araştırmanın daima toplumsal, tarihsel ve politik bir bağlam içinde gerçekleştiğini kabul eder; bu nedenle karma yöntem çalışmalarına gereksiz \"her şeyi karıştırma\" keyfiliği değil, \"nicel ve nitel veriyi neden birleştiriyorum?\" sorusuna verilen net bir gerekçe yön verir."
+          }
+        ],
+        "text": "Pragmatist için hakikat, o anda ve o bağlamda işe yarayandır. Dünya mutlak bir birlik içinde görülmediği için araştırmacı veri toplama ve analizde yöntem seçme özgürlüğüne sahiptir; hem sayısal hem sözel yöntemleri aynı araştırma şemsiyesi altında kullanabilir. Bununla birlikte pragmatizm, araştırmanın daima toplumsal, tarihsel ve politik bir bağlam içinde gerçekleştiğini kabul eder; bu nedenle karma yöntem çalışmalarına gereksiz \"her şeyi karıştırma\" keyfiliği değil, \"nicel ve nitel veriyi neden birleştiriyorum?\" sorusuna verilen net bir gerekçe yön verir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-3-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tek Problem, Üç Tasarım: Yapay Zekâ ve Öğrenme Sorusunu Desenlere Dönüştürmek"
+          }
+        ],
+        "text": "Tek Problem, Üç Tasarım: Yapay Zekâ ve Öğrenme Sorusunu Desenlere Dönüştürmek"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Felsefi dünya görüşleri soyut birer etiket değildir; aynı araştırma problemini bambaşka araştırma tasarımlarına dönüştüren aktif motorlardır. Başlangıçtaki ikileme geri dönelim ve "
+          },
+          {
+            "type": "text",
+            "text": "\"Yapay zekâ araçları öğrenmeyi artırıyor mu?\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sorusunu Creswell'in sunduğu üç ana yaklaşım (Nicel, Nitel, Karma) altında somut birer araştırma planına dönüştürelim."
+          }
+        ],
+        "text": "Felsefi dünya görüşleri soyut birer etiket değildir; aynı araştırma problemini bambaşka araştırma tasarımlarına dönüştüren aktif motorlardır. Başlangıçtaki ikileme geri dönelim ve \"Yapay zekâ araçları öğrenmeyi artırıyor mu?\" sorusunu Creswell'in sunduğu üç ana yaklaşım (Nicel, Nitel, Karma) altında somut birer araştırma planına dönüştürelim."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Nicel Tasarım: Yarı Deneysel ve Tarama Desenleri"
+          }
+        ],
+        "text": "Nicel Tasarım: Yarı Deneysel ve Tarama Desenleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Postpozitivist bir araştırmacı bu soruyu iki temel nicel stratejiyle ele alabilir: müdahalesiz tarama (survey — örneklemden sayısal veri toplayarak tutum veya eğilimleri betimleyen) ya da müdahaleli yarı deneysel (quasi-experimental) desen."
+          }
+        ],
+        "text": "Postpozitivist bir araştırmacı bu soruyu iki temel nicel stratejiyle ele alabilir: müdahalesiz tarama (survey — örneklemden sayısal veri toplayarak tutum veya eğilimleri betimleyen) ya da müdahaleli yarı deneysel (quasi-experimental) desen."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tarama deseninde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " araştırmacı, evreni temsil eden geniş bir öğrenci veya öğretmen adayı örneklemine ulaşır. Babbie'nin çerçevesinde belirttiği gibi, anketler veya yapılandırılmış görüşmeler yoluyla yapay zekâ kullanım sıklığı, öz-düzenleme becerisi, bilişsel bağımlılık ve algılanan öğrenme ya da dönem sonu notları gibi değişkenleri önceden yapılandırılmış kapalı uçlu ölçeklerle ölçer. Bu tasarım, veriyi tek bir zaman kesitinde topluyorsa "
+          },
+          {
+            "type": "text",
+            "text": "kesitsel (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "cross-sectional",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", aynı grubun tutum ve kullanım eğilimlerini dönem başı, ortası ve sonu gibi farklı zamanlarda izliyorsa "
+          },
+          {
+            "type": "text",
+            "text": "boylamsal (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "longitudinal",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " nitelik taşır. Amaç, örneklemden elde edilen sayısal eğilimleri ve değişkenler arası ilişkileri (örneğin korelasyon veya regresyon yoluyla) evrene genelleyebilmektir."
+          }
+        ],
+        "text": "Tarama deseninde araştırmacı, evreni temsil eden geniş bir öğrenci veya öğretmen adayı örneklemine ulaşır. Babbie'nin çerçevesinde belirttiği gibi, anketler veya yapılandırılmış görüşmeler yoluyla yapay zekâ kullanım sıklığı, öz-düzenleme becerisi, bilişsel bağımlılık ve algılanan öğrenme ya da dönem sonu notları gibi değişkenleri önceden yapılandırılmış kapalı uçlu ölçeklerle ölçer. Bu tasarım, veriyi tek bir zaman kesitinde topluyorsa kesitsel (cross-sectional), aynı grubun tutum ve kullanım eğilimlerini dönem başı, ortası ve sonu gibi farklı zamanlarda izliyorsa boylamsal (longitudinal) nitelik taşır. Amaç, örneklemden elde edilen sayısal eğilimleri ve değişkenler arası ilişkileri (örneğin korelasyon veya regresyon yoluyla) evrene genelleyebilmektir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak tarama deseni tek başına \"yapay zekâ öğrenmeyi "
+          },
+          {
+            "type": "text",
+            "text": "artırdı mı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "?\" sorusuna nedensel bir yanıt veremez; yalnızca değişkenler arasındaki eşzamanlı ilişkiyi gösterir. Nedensel etkiyi sınamak isteyen nicel araştırmacı "
+          },
+          {
+            "type": "text",
+            "text": "deneysel desene",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yönelir. Okul ve üniversite ortamlarında öğrencileri tek tek kura ile yeni sınıflara dağıtmak çoğu zaman mümkün olmadığından, araştırmacı hazır şubeleri kullanan "
+          },
+          {
+            "type": "text",
+            "text": "yarı deneysel deseni (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "nonequivalent control-group design",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " seçer. Campbell ve Stanley (1963) notasyonuyla gösterildiğinde, deney grubu (Grup A) ve kontrol grubu (Grup B) arasında "
+          },
+          {
+            "type": "text",
+            "text": "yansız atama (",
+            "bold": true
+          },
+          {
+            "type": "math",
+            "latex": "R"
+          },
+          {
+            "type": "text",
+            "text": ") yoktur",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve iki grup birbirinden eşit olmadıklarını göstermek üzere yatay bir çizgiyle ayrılır:"
+          }
+        ],
+        "text": "Ancak tarama deseni tek başına \"yapay zekâ öğrenmeyi artırdı mı?\" sorusuna nedensel bir yanıt veremez; yalnızca değişkenler arasındaki eşzamanlı ilişkiyi gösterir. Nedensel etkiyi sınamak isteyen nicel araştırmacı deneysel desene yönelir. Okul ve üniversite ortamlarında öğrencileri tek tek kura ile yeni sınıflara dağıtmak çoğu zaman mümkün olmadığından, araştırmacı hazır şubeleri kullanan yarı deneysel deseni (nonequivalent control-group design) seçer. Campbell ve Stanley (1963) notasyonuyla gösterildiğinde, deney grubu (Grup A) ve kontrol grubu (Grup B) arasında yansız atama (R) yoktur ve iki grup birbirinden eşit olmadıklarını göstermek üzere yatay bir çizgiyle ayrılır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Grup A (Deney):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Ön Test ("
+              },
+              {
+                "type": "math",
+                "latex": "O_1"
+              },
+              {
+                "type": "text",
+                "text": ") "
+              },
+              {
+                "type": "math",
+                "latex": "\\rightarrow"
+              },
+              {
+                "type": "text",
+                "text": " Yapay Zekâ Destekli Öğretim Müdahalesi ("
+              },
+              {
+                "type": "math",
+                "latex": "X"
+              },
+              {
+                "type": "text",
+                "text": ") "
+              },
+              {
+                "type": "math",
+                "latex": "\\rightarrow"
+              },
+              {
+                "type": "text",
+                "text": " Son Test ("
+              },
+              {
+                "type": "math",
+                "latex": "O_2"
+              },
+              {
+                "type": "text",
+                "text": ")"
+              }
+            ],
+            "text": "Grup A (Deney): Ön Test (O_1) → Yapay Zekâ Destekli Öğretim Müdahalesi (X) → Son Test (O_2)",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Grup B (Kontrol):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Ön Test ("
+              },
+              {
+                "type": "math",
+                "latex": "O_1"
+              },
+              {
+                "type": "text",
+                "text": ") "
+              },
+              {
+                "type": "math",
+                "latex": "\\rightarrow"
+              },
+              {
+                "type": "text",
+                "text": " Geleneksel Öğretim (Müdahalesiz) "
+              },
+              {
+                "type": "math",
+                "latex": "\\rightarrow"
+              },
+              {
+                "type": "text",
+                "text": " Son Test ("
+              },
+              {
+                "type": "math",
+                "latex": "O_2"
+              },
+              {
+                "type": "text",
+                "text": ")"
+              }
+            ],
+            "text": "Grup B (Kontrol): Ön Test (O_1) → Geleneksel Öğretim (Müdahalesiz) → Son Test (O_2)",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırmacı ön testte iki şubenin başlangıç düzeylerinin denk olup olmadığını sınar; dönem sonunda ise son test ve erişi puanlarını bağımsız örneklemler "
+          },
+          {
+            "type": "math",
+            "latex": "t"
+          },
+          {
+            "type": "text",
+            "text": " -testi veya ANOVA/MANOVA gibi istatistiksel işlemlerle karşılaştırarak müdahalenin etkisini raporlar."
+          }
+        ],
+        "text": "Araştırmacı ön testte iki şubenin başlangıç düzeylerinin denk olup olmadığını sınar; dönem sonunda ise son test ve erişi puanlarını bağımsız örneklemler t -testi veya ANOVA/MANOVA gibi istatistiksel işlemlerle karşılaştırarak müdahalenin etkisini raporlar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Nitel Tasarım: Fenomenoloji ve Durum Çalışması"
+          }
+        ],
+        "text": "Nitel Tasarım: Fenomenoloji ve Durum Çalışması"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sosyal yapılandırmacı bir araştırmacı aynı soruyu \"artış miktarı\" olarak değil, \"öğrenme deneyiminin niteliği ve bağlamı\" olarak yeniden kurar. Burada iki güçlü nitel desen öne çıkar: "
+          },
+          {
+            "type": "text",
+            "text": "fenomenoloji (olgubilim)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "durum çalışması",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Sosyal yapılandırmacı bir araştırmacı aynı soruyu \"artış miktarı\" olarak değil, \"öğrenme deneyiminin niteliği ve bağlamı\" olarak yeniden kurar. Burada iki güçlü nitel desen öne çıkar: fenomenoloji (olgubilim) ve durum çalışması."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Fenomenolojik desende",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " araştırmacının odağı, yapay zekâyla öğrenme "
+          },
+          {
+            "type": "text",
+            "text": "olgusuna",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ilişkin katılımcıların "
+          },
+          {
+            "type": "text",
+            "text": "yaşanmış deneyimlerinin özünü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yakalamaktır. Örneğin araştırmacı, bir dönem boyunca yapay zekâ sohbet botlarını ders çalışırken kullanan az sayıdaki (örneğin 8–10) öğrenciyle derinlemesine ve uzun süreli görüşmeler yapar. Katılımcılara \"Yapay zekâ bir soruyu senin yerine çözdüğünde kendini öğrenmiş hissediyor musun, yoksa bir şeylerin eksik kaldığını mı fark ediyorsun?\" gibi açık uçlu sorular yöneltir. Moustakas ve Nieswiadomy'nin vurguladığı üzere araştırmacı, bu süreçte kendi yapay zekâ önyargılarını bilinçli olarak askıya alır, yani "
+          },
+          {
+            "type": "text",
+            "text": "paranteze alır (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "bracketing",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ki katılımcıların deneyimini kendi varsayımlarıyla bozmadan ortak anlam örüntülerine ulaşabilsin."
+          }
+        ],
+        "text": "Fenomenolojik desende araştırmacının odağı, yapay zekâyla öğrenme olgusuna ilişkin katılımcıların yaşanmış deneyimlerinin özünü yakalamaktır. Örneğin araştırmacı, bir dönem boyunca yapay zekâ sohbet botlarını ders çalışırken kullanan az sayıdaki (örneğin 8–10) öğrenciyle derinlemesine ve uzun süreli görüşmeler yapar. Katılımcılara \"Yapay zekâ bir soruyu senin yerine çözdüğünde kendini öğrenmiş hissediyor musun, yoksa bir şeylerin eksik kaldığını mı fark ediyorsun?\" gibi açık uçlu sorular yöneltir. Moustakas ve Nieswiadomy'nin vurguladığı üzere araştırmacı, bu süreçte kendi yapay zekâ önyargılarını bilinçli olarak askıya alır, yani paranteze alır (bracketing) ki katılımcıların deneyimini kendi varsayımlarıyla bozmadan ortak anlam örüntülerine ulaşabilsin."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Durum çalışmasında (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "case study",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise odak, soyut bir deneyimin özünden ziyade "
+          },
+          {
+            "type": "text",
+            "text": "zaman ve etkinlik sınırları çizilmiş somut bir sistemin",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (örneğin bir lisenin 11-A sınıfındaki bir dönemlik yapay zekâ pilot uygulamasının) bütüncül işleyişidir. Stake'in belirttiği gibi araştırmacı bu sınırlı durumu çoklu veri kaynaklarıyla inceler: sınıf içi gözlem notları tutar, öğretmen ve öğrencilerle görüşmeler yapar, öğrencilerin yapay zekâya verdiği komut geçmişlerini ve teslim ettikleri ödev dokümanlarını analiz eder. Böylece yapay zekânın sınıf kültürünü, öğretmen–öğrenci etkileşimini ve öğrenme pratiğini gerçek ortamında nasıl dönüştürdüğü zengin, betimsel bir tabloya dönüşür."
+          }
+        ],
+        "text": "Durum çalışmasında (case study) ise odak, soyut bir deneyimin özünden ziyade zaman ve etkinlik sınırları çizilmiş somut bir sistemin (örneğin bir lisenin 11-A sınıfındaki bir dönemlik yapay zekâ pilot uygulamasının) bütüncül işleyişidir. Stake'in belirttiği gibi araştırmacı bu sınırlı durumu çoklu veri kaynaklarıyla inceler: sınıf içi gözlem notları tutar, öğretmen ve öğrencilerle görüşmeler yapar, öğrencilerin yapay zekâya verdiği komut geçmişlerini ve teslim ettikleri ödev dokümanlarını analiz eder. Böylece yapay zekânın sınıf kültürünü, öğretmen–öğrenci etkileşimini ve öğrenme pratiğini gerçek ortamında nasıl dönüştürdüğü zengin, betimsel bir tabloya dönüşür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Creswell'in nitel desen yelpazesi yalnızca bu ikisiyle sınırlı değildir; araştırma sorusuna göre üç diğer temel strateji daha devreye girer: "
+          },
+          {
+            "type": "text",
+            "text": "Gömülü Kuram (Grounded Theory)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", katılımcıların süreç ve eylem verilerinden hareketle sıfırdan yeni bir kuramsal açıklama üretir; "
+          },
+          {
+            "type": "text",
+            "text": "Etnografi (Ethnography)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bir kültür grubunun ortak davranış, dil ve inanç kalıplarını doğal ortamında uzun süreli katılımcı gözlemle inceler; "
+          },
+          {
+            "type": "text",
+            "text": "Anlatı Araştırması (Narrative Research)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise bireylerin yaşam öykülerini kronolojik bir akışla derleyip yorumlayarak deneyimin anlamını ortaya koyar."
+          }
+        ],
+        "text": "Creswell'in nitel desen yelpazesi yalnızca bu ikisiyle sınırlı değildir; araştırma sorusuna göre üç diğer temel strateji daha devreye girer: Gömülü Kuram (Grounded Theory), katılımcıların süreç ve eylem verilerinden hareketle sıfırdan yeni bir kuramsal açıklama üretir; Etnografi (Ethnography), bir kültür grubunun ortak davranış, dil ve inanç kalıplarını doğal ortamında uzun süreli katılımcı gözlemle inceler; Anlatı Araştırması (Narrative Research) ise bireylerin yaşam öykülerini kronolojik bir akışla derleyip yorumlayarak deneyimin anlamını ortaya koyar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Karma Tasarım: Sıralı Açımlayıcı ve Sıralı Keşfedici Stratejiler"
+          }
+        ],
+        "text": "Karma Tasarım: Sıralı Açımlayıcı ve Sıralı Keşfedici Stratejiler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pragmatist bir araştırmacı, \"Yarı deney bana farkın var olup olmadığını söylüyor ama "
+          },
+          {
+            "type": "text",
+            "text": "neden",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " olduğunu açıklamıyor; nitel çalışma ise derinliği veriyor ama büyük gruba genellenemiyor\" diyerek "
+          },
+          {
+            "type": "text",
+            "text": "karma yönteme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " başvurur. Creswell'in karma yöntem planlamasında dört temel karar belirleyicidir: verilerin "
+          },
+          {
+            "type": "text",
+            "text": "zamanlaması (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "timing",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", hangi yöntemin "
+          },
+          {
+            "type": "text",
+            "text": "ağırlıklı (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "weighting",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olduğu, iki veri türünün nasıl "
+          },
+          {
+            "type": "text",
+            "text": "bütünleştirileceği (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "mixing",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve çalışmaya bir "
+          },
+          {
+            "type": "text",
+            "text": "kuramsal veya dönüştürücü merceğin",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " eşlik edip etmeyeceği. Aynı problem iki farklı sıralı karma tasarımla çözülebilir:"
+          }
+        ],
+        "text": "Pragmatist bir araştırmacı, \"Yarı deney bana farkın var olup olmadığını söylüyor ama neden olduğunu açıklamıyor; nitel çalışma ise derinliği veriyor ama büyük gruba genellenemiyor\" diyerek karma yönteme başvurur. Creswell'in karma yöntem planlamasında dört temel karar belirleyicidir: verilerin zamanlaması (timing), hangi yöntemin ağırlıklı (weighting) olduğu, iki veri türünün nasıl bütünleştirileceği (mixing) ve çalışmaya bir kuramsal veya dönüştürücü merceğin eşlik edip etmeyeceği. Aynı problem iki farklı sıralı karma tasarımla çözülebilir:"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1. Sıralı Açımlayıcı Desen (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Sequential Explanatory Design",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "—",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "math",
+            "latex": "\\text{NİCEL} \\rightarrow \\text{nitel}"
+          },
+          {
+            "type": "text",
+            "text": "):",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu tasarımda öncelik ve ilk adım "
+          },
+          {
+            "type": "text",
+            "text": "nicel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aşamadadır. Araştırmacı önce geniş bir örneklemde yapay zekâ kullanım sıklığı ile akademik başarı veya eleştirel düşünme puanları arasındaki ilişkiyi test eder. Diyelim ki istatistiksel sonuçlar şaşırtıcı bir tablo ortaya çıkarır: yapay zekâyı en sık kullanan öğrenciler arasında iki uç grup oluşmuştur; bir kesimin başarısı hızla yükselirken diğer kesimin eleştirel düşünme ve problem çözme puanları keskin biçimde düşmüştür. İstatistikler bu ayrışmanın "
+          },
+          {
+            "type": "text",
+            "text": "nedenini",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " açıklayamadığı için araştırmacı ikinci aşamada "
+          },
+          {
+            "type": "text",
+            "text": "nitel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " faza geçer. Nicel sonuçlara göre belirlediği bu iki uç gruptan seçtiği öğrencilerle yarı yapılandırılmış görüşmeler yaparak, bir grubun yapay zekâyı \"Sokratik tartışma partneri\", diğer grubun ise \"bilişsel yükü devreden hazır cevap makinesi\" olarak kullandığını ortaya çıkarır. Burada nitel veri, nicel bulguların arkasındaki mekanizmayı "
+          },
+          {
+            "type": "text",
+            "text": "açıklar",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "1. Sıralı Açımlayıcı Desen (Sequential Explanatory Design — NİCEL → nitel): Bu tasarımda öncelik ve ilk adım nicel aşamadadır. Araştırmacı önce geniş bir örneklemde yapay zekâ kullanım sıklığı ile akademik başarı veya eleştirel düşünme puanları arasındaki ilişkiyi test eder. Diyelim ki istatistiksel sonuçlar şaşırtıcı bir tablo ortaya çıkarır: yapay zekâyı en sık kullanan öğrenciler arasında iki uç grup oluşmuştur; bir kesimin başarısı hızla yükselirken diğer kesimin eleştirel düşünme ve problem çözme puanları keskin biçimde düşmüştür. İstatistikler bu ayrışmanın nedenini açıklayamadığı için araştırmacı ikinci aşamada nitel faza geçer. Nicel sonuçlara göre belirlediği bu iki uç gruptan seçtiği öğrencilerle yarı yapılandırılmış görüşmeler yaparak, bir grubun yapay zekâyı \"Sokratik tartışma partneri\", diğer grubun ise \"bilişsel yükü devreden hazır cevap makinesi\" olarak kullandığını ortaya çıkarır. Burada nitel veri, nicel bulguların arkasındaki mekanizmayı açıklar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "2. Sıralı Keşfedici Desen (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Sequential Exploratory Design",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "—",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "math",
+            "latex": "\\text{NİTEL} \\rightarrow \\text{nicel}"
+          },
+          {
+            "type": "text",
+            "text": "):",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu tasarımda ise başlangıç noktası "
+          },
+          {
+            "type": "text",
+            "text": "nitel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aşamadır ve genellikle alanyazında hazır bir ölçme aracı bulunmadığında, önemli değişkenler henüz bilinmediğinde ya da kuram yetersiz kaldığında seçilir. Yapay zekâ araçlarıyla öğrenmede \"bilişsel tembellik\" veya \"üretken sorgulama\" gibi kavramların henüz yerleşik bir ölçeği yoksa, araştırmacı ilk aşamada öğrencilerle görüşmeler ve sınıf gözlemleri yaparak katılımcıların yapay zekâyla etkileşim biçimlerini temalara ayırır. İkinci aşamada bu nitel temaları ve katılımcı ifadelerini doğrudan madde havuzuna dönüştürerek yeni bir "
+          },
+          {
+            "type": "text",
+            "text": "ölçme aracı/anket",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geliştirir ve bunu yüzlerce öğrenciden oluşan büyük bir örneklemde nicel olarak test edip geneller."
+          }
+        ],
+        "text": "2. Sıralı Keşfedici Desen (Sequential Exploratory Design — NİTEL → nicel): Bu tasarımda ise başlangıç noktası nitel aşamadır ve genellikle alanyazında hazır bir ölçme aracı bulunmadığında, önemli değişkenler henüz bilinmediğinde ya da kuram yetersiz kaldığında seçilir. Yapay zekâ araçlarıyla öğrenmede \"bilişsel tembellik\" veya \"üretken sorgulama\" gibi kavramların henüz yerleşik bir ölçeği yoksa, araştırmacı ilk aşamada öğrencilerle görüşmeler ve sınıf gözlemleri yaparak katılımcıların yapay zekâyla etkileşim biçimlerini temalara ayırır. İkinci aşamada bu nitel temaları ve katılımcı ifadelerini doğrudan madde havuzuna dönüştürerek yeni bir ölçme aracı/anket geliştirir ve bunu yüzlerce öğrenciden oluşan büyük bir örneklemde nicel olarak test edip geneller."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "3. Yakınsayan (Eşzamanlı Üçgenleme) Desen (Convergent / Concurrent Triangulation — ",
+            "bold": true
+          },
+          {
+            "type": "math",
+            "latex": "\\text{NİCEL} + \\text{NİTEL}"
+          },
+          {
+            "type": "text",
+            "text": "): ",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "Creswell'in 2014 ve 2018 sonrası güncel baskılarında üç temel karma yöntem deseninden biri olarak öne çıkan bu stratejide araştırmacı, nicel ve nitel verileri birbirini beklemeden aynı dönemde toplar. Ardından her iki veri setini ayrı ayrı analiz edip sonuç aşamasında karşılaştırarak bulguların birbirini doğrulayıp doğrulamadığını ve nerede çeliştiğini değerlendirir."
+          }
+        ],
+        "text": "3. Yakınsayan (Eşzamanlı Üçgenleme) Desen (Convergent / Concurrent Triangulation — NİCEL + NİTEL): Creswell'in 2014 ve 2018 sonrası güncel baskılarında üç temel karma yöntem deseninden biri olarak öne çıkan bu stratejide araştırmacı, nicel ve nitel verileri birbirini beklemeden aynı dönemde toplar. Ardından her iki veri setini ayrı ayrı analiz edip sonuç aşamasında karşılaştırarak bulguların birbirini doğrulayıp doğrulamadığını ve nerede çeliştiğini değerlendirir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-3-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Metodolojik Tuzaklar ve Eleştirel Sınırlar"
+          }
+        ],
+        "text": "Metodolojik Tuzaklar ve Eleştirel Sınırlar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırma desenlerini bilmek yalnızca adımlarını saymak değildir; aynı zamanda uygulamada araştırmacıların en sık düştüğü kavramsal hataları ve yöntemlerin yapısal sınırlarını görebilmektir. Creswell'in çerçevesi ve eğitim araştırmalarındaki metodolojik birikim, üç kritik sınırda dikkatli olmayı gerektirir."
+          }
+        ],
+        "text": "Araştırma desenlerini bilmek yalnızca adımlarını saymak değildir; aynı zamanda uygulamada araştırmacıların en sık düştüğü kavramsal hataları ve yöntemlerin yapısal sınırlarını görebilmektir. Creswell'in çerçevesi ve eğitim araştırmalarındaki metodolojik birikim, üç kritik sınırda dikkatli olmayı gerektirir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Karma Yöntem mi, Çoklu Yöntem mi?"
+          }
+        ],
+        "text": "Karma Yöntem mi, Çoklu Yöntem mi?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim araştırmalarında en yaygın hatalardan biri, aynı çalışmada birden fazla veri toplama aracı kullanmayı otomatik olarak \"karma yöntem\" sanmaktır. Bir araştırmacı tek bir çalışmada hem tutum anketi hem de çoktan seçmeli başarı testi uyguluyorsa, elinde iki farklı araç vardır ama her ikisi de sayısaldır; bu çalışma karma değil, "
+          },
+          {
+            "type": "text",
+            "text": "nicel çoklu yöntem",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " çalışmasıdır. Benzer biçimde hem yarı yapılandırılmış görüşme hem de öğrenci günlükleri ve doküman incelemesi yapan bir çalışma da hâlâ "
+          },
+          {
+            "type": "text",
+            "text": "nitel çoklu yöntem",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sınırları içindedir."
+          }
+        ],
+        "text": "Eğitim araştırmalarında en yaygın hatalardan biri, aynı çalışmada birden fazla veri toplama aracı kullanmayı otomatik olarak \"karma yöntem\" sanmaktır. Bir araştırmacı tek bir çalışmada hem tutum anketi hem de çoktan seçmeli başarı testi uyguluyorsa, elinde iki farklı araç vardır ama her ikisi de sayısaldır; bu çalışma karma değil, nicel çoklu yöntem çalışmasıdır. Benzer biçimde hem yarı yapılandırılmış görüşme hem de öğrenci günlükleri ve doküman incelemesi yapan bir çalışma da hâlâ nitel çoklu yöntem sınırları içindedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dahası, bir çalışmaya hem bir anket hem de birkaç açık uçlu görüşme eklemek dahi tek başına nitelikli bir karma yöntem üretmez. Eğer nicel bulgular bir bölümde, nitel temalar başka bir bölümde birbirinden tamamen kopuk biçimde raporlanıp bırakılırsa ortada gerçek bir karma yöntem yoktur. Creswell'in altını çizdiği temel ölçüt "
+          },
+          {
+            "type": "text",
+            "text": "bütünleştirmedir (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "mixing / integration",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ": iki veri türü ya sıralı olarak birbirini inşa etmeli (örneğin nicel uç puanların nitel örneklemi seçmesi ya da nitel temaların nicel ölçek maddelerine dönüşmesi) ya da eşzamanlı olarak birbirini doğrulamak, çelişkileri saptamak ve nicel istatistiklerle nitel temaları yan yana eşleştiren ortak bir gösterimde (joint display) buluşturulmak üzere bütünleştirilmelidir."
+          }
+        ],
+        "text": "Dahası, bir çalışmaya hem bir anket hem de birkaç açık uçlu görüşme eklemek dahi tek başına nitelikli bir karma yöntem üretmez. Eğer nicel bulgular bir bölümde, nitel temalar başka bir bölümde birbirinden tamamen kopuk biçimde raporlanıp bırakılırsa ortada gerçek bir karma yöntem yoktur. Creswell'in altını çizdiği temel ölçüt bütünleştirmedir (mixing / integration): iki veri türü ya sıralı olarak birbirini inşa etmeli (örneğin nicel uç puanların nitel örneklemi seçmesi ya da nitel temaların nicel ölçek maddelerine dönüşmesi) ya da eşzamanlı olarak birbirini doğrulamak, çelişkileri saptamak ve nicel istatistiklerle nitel temaları yan yana eşleştiren ortak bir gösterimde (joint display) buluşturulmak üzere bütünleştirilmelidir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Fenomenoloji ile Durum Çalışmasının Keskin Sınırı"
+          }
+        ],
+        "text": "Fenomenoloji ile Durum Çalışmasının Keskin Sınırı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Nitel araştırmalarda en çok birbirine karıştırılan iki desen fenomenoloji ve durum çalışmasıdır; çünkü her ikisi de az sayıda katılımcıyla derinlemesine görüşmeler içerebilir. Ancak aralarındaki sınır, araştırmacının "
+          },
+          {
+            "type": "text",
+            "text": "analiz biriminde",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gizlidir."
+          }
+        ],
+        "text": "Nitel araştırmalarda en çok birbirine karıştırılan iki desen fenomenoloji ve durum çalışmasıdır; çünkü her ikisi de az sayıda katılımcıyla derinlemesine görüşmeler içerebilir. Ancak aralarındaki sınır, araştırmacının analiz biriminde gizlidir."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Fenomenoloji",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", katılımcıların paylaşılan bir "
+              },
+              {
+                "type": "text",
+                "text": "olguya",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ilişkin zihinsel ve duygusal yaşantısının özünü arar. Araştırmacı belirli bir kurumun işleyişinden çok, \"Yapay zekâya bağımlı hâle gelme korkusu ya da öğrenme heyecanı birey tarafından nasıl deneyimleniyor?\" sorusunun peşindedir. Katılımcılar farklı okullardan bile seçilebilir; önemli olan o ortak olguyu yaşamış olmalarıdır."
+              }
+            ],
+            "text": "Fenomenoloji, katılımcıların paylaşılan bir olguya ilişkin zihinsel ve duygusal yaşantısının özünü arar. Araştırmacı belirli bir kurumun işleyişinden çok, \"Yapay zekâya bağımlı hâle gelme korkusu ya da öğrenme heyecanı birey tarafından nasıl deneyimleniyor?\" sorusunun peşindedir. Katılımcılar farklı okullardan bile seçilebilir; önemli olan o ortak olguyu yaşamış olmalarıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Durum Çalışması",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " ise sınırları belirli tek bir "
+              },
+              {
+                "type": "text",
+                "text": "sistemin",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " (bir okul, bir sınıf, bir program veya bir etkinlik) anatomisini çıkarır. Burada soru \"Bu belirli lisede bir dönem boyunca yapay zekâ entegrasyonu nasıl işledi, hangi engellerle karşılaşıldı?\" şeklindedir. Durumun sınırları (hangi sınıf, hangi tarih aralığı) belirlidir ve yalnızca görüşmelerle yetinilmeyip gözlem ve dokümanlarla sistemin bütünü resmedilir."
+              }
+            ],
+            "text": "Durum Çalışması ise sınırları belirli tek bir sistemin (bir okul, bir sınıf, bir program veya bir etkinlik) anatomisini çıkarır. Burada soru \"Bu belirli lisede bir dönem boyunca yapay zekâ entegrasyonu nasıl işledi, hangi engellerle karşılaşıldı?\" şeklindedir. Durumun sınırları (hangi sınıf, hangi tarih aralığı) belirlidir ve yalnızca görüşmelerle yetinilmeyip gözlem ve dokümanlarla sistemin bütünü resmedilir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-8-3-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitimde Gerçek Deneysel ile Yarı Deneysel Desen Gerilimi"
+          }
+        ],
+        "text": "Eğitimde Gerçek Deneysel ile Yarı Deneysel Desen Gerilimi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yöntemsel hiyerarşide nedensel çıkarım gücü en yüksek tasarım "
+          },
+          {
+            "type": "text",
+            "text": "gerçek deneysel desendir (",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "true experimental design",
+            "bold": true,
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Creswell'in örneklendirdiği "
+          },
+          {
+            "type": "text",
+            "text": "Ön Test–Son Test Kontrol Gruplu Desen",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Yalnızca Son Test Kontrol Gruplu Desen",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (ön testin karıştırıcı etkisini ortadan kaldırır) ve "
+          },
+          {
+            "type": "text",
+            "text": "Solomon Dört Gruplu Desen",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gibi gerçek deneysel tasarımlarda katılımcılar deney ve kontrol gruplarına "
+          },
+          {
+            "type": "text",
+            "text": "yansız atama (",
+            "bold": true
+          },
+          {
+            "type": "math",
+            "latex": "R"
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile dağıtılır. Yansız atama sayesinde öğrencilerin ön bilgileri, motivasyonları, sosyoekonomik düzeyleri veya öğretmen etkileri gibi karıştırıcı değişkenlerin iki gruba eşit dağılması güvence altına alınır. Dolayısıyla gerçek deneysel desen, iç geçerlik (gözlenen sonucun gerçekten uygulanan müdahaleden kaynaklandığına dair güven düzeyi) açısından en güçlü kalkanı sunar."
+          }
+        ],
+        "text": "Yöntemsel hiyerarşide nedensel çıkarım gücü en yüksek tasarım gerçek deneysel desendir (true experimental design). Creswell'in örneklendirdiği Ön Test–Son Test Kontrol Gruplu Desen, Yalnızca Son Test Kontrol Gruplu Desen (ön testin karıştırıcı etkisini ortadan kaldırır) ve Solomon Dört Gruplu Desen gibi gerçek deneysel tasarımlarda katılımcılar deney ve kontrol gruplarına yansız atama (R) ile dağıtılır. Yansız atama sayesinde öğrencilerin ön bilgileri, motivasyonları, sosyoekonomik düzeyleri veya öğretmen etkileri gibi karıştırıcı değişkenlerin iki gruba eşit dağılması güvence altına alınır. Dolayısıyla gerçek deneysel desen, iç geçerlik (gözlenen sonucun gerçekten uygulanan müdahaleden kaynaklandığına dair güven düzeyi) açısından en güçlü kalkanı sunar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ne var ki gerçek okul ortamları laboratuvar değildir. Bir okul müdürünün veya öğretmenin, araştırma uğruna mevcut 9-A ve 9-B sınıflarını bozup öğrencileri kura ile karma gruplara ayırmasına idari, pratik ve etik nedenlerle izin verilmez. Bu gerçeklik, eğitim araştırmacılarını büyük ölçüde "
+          },
+          {
+            "type": "text",
+            "text": "yarı deneysel desenlere",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yönlendirir. Yarı deneysel desen doğal sınıf iklimini koruduğu için dış geçerlik (sonuçların başka okullara ve gerçek öğrenme ortamlarına genellenebilirliği) açısından avantajlıdır; ancak yansız atama olmadığı için iki grup başlangıçta birbirine denk olmayabilir."
+          }
+        ],
+        "text": "Ne var ki gerçek okul ortamları laboratuvar değildir. Bir okul müdürünün veya öğretmenin, araştırma uğruna mevcut 9-A ve 9-B sınıflarını bozup öğrencileri kura ile karma gruplara ayırmasına idari, pratik ve etik nedenlerle izin verilmez. Bu gerçeklik, eğitim araştırmacılarını büyük ölçüde yarı deneysel desenlere yönlendirir. Yarı deneysel desen doğal sınıf iklimini koruduğu için dış geçerlik (sonuçların başka okullara ve gerçek öğrenme ortamlarına genellenebilirliği) açısından avantajlıdır; ancak yansız atama olmadığı için iki grup başlangıçta birbirine denk olmayabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Örneğin deney şubesindeki öğrencilerin ön başarıları daha yüksekse veya öğretmenleri teknolojiye daha yatkınsa, son testteki farkın gerçekten yapay zekâ müdahalesinden ("
+          },
+          {
+            "type": "math",
+            "latex": "X"
+          },
+          {
+            "type": "text",
+            "text": ") mi yoksa bu karıştırıcı etmenlerden mi kaynaklandığını ayırt etmek zorlaşır. Bu nedenle gerçek deneysel desenlerde ön testi atlamak dahi mümkünken, yarı deneysel deseni seçen eğitim araştırmacısı ön test sonuçlarını karşılaştırıp kontrol değişkenlerini istatistiksel olarak dikkate alarak iç geçerlik tehditlerini aktif biçimde denetlemek zorundadır."
+          }
+        ],
+        "text": "Örneğin deney şubesindeki öğrencilerin ön başarıları daha yüksekse veya öğretmenleri teknolojiye daha yatkınsa, son testteki farkın gerçekten yapay zekâ müdahalesinden (X) mi yoksa bu karıştırıcı etmenlerden mi kaynaklandığını ayırt etmek zorlaşır. Bu nedenle gerçek deneysel desenlerde ön testi atlamak dahi mümkünken, yarı deneysel deseni seçen eğitim araştırmacısı ön test sonuçlarını karşılaştırıp kontrol değişkenlerini istatistiksel olarak dikkate alarak iç geçerlik tehditlerini aktif biçimde denetlemek zorundadır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sonuçta araştırma deseni seçimi, \"en havalı\" ya da \"en karmaşık\" yöntemi seçme yarışı değildir. İyi bir eğitim araştırması; araştırma sorusunun doğasını doğru teşhis eden, arkasındaki felsefi dünya görüşünün farkında olan ve seçtiği desenin hem gücünü hem de sınırlarını dürüstçe yönetebilen araştırmacının eseridir."
+          }
+        ],
+        "text": "Sonuçta araştırma deseni seçimi, \"en havalı\" ya da \"en karmaşık\" yöntemi seçme yarışı değildir. İyi bir eğitim araştırması; araştırma sorusunun doğasını doğru teşhis eden, arkasındaki felsefi dünya görüşünün farkında olan ve seçtiği desenin hem gücünü hem de sınırlarını dürüstçe yönetebilen araştırmacının eseridir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-8-3-h-15",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "4 Felsefi Dünya Görüşü (Creswell): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Postpozitivizm → Nicel; Sosyal Yapılandırmacılık → Nitel; Savunucu/Katılımcı (güncel adıyla Dönüştürücü) → Toplumsal değişim/Nitel-Karma; Pragmatizm → Karma yöntem (“problemi ne çözer?”)."
+              }
+            ],
+            "text": "4 Felsefi Dünya Görüşü (Creswell): Postpozitivizm → Nicel; Sosyal Yapılandırmacılık → Nitel; Savunucu/Katılımcı (güncel adıyla Dönüştürücü) → Toplumsal değişim/Nitel-Karma; Pragmatizm → Karma yöntem (“problemi ne çözer?”).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Karma Yöntem vs. Çoklu Yöntem: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İki farklı nicel araç (anket + test) veya iki nitel araç (görüşme + doküman) karma yöntem değildir. Gerçek karma yöntemde nicel + nitel veri bütünleştirilir (integration/mixing)."
+              }
+            ],
+            "text": "Karma Yöntem vs. Çoklu Yöntem: İki farklı nicel araç (anket + test) veya iki nitel araç (görüşme + doküman) karma yöntem değildir. Gerçek karma yöntemde nicel + nitel veri bütünleştirilir (integration/mixing).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Fenomenoloji vs. Durum Çalışması: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Fenomenoloji ortak olguya dair yaşanmış deneyimin özünü arar; Durum Çalışması sınırları belirli tek bir sistemin (sınıf, okul, program) bütüncül anatomisini çıkarır."
+              }
+            ],
+            "text": "Fenomenoloji vs. Durum Çalışması: Fenomenoloji ortak olguya dair yaşanmış deneyimin özünü arar; Durum Çalışması sınırları belirli tek bir sistemin (sınıf, okul, program) bütüncül anatomisini çıkarır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Gerçek Deneysel vs. Yarı Deneysel: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Gerçek deneyselde yansız atama (R) vardır ve iç geçerlik en güçlüdür; okulda hazır şubeler bozulamadığında yarı deneysel (R yok) kullanılır, ön testle denklik sınanır."
+              }
+            ],
+            "text": "Gerçek Deneysel vs. Yarı Deneysel: Gerçek deneyselde yansız atama (R) vardır ve iç geçerlik en güçlüdür; okulda hazır şubeler bozulamadığında yarı deneysel (R yok) kullanılır, ön testle denklik sınanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "3 Temel Karma Desen: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Açımlayıcı Sıralı (NİCEL → nitel, istatistikleri açıklar); Keşfedici Sıralı (NİTEL → nicel, ölçek geliştirip geneller); Yakınsayan/Eşzamanlı Üçgenleme (NİCEL + NİTEL, aynı dönemde toplanıp karşılaştırılır)."
+              }
+            ],
+            "text": "3 Temel Karma Desen: Açımlayıcı Sıralı (NİCEL → nitel, istatistikleri açıklar); Keşfedici Sıralı (NİTEL → nicel, ölçek geliştirip geneller); Yakınsayan/Eşzamanlı Üçgenleme (NİCEL + NİTEL, aynı dönemde toplanıp karşılaştırılır).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kesitsel vs. Boylamsal Tarama: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kesitsel tek bir zaman kesitinde veri toplar; boylamsal aynı grubun değişimini birden fazla zaman noktasında izler."
+              }
+            ],
+            "text": "Kesitsel vs. Boylamsal Tarama: Kesitsel tek bir zaman kesitinde veri toplar; boylamsal aynı grubun değişimini birden fazla zaman noktasında izler.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

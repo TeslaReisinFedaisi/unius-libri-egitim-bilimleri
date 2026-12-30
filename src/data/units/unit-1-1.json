@@ -1,0 +1,5069 @@
+{
+  "id": "1.1",
+  "slug": "1-1",
+  "domainId": "1",
+  "sourceFile": "[MODÜL-1.1] Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları.docx",
+  "fullTitle": "Ünite 1.1: Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 1.1: Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları"
+    }
+  ],
+  "title": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+  "shortTitle": "Temel Kavramlar ve Eğitim Felsefesi",
+  "coreQuestion": "\"Neden ve nasıl bir insan yetiştirmeliyiz?\"",
+  "matrixTheorists": "Daimicilik, Esasicilik (Bagley), İlerlemecilik (Dewey), Yeniden Kurmacılık (Brameld), Politeknik (Marx)",
+  "matrixCriticalConcepts": "Formal (örgün/yaygın) vs. informal; yaşanılmış vs. kazanılmış yaşantı; kasıtlı/gelişigüzel/zoraki kültürleme; Daimicilik vs. Esasicilik; İlerlemecilik vs. Yeniden Kurmacılık.",
+  "summaryExcerpt": "Bu ünite, eğitim bilimlerinin kavramsal çekirdeğini (eğitim, öğretim, öğrenme, yaşantı, kültürleme) ve eğitim süreçlerine yön veren felsefi paradigmaları (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık, Politeknik Eğitim) sistemli biçimde ortaya koyar. \"Neden ve nasıl…",
+  "wordCount": 1385,
+  "readingMinutes": 7,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 6,
+  "scenarioCount": 6,
+  "relatedUnitIds": [
+    "1.3",
+    "3.1",
+    "4.1",
+    "5.1",
+    "8.3"
+  ],
+  "sections": [
+    {
+      "id": "1-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, eğitim bilimlerinin kavramsal çekirdeğini (eğitim, öğretim, öğrenme, yaşantı, kültürleme) ve eğitim süreçlerine yön veren felsefi paradigmaları (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık, Politeknik Eğitim) sistemli biçimde ortaya koyar. \"Neden ve nasıl bir insan yetiştirmeliyiz?\" sorusuna bütüncül yanıt arayan eğitim felsefesi; program hedeflerinden öğretmen rolüne, öğretim yöntemlerinden ölçme anlayışına kadar sistemin tüm kararlarının tutarlılık zeminini oluşturur. Eğitim bilimlerinin diğer tüm alanlarındaki kuramlar, bu temel kavram ve felsefi yaklaşımların üzerine inşa edilir."
+            }
+          ],
+          "text": "Bu ünite, eğitim bilimlerinin kavramsal çekirdeğini (eğitim, öğretim, öğrenme, yaşantı, kültürleme) ve eğitim süreçlerine yön veren felsefi paradigmaları (Daimicilik, Esasicilik, İlerlemecilik, Yeniden Kurmacılık, Politeknik Eğitim) sistemli biçimde ortaya koyar. \"Neden ve nasıl bir insan yetiştirmeliyiz?\" sorusuna bütüncül yanıt arayan eğitim felsefesi; program hedeflerinden öğretmen rolüne, öğretim yöntemlerinden ölçme anlayışına kadar sistemin tüm kararlarının tutarlılık zeminini oluşturur. Eğitim bilimlerinin diğer tüm alanlarındaki kuramlar, bu temel kavram ve felsefi yaklaşımların üzerine inşa edilir."
+        }
+      ]
+    },
+    {
+      "id": "1-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireyin davranışlarında kendi yaşantısı yoluyla ve kasıtlı olarak istendik değişme meydana getirme sürecidir; yaşam boyu sürer ve yalnızca okullarla sınırlı değildir. Psikoloji eğitimi "
+            },
+            {
+              "type": "text",
+              "text": "yetenek ve ilgileri geliştirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", sosyoloji "
+            },
+            {
+              "type": "text",
+              "text": "kültür aktarımı ve toplumsallaşma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", ekonomi ise "
+            },
+            {
+              "type": "text",
+              "text": "üretim ve kalkınma ihtiyaçlarına göre insan yetiştirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " süreci olarak tanımlar."
+            }
+          ],
+          "text": "Eğitim (Education): Bireyin davranışlarında kendi yaşantısı yoluyla ve kasıtlı olarak istendik değişme meydana getirme sürecidir; yaşam boyu sürer ve yalnızca okullarla sınırlı değildir. Psikoloji eğitimi yetenek ve ilgileri geliştirme, sosyoloji kültür aktarımı ve toplumsallaşma, ekonomi ise üretim ve kalkınma ihtiyaçlarına göre insan yetiştirme süreci olarak tanımlar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Formal Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Formal Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Belirli bir plan, program, süre ve amaç doğrultusunda profesyonel öğreticiler tarafından yürütülen kasıtlı eğitimdir; "
+            },
+            {
+              "type": "text",
+              "text": "örgün",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "yaygın",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " olmak üzere ikiye ayrılır."
+            }
+          ],
+          "text": "Formal Eğitim (Formal Education): Belirli bir plan, program, süre ve amaç doğrultusunda profesyonel öğreticiler tarafından yürütülen kasıtlı eğitimdir; örgün ve yaygın olmak üzere ikiye ayrılır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgün Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Formal Schooling / Regular Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kademelerinde, belirli ve görece homojen yaş gruplarına yönelik, aşamalı/kademeli, resmi ve sonunda "
+            },
+            {
+              "type": "text",
+              "text": "diploma",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " verilen eğitimdir."
+            }
+          ],
+          "text": "Örgün Eğitim (Formal Schooling / Regular Education): Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kademelerinde, belirli ve görece homojen yaş gruplarına yönelik, aşamalı/kademeli, resmi ve sonunda diploma verilen eğitimdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaygın Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Non-formal Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Örgün eğitime hiç girmemiş, bir basamağından ayrılmış ya da devam ederken ek yeterlik kazanmak isteyen her yaş grubundan bireye (heterojen yapı) planlı-programlı sunulan ve sonunda "
+            },
+            {
+              "type": "text",
+              "text": "sertifika",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " verilen eğitimdir (Halk Eğitim Merkezleri, hizmet içi eğitim, mesleki eğitim merkezleri, kurslar, uzaktan eğitim vb.)."
+            }
+          ],
+          "text": "Yaygın Eğitim (Non-formal Education): Örgün eğitime hiç girmemiş, bir basamağından ayrılmış ya da devam ederken ek yeterlik kazanmak isteyen her yaş grubundan bireye (heterojen yapı) planlı-programlı sunulan ve sonunda sertifika verilen eğitimdir (Halk Eğitim Merkezleri, hizmet içi eğitim, mesleki eğitim merkezleri, kurslar, uzaktan eğitim vb.)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İnformal Eğitim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Informal Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ailede ve sosyal çevrede plansız, programsız ve kendiliğinden oluşan süreçtir. Profesyonel öğretici ve değerlendirme aracı yoktur; başlıca yolları gözlem, taklit, telkin ve tenkittir. Kontrol edilemediği için istendik kadar istenmedik davranışlar da doğurabilir."
+            }
+          ],
+          "text": "İnformal Eğitim (Informal Education): Ailede ve sosyal çevrede plansız, programsız ve kendiliğinden oluşan süreçtir. Profesyonel öğretici ve değerlendirme aracı yoktur; başlıca yolları gözlem, taklit, telkin ve tenkittir. Kontrol edilemediği için istendik kadar istenmedik davranışlar da doğurabilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Instruction / Teaching",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitimin okullarda veya kurumsal ortamlarda planlı, programlı ve yönlendirilmiş biçimde yürütülen, öğrenmeyi düzenleme boyutudur."
+            }
+          ],
+          "text": "Öğretim (Instruction / Teaching): Eğitimin okullarda veya kurumsal ortamlarda planlı, programlı ve yönlendirilmiş biçimde yürütülen, öğrenmeyi düzenleme boyutudur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Learning",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireyin çevresiyle etkileşimi sonucunda davranışlarında oluşan kalıcı izli değişikliktir. Plansız gelişen "
+            },
+            {
+              "type": "text",
+              "text": "kendiliğinden öğrenme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve bir öğretici tarafından yapılandırılan "
+            },
+            {
+              "type": "text",
+              "text": "yönlendirilmiş öğrenme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " şeklinde ayrılır."
+            }
+          ],
+          "text": "Öğrenme (Learning): Bireyin çevresiyle etkileşimi sonucunda davranışlarında oluşan kalıcı izli değişikliktir. Plansız gelişen kendiliğinden öğrenme ve bir öğretici tarafından yapılandırılan yönlendirilmiş öğrenme şeklinde ayrılır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaşantı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Experience",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireyin çevresiyle etkileşimidir. "
+            },
+            {
+              "type": "text",
+              "text": "Yaşanılmış yaşantı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " tüm etkileşimlerin toplamı, "
+            },
+            {
+              "type": "text",
+              "text": "kazanılmış yaşantı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise bireyde kalıcı iz ve davranış değişikliği bırakan (öğrenmeyi oluşturan) kısmıdır."
+            }
+          ],
+          "text": "Yaşantı (Experience): Bireyin çevresiyle etkileşimidir. Yaşanılmış yaşantı tüm etkileşimlerin toplamı, kazanılmış yaşantı ise bireyde kalıcı iz ve davranış değişikliği bırakan (öğrenmeyi oluşturan) kısmıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Davranış / Kazanım (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Behavior / Learning Outcome",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bireyin bilinçli ve kasıtlı gösterdiği ölçülebilir eylemlerdir. Türkiye'de 2005 yılından itibaren öğretim programlarında \"davranış\" yerine \"kazanım\" ifadesi kullanılmaya başlanmıştır."
+            }
+          ],
+          "text": "Davranış / Kazanım (Behavior / Learning Outcome): Bireyin bilinçli ve kasıtlı gösterdiği ölçülebilir eylemlerdir. Türkiye'de 2005 yılından itibaren öğretim programlarında \"davranış\" yerine \"kazanım\" ifadesi kullanılmaya başlanmıştır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kültürleme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Enculturation",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Toplumsal değer ve birikimin bireylere aktarılmasıdır. "
+            },
+            {
+              "type": "text",
+              "text": "Kasıtlı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (formal eğitim), "
+            },
+            {
+              "type": "text",
+              "text": "gelişigüzel",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (informal eğitim) ve "
+            },
+            {
+              "type": "text",
+              "text": "zoraki",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (propaganda, beyin yıkama) olmak üzere üçe ayrılır."
+            }
+          ],
+          "text": "Kültürleme (Enculturation): Toplumsal değer ve birikimin bireylere aktarılmasıdır. Kasıtlı (formal eğitim), gelişigüzel (informal eğitim) ve zoraki (propaganda, beyin yıkama) olmak üzere üçe ayrılır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Felsefesi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Philosophy of Education",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim olgusunu, amaçlarını ve uygulamalarını eleştirel ve refleksif bir yöntemle inceleyen felsefe disiplinidir."
+            }
+          ],
+          "text": "Eğitim Felsefesi (Philosophy of Education): Eğitim olgusunu, amaçlarını ve uygulamalarını eleştirel ve refleksif bir yöntemle inceleyen felsefe disiplinidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Episteme ve Doksa (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Episteme vs. Doxa",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Episteme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kanıtlanabilir, bilimsel ve doğru bilgiyi; "
+            },
+            {
+              "type": "text",
+              "text": "doksa",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise kişisel sanı ve temellendirilmemiş kanaatleri ifade eder."
+            }
+          ],
+          "text": "Episteme ve Doksa (Episteme vs. Doxa): Episteme kanıtlanabilir, bilimsel ve doğru bilgiyi; doksa ise kişisel sanı ve temellendirilmemiş kanaatleri ifade eder."
+        }
+      ]
+    },
+    {
+      "id": "1-1-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Genel Felsefi Akımların Eğitime Yansıması",
+              "bold": true
+            }
+          ],
+          "text": "A. Genel Felsefi Akımların Eğitime Yansıması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Felsefi Akım",
+                  "bold": true
+                }
+              ],
+              "text": "Felsefi Akım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitime Bakışı ve Temel Amacı",
+                  "bold": true
+                }
+              ],
+              "text": "Eğitime Bakışı ve Temel Amacı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Program & Öğretmen Vurgusu",
+                  "bold": true
+                }
+              ],
+              "text": "Program & Öğretmen Vurgusu"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İdealizm",
+                    "bold": true
+                  }
+                ],
+                "text": "İdealizm"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireyin özündeki potansiyeli açığa çıkarmak, zihinsel-ruhsal gelişimle \"iyi ideasına\" ve yüce değerlere ulaştırmak."
+                  }
+                ],
+                "text": "Bireyin özündeki potansiyeli açığa çıkarmak, zihinsel-ruhsal gelişimle \"iyi ideasına\" ve yüce değerlere ulaştırmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen merkezli; karakter, din, metafizik, tarih ve sanat eğitimi ön plandadır."
+                  }
+                ],
+                "text": "Öğretmen merkezli; karakter, din, metafizik, tarih ve sanat eğitimi ön plandadır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Realizm",
+                    "bold": true
+                  }
+                ],
+                "text": "Realizm"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dış dünyanın nesnel gerçekliğini öğretmek ve kültürel mirası yeni kuşaklara aktarmak."
+                  }
+                ],
+                "text": "Dış dünyanın nesnel gerçekliğini öğretmek ve kültürel mirası yeni kuşaklara aktarmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen ve konu merkezli; doğa bilimleri ve sistematik bilgi aktarımı."
+                  }
+                ],
+                "text": "Öğretmen ve konu merkezli; doğa bilimleri ve sistematik bilgi aktarımı."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Natüralizm",
+                    "bold": true
+                  }
+                ],
+                "text": "Natüralizm"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireyi zorla kalıba sokmadan, doğasına uygun özgür ortamda içsel eğilimlerini keşfetmesini desteklemek."
+                  }
+                ],
+                "text": "Bireyi zorla kalıba sokmadan, doğasına uygun özgür ortamda içsel eğilimlerini keşfetmesini desteklemek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci doğası merkezli; özgürlük, doğal gelişime uygunluk."
+                  }
+                ],
+                "text": "Öğrenci doğası merkezli; özgürlük, doğal gelişime uygunluk."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Pragmatizm",
+                    "bold": true
+                  }
+                ],
+                "text": "Pragmatizm"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değişimi gerçeğin esası kabul eder; bireyi sürekli gelişime, problem çözmeye ve toplumsal/ekonomik hayata hazırlar."
+                  }
+                ],
+                "text": "Değişimi gerçeğin esası kabul eder; bireyi sürekli gelişime, problem çözmeye ve toplumsal/ekonomik hayata hazırlar."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Esnek program; yaparak-yaşayarak öğrenme, işlevsellik, mesleki-teknik ve demokratik eğitim."
+                  }
+                ],
+                "text": "Esnek program; yaparak-yaşayarak öğrenme, işlevsellik, mesleki-teknik ve demokratik eğitim."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Varoluşçuluk",
+                    "bold": true
+                  }
+                ],
+                "text": "Varoluşçuluk"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireyin özgür seçimlerini, sorumluluğunu ve özgün kimliğini oluşturmasını merkeze alır."
+                  }
+                ],
+                "text": "Bireyin özgür seçimlerini, sorumluluğunu ve özgün kimliğini oluşturmasını merkeze alır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Seçim özgürlüğü, öznel anlam arayışı; tek tipleştirmeye karşı çıkış."
+                  }
+                ],
+                "text": "Seçim özgürlüğü, öznel anlam arayışı; tek tipleştirmeye karşı çıkış."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Marksizm (Diyalektik Materyalizm)",
+                    "bold": true
+                  }
+                ],
+                "text": "Marksizm (Diyalektik Materyalizm)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınıfsal yapıları ve toplumsal eşitsizlikleri sorgulatmak, bireyi kolektif üretime ve dönüşüme hazırlamak."
+                  }
+                ],
+                "text": "Sınıfsal yapıları ve toplumsal eşitsizlikleri sorgulatmak, bireyi kolektif üretime ve dönüşüme hazırlamak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Üretime dönük teknik eğitim + politik bilinç eğitimi (Politeknik eğitim)."
+                  }
+                ],
+                "text": "Üretime dönük teknik eğitim + politik bilinç eğitimi (Politeknik eğitim)."
+              }
+            ]
+          ],
+          "rowCount": 6,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Temel Eğitim Felsefesi Akımları (Gelenekselden İlericiye)",
+              "bold": true
+            }
+          ],
+          "text": "B. Temel Eğitim Felsefesi Akımları (Gelenekselden İlericiye)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Akım (TR / EN)",
+                  "bold": true
+                }
+              ],
+              "text": "Akım (TR / EN)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dayandığı Felsefe & Temsilciler",
+                  "bold": true
+                }
+              ],
+              "text": "Dayandığı Felsefe & Temsilciler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitimin Amacı & İnsan Doğası",
+                  "bold": true
+                }
+              ],
+              "text": "Eğitimin Amacı & İnsan Doğası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Program & Yöntem",
+                  "bold": true
+                }
+              ],
+              "text": "Program & Yöntem"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen & Öğrenci Rolü",
+                  "bold": true
+                }
+              ],
+              "text": "Öğretmen & Öğrenci Rolü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınırlılık / Eleştiri",
+                  "bold": true
+                }
+              ],
+              "text": "Sınırlılık / Eleştiri"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Daimicilik (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Perennialism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Daimicilik (Perennialism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Klasik İdealizm & Klasik Realizm"
+                  }
+                ],
+                "text": "Klasik İdealizm & Klasik Realizm"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değişmeyen, mutlak ve evrensel doğruları akıl yoluyla öğretmek; sağlam karakterli, entelektüel ve seçkin bireyler yetiştirmek. İnsan doğası her yerde aynıdır."
+                  }
+                ],
+                "text": "Değişmeyen, mutlak ve evrensel doğruları akıl yoluyla öğretmek; sağlam karakterli, entelektüel ve seçkin bireyler yetiştirmek. İnsan doğası her yerde aynıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sabit ve değişmez program. Beşeri bilimler, felsefe, mantık, matematik ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "klasik büyük eserler",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ". Eğitim "
+                  },
+                  {
+                    "type": "text",
+                    "text": "hayata hazırlıktır",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Sabit ve değişmez program. Beşeri bilimler, felsefe, mantık, matematik ve klasik büyük eserler. Eğitim hayata hazırlıktır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen entelektüel otorite ve modeldir; öğrenci aklını disiplinli çalıştıran alıcıdır."
+                  }
+                ],
+                "text": "Öğretmen entelektüel otorite ve modeldir; öğrenci aklını disiplinli çalıştıran alıcıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Elitist olması, bireysel farklılıkları ve toplumsal değişimi ihmal etmesi."
+                  }
+                ],
+                "text": "Elitist olması, bireysel farklılıkları ve toplumsal değişimi ihmal etmesi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Esasicilik (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Essentialism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Esasicilik (Essentialism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İdealizm & Realizm başta olmak üzere birçok ekol (bir "
+                  },
+                  {
+                    "type": "text",
+                    "text": "eğitim hareketi",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "). "
+                  },
+                  {
+                    "type": "text",
+                    "text": "W. C. Bagley, A. Bestor, I. Kandel",
+                    "italic": true
+                  }
+                ],
+                "text": "İdealizm & Realizm başta olmak üzere birçok ekol (bir eğitim hareketi). W. C. Bagley, A. Bestor, I. Kandel"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Zihin boş levhadır ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "tabula rasa",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "). Zamanın süzgecinden geçmiş temel bilgi ve değerleri yeni kuşaklara aktararak yetenekli bireyler yetiştirmek."
+                  }
+                ],
+                "text": "Zihin boş levhadır (tabula rasa). Zamanın süzgecinden geçmiş temel bilgi ve değerleri yeni kuşaklara aktararak yetenekli bireyler yetiştirmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konu alanı merkezli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " (anadil, matematik, fen, tarih-coğrafya; okuma-yazma-hesap). Sunum, tekrar, ezber, sıkı disiplin, ödül-ceza, testler."
+                  }
+                ],
+                "text": "Konu alanı merkezli (anadil, matematik, fen, tarih-coğrafya; okuma-yazma-hesap). Sunum, tekrar, ezber, sıkı disiplin, ödül-ceza, testler."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen mutlak "
+                  },
+                  {
+                    "type": "text",
+                    "text": "uzman ve otorite",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "dir (yetişkin-genç arabulucusu). Öğrenci öğretmeni takip eder, çok çalışır."
+                  }
+                ],
+                "text": "Öğretmen mutlak uzman ve otoritedir (yetişkin-genç arabulucusu). Öğrenci öğretmeni takip eder, çok çalışır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci ilgisi ve yaratıcılığını geri plana itmesi, ezberciliğe ve katı disipline kayma riski."
+                  }
+                ],
+                "text": "Öğrenci ilgisi ve yaratıcılığını geri plana itmesi, ezberciliğe ve katı disipline kayma riski."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlerlemecilik (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Progressivism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "İlerlemecilik (Progressivism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Pragmatizm (Deneyci görüş). "
+                  },
+                  {
+                    "type": "text",
+                    "text": "John Dewey",
+                    "italic": true
+                  }
+                ],
+                "text": "Pragmatizm (Deneyci görüş). John Dewey"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Değişim kaçınılmazdır; eğitim hayata hazırlık değil "
+                  },
+                  {
+                    "type": "text",
+                    "text": "hayatın ta kendisi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve sürekli gelişimdir. Demokratik, problem çözen bireyler yetiştirmek."
+                  }
+                ],
+                "text": "Değişim kaçınılmazdır; eğitim hayata hazırlık değil hayatın ta kendisi ve sürekli gelişimdir. Demokratik, problem çözen bireyler yetiştirmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenci merkezli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve esnek program. Ön bilgiler, ilgiler, aktif katılım, "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yaparak-yaşayarak öğrenme",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", problem çözme, iş birliği."
+                  }
+                ],
+                "text": "Öğrenci merkezli ve esnek program. Ön bilgiler, ilgiler, aktif katılım, yaparak-yaşayarak öğrenme, problem çözme, iş birliği."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen otorite değil "
+                  },
+                  {
+                    "type": "text",
+                    "text": "rehber ve kolaylaştırıcı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "dır. Öğrenci aktif katılımcı ve yapılandırıcıdır."
+                  }
+                ],
+                "text": "Öğretmen otorite değil rehber ve kolaylaştırıcıdır. Öğrenci aktif katılımcı ve yapılandırıcıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel konu disiplininin ve bilgi bütünlüğünün zayıflama riski; kalabalık sınıflarda uygulama güçlüğü."
+                  }
+                ],
+                "text": "Temel konu disiplininin ve bilgi bütünlüğünün zayıflama riski; kalabalık sınıflarda uygulama güçlüğü."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yeniden Kurmacılık (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Reconstructionism",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Yeniden Kurmacılık (Reconstructionism)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Pragmatizm & Varoluşçuluk (İlerlemeciliğin devamı). "
+                  },
+                  {
+                    "type": "text",
+                    "text": "T. Brameld, J. Dewey, I. Berkson",
+                    "italic": true
+                  }
+                ],
+                "text": "Pragmatizm & Varoluşçuluk (İlerlemeciliğin devamı). T. Brameld, J. Dewey, I. Berkson"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitim açık bir "
+                  },
+                  {
+                    "type": "text",
+                    "text": "sosyal reform",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " aracıdır. Davranış bilimlerinin bulgularıyla toplumu sürekli yeniden inşa etmek ve gerçek demokrasiyi yerleştirmek."
+                  }
+                ],
+                "text": "Eğitim açık bir sosyal reform aracıdır. Davranış bilimlerinin bulgularıyla toplumu sürekli yeniden inşa etmek ve gerçek demokrasiyi yerleştirmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplum ve gelecek merkezli",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " program. Toplumsal sorunlar, reform projeleri ve aktif yöntemler. Çağın yeniliklerine en açık akımdır."
+                  }
+                ],
+                "text": "Toplum ve gelecek merkezli program. Toplumsal sorunlar, reform projeleri ve aktif yöntemler. Çağın yeniliklerine en açık akımdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen "
+                  },
+                  {
+                    "type": "text",
+                    "text": "değişimin ve reformun temsilcisi",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ", araştırma yöneticisi ve proje başkanıdır."
+                  }
+                ],
+                "text": "Öğretmen değişimin ve reformun temsilcisi, araştırma yöneticisi ve proje başkanıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Okula aşırı toplumsal dönüşüm yükü bindirmesi, ideolojik yönlendirme tartışmalarına açık olması."
+                  }
+                ],
+                "text": "Okula aşırı toplumsal dönüşüm yükü bindirmesi, ideolojik yönlendirme tartışmalarına açık olması."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Politeknik Eğitim (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Polytechnic Education",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Politeknik Eğitim (Polytechnic Education)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Diyalektik Materyalizm. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "K. Marx, F. Engels, P. Blonsky",
+                    "italic": true
+                  }
+                ],
+                "text": "Diyalektik Materyalizm. K. Marx, F. Engels, P. Blonsky"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireyi zihinsel, bedensel ve üretim becerileriyle yetiştirmek; sömürüye karşı politik bilinç kazandırıp sınıfsız toplum hedefine yöneltmek."
+                  }
+                ],
+                "text": "Bireyi zihinsel, bedensel ve üretim becerileriyle yetiştirmek; sömürüye karşı politik bilinç kazandırıp sınıfsız toplum hedefine yöneltmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Üretime dönük teknik/uygulamalı dersler + politik eğitim. Fabrika, atölye ve tarla okul sayılır. Gerektiğinde ceza içeren disiplin."
+                  }
+                ],
+                "text": "Üretime dönük teknik/uygulamalı dersler + politik eğitim. Fabrika, atölye ve tarla okul sayılır. Gerektiğinde ceza içeren disiplin."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretmen iyi bir "
+                  },
+                  {
+                    "type": "text",
+                    "text": "ideolojist ve usta",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "dır; öğrencilerin okul yönetimine katılımını teşvik eder."
+                  }
+                ],
+                "text": "Öğretmen iyi bir ideolojist ve ustadır; öğrencilerin okul yönetimine katılımını teşvik eder."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitimi yoğun biçimde ideoloji ve üretim eksenine bağlayarak bireysel özgürlük alanını daraltabilmesi."
+                  }
+                ],
+                "text": "Eğitimi yoğun biçimde ideoloji ve üretim eksenine bağlayarak bireysel özgürlük alanını daraltabilmesi."
+              }
+            ]
+          ],
+          "rowCount": 5,
+          "colCount": 6
+        }
+      ]
+    },
+    {
+      "id": "1-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim vs. Öğretim:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim yaşam boyu süren formal + informal tüm süreçleri kapsar; öğretim yalnızca planlı, programlı ve kurumsal (okul içi) boyuttur."
+            }
+          ],
+          "text": "Eğitim vs. Öğretim: Eğitim yaşam boyu süren formal + informal tüm süreçleri kapsar; öğretim yalnızca planlı, programlı ve kurumsal (okul içi) boyuttur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örgün Eğitim vs. Yaygın Eğitim:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de "
+            },
+            {
+              "type": "text",
+              "text": "formal",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "dir. Örgün eğitim kademeli (önkoşullu), yaşça homojen ve "
+            },
+            {
+              "type": "text",
+              "text": "diploma",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " odaklıdır; yaygın eğitim her yaşa açık, esnek ve "
+            },
+            {
+              "type": "text",
+              "text": "sertifika",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " odaklıdır."
+            }
+          ],
+          "text": "Örgün Eğitim vs. Yaygın Eğitim: İkisi de formaldir. Örgün eğitim kademeli (önkoşullu), yaşça homojen ve diploma odaklıdır; yaygın eğitim her yaşa açık, esnek ve sertifika odaklıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yaşanılmış Yaşantı vs. Kazanılmış Yaşantı:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrencinin okulda geçirdiği her etkileşim "
+            },
+            {
+              "type": "text",
+              "text": "yaşanılmış yaşantı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "dır; yalnızca kalıcı iz ve davranış değişikliği doğuran kısmı "
+            },
+            {
+              "type": "text",
+              "text": "kazanılmış yaşantı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "dır."
+            }
+          ],
+          "text": "Yaşanılmış Yaşantı vs. Kazanılmış Yaşantı: Öğrencinin okulda geçirdiği her etkileşim yaşanılmış yaşantıdır; yalnızca kalıcı iz ve davranış değişikliği doğuran kısmı kazanılmış yaşantıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kasıtlı, Gelişigüzel ve Zoraki Kültürleme:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim, kasıtlı (formal) ve gelişigüzel (informal) kültürlemenin toplamıdır; zoraki kültürleme (propaganda, beyin yıkama) bireyin iradesini devre dışı bıraktığı için eğitim sayılmaz."
+            }
+          ],
+          "text": "Kasıtlı, Gelişigüzel ve Zoraki Kültürleme: Eğitim, kasıtlı (formal) ve gelişigüzel (informal) kültürlemenin toplamıdır; zoraki kültürleme (propaganda, beyin yıkama) bireyin iradesini devre dışı bıraktığı için eğitim sayılmaz."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Daimicilik vs. Esasicilik:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de geleneksel ve öğretmen/konu odaklıdır. "
+            },
+            {
+              "type": "text",
+              "text": "Daimicilik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " evrensel hakikatlere, akıl eğitimine ve "
+            },
+            {
+              "type": "text",
+              "text": "klasik büyük eserlere",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " odaklanırken; "
+            },
+            {
+              "type": "text",
+              "text": "Esasicilik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "tabula rasa",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " varsayımıyla "
+            },
+            {
+              "type": "text",
+              "text": "temel derslerin",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (okuma-yazma, matematik, fen, tarih) sıkı disiplin, tekrar ve öğretmen otoritesiyle özümsenmesini savunur."
+            }
+          ],
+          "text": "Daimicilik vs. Esasicilik: İkisi de geleneksel ve öğretmen/konu odaklıdır. Daimicilik evrensel hakikatlere, akıl eğitimine ve klasik büyük eserlere odaklanırken; Esasicilik tabula rasa varsayımıyla temel derslerin (okuma-yazma, matematik, fen, tarih) sıkı disiplin, tekrar ve öğretmen otoritesiyle özümsenmesini savunur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İlerlemecilik vs. Yeniden Kurmacılık:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de pragmatizme ve demokratik/aktif eğitime yaslanır. "
+            },
+            {
+              "type": "text",
+              "text": "İlerlemecilik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "öğrenci merkezlidir",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve bireysel gelişimi merkeze alır; "
+            },
+            {
+              "type": "text",
+              "text": "Yeniden Kurmacılık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ise "
+            },
+            {
+              "type": "text",
+              "text": "toplum merkezlidir",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve okulu doğrudan toplumsal reformun motoru olarak görür."
+            }
+          ],
+          "text": "İlerlemecilik vs. Yeniden Kurmacılık: İkisi de pragmatizme ve demokratik/aktif eğitime yaslanır. İlerlemecilik öğrenci merkezlidir ve bireysel gelişimi merkeze alır; Yeniden Kurmacılık ise toplum merkezlidir ve okulu doğrudan toplumsal reformun motoru olarak görür."
+        }
+      ]
+    },
+    {
+      "id": "1-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Eğitim Türleri):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir meslek lisesi öğrencisinin atölyede öğretmen gözetiminde devre kurması "
+            },
+            {
+              "type": "text",
+              "text": "örgün (formal)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", mezuniyet sonrası Halk Eğitim Merkezi'nde Python kursuna gidip sertifika alması "
+            },
+            {
+              "type": "text",
+              "text": "yaygın (formal)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", arkadaş ortamında gözlem ve taklitle yeni bir argo kalıp veya pratik tamir püf noktası kapması ise "
+            },
+            {
+              "type": "text",
+              "text": "informal",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " eğitimdir."
+            }
+          ],
+          "text": "Senaryo 1 (Eğitim Türleri): Bir meslek lisesi öğrencisinin atölyede öğretmen gözetiminde devre kurması örgün (formal), mezuniyet sonrası Halk Eğitim Merkezi'nde Python kursuna gidip sertifika alması yaygın (formal), arkadaş ortamında gözlem ve taklitle yeni bir argo kalıp veya pratik tamir püf noktası kapması ise informal eğitimdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Aynı Konunun 4 Felsefeyle İşlenmesi — Konu: \"Adalet ve Demokrasi\"):",
+              "bold": true
+            }
+          ],
+          "text": "Senaryo 2 (Aynı Konunun 4 Felsefeyle İşlenmesi — Konu: \"Adalet ve Demokrasi\"):"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Daimici sınıf:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen Platon'un "
+            },
+            {
+              "type": "text",
+              "text": "Devlet",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " eserinden pasajlar okutup değişmez evrensel adalet ilkesi üzerine entelektüel tartışma açar."
+            }
+          ],
+          "text": "Daimici sınıf: Öğretmen Platon'un Devlet eserinden pasajlar okutup değişmez evrensel adalet ilkesi üzerine entelektüel tartışma açar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Esasici sınıf:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen anayasa ve hukuk tarihinin temel kavramlarını sistemli anlatır, not tutturur ve konunun özümsenmesini standart testlerle denetler."
+            }
+          ],
+          "text": "Esasici sınıf: Öğretmen anayasa ve hukuk tarihinin temel kavramlarını sistemli anlatır, not tutturur ve konunun özümsenmesini standart testlerle denetler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İlerlemeci sınıf:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen rehberliğinde öğrenciler sınıf kurallarını demokratik oylamayla belirler ve günlük okul sorunlarına iş birliğiyle çözüm üretir."
+            }
+          ],
+          "text": "İlerlemeci sınıf: Öğretmen rehberliğinde öğrenciler sınıf kurallarını demokratik oylamayla belirler ve günlük okul sorunlarına iş birliğiyle çözüm üretir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yeniden Kurmacı sınıf:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen proje yöneticisi rolündedir; öğrenciler ilçedeki bir eğitim eşitsizliğini araştırır, veri toplar ve yerel yönetime yönelik bir reform önerisi sunar."
+            }
+          ],
+          "text": "Yeniden Kurmacı sınıf: Öğretmen proje yöneticisi rolündedir; öğrenciler ilçedeki bir eğitim eşitsizliğini araştırır, veri toplar ve yerel yönetime yönelik bir reform önerisi sunar."
+        }
+      ]
+    },
+    {
+      "id": "1-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim felsefesi, programın "
+            },
+            {
+              "type": "text",
+              "text": "hedef süzgecidir",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ". Daimicilik/Esasicilik konu merkezli ve sabit tasarımlara; İlerlemecilik öğrenen merkezli esnek tasarımlara; Yeniden Kurmacılık ise sorun/toplum merkezli tasarımlara yön verir."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): Eğitim felsefesi, programın hedef süzgecidir. Daimicilik/Esasicilik konu merkezli ve sabit tasarımlara; İlerlemecilik öğrenen merkezli esnek tasarımlara; Yeniden Kurmacılık ise sorun/toplum merkezli tasarımlara yön verir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "ÖYT (Modül 4):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sunuş ve tekrar ağırlıklı stratejiler Esasicilikle; aktif öğrenme, problem çözme, işbirlikli ve proje tabanlı yaklaşımlar İlerlemecilik ve Yeniden Kurmacılıkla örtüşür."
+            }
+          ],
+          "text": "ÖYT (Modül 4): Sunuş ve tekrar ağırlıklı stratejiler Esasicilikle; aktif öğrenme, problem çözme, işbirlikli ve proje tabanlı yaklaşımlar İlerlemecilik ve Yeniden Kurmacılıkla örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Modül 5):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Esasicilik standart test ve ürün odaklı ölçmeyi öne çıkarırken, İlerlemecilik süreç ve performans odaklı değerlendirmeyi destekler."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (Modül 5): Esasicilik standart test ve ürün odaklı ölçmeyi öne çıkarırken, İlerlemecilik süreç ve performans odaklı değerlendirmeyi destekler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Türk Eğitim Politikaları (Ünite 1.3 & Modül 7):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Türkiye'de 1980 sonrası geleneksel ve değer/karakter ağırlıklı yaklaşımlar İdealizm, Realizm ve Esasicilik izleri taşırken; "
+            },
+            {
+              "type": "text",
+              "text": "2005 Programı ve sonrası",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " öğrenci merkezli yapılandırmacılık, problem çözme ve eleştirel düşünme vurgularıyla doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "İlerlemecilik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ilkelerine dayanır. Köy Enstitüleri ise \"yaparak yaşayarak öğrenme\" ve üretimle bütünleşik yapısıyla hem İlerlemeci hem de topluluk/üretim odaklı modellerle kesişir."
+            }
+          ],
+          "text": "Türk Eğitim Politikaları (Ünite 1.3 & Modül 7): Türkiye'de 1980 sonrası geleneksel ve değer/karakter ağırlıklı yaklaşımlar İdealizm, Realizm ve Esasicilik izleri taşırken; 2005 Programı ve sonrası öğrenci merkezli yapılandırmacılık, problem çözme ve eleştirel düşünme vurgularıyla doğrudan İlerlemecilik ilkelerine dayanır. Köy Enstitüleri ise \"yaparak yaşayarak öğrenme\" ve üretimle bütünleşik yapısıyla hem İlerlemeci hem de topluluk/üretim odaklı modellerle kesişir."
+        }
+      ]
+    },
+    {
+      "id": "1-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [TEMEL] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimin Temelleri (Pegem)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim Felsefesi (Akademisyen Yayınevi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "EF.7 Eğitim Felsefesi Akımları (A. Gurbetoğlu)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitim Felsefesi (M. Ergün – Pegem)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [TEMEL] kaynakları: Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları, Eğitimin Temelleri (Pegem), Eğitim Felsefesi (Akademisyen Yayınevi), EF.7 Eğitim Felsefesi Akımları (A. Gurbetoğlu), Eğitim Felsefesi (M. Ergün – Pegem)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Varoluşçu eğitim ve eleştirel/radikal pedagoji defterdeki [TEMEL] kaynaklarında temel felsefe ve genel atıflar düzeyinde geçtiği için burada ana çerçeve içinde özetlendi; eğitimin politik ve eleştirel boyutu Ünite 1.2'de derinleştirilecek."
+            }
+          ],
+          "text": "Kapsam Notu: Varoluşçu eğitim ve eleştirel/radikal pedagoji defterdeki [TEMEL] kaynaklarında temel felsefe ve genel atıflar düzeyinde geçtiği için burada ana çerçeve içinde özetlendi; eğitimin politik ve eleştirel boyutu Ünite 1.2'de derinleştirilecek."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "1.1-g-1",
+      "tr": "Eğitim",
+      "en": "Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin davranışlarında kendi yaşantısı yoluyla ve kasıtlı olarak istendik değişme meydana getirme sürecidir; yaşam boyu sürer ve yalnızca okullarla sınırlı değildir. Psikoloji eğitimi "
+        },
+        {
+          "type": "text",
+          "text": "yetenek ve ilgileri geliştirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", sosyoloji "
+        },
+        {
+          "type": "text",
+          "text": "kültür aktarımı ve toplumsallaşma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", ekonomi ise "
+        },
+        {
+          "type": "text",
+          "text": "üretim ve kalkınma ihtiyaçlarına göre insan yetiştirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " süreci olarak tanımlar."
+        }
+      ],
+      "definitionText": "Bireyin davranışlarında kendi yaşantısı yoluyla ve kasıtlı olarak istendik değişme meydana getirme sürecidir; yaşam boyu sürer ve yalnızca okullarla sınırlı değildir. Psikoloji eğitimi yetenek ve ilgileri geliştirme, sosyoloji kültür aktarımı ve toplumsallaşma, ekonomi ise üretim ve kalkınma ihtiyaçlarına göre insan yetiştirme süreci olarak tanımlar.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "E"
+    },
+    {
+      "id": "1.1-g-2",
+      "tr": "Formal Eğitim",
+      "en": "Formal Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Belirli bir plan, program, süre ve amaç doğrultusunda profesyonel öğreticiler tarafından yürütülen kasıtlı eğitimdir; "
+        },
+        {
+          "type": "text",
+          "text": "örgün",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "yaygın",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " olmak üzere ikiye ayrılır."
+        }
+      ],
+      "definitionText": "Belirli bir plan, program, süre ve amaç doğrultusunda profesyonel öğreticiler tarafından yürütülen kasıtlı eğitimdir; örgün ve yaygın olmak üzere ikiye ayrılır.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "F"
+    },
+    {
+      "id": "1.1-g-3",
+      "tr": "Örgün Eğitim",
+      "en": "Formal Schooling / Regular Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kademelerinde, belirli ve görece homojen yaş gruplarına yönelik, aşamalı/kademeli, resmi ve sonunda "
+        },
+        {
+          "type": "text",
+          "text": "diploma",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " verilen eğitimdir."
+        }
+      ],
+      "definitionText": "Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kademelerinde, belirli ve görece homojen yaş gruplarına yönelik, aşamalı/kademeli, resmi ve sonunda diploma verilen eğitimdir.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "Ö"
+    },
+    {
+      "id": "1.1-g-4",
+      "tr": "Yaygın Eğitim",
+      "en": "Non-formal Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Örgün eğitime hiç girmemiş, bir basamağından ayrılmış ya da devam ederken ek yeterlik kazanmak isteyen her yaş grubundan bireye (heterojen yapı) planlı-programlı sunulan ve sonunda "
+        },
+        {
+          "type": "text",
+          "text": "sertifika",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " verilen eğitimdir (Halk Eğitim Merkezleri, hizmet içi eğitim, mesleki eğitim merkezleri, kurslar, uzaktan eğitim vb.)."
+        }
+      ],
+      "definitionText": "Örgün eğitime hiç girmemiş, bir basamağından ayrılmış ya da devam ederken ek yeterlik kazanmak isteyen her yaş grubundan bireye (heterojen yapı) planlı-programlı sunulan ve sonunda sertifika verilen eğitimdir (Halk Eğitim Merkezleri, hizmet içi eğitim, mesleki eğitim merkezleri, kurslar, uzaktan eğitim vb.).",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "Y"
+    },
+    {
+      "id": "1.1-g-5",
+      "tr": "İnformal Eğitim",
+      "en": "Informal Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ailede ve sosyal çevrede plansız, programsız ve kendiliğinden oluşan süreçtir. Profesyonel öğretici ve değerlendirme aracı yoktur; başlıca yolları gözlem, taklit, telkin ve tenkittir. Kontrol edilemediği için istendik kadar istenmedik davranışlar da doğurabilir."
+        }
+      ],
+      "definitionText": "Ailede ve sosyal çevrede plansız, programsız ve kendiliğinden oluşan süreçtir. Profesyonel öğretici ve değerlendirme aracı yoktur; başlıca yolları gözlem, taklit, telkin ve tenkittir. Kontrol edilemediği için istendik kadar istenmedik davranışlar da doğurabilir.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "İ"
+    },
+    {
+      "id": "1.1-g-6",
+      "tr": "Öğretim",
+      "en": "Instruction / Teaching",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitimin okullarda veya kurumsal ortamlarda planlı, programlı ve yönlendirilmiş biçimde yürütülen, öğrenmeyi düzenleme boyutudur."
+        }
+      ],
+      "definitionText": "Eğitimin okullarda veya kurumsal ortamlarda planlı, programlı ve yönlendirilmiş biçimde yürütülen, öğrenmeyi düzenleme boyutudur.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "Ö"
+    },
+    {
+      "id": "1.1-g-7",
+      "tr": "Öğrenme",
+      "en": "Learning",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin çevresiyle etkileşimi sonucunda davranışlarında oluşan kalıcı izli değişikliktir. Plansız gelişen "
+        },
+        {
+          "type": "text",
+          "text": "kendiliğinden öğrenme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve bir öğretici tarafından yapılandırılan "
+        },
+        {
+          "type": "text",
+          "text": "yönlendirilmiş öğrenme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " şeklinde ayrılır."
+        }
+      ],
+      "definitionText": "Bireyin çevresiyle etkileşimi sonucunda davranışlarında oluşan kalıcı izli değişikliktir. Plansız gelişen kendiliğinden öğrenme ve bir öğretici tarafından yapılandırılan yönlendirilmiş öğrenme şeklinde ayrılır.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "Ö"
+    },
+    {
+      "id": "1.1-g-8",
+      "tr": "Yaşantı",
+      "en": "Experience",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin çevresiyle etkileşimidir. "
+        },
+        {
+          "type": "text",
+          "text": "Yaşanılmış yaşantı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " tüm etkileşimlerin toplamı, "
+        },
+        {
+          "type": "text",
+          "text": "kazanılmış yaşantı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise bireyde kalıcı iz ve davranış değişikliği bırakan (öğrenmeyi oluşturan) kısmıdır."
+        }
+      ],
+      "definitionText": "Bireyin çevresiyle etkileşimidir. Yaşanılmış yaşantı tüm etkileşimlerin toplamı, kazanılmış yaşantı ise bireyde kalıcı iz ve davranış değişikliği bırakan (öğrenmeyi oluşturan) kısmıdır.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "Y"
+    },
+    {
+      "id": "1.1-g-9",
+      "tr": "Davranış / Kazanım",
+      "en": "Behavior / Learning Outcome",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin bilinçli ve kasıtlı gösterdiği ölçülebilir eylemlerdir. Türkiye'de 2005 yılından itibaren öğretim programlarında \"davranış\" yerine \"kazanım\" ifadesi kullanılmaya başlanmıştır."
+        }
+      ],
+      "definitionText": "Bireyin bilinçli ve kasıtlı gösterdiği ölçülebilir eylemlerdir. Türkiye'de 2005 yılından itibaren öğretim programlarında \"davranış\" yerine \"kazanım\" ifadesi kullanılmaya başlanmıştır.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "D"
+    },
+    {
+      "id": "1.1-g-10",
+      "tr": "Kültürleme",
+      "en": "Enculturation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Toplumsal değer ve birikimin bireylere aktarılmasıdır. "
+        },
+        {
+          "type": "text",
+          "text": "Kasıtlı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (formal eğitim), "
+        },
+        {
+          "type": "text",
+          "text": "gelişigüzel",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (informal eğitim) ve "
+        },
+        {
+          "type": "text",
+          "text": "zoraki",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (propaganda, beyin yıkama) olmak üzere üçe ayrılır."
+        }
+      ],
+      "definitionText": "Toplumsal değer ve birikimin bireylere aktarılmasıdır. Kasıtlı (formal eğitim), gelişigüzel (informal eğitim) ve zoraki (propaganda, beyin yıkama) olmak üzere üçe ayrılır.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "K"
+    },
+    {
+      "id": "1.1-g-11",
+      "tr": "Eğitim Felsefesi",
+      "en": "Philosophy of Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitim olgusunu, amaçlarını ve uygulamalarını eleştirel ve refleksif bir yöntemle inceleyen felsefe disiplinidir."
+        }
+      ],
+      "definitionText": "Eğitim olgusunu, amaçlarını ve uygulamalarını eleştirel ve refleksif bir yöntemle inceleyen felsefe disiplinidir.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "E"
+    },
+    {
+      "id": "1.1-g-12",
+      "tr": "Episteme ve Doksa",
+      "en": "Episteme vs. Doxa",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Episteme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " kanıtlanabilir, bilimsel ve doğru bilgiyi; "
+        },
+        {
+          "type": "text",
+          "text": "doksa",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise kişisel sanı ve temellendirilmemiş kanaatleri ifade eder."
+        }
+      ],
+      "definitionText": "Episteme kanıtlanabilir, bilimsel ve doğru bilgiyi; doksa ise kişisel sanı ve temellendirilmemiş kanaatleri ifade eder.",
+      "unitId": "1.1",
+      "unitTitle": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+      "domainId": "1",
+      "letter": "E"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Eğitim vs. Öğretim",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim yaşam boyu süren formal + informal tüm süreçleri kapsar; öğretim yalnızca planlı, programlı ve kurumsal (okul içi) boyuttur."
+        }
+      ],
+      "text": "Eğitim yaşam boyu süren formal + informal tüm süreçleri kapsar; öğretim yalnızca planlı, programlı ve kurumsal (okul içi) boyuttur."
+    },
+    {
+      "label": "Örgün Eğitim vs. Yaygın Eğitim",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de "
+        },
+        {
+          "type": "text",
+          "text": "formal",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "dir. Örgün eğitim kademeli (önkoşullu), yaşça homojen ve "
+        },
+        {
+          "type": "text",
+          "text": "diploma",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " odaklıdır; yaygın eğitim her yaşa açık, esnek ve "
+        },
+        {
+          "type": "text",
+          "text": "sertifika",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " odaklıdır."
+        }
+      ],
+      "text": "İkisi de formaldir. Örgün eğitim kademeli (önkoşullu), yaşça homojen ve diploma odaklıdır; yaygın eğitim her yaşa açık, esnek ve sertifika odaklıdır."
+    },
+    {
+      "label": "Yaşanılmış Yaşantı vs. Kazanılmış Yaşantı",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğrencinin okulda geçirdiği her etkileşim "
+        },
+        {
+          "type": "text",
+          "text": "yaşanılmış yaşantı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "dır; yalnızca kalıcı iz ve davranış değişikliği doğuran kısmı "
+        },
+        {
+          "type": "text",
+          "text": "kazanılmış yaşantı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "dır."
+        }
+      ],
+      "text": "Öğrencinin okulda geçirdiği her etkileşim yaşanılmış yaşantıdır; yalnızca kalıcı iz ve davranış değişikliği doğuran kısmı kazanılmış yaşantıdır."
+    },
+    {
+      "label": "Kasıtlı, Gelişigüzel ve Zoraki Kültürleme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim, kasıtlı (formal) ve gelişigüzel (informal) kültürlemenin toplamıdır; zoraki kültürleme (propaganda, beyin yıkama) bireyin iradesini devre dışı bıraktığı için eğitim sayılmaz."
+        }
+      ],
+      "text": "Eğitim, kasıtlı (formal) ve gelişigüzel (informal) kültürlemenin toplamıdır; zoraki kültürleme (propaganda, beyin yıkama) bireyin iradesini devre dışı bıraktığı için eğitim sayılmaz."
+    },
+    {
+      "label": "Daimicilik vs. Esasicilik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de geleneksel ve öğretmen/konu odaklıdır. "
+        },
+        {
+          "type": "text",
+          "text": "Daimicilik",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " evrensel hakikatlere, akıl eğitimine ve "
+        },
+        {
+          "type": "text",
+          "text": "klasik büyük eserlere",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " odaklanırken; "
+        },
+        {
+          "type": "text",
+          "text": "Esasicilik",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "tabula rasa",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " varsayımıyla "
+        },
+        {
+          "type": "text",
+          "text": "temel derslerin",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (okuma-yazma, matematik, fen, tarih) sıkı disiplin, tekrar ve öğretmen otoritesiyle özümsenmesini savunur."
+        }
+      ],
+      "text": "İkisi de geleneksel ve öğretmen/konu odaklıdır. Daimicilik evrensel hakikatlere, akıl eğitimine ve klasik büyük eserlere odaklanırken; Esasicilik tabula rasa varsayımıyla temel derslerin (okuma-yazma, matematik, fen, tarih) sıkı disiplin, tekrar ve öğretmen otoritesiyle özümsenmesini savunur."
+    },
+    {
+      "label": "İlerlemecilik vs. Yeniden Kurmacılık",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de pragmatizme ve demokratik/aktif eğitime yaslanır. "
+        },
+        {
+          "type": "text",
+          "text": "İlerlemecilik",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "öğrenci merkezlidir",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve bireysel gelişimi merkeze alır; "
+        },
+        {
+          "type": "text",
+          "text": "Yeniden Kurmacılık",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ise "
+        },
+        {
+          "type": "text",
+          "text": "toplum merkezlidir",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve okulu doğrudan toplumsal reformun motoru olarak görür."
+        }
+      ],
+      "text": "İkisi de pragmatizme ve demokratik/aktif eğitime yaslanır. İlerlemecilik öğrenci merkezlidir ve bireysel gelişimi merkeze alır; Yeniden Kurmacılık ise toplum merkezlidir ve okulu doğrudan toplumsal reformun motoru olarak görür."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Eğitim Türleri)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir meslek lisesi öğrencisinin atölyede öğretmen gözetiminde devre kurması "
+        },
+        {
+          "type": "text",
+          "text": "örgün (formal)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", mezuniyet sonrası Halk Eğitim Merkezi'nde Python kursuna gidip sertifika alması "
+        },
+        {
+          "type": "text",
+          "text": "yaygın (formal)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", arkadaş ortamında gözlem ve taklitle yeni bir argo kalıp veya pratik tamir püf noktası kapması ise "
+        },
+        {
+          "type": "text",
+          "text": "informal",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " eğitimdir."
+        }
+      ],
+      "text": "Bir meslek lisesi öğrencisinin atölyede öğretmen gözetiminde devre kurması örgün (formal), mezuniyet sonrası Halk Eğitim Merkezi'nde Python kursuna gidip sertifika alması yaygın (formal), arkadaş ortamında gözlem ve taklitle yeni bir argo kalıp veya pratik tamir püf noktası kapması ise informal eğitimdir."
+    },
+    {
+      "label": "Senaryo 2 (Aynı Konunun 4 Felsefeyle İşlenmesi — Konu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "\"Adalet ve Demokrasi\"):",
+          "bold": true
+        }
+      ],
+      "text": "\"Adalet ve Demokrasi\"):"
+    },
+    {
+      "label": "Daimici sınıf",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen Platon'un "
+        },
+        {
+          "type": "text",
+          "text": "Devlet",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " eserinden pasajlar okutup değişmez evrensel adalet ilkesi üzerine entelektüel tartışma açar."
+        }
+      ],
+      "text": "Öğretmen Platon'un Devlet eserinden pasajlar okutup değişmez evrensel adalet ilkesi üzerine entelektüel tartışma açar."
+    },
+    {
+      "label": "Esasici sınıf",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen anayasa ve hukuk tarihinin temel kavramlarını sistemli anlatır, not tutturur ve konunun özümsenmesini standart testlerle denetler."
+        }
+      ],
+      "text": "Öğretmen anayasa ve hukuk tarihinin temel kavramlarını sistemli anlatır, not tutturur ve konunun özümsenmesini standart testlerle denetler."
+    },
+    {
+      "label": "İlerlemeci sınıf",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen rehberliğinde öğrenciler sınıf kurallarını demokratik oylamayla belirler ve günlük okul sorunlarına iş birliğiyle çözüm üretir."
+        }
+      ],
+      "text": "Öğretmen rehberliğinde öğrenciler sınıf kurallarını demokratik oylamayla belirler ve günlük okul sorunlarına iş birliğiyle çözüm üretir."
+    },
+    {
+      "label": "Yeniden Kurmacı sınıf",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen proje yöneticisi rolündedir; öğrenciler ilçedeki bir eğitim eşitsizliğini araştırır, veri toplar ve yerel yönetime yönelik bir reform önerisi sunar."
+        }
+      ],
+      "text": "Öğretmen proje yöneticisi rolündedir; öğrenciler ilçedeki bir eğitim eşitsizliğini araştırır, veri toplar ve yerel yönetime yönelik bir reform önerisi sunar."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eğitim felsefesi, programın "
+        },
+        {
+          "type": "text",
+          "text": "hedef süzgecidir",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ". Daimicilik/Esasicilik konu merkezli ve sabit tasarımlara; İlerlemecilik öğrenen merkezli esnek tasarımlara; Yeniden Kurmacılık ise sorun/toplum merkezli tasarımlara yön verir."
+        }
+      ],
+      "text": "Eğitim felsefesi, programın hedef süzgecidir. Daimicilik/Esasicilik konu merkezli ve sabit tasarımlara; İlerlemecilik öğrenen merkezli esnek tasarımlara; Yeniden Kurmacılık ise sorun/toplum merkezli tasarımlara yön verir.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "ÖYT (Modül 4)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sunuş ve tekrar ağırlıklı stratejiler Esasicilikle; aktif öğrenme, problem çözme, işbirlikli ve proje tabanlı yaklaşımlar İlerlemecilik ve Yeniden Kurmacılıkla örtüşür."
+        }
+      ],
+      "text": "Sunuş ve tekrar ağırlıklı stratejiler Esasicilikle; aktif öğrenme, problem çözme, işbirlikli ve proje tabanlı yaklaşımlar İlerlemecilik ve Yeniden Kurmacılıkla örtüşür.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (Modül 5)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Esasicilik standart test ve ürün odaklı ölçmeyi öne çıkarırken, İlerlemecilik süreç ve performans odaklı değerlendirmeyi destekler."
+        }
+      ],
+      "text": "Esasicilik standart test ve ürün odaklı ölçmeyi öne çıkarırken, İlerlemecilik süreç ve performans odaklı değerlendirmeyi destekler.",
+      "linkedUnitIds": []
+    },
+    {
+      "label": "Türk Eğitim Politikaları (Ünite 1.3 & Modül 7)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Türkiye'de 1980 sonrası geleneksel ve değer/karakter ağırlıklı yaklaşımlar İdealizm, Realizm ve Esasicilik izleri taşırken; "
+        },
+        {
+          "type": "text",
+          "text": "2005 Programı ve sonrası",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " öğrenci merkezli yapılandırmacılık, problem çözme ve eleştirel düşünme vurgularıyla doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "İlerlemecilik",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ilkelerine dayanır. Köy Enstitüleri ise \"yaparak yaşayarak öğrenme\" ve üretimle bütünleşik yapısıyla hem İlerlemeci hem de topluluk/üretim odaklı modellerle kesişir."
+        }
+      ],
+      "text": "Türkiye'de 1980 sonrası geleneksel ve değer/karakter ağırlıklı yaklaşımlar İdealizm, Realizm ve Esasicilik izleri taşırken; 2005 Programı ve sonrası öğrenci merkezli yapılandırmacılık, problem çözme ve eleştirel düşünme vurgularıyla doğrudan İlerlemecilik ilkelerine dayanır. Köy Enstitüleri ise \"yaparak yaşayarak öğrenme\" ve üretimle bütünleşik yapısıyla hem İlerlemeci hem de topluluk/üretim odaklı modellerle kesişir.",
+      "linkedUnitIds": [
+        "1.3"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [TEMEL] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimin Temelleri (Pegem)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitim Felsefesi (Akademisyen Yayınevi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "EF.7 Eğitim Felsefesi Akımları (A. Gurbetoğlu)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitim Felsefesi (M. Ergün – Pegem)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [TEMEL] kaynakları: Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları, Eğitimin Temelleri (Pegem), Eğitim Felsefesi (Akademisyen Yayınevi), EF.7 Eğitim Felsefesi Akımları (A. Gurbetoğlu), Eğitim Felsefesi (M. Ergün – Pegem)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Varoluşçu eğitim ve eleştirel/radikal pedagoji defterdeki [TEMEL] kaynaklarında temel felsefe ve genel atıflar düzeyinde geçtiği için burada ana çerçeve içinde özetlendi; eğitimin politik ve eleştirel boyutu Ünite 1.2'de derinleştirilecek."
+        }
+      ],
+      "text": "Kapsam Notu: Varoluşçu eğitim ve eleştirel/radikal pedagoji defterdeki [TEMEL] kaynaklarında temel felsefe ve genel atıflar düzeyinde geçtiği için burada ana çerçeve içinde özetlendi; eğitimin politik ve eleştirel boyutu Ünite 1.2'de derinleştirilecek."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-1.1] Eğitimin Temel Kavramları ve Eğitim Felsefesi.docx",
+    "title": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+    "wordCount": 3122,
+    "readingMinutes": 16,
+    "headingCount": 20,
+    "tableCount": 3,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-1-1-h-1",
+        "level": 2,
+        "text": "Eğitim Felsefesinin Temel Sorusu ve Sınıf İçi Kararların Zeminini Kurmak"
+      },
+      {
+        "id": "lesson-1-1-h-2",
+        "level": 2,
+        "text": "Eğitimin Kavramsal Mimarisi: Sınırlar, Gerilimler ve Türler"
+      },
+      {
+        "id": "lesson-1-1-h-3",
+        "level": 3,
+        "text": "Eğitim, Öğretim ve Etimolojik Gerilim: Educare ve Educere"
+      },
+      {
+        "id": "lesson-1-1-h-4",
+        "level": 3,
+        "text": "Yaşantı, Öğrenme ve Kazanım İlişkisi"
+      },
+      {
+        "id": "lesson-1-1-h-5",
+        "level": 3,
+        "text": "Formal ve İnformal Eğitim Türleri"
+      },
+      {
+        "id": "lesson-1-1-h-6",
+        "level": 3,
+        "text": "Kültürleme Biçimleri ve Bilginin Niteliği (Episteme – Doksa)"
+      },
+      {
+        "id": "lesson-1-1-h-7",
+        "level": 2,
+        "text": "Genel Felsefeden Sınıf Pratiğine: Beş Eğitim Felsefesi Akımı"
+      },
+      {
+        "id": "lesson-1-1-h-8",
+        "level": 3,
+        "text": "Genel Felsefi Akımların Eğitime Yansıması"
+      },
+      {
+        "id": "lesson-1-1-h-9",
+        "level": 3,
+        "text": "Aynı Konunun Beş Farklı Sınıfta İşlenişi: \"Adalet ve Demokrasi\""
+      },
+      {
+        "id": "lesson-1-1-h-10",
+        "level": 4,
+        "text": "Daimicilik (Perennializm): Değişmez Hakikatin İzinde"
+      },
+      {
+        "id": "lesson-1-1-h-11",
+        "level": 4,
+        "text": "Esasicilik (Essentialism): Temel Bilginin Disiplini"
+      },
+      {
+        "id": "lesson-1-1-h-12",
+        "level": 4,
+        "text": "İlerlemecilik (Progressivism): Yaşayarak Öğrenilen Demokrasi"
+      },
+      {
+        "id": "lesson-1-1-h-13",
+        "level": 4,
+        "text": "Yeniden Kurmacılık (Reconstructionism): Okuldan Topluma Reform"
+      },
+      {
+        "id": "lesson-1-1-h-14",
+        "level": 4,
+        "text": "Politeknik Eğitim (Polytechnic Education): Üretim ve Politik Bilinç"
+      },
+      {
+        "id": "lesson-1-1-h-15",
+        "level": 3,
+        "text": "Beş Akımın Bütüncül Karşılaştırması"
+      },
+      {
+        "id": "lesson-1-1-h-16",
+        "level": 2,
+        "text": "Kuramsal Hesaplaşma: Akımlara Yöneltilen Eleştiriler ve Sık Karıştırılan İkililer"
+      },
+      {
+        "id": "lesson-1-1-h-17",
+        "level": 3,
+        "text": "Akımların Birbirine Yönelttiği Eleştiriler"
+      },
+      {
+        "id": "lesson-1-1-h-18",
+        "level": 3,
+        "text": "Sık Karıştırılan İkililer ve Ayırt Edici Ölçütler"
+      },
+      {
+        "id": "lesson-1-1-h-19",
+        "level": 2,
+        "text": "Kuramdan Sisteme: Program, Öğretim, Ölçme ve Türkiye Bağlamı"
+      },
+      {
+        "id": "lesson-1-1-h-r2-1",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-1-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim Felsefesinin Temel Sorusu ve Sınıf İçi Kararların Zeminini Kurmak"
+          }
+        ],
+        "text": "Eğitim Felsefesinin Temel Sorusu ve Sınıf İçi Kararların Zeminini Kurmak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Pazartesi sabahı sosyal bilgiler dersine giren bir öğretmeni düşünün: Müfredatta o hafta \"Adalet ve Demokrasi\" konusu vardır; ancak okulun hemen dışındaki mahallede yaşanan bir eşitsizlik ya da sınıf içinde kurallara uyulmaması nedeniyle öğrenciler dersin başında hararetli bir tartışmaya tutuşmuştur. Öğretmen o an kritik bir yol ayrımında durur. Öğrencilerin heyecanını bastırıp ders kitabındaki tanımları tahtaya yazarak sınav için ezberletmeli midir, yoksa tartışmayı insanlık tarihinin büyük adalet metinlerine mi çekmelidir? Sınıfı bu sorunu birlikte çözen demokratik bir meclise mi dönüştürmelidir, yoksa öğrencileri mahalledeki eşitsizliği araştırıp çözüm üretecek bir eyleme mi yönlendirmelidir?"
+          }
+        ],
+        "text": "Pazartesi sabahı sosyal bilgiler dersine giren bir öğretmeni düşünün: Müfredatta o hafta \"Adalet ve Demokrasi\" konusu vardır; ancak okulun hemen dışındaki mahallede yaşanan bir eşitsizlik ya da sınıf içinde kurallara uyulmaması nedeniyle öğrenciler dersin başında hararetli bir tartışmaya tutuşmuştur. Öğretmen o an kritik bir yol ayrımında durur. Öğrencilerin heyecanını bastırıp ders kitabındaki tanımları tahtaya yazarak sınav için ezberletmeli midir, yoksa tartışmayı insanlık tarihinin büyük adalet metinlerine mi çekmelidir? Sınıfı bu sorunu birlikte çözen demokratik bir meclise mi dönüştürmelidir, yoksa öğrencileri mahalledeki eşitsizliği araştırıp çözüm üretecek bir eyleme mi yönlendirmelidir?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu ikilem, yalnızca yöntem veya sınıf yönetimi tercihiyle ilgili değildir; doğrudan eğitim felsefesinin çekirdek sorusuna dayanır:"
+          }
+        ],
+        "text": "Bu ikilem, yalnızca yöntem veya sınıf yönetimi tercihiyle ilgili değildir; doğrudan eğitim felsefesinin çekirdek sorusuna dayanır:"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Neden ve nasıl bir insan yetiştirmeliyiz?\""
+          }
+        ],
+        "text": "\"Neden ve nasıl bir insan yetiştirmeliyiz?\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim felsefesi; eğitim olgusunu, amaçlarını, insan doğasına bakışını ve sınıf içi uygulamalarını eleştirel, bütüncül ve refleksif bir yöntemle sorgulayan felsefe disiplinidir. Bir öğretmenin sınıfta mutlak otorite mi kuracağı yoksa kolaylaştırıcı bir rehber mi olacağı, bilgiyi değişmez bir miras olarak mı aktaracağı yoksa yaşantı içinde yeniden mi inşa edeceği, benimsediği felsefi zemine göre şekillenir. Sınıf kapısından içeri adım atan her öğretmen, farkında olsa da olmasa da belirli bir eğitim felsefesini ve onun kavram dünyasını sınıfa taşır. Bu rapor, önce eğitimin temel kavramsal mimarisini açıklığa kavuşturmakta, ardından genel felsefi akımların sınıf pratiklerine nasıl yansıdığını \"Adalet ve Demokrasi\" dersi üzerinden incelemekte, son olarak akımlar arası eleştirileri, kritik ayrımları ve sistemik sonuçları analiz etmektedir."
+          }
+        ],
+        "text": "Eğitim felsefesi; eğitim olgusunu, amaçlarını, insan doğasına bakışını ve sınıf içi uygulamalarını eleştirel, bütüncül ve refleksif bir yöntemle sorgulayan felsefe disiplinidir. Bir öğretmenin sınıfta mutlak otorite mi kuracağı yoksa kolaylaştırıcı bir rehber mi olacağı, bilgiyi değişmez bir miras olarak mı aktaracağı yoksa yaşantı içinde yeniden mi inşa edeceği, benimsediği felsefi zemine göre şekillenir. Sınıf kapısından içeri adım atan her öğretmen, farkında olsa da olmasa da belirli bir eğitim felsefesini ve onun kavram dünyasını sınıfa taşır. Bu rapor, önce eğitimin temel kavramsal mimarisini açıklığa kavuşturmakta, ardından genel felsefi akımların sınıf pratiklerine nasıl yansıdığını \"Adalet ve Demokrasi\" dersi üzerinden incelemekte, son olarak akımlar arası eleştirileri, kritik ayrımları ve sistemik sonuçları analiz etmektedir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-1-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitimin Kavramsal Mimarisi: Sınırlar, Gerilimler ve Türler"
+          }
+        ],
+        "text": "Eğitimin Kavramsal Mimarisi: Sınırlar, Gerilimler ve Türler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınıf içi kararları bilimsel olarak adlandırabilmek için eğitimin temel kavramlarını birbirinden ayırmak ve aralarındaki yapısal gerilimleri görmek gerekir. Kavramsal netlik, eğitim süreçlerinin hangi amaçla ve hangi sınırlar içinde yürütüldüğünü belirlemenin ön koşuludur."
+          }
+        ],
+        "text": "Sınıf içi kararları bilimsel olarak adlandırabilmek için eğitimin temel kavramlarını birbirinden ayırmak ve aralarındaki yapısal gerilimleri görmek gerekir. Kavramsal netlik, eğitim süreçlerinin hangi amaçla ve hangi sınırlar içinde yürütüldüğünü belirlemenin ön koşuludur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim, Öğretim ve Etimolojik Gerilim: "
+          },
+          {
+            "type": "text",
+            "text": "Educare",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Educere",
+            "italic": true
+          }
+        ],
+        "text": "Eğitim, Öğretim ve Etimolojik Gerilim: Educare ve Educere"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "En yaygın tanımıyla "
+          },
+          {
+            "type": "text",
+            "text": "eğitim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bireyin davranışlarında kendi yaşantısı yoluyla ve kasıtlı olarak istendik değişme meydana getirme sürecidir. Ancak eğitim yalnızca okul duvarları içine sığmayan, yaşam boyu süren çok boyutlu bir olgudur. Farklı disiplinler eğitimi kendi odak noktalarından okur: Psikoloji eğitimi bireyin yetenek ve ilgilerini geliştirme, sosyoloji toplumsal hayata katılım ve kültür aktarımı, ekonomi ise üretim ve toplumsal gelişim ihtiyaçlarına göre insan yetiştirme süreci olarak tanımlar. "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise bu geniş şemsiyenin yalnızca okullarda veya kurumsal ortamlarda planlı, programlı ve yönlendirilmiş biçimde yürütülen, öğrenmeyi kılavuzlama ve düzenleme boyutudur."
+          }
+        ],
+        "text": "En yaygın tanımıyla eğitim, bireyin davranışlarında kendi yaşantısı yoluyla ve kasıtlı olarak istendik değişme meydana getirme sürecidir. Ancak eğitim yalnızca okul duvarları içine sığmayan, yaşam boyu süren çok boyutlu bir olgudur. Farklı disiplinler eğitimi kendi odak noktalarından okur: Psikoloji eğitimi bireyin yetenek ve ilgilerini geliştirme, sosyoloji toplumsal hayata katılım ve kültür aktarımı, ekonomi ise üretim ve toplumsal gelişim ihtiyaçlarına göre insan yetiştirme süreci olarak tanımlar. Öğretim ise bu geniş şemsiyenin yalnızca okullarda veya kurumsal ortamlarda planlı, programlı ve yönlendirilmiş biçimde yürütülen, öğrenmeyi kılavuzlama ve düzenleme boyutudur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim kavramının içindeki temel gerilim, kelimenin Latince iki kökünde somutlaşır:"
+          }
+        ],
+        "text": "Eğitim kavramının içindeki temel gerilim, kelimenin Latince iki kökünde somutlaşır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Educare:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bireyin kendisi dışında belirlenen toplumsal, kurumsal ve ekonomik amaçlar doğrultusunda biçimlendirilmesini ve yetiştirilmesini ifade eder."
+              }
+            ],
+            "text": "Educare: Bireyin kendisi dışında belirlenen toplumsal, kurumsal ve ekonomik amaçlar doğrultusunda biçimlendirilmesini ve yetiştirilmesini ifade eder.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Educere:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bireyin kendi özündeki potansiyeli keşfedip özgürce geliştirebildiği, dışsal baskıdan uzak ve içsel güdülenime dayalı özneleşme sürecini anlatır."
+              }
+            ],
+            "text": "Educere: Bireyin kendi özündeki potansiyeli keşfedip özgürce geliştirebildiği, dışsal baskıdan uzak ve içsel güdülenime dayalı özneleşme sürecini anlatır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapitalist Toplumda Eğitim",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " çalışmasında tartışıldığı üzere, bu iki ilke arasında kaçınılmaz bir denge sorunu vardır. Billington'ın verdiği örnekle, bir cerrahın ya da pilotun yalnızca kendi içsel keşiflerine dayalı "
+          },
+          {
+            "type": "text",
+            "text": "educere",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesiyle eğitilmiş olması toplumsal güvenlik ve mesleki yeterlik açısından ciddi kaygı doğurur; bu nedenle toplumsal yarar gözeten dışsal standartlar ("
+          },
+          {
+            "type": "text",
+            "text": "educare",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") vazgeçilmezdir. Buna karşılık, özellikle piyasa odaklı sistemlerde "
+          },
+          {
+            "type": "text",
+            "text": "educare",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ilkesi tek başına egemen olduğunda, bireylerin yalnızca birer emek gücü olarak görülmesi ve bireyin özneleşmesine yönelik harcamaların \"gereksiz\" sayılması riski ortaya çıkar."
+          }
+        ],
+        "text": "Kapitalist Toplumda Eğitim çalışmasında tartışıldığı üzere, bu iki ilke arasında kaçınılmaz bir denge sorunu vardır. Billington'ın verdiği örnekle, bir cerrahın ya da pilotun yalnızca kendi içsel keşiflerine dayalı educere ilkesiyle eğitilmiş olması toplumsal güvenlik ve mesleki yeterlik açısından ciddi kaygı doğurur; bu nedenle toplumsal yarar gözeten dışsal standartlar (educare) vazgeçilmezdir. Buna karşılık, özellikle piyasa odaklı sistemlerde educare ilkesi tek başına egemen olduğunda, bireylerin yalnızca birer emek gücü olarak görülmesi ve bireyin özneleşmesine yönelik harcamaların \"gereksiz\" sayılması riski ortaya çıkar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yaşantı, Öğrenme ve Kazanım İlişkisi"
+          }
+        ],
+        "text": "Yaşantı, Öğrenme ve Kazanım İlişkisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmenin sınıfta anlattığı her şeyin öğrencide kalıcı iz bırakmaması, "
+          },
+          {
+            "type": "text",
+            "text": "yaşantı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kavramının iki alt boyutunu ayırt etmeyi zorunlu kılar. Bireyin diğer bireylerle ve çevresiyle etkileşiminin tamamı "
+          },
+          {
+            "type": "text",
+            "text": "yaşanılmış yaşantı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dır. Ancak bu etkileşimlerin yalnızca bireyde kalıcı iz ve davranış değişikliği doğuran bölümü "
+          },
+          {
+            "type": "text",
+            "text": "kazanılmış yaşantı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak adlandırılır."
+          }
+        ],
+        "text": "Öğretmenin sınıfta anlattığı her şeyin öğrencide kalıcı iz bırakmaması, yaşantı kavramının iki alt boyutunu ayırt etmeyi zorunlu kılar. Bireyin diğer bireylerle ve çevresiyle etkileşiminin tamamı yaşanılmış yaşantıdır. Ancak bu etkileşimlerin yalnızca bireyde kalıcı iz ve davranış değişikliği doğuran bölümü kazanılmış yaşantı olarak adlandırılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " de tam olarak bireyin çevresiyle etkileşimi sonucunda davranışlarında oluşan bu kalıcı izli değişikliktir. Plansız biçimde günlük yaşam içinde oluştuğunda "
+          },
+          {
+            "type": "text",
+            "text": "kendiliğinden öğrenme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", bir öğretici tarafından düzenlenmiş hedefler doğrultusunda gerçekleştiğinde ise "
+          },
+          {
+            "type": "text",
+            "text": "yönlendirilmiş öğrenme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " adını alır. Türkiye'de 2005 yılından itibaren öğretim programlarında, davranışçı yaklaşımı çağrıştıran \"davranış\" ifadesi yerine, bireyin bilinçli, kasıtlı ve ölçülebilir eylemlerini ifade etmek üzere "
+          },
+          {
+            "type": "text",
+            "text": "kazanım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kavramı benimsenmiştir."
+          }
+        ],
+        "text": "Öğrenme de tam olarak bireyin çevresiyle etkileşimi sonucunda davranışlarında oluşan bu kalıcı izli değişikliktir. Plansız biçimde günlük yaşam içinde oluştuğunda kendiliğinden öğrenme, bir öğretici tarafından düzenlenmiş hedefler doğrultusunda gerçekleştiğinde ise yönlendirilmiş öğrenme adını alır. Türkiye'de 2005 yılından itibaren öğretim programlarında, davranışçı yaklaşımı çağrıştıran \"davranış\" ifadesi yerine, bireyin bilinçli, kasıtlı ve ölçülebilir eylemlerini ifade etmek üzere kazanım kavramı benimsenmiştir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Formal ve İnformal Eğitim Türleri"
+          }
+        ],
+        "text": "Formal ve İnformal Eğitim Türleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınıftaki kasıtlı öğretim çabasının toplumsal hayatta nasıl çeşitlendiğini görmek için eğitimin yürütülme biçimlerine bakmak gerekir. Aşağıdaki tablo, formal eğitimin iki kolu olan örgün ve yaygın eğitim ile informal eğitimi temel nitelikleri açısından karşılaştırmaktadır."
+          }
+        ],
+        "text": "Sınıftaki kasıtlı öğretim çabasının toplumsal hayatta nasıl çeşitlendiğini görmek için eğitimin yürütülme biçimlerine bakmak gerekir. Aşağıdaki tablo, formal eğitimin iki kolu olan örgün ve yaygın eğitim ile informal eğitimi temel nitelikleri açısından karşılaştırmaktadır."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Özellik / Boyut"
+              }
+            ],
+            "text": "Özellik / Boyut"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örgün Eğitim (Formal)"
+              }
+            ],
+            "text": "Örgün Eğitim (Formal)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yaygın Eğitim (Formal)"
+              }
+            ],
+            "text": "Yaygın Eğitim (Formal)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İnformal Eğitim"
+              }
+            ],
+            "text": "İnformal Eğitim"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Plan ve Program"
+                }
+              ],
+              "text": "Plan ve Program"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Planlı, programlı, aşamalı ve önkoşulludur."
+                }
+              ],
+              "text": "Planlı, programlı, aşamalı ve önkoşulludur."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Planlı, programlı ve esnek modüllere dayalıdır."
+                }
+              ],
+              "text": "Planlı, programlı ve esnek modüllere dayalıdır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Plansız ve programsızdır; yaşam içinde kendiliğinden oluşur."
+                }
+              ],
+              "text": "Plansız ve programsızdır; yaşam içinde kendiliğinden oluşur."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedef Kitle"
+                }
+              ],
+              "text": "Hedef Kitle"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Belirli yaş gruplarına (homojen yapıya) yöneliktir."
+                }
+              ],
+              "text": "Belirli yaş gruplarına (homojen yapıya) yöneliktir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Her yaş grubundan bireye (heterojen yapıya) açıktır."
+                }
+              ],
+              "text": "Her yaş grubundan bireye (heterojen yapıya) açıktır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tüm bireyler aile, akran ve sosyal çevre içinde doğal olarak katılır."
+                }
+              ],
+              "text": "Tüm bireyler aile, akran ve sosyal çevre içinde doğal olarak katılır."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretici Niteliği"
+                }
+              ],
+              "text": "Öğretici Niteliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Profesyonel ve yetkili öğreticiler görev alır."
+                }
+              ],
+              "text": "Profesyonel ve yetkili öğreticiler görev alır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Usta öğreticiler ve alan uzmanları rehberlik eder."
+                }
+              ],
+              "text": "Usta öğreticiler ve alan uzmanları rehberlik eder."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Profesyonel öğretici yoktur; çevre aktörleri rol oynar."
+                }
+              ],
+              "text": "Profesyonel öğretici yoktur; çevre aktörleri rol oynar."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yöntem ve Denetim"
+                }
+              ],
+              "text": "Yöntem ve Denetim"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Resmi kurumlarda yürütülür; ölçme-değerlendirme araçları vardır."
+                }
+              ],
+              "text": "Resmi kurumlarda yürütülür; ölçme-değerlendirme araçları vardır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İhtiyaç odaklı kurs ve eğitimlerle değerlendirilir."
+                }
+              ],
+              "text": "İhtiyaç odaklı kurs ve eğitimlerle değerlendirilir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gözlem, taklit, telkin ve tenkit ile işler; değerlendirme aracı yoktur."
+                }
+              ],
+              "text": "Gözlem, taklit, telkin ve tenkit ile işler; değerlendirme aracı yoktur."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çıktı / Belge"
+                }
+              ],
+              "text": "Çıktı / Belge"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kademe sonunda diploma verilir."
+                }
+              ],
+              "text": "Kademe sonunda diploma verilir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Süreç sonunda sertifika veya katılım belgesi verilir."
+                }
+              ],
+              "text": "Süreç sonunda sertifika veya katılım belgesi verilir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Resmi bir belge veya sertifika verilmez; sonuçlar denetlenemez."
+                }
+              ],
+              "text": "Resmi bir belge veya sertifika verilmez; sonuçlar denetlenemez."
+            }
+          ]
+        ],
+        "rowCount": 5,
+        "colCount": 4
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "1739 Sayılı Millî Eğitim Temel Kanunu",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " çerçevesinde Türkiye'deki "
+          },
+          {
+            "type": "text",
+            "text": "örgün eğitim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " sistemi; okul öncesi eğitim (isteğe bağlı), ilköğretim (6–14 yaş arası zorunlu, 4 yıl ilkokul + 4 yıl ortaokul; 7180 sayılı Kanun’la 2019’da güncellenen 22. madde uyarınca ilkokul 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduranlar kaydedilir; uygulamada Eylül sonu itibarıyla 69 ayını dolduranların kaydı yapılır, 66–68 aylıklar veli talebiyle erken başlayabilir, 69–71 aylıklar veli dilekçesiyle bir yıl ertelenebilir), ortaöğretim (2012–2013'ten beri zorunlu olan, ilköğretime dayalı 4 yıllık genel, mesleki-teknik kurumlar ve mesleki eğitim merkezleri) ile yükseköğretim (ortaöğretime dayalı en az 2 yıllık kademe; kanunen katkı paylı tanımlansa da 2012’den bu yana devlet üniversitelerinde normal süresindeki birinci öğretim ve açıköğretim programlarında öğrenci katkı payları devletçe karşılanmaktadır) basamaklarından oluşur."
+          }
+        ],
+        "text": "1739 Sayılı Millî Eğitim Temel Kanunu çerçevesinde Türkiye'deki örgün eğitim sistemi; okul öncesi eğitim (isteğe bağlı), ilköğretim (6–14 yaş arası zorunlu, 4 yıl ilkokul + 4 yıl ortaokul; 7180 sayılı Kanun’la 2019’da güncellenen 22. madde uyarınca ilkokul 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduranlar kaydedilir; uygulamada Eylül sonu itibarıyla 69 ayını dolduranların kaydı yapılır, 66–68 aylıklar veli talebiyle erken başlayabilir, 69–71 aylıklar veli dilekçesiyle bir yıl ertelenebilir), ortaöğretim (2012–2013'ten beri zorunlu olan, ilköğretime dayalı 4 yıllık genel, mesleki-teknik kurumlar ve mesleki eğitim merkezleri) ile yükseköğretim (ortaöğretime dayalı en az 2 yıllık kademe; kanunen katkı paylı tanımlansa da 2012’den bu yana devlet üniversitelerinde normal süresindeki birinci öğretim ve açıköğretim programlarında öğrenci katkı payları devletçe karşılanmaktadır) basamaklarından oluşur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yaygın eğitim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise örgün eğitime hiç girmemiş, bir kademesinden ayrılmış ya da örgün eğitime devam ederken ek bir meslek veya yeterlik kazanmak isteyen bireylere Halk Eğitim Merkezleri, hizmet içi eğitimler, çıraklık ve mesleki eğitim merkezleri, olgunlaşma enstitüleri, kurslar ve uzaktan eğitim yoluyla sunulur. Buna karşılık "
+          },
+          {
+            "type": "text",
+            "text": "informal eğitim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", kurumsal yapıdan ve kontrolden yoksun olduğu için gelişimin yönü denetlenemez ve bireyde istendik davranışlar kadar istenmedik davranışlar da üretebilir."
+          }
+        ],
+        "text": "Yaygın eğitim ise örgün eğitime hiç girmemiş, bir kademesinden ayrılmış ya da örgün eğitime devam ederken ek bir meslek veya yeterlik kazanmak isteyen bireylere Halk Eğitim Merkezleri, hizmet içi eğitimler, çıraklık ve mesleki eğitim merkezleri, olgunlaşma enstitüleri, kurslar ve uzaktan eğitim yoluyla sunulur. Buna karşılık informal eğitim, kurumsal yapıdan ve kontrolden yoksun olduğu için gelişimin yönü denetlenemez ve bireyde istendik davranışlar kadar istenmedik davranışlar da üretebilir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kültürleme Biçimleri ve Bilginin Niteliği ("
+          },
+          {
+            "type": "text",
+            "text": "Episteme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " – "
+          },
+          {
+            "type": "text",
+            "text": "Doksa",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ")"
+          }
+        ],
+        "text": "Kültürleme Biçimleri ve Bilginin Niteliği (Episteme – Doksa)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim süreçleri sosyolojik açıdan "
+          },
+          {
+            "type": "text",
+            "text": "kültürleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "enculturation",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") kavramıyla doğrudan kesişir. Toplumun kültürel değer, norm ve birikiminin bireylere aktarılması anlamına gelen kültürleme üç biçimde görülür: Formal eğitime karşılık gelen "
+          },
+          {
+            "type": "text",
+            "text": "kasıtlı kültürleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", informal eğitime karşılık gelen "
+          },
+          {
+            "type": "text",
+            "text": "gelişigüzel kültürleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve propaganda ya da beyin yıkama gibi bireyin iradesini yok sayan "
+          },
+          {
+            "type": "text",
+            "text": "zoraki kültürleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Eğitim bilimleri yalnızca kasıtlı ve gelişigüzel kültürlemenin toplamını eğitim olarak kabul eder; zoraki kültürleme bireyin özgür iradesini dışladığı için eğitim kapsamının dışında tutulur."
+          }
+        ],
+        "text": "Eğitim süreçleri sosyolojik açıdan kültürleme (enculturation) kavramıyla doğrudan kesişir. Toplumun kültürel değer, norm ve birikiminin bireylere aktarılması anlamına gelen kültürleme üç biçimde görülür: Formal eğitime karşılık gelen kasıtlı kültürleme, informal eğitime karşılık gelen gelişigüzel kültürleme ve propaganda ya da beyin yıkama gibi bireyin iradesini yok sayan zoraki kültürleme. Eğitim bilimleri yalnızca kasıtlı ve gelişigüzel kültürlemenin toplamını eğitim olarak kabul eder; zoraki kültürleme bireyin özgür iradesini dışladığı için eğitim kapsamının dışında tutulur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Son olarak eğitim felsefesi, sınıfta aktarılan bilginin epistemolojik niteliğini de sorgular. Kanıtlanabilir, bilimsel ve doğru bilgi olan "
+          },
+          {
+            "type": "text",
+            "text": "episteme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile kişisel sanı, kanaat ve temellendirilmemiş inançlardan oluşan "
+          },
+          {
+            "type": "text",
+            "text": "doksa",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "yı birbirinden ayırmak, nitelikli bir eğitim programı tasarlamanın temel sorunlarından biridir. Bu kavramsal sınırların sınıf içinde hangi somut tercihlere dönüştüğünü anlamak için, bu kavramlara yön veren genel felsefi akımlara ve eğitim felsefelerine bakmak gerekir."
+          }
+        ],
+        "text": "Son olarak eğitim felsefesi, sınıfta aktarılan bilginin epistemolojik niteliğini de sorgular. Kanıtlanabilir, bilimsel ve doğru bilgi olan episteme ile kişisel sanı, kanaat ve temellendirilmemiş inançlardan oluşan doksayı birbirinden ayırmak, nitelikli bir eğitim programı tasarlamanın temel sorunlarından biridir. Bu kavramsal sınırların sınıf içinde hangi somut tercihlere dönüştüğünü anlamak için, bu kavramlara yön veren genel felsefi akımlara ve eğitim felsefelerine bakmak gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-1-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Genel Felsefeden Sınıf Pratiğine: Beş Eğitim Felsefesi Akımı"
+          }
+        ],
+        "text": "Genel Felsefeden Sınıf Pratiğine: Beş Eğitim Felsefesi Akımı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim felsefesi akımları boşlukta doğmaz; her biri, insanın varlığına, bilgiye ve değerlere yaklaşan büyük genel felsefi sistemlerin eğitim alanına tercüme edilmiş biçimleridir. Bu geçişi anlamadan sınıf içi uygulamaların arka planındaki mantığı görmek zordur."
+          }
+        ],
+        "text": "Eğitim felsefesi akımları boşlukta doğmaz; her biri, insanın varlığına, bilgiye ve değerlere yaklaşan büyük genel felsefi sistemlerin eğitim alanına tercüme edilmiş biçimleridir. Bu geçişi anlamadan sınıf içi uygulamaların arka planındaki mantığı görmek zordur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Genel Felsefi Akımların Eğitime Yansıması"
+          }
+        ],
+        "text": "Genel Felsefi Akımların Eğitime Yansıması"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Altı temel genel felsefi akım, eğitimin amacını, program içeriğini ve öğretmen-öğrenci konumlanmasını farklı eksenlere yerleştirir. Aşağıdaki tablo bu felsefi kaynakları özetlemektedir."
+          }
+        ],
+        "text": "Altı temel genel felsefi akım, eğitimin amacını, program içeriğini ve öğretmen-öğrenci konumlanmasını farklı eksenlere yerleştirir. Aşağıdaki tablo bu felsefi kaynakları özetlemektedir."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Genel Felsefi Akım"
+              }
+            ],
+            "text": "Genel Felsefi Akım"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eğitime Bakışı ve Temel Amacı"
+              }
+            ],
+            "text": "Eğitime Bakışı ve Temel Amacı"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Program ve Öğretmen Vurgusu"
+              }
+            ],
+            "text": "Program ve Öğretmen Vurgusu"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İdealizm"
+                }
+              ],
+              "text": "İdealizm"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bireyin özündeki potansiyeli açığa çıkararak zihinsel ve ruhsal gelişimini desteklemek; \"iyi ideasına\" ve yüce değerlere ulaştırmak."
+                }
+              ],
+              "text": "Bireyin özündeki potansiyeli açığa çıkararak zihinsel ve ruhsal gelişimini desteklemek; \"iyi ideasına\" ve yüce değerlere ulaştırmak."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen merkezli; karakter, din, metafizik, tarih ve sanat eğitimi ön plandadır."
+                }
+              ],
+              "text": "Öğretmen merkezli; karakter, din, metafizik, tarih ve sanat eğitimi ön plandadır."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Realizm"
+                }
+              ],
+              "text": "Realizm"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dış dünyanın nesnel gerçekliğini öğretmek ve insanlığın biriktirdiği kültürel mirası yeni kuşaklara aktarmak."
+                }
+              ],
+              "text": "Dış dünyanın nesnel gerçekliğini öğretmek ve insanlığın biriktirdiği kültürel mirası yeni kuşaklara aktarmak."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen ve konu merkezli; doğa bilimleri, nesnel gözlem ve sistematik bilgi aktarımı esastır."
+                }
+              ],
+              "text": "Öğretmen ve konu merkezli; doğa bilimleri, nesnel gözlem ve sistematik bilgi aktarımı esastır."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Natüralizm"
+                }
+              ],
+              "text": "Natüralizm"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bireyi zorla dışsal bir kalıba sokmak yerine, doğasına uygun özgür bir ortamda içsel eğilimlerini keşfetmesini desteklemek."
+                }
+              ],
+              "text": "Bireyi zorla dışsal bir kalıba sokmak yerine, doğasına uygun özgür bir ortamda içsel eğilimlerini keşfetmesini desteklemek."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenci doğası merkezli; yaşantı, özgürlük ve doğal gelişim basamaklarına uygunluk aranır."
+                }
+              ],
+              "text": "Öğrenci doğası merkezli; yaşantı, özgürlük ve doğal gelişim basamaklarına uygunluk aranır."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Pragmatizm"
+                }
+              ],
+              "text": "Pragmatizm"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değişimi gerçeğin esası kabul eder; bireyi sürekli gelişime, problem çözmeye ve toplumsal/ekonomik yaşama uyuma hazırlar."
+                }
+              ],
+              "text": "Değişimi gerçeğin esası kabul eder; bireyi sürekli gelişime, problem çözmeye ve toplumsal/ekonomik yaşama uyuma hazırlar."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Esnek program; yaparak-yaşayarak öğrenme, işlevsellik, mesleki-teknik ve demokratik eğitim vurgulanır."
+                }
+              ],
+              "text": "Esnek program; yaparak-yaşayarak öğrenme, işlevsellik, mesleki-teknik ve demokratik eğitim vurgulanır."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Varoluşçuluk"
+                }
+              ],
+              "text": "Varoluşçuluk"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bireyin özgür seçimlerini, sorumluluğunu ve özgün kimliğini oluşturmasını eğitim sürecinin merkezine alır."
+                }
+              ],
+              "text": "Bireyin özgür seçimlerini, sorumluluğunu ve özgün kimliğini oluşturmasını eğitim sürecinin merkezine alır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Seçim özgürlüğü ve öznel anlam arayışı; standart kalıplara ve tek tipleştirmeye karşı çıkılır."
+                }
+              ],
+              "text": "Seçim özgürlüğü ve öznel anlam arayışı; standart kalıplara ve tek tipleştirmeye karşı çıkılır."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Diyalektik Materyalizm"
+                }
+              ],
+              "text": "Diyalektik Materyalizm"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıfsal yapıları ve toplumsal eşitsizlikleri sorgulatmak; bireyi kolektif üretime ve toplumsal dönüşüme hazırlamak."
+                }
+              ],
+              "text": "Sınıfsal yapıları ve toplumsal eşitsizlikleri sorgulatmak; bireyi kolektif üretime ve toplumsal dönüşüme hazırlamak."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Üretim odaklı teknik ve uygulamalı eğitim ile politik bilinç eğitimi birleştirilir."
+                }
+              ],
+              "text": "Üretim odaklı teknik ve uygulamalı eğitim ile politik bilinç eğitimi birleştirilir."
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı Konunun Beş Farklı Sınıfta İşlenişi: \"Adalet ve Demokrasi\""
+          }
+        ],
+        "text": "Aynı Konunun Beş Farklı Sınıfta İşlenişi: \"Adalet ve Demokrasi\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Genel felsefi akımların sınıf kapısından içeri nasıl girdiğini somutlaştırmak için, en geleneksel olandan en toplumcu ve dönüşümcü olana doğru beş temel eğitim felsefesi akımının aynı ders konusunu —"
+          },
+          {
+            "type": "text",
+            "text": "\"Adalet ve Demokrasi\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "yi— nasıl işlediğine bakmak aydınlatıcıdır."
+          }
+        ],
+        "text": "Genel felsefi akımların sınıf kapısından içeri nasıl girdiğini somutlaştırmak için, en geleneksel olandan en toplumcu ve dönüşümcü olana doğru beş temel eğitim felsefesi akımının aynı ders konusunu —\"Adalet ve Demokrasi\"yi— nasıl işlediğine bakmak aydınlatıcıdır."
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "id": "lesson-1-1-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Daimicilik (Perennializm): Değişmez Hakikatin İzinde"
+          }
+        ],
+        "text": "Daimicilik (Perennializm): Değişmez Hakikatin İzinde"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Klasik idealizm ve klasik realizme dayanan "
+          },
+          {
+            "type": "text",
+            "text": "Daimicilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "Evrenselcilik",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " veya "
+          },
+          {
+            "type": "text",
+            "text": "Değişmezcilik",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " olarak da anılır), insan doğasının her yerde ve her zaman aynı olduğunu, insanın en iyi yanının ise \"akıl\" olduğunu savunur. Eğitimi hayatın kopyası değil, hayata hazırlık olarak gören bu anlayış, dünyanın hem maddi hem de manevi gerçeklerini tanıtacak değişmeyen evrensel doğruları beşeri bilimler, felsefe, mantık, matematik ve "
+          },
+          {
+            "type": "text",
+            "text": "büyük klasik eserler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aracılığıyla öğreterek sağlam karakterli, entelektüel ve seçkin bireyler yetiştirmeyi hedefler. Öğretmen entelektüel otorite ve rol modeldir; öğrenci ise aklını disiplinli biçimde çalıştıran alıcıdır."
+          }
+        ],
+        "text": "Klasik idealizm ve klasik realizme dayanan Daimicilik (Evrenselcilik veya Değişmezcilik olarak da anılır), insan doğasının her yerde ve her zaman aynı olduğunu, insanın en iyi yanının ise \"akıl\" olduğunu savunur. Eğitimi hayatın kopyası değil, hayata hazırlık olarak gören bu anlayış, dünyanın hem maddi hem de manevi gerçeklerini tanıtacak değişmeyen evrensel doğruları beşeri bilimler, felsefe, mantık, matematik ve büyük klasik eserler aracılığıyla öğreterek sağlam karakterli, entelektüel ve seçkin bireyler yetiştirmeyi hedefler. Öğretmen entelektüel otorite ve rol modeldir; öğrenci ise aklını disiplinli biçimde çalıştıran alıcıdır."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınıf Kesiti:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Daimici sınıfta \"Adalet ve Demokrasi\" işlenirken öğretmen, öğrencilere Platon'un "
+              },
+              {
+                "type": "text",
+                "text": "Devlet",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " kitabından bölümler okutur ve Sokratik tartışma (sorular yönelterek öğrencinin kendi kavramlarını ve çelişkilerini sorgulayıp doğruya ulaşmasını sağlayan diyalog yöntemi) eşliğinde değişmez, evrensel adalet kavramı üzerine mantıksal akıl yürütme yürütür."
+              }
+            ],
+            "text": "Sınıf Kesiti: Daimici sınıfta \"Adalet ve Demokrasi\" işlenirken öğretmen, öğrencilere Platon'un Devlet kitabından bölümler okutur ve Sokratik tartışma (sorular yönelterek öğrencinin kendi kavramlarını ve çelişkilerini sorgulayıp doğruya ulaşmasını sağlayan diyalog yöntemi) eşliğinde değişmez, evrensel adalet kavramı üzerine mantıksal akıl yürütme yürütür.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "id": "lesson-1-1-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Esasicilik (Essentialism): Temel Bilginin Disiplini"
+          }
+        ],
+        "text": "Esasicilik (Essentialism): Temel Bilginin Disiplini"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tek bir felsefi ekole bağlı kalmaktan ziyade idealizm ve realizm başta olmak üzere çeşitli görüşlerden beslenen "
+          },
+          {
+            "type": "text",
+            "text": "Esasicilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", William C. Bagley, Arthur Bestor ve Isaac Kandel gibi isimlerce temsil edilen bir eğitim hareketidir. İnsan zihnini boş bir levha ("
+          },
+          {
+            "type": "text",
+            "text": "tabula rasa",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") olarak kabul eden Esasicilik, zamanın süzgecinden geçmiş temel bilgi ve kültürel değerlerin (anadil, okuma-yazma, matematik, fen, tarih-coğrafya) sıkı çalışma, tekrar, ezber ve öğretmen otoritesiyle yeni kuşaklara aktarılmasını esas alır. Öğretmen mutlak uzman ve yetişkin-genç arabulucusudur; ödül, ceza ve standart testler sürecin ayrılmaz parçasıdır."
+          }
+        ],
+        "text": "Tek bir felsefi ekole bağlı kalmaktan ziyade idealizm ve realizm başta olmak üzere çeşitli görüşlerden beslenen Esasicilik, William C. Bagley, Arthur Bestor ve Isaac Kandel gibi isimlerce temsil edilen bir eğitim hareketidir. İnsan zihnini boş bir levha (tabula rasa) olarak kabul eden Esasicilik, zamanın süzgecinden geçmiş temel bilgi ve kültürel değerlerin (anadil, okuma-yazma, matematik, fen, tarih-coğrafya) sıkı çalışma, tekrar, ezber ve öğretmen otoritesiyle yeni kuşaklara aktarılmasını esas alır. Öğretmen mutlak uzman ve yetişkin-genç arabulucusudur; ödül, ceza ve standart testler sürecin ayrılmaz parçasıdır."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınıf Kesiti:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Esasici sınıfta \"Adalet ve Demokrasi\" işlenirken öğretmen, hukuk ve anayasa tarihindeki temel kavramları ve kuralları sistemli biçimde anlatır, öğrencilere not tutturur ve bu temel bilgilerin eksiksiz kavranıp kavranmadığını testlerle ölçer."
+              }
+            ],
+            "text": "Sınıf Kesiti: Esasici sınıfta \"Adalet ve Demokrasi\" işlenirken öğretmen, hukuk ve anayasa tarihindeki temel kavramları ve kuralları sistemli biçimde anlatır, öğrencilere not tutturur ve bu temel bilgilerin eksiksiz kavranıp kavranmadığını testlerle ölçer.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "id": "lesson-1-1-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İlerlemecilik (Progressivism): Yaşayarak Öğrenilen Demokrasi"
+          }
+        ],
+        "text": "İlerlemecilik (Progressivism): Yaşayarak Öğrenilen Demokrasi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "John Dewey'nin öncülüğünde pragmatizmin eğitime uyarlanmasıyla doğan "
+          },
+          {
+            "type": "text",
+            "text": "İlerlemecilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", değişimi gerçeğin esası kabul ederek eğitimi hayata hazırlık değil, "
+          },
+          {
+            "type": "text",
+            "text": "hayatın ta kendisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve yaşantının sürekli yeniden inşası olarak görür. Öğrenci merkezli ve esnek program anlayışında öğretmen otorite değil rehber ve kolaylaştırıcıdır. Öğrencilerin ön bilgileri ve ilgileri doğrultusunda yaparak-yaşayarak öğrenme, problem çözme, iş birliği ve eleştirel düşünme süreçleri merkeze alınır."
+          }
+        ],
+        "text": "John Dewey'nin öncülüğünde pragmatizmin eğitime uyarlanmasıyla doğan İlerlemecilik, değişimi gerçeğin esası kabul ederek eğitimi hayata hazırlık değil, hayatın ta kendisi ve yaşantının sürekli yeniden inşası olarak görür. Öğrenci merkezli ve esnek program anlayışında öğretmen otorite değil rehber ve kolaylaştırıcıdır. Öğrencilerin ön bilgileri ve ilgileri doğrultusunda yaparak-yaşayarak öğrenme, problem çözme, iş birliği ve eleştirel düşünme süreçleri merkeze alınır."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınıf Kesiti:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İlerlemeci sınıfta \"Adalet ve Demokrasi\" işlenirken öğrenciler, öğretmenin rehberliğinde kendi sınıf kurallarını demokratik tartışma ve oylamayla bizzat oluşturur; günlük okul sorunlarına iş birliği içinde çözüm üretir."
+              }
+            ],
+            "text": "Sınıf Kesiti: İlerlemeci sınıfta \"Adalet ve Demokrasi\" işlenirken öğrenciler, öğretmenin rehberliğinde kendi sınıf kurallarını demokratik tartışma ve oylamayla bizzat oluşturur; günlük okul sorunlarına iş birliği içinde çözüm üretir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "id": "lesson-1-1-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yeniden Kurmacılık (Reconstructionism): Okuldan Topluma Reform"
+          }
+        ],
+        "text": "Yeniden Kurmacılık (Reconstructionism): Okuldan Topluma Reform"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Theodore Brameld, John Dewey ve Isaac Berkson gibi düşünürlerle anılan ve pragmatizm ile varoluşçuluktan beslenen "
+          },
+          {
+            "type": "text",
+            "text": "Yeniden Kurmacılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", ilerlemeciliğin devamı niteliğindedir ancak odak noktasını bireyden topluma kaydırır. Eğitimi açık seçik bir "
+          },
+          {
+            "type": "text",
+            "text": "sosyal reform aracı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", okulu ise davranış bilimlerinin bulgularına dayanarak toplumu sürekli yeniden inşa edecek ve gerçek demokrasiyi yerleştirecek geleceğe yönelik bir merkez olarak görür. Çağın yeniliklerine en açık akım olan Yeniden Kurmacılıkta öğretmen, değişimin ve reformun temsilcisi, araştırma yöneticisi ve proje başkanıdır."
+          }
+        ],
+        "text": "Theodore Brameld, John Dewey ve Isaac Berkson gibi düşünürlerle anılan ve pragmatizm ile varoluşçuluktan beslenen Yeniden Kurmacılık, ilerlemeciliğin devamı niteliğindedir ancak odak noktasını bireyden topluma kaydırır. Eğitimi açık seçik bir sosyal reform aracı, okulu ise davranış bilimlerinin bulgularına dayanarak toplumu sürekli yeniden inşa edecek ve gerçek demokrasiyi yerleştirecek geleceğe yönelik bir merkez olarak görür. Çağın yeniliklerine en açık akım olan Yeniden Kurmacılıkta öğretmen, değişimin ve reformun temsilcisi, araştırma yöneticisi ve proje başkanıdır."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınıf Kesiti:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Yeniden Kurmacı sınıfta \"Adalet ve Demokrasi\" işlenirken öğrenciler, öğretmenin proje liderliğinde yerel bölgedeki bir eğitim eşitsizliğini araştırır, saha verisi toplar ve belediyeye ya da kamuoyuna sunulmak üzere somut bir sosyal reform önerisi geliştirir."
+              }
+            ],
+            "text": "Sınıf Kesiti: Yeniden Kurmacı sınıfta \"Adalet ve Demokrasi\" işlenirken öğrenciler, öğretmenin proje liderliğinde yerel bölgedeki bir eğitim eşitsizliğini araştırır, saha verisi toplar ve belediyeye ya da kamuoyuna sunulmak üzere somut bir sosyal reform önerisi geliştirir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 4,
+        "id": "lesson-1-1-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Politeknik Eğitim (Polytechnic Education): Üretim ve Politik Bilinç"
+          }
+        ],
+        "text": "Politeknik Eğitim (Polytechnic Education): Üretim ve Politik Bilinç"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Karl Marx, Friedrich Engels ve Pavel Blonsky'nin görüşleri doğrultusunda diyalektik materyalizmin eğitime uygulanmasıyla ortaya çıkan "
+          },
+          {
+            "type": "text",
+            "text": "Politeknik Eğitim",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", zihinsel ve bedensel eğitimi, üretime dönük teknik eğitimi ve politik bilinç eğitimini birleştirir. Eğitim üretim için olduğundan fabrika, atölye ve tarla okulun doğal parçası sayılır. Ortak bilinç için ortaklaşa çalışıp üretmek, yurttaşlık ve karakter eğitimiyle sınıfsız toplum hedefine yönelmek temel ilkedir; gerektiğinde cezayı da içeren bir disiplin anlayışı benimsenir."
+          }
+        ],
+        "text": "Karl Marx, Friedrich Engels ve Pavel Blonsky'nin görüşleri doğrultusunda diyalektik materyalizmin eğitime uygulanmasıyla ortaya çıkan Politeknik Eğitim, zihinsel ve bedensel eğitimi, üretime dönük teknik eğitimi ve politik bilinç eğitimini birleştirir. Eğitim üretim için olduğundan fabrika, atölye ve tarla okulun doğal parçası sayılır. Ortak bilinç için ortaklaşa çalışıp üretmek, yurttaşlık ve karakter eğitimiyle sınıfsız toplum hedefine yönelmek temel ilkedir; gerektiğinde cezayı da içeren bir disiplin anlayışı benimsenir."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınıf Kesiti:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Politeknik sınıfta \"Adalet ve Demokrasi\" işlenirken öğretmen hem iyi bir ideolojist hem de bir usta olarak öğrencilerin okul yönetimine aktif katılımını ve sorumluluk almasını teşvik eder; öğrenciler adalet ve eşitliği üretim araçları ile emek ilişkileri bağlamında tartışırken, atölyedeki ortaklaşa üretim ve karar alma süreçleri içinde bizzat deneyimler."
+              }
+            ],
+            "text": "Sınıf Kesiti: Politeknik sınıfta \"Adalet ve Demokrasi\" işlenirken öğretmen hem iyi bir ideolojist hem de bir usta olarak öğrencilerin okul yönetimine aktif katılımını ve sorumluluk almasını teşvik eder; öğrenciler adalet ve eşitliği üretim araçları ile emek ilişkileri bağlamında tartışırken, atölyedeki ortaklaşa üretim ve karar alma süreçleri içinde bizzat deneyimler.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-15",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beş Akımın Bütüncül Karşılaştırması"
+          }
+        ],
+        "text": "Beş Akımın Bütüncül Karşılaştırması"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beş eğitim felsefesinin dayandığı temelleri, program yaklaşımlarını ve sınıf içi rollerini tek bakışta karşılaştırmak, kuramsal farklılıkları netleştirir."
+          }
+        ],
+        "text": "Beş eğitim felsefesinin dayandığı temelleri, program yaklaşımlarını ve sınıf içi rollerini tek bakışta karşılaştırmak, kuramsal farklılıkları netleştirir."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Akım"
+              }
+            ],
+            "text": "Akım"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Felsefi Temel & Temsilciler"
+              }
+            ],
+            "text": "Felsefi Temel & Temsilciler"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eğitimin Amacı"
+              }
+            ],
+            "text": "Eğitimin Amacı"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Program & Yöntem"
+              }
+            ],
+            "text": "Program & Yöntem"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğretmen & Öğrenci Rolü"
+              }
+            ],
+            "text": "Öğretmen & Öğrenci Rolü"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Daimicilik"
+                }
+              ],
+              "text": "Daimicilik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Klasik İdealizm ve Realizm"
+                }
+              ],
+              "text": "Klasik İdealizm ve Realizm"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Evrensel, değişmez doğruları akıl yoluyla öğretip sağlam karakterli seçkin bireyler yetiştirmek."
+                }
+              ],
+              "text": "Evrensel, değişmez doğruları akıl yoluyla öğretip sağlam karakterli seçkin bireyler yetiştirmek."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sabit program; beşeri bilimler, mantık, matematik ve büyük klasik eserler."
+                }
+              ],
+              "text": "Sabit program; beşeri bilimler, mantık, matematik ve büyük klasik eserler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen entelektüel otorite ve rol model; öğrenci akıl yürüten alıcı."
+                }
+              ],
+              "text": "Öğretmen entelektüel otorite ve rol model; öğrenci akıl yürüten alıcı."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Esasicilik"
+                }
+              ],
+              "text": "Esasicilik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İdealizm ve Realizm (Bagley, Bestor, Kandel)"
+                }
+              ],
+              "text": "İdealizm ve Realizm (Bagley, Bestor, Kandel)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zamanın süzgecinden geçmiş temel bilgi ve kültürel değerleri aktararak yetenekli bireyler yetiştirmek."
+                }
+              ],
+              "text": "Zamanın süzgecinden geçmiş temel bilgi ve kültürel değerleri aktararak yetenekli bireyler yetiştirmek."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Konu alanı merkezli; sunum, tekrar, ezber, sıkı çalışma, disiplin ve testler."
+                }
+              ],
+              "text": "Konu alanı merkezli; sunum, tekrar, ezber, sıkı çalışma, disiplin ve testler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen mutlak uzman ve otorite; öğrenci öğretmeni izleyen uygulayıcı."
+                }
+              ],
+              "text": "Öğretmen mutlak uzman ve otorite; öğrenci öğretmeni izleyen uygulayıcı."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İlerlemecilik"
+                }
+              ],
+              "text": "İlerlemecilik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Pragmatizm (John Dewey)"
+                }
+              ],
+              "text": "Pragmatizm (John Dewey)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hayatı ve yaşantıyı sürekli yeniden inşa etmek; demokratik, problem çözen bireyler yetiştirmek."
+                }
+              ],
+              "text": "Hayatı ve yaşantıyı sürekli yeniden inşa etmek; demokratik, problem çözen bireyler yetiştirmek."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenci merkezli esnek program; yaparak-yaşayarak öğrenme, problem çözme, iş birliği."
+                }
+              ],
+              "text": "Öğrenci merkezli esnek program; yaparak-yaşayarak öğrenme, problem çözme, iş birliği."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen rehber ve kolaylaştırıcı; öğrenci aktif katılımcı ve yapılandırıcı."
+                }
+              ],
+              "text": "Öğretmen rehber ve kolaylaştırıcı; öğrenci aktif katılımcı ve yapılandırıcı."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yeniden Kurmacılık"
+                }
+              ],
+              "text": "Yeniden Kurmacılık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Pragmatizm ve Varoluşçuluk (Brameld, Dewey, Berkson)"
+                }
+              ],
+              "text": "Pragmatizm ve Varoluşçuluk (Brameld, Dewey, Berkson)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sosyal reformla toplumu yeniden yapılandırmak ve gerçek demokrasiyi yerleştirmek."
+                }
+              ],
+              "text": "Sosyal reformla toplumu yeniden yapılandırmak ve gerçek demokrasiyi yerleştirmek."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Toplum ve gelecek merkezli; toplumsal sorunlar, reform projeleri ve aktif yöntemler."
+                }
+              ],
+              "text": "Toplum ve gelecek merkezli; toplumsal sorunlar, reform projeleri ve aktif yöntemler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen reform temsilcisi ve proje başkanı; öğrenci toplumsal değişim öznesi."
+                }
+              ],
+              "text": "Öğretmen reform temsilcisi ve proje başkanı; öğrenci toplumsal değişim öznesi."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Politeknik Eğitim"
+                }
+              ],
+              "text": "Politeknik Eğitim"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Diyalektik Materyalizm (Marx, Engels, Blonsky)"
+                }
+              ],
+              "text": "Diyalektik Materyalizm (Marx, Engels, Blonsky)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zihin, beden ve üretim becerilerini birleştirip politik bilinçle sınıfsız topluma yönelmek."
+                }
+              ],
+              "text": "Zihin, beden ve üretim becerilerini birleştirip politik bilinçle sınıfsız topluma yönelmek."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Üretime dönük teknik dersler + politik eğitim; atölye, fabrika ve tarla okulun parçasıdır."
+                }
+              ],
+              "text": "Üretime dönük teknik dersler + politik eğitim; atölye, fabrika ve tarla okulun parçasıdır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretmen ideolojist ve usta; öğrenci okul yönetimine ve ortak üretime katılan aktör."
+                }
+              ],
+              "text": "Öğretmen ideolojist ve usta; öğrenci okul yönetimine ve ortak üretime katılan aktör."
+            }
+          ]
+        ],
+        "rowCount": 5,
+        "colCount": 5
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-1-h-16",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kuramsal Hesaplaşma: Akımlara Yöneltilen Eleştiriler ve Sık Karıştırılan İkililer"
+          }
+        ],
+        "text": "Kuramsal Hesaplaşma: Akımlara Yöneltilen Eleştiriler ve Sık Karıştırılan İkililer"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim felsefesi akımları tarihsel olarak birbirine tepki biçiminde geliştiği için, her akımın güçlü savları kadar karşıtları tarafından yöneltilen yapısal eleştirileri de vardır. Bunun yanında, kavramsal ve felsefi düzeydeki yakınlıklar uygulamada ve sınav bağlamında sıkça karıştırılan ikililer doğurur."
+          }
+        ],
+        "text": "Eğitim felsefesi akımları tarihsel olarak birbirine tepki biçiminde geliştiği için, her akımın güçlü savları kadar karşıtları tarafından yöneltilen yapısal eleştirileri de vardır. Bunun yanında, kavramsal ve felsefi düzeydeki yakınlıklar uygulamada ve sınav bağlamında sıkça karıştırılan ikililer doğurur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-17",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Akımların Birbirine Yönelttiği Eleştiriler"
+          }
+        ],
+        "text": "Akımların Birbirine Yönelttiği Eleştiriler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Her eğitim felsefesi, kendi önceliğini mutlaklaştırdığı ölçüde başka bir eğitim değerini zayıflatma riski taşır:"
+          }
+        ],
+        "text": "Her eğitim felsefesi, kendi önceliğini mutlaklaştırdığı ölçüde başka bir eğitim değerini zayıflatma riski taşır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Daimicilik",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", tüm insanlara aynı evrensel hakikatleri sunma iddiasında olsa da uygulamada elitist ve seçkinci bir yapıya bürünmesi, bireysel farklılıkları ve toplumsal değişimi ihmal etmesi, ayrıca günlük yaşamla bağının zayıf kalması nedeniyle eleştirilir."
+              }
+            ],
+            "text": "Daimicilik, tüm insanlara aynı evrensel hakikatleri sunma iddiasında olsa da uygulamada elitist ve seçkinci bir yapıya bürünmesi, bireysel farklılıkları ve toplumsal değişimi ihmal etmesi, ayrıca günlük yaşamla bağının zayıf kalması nedeniyle eleştirilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Esasicilik",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", temel bilgileri ve zihinsel disiplini güvence altına almaya çalışırken öğrencinin ilgisini, ihtiyaçlarını ve yaratıcılığını geri plana itmesi, aşırı öğretmen otoritesiyle ezberciliğe ve katı bir sınıf iklimine yol açma riski taşıması bakımından eleştirilir."
+              }
+            ],
+            "text": "Esasicilik, temel bilgileri ve zihinsel disiplini güvence altına almaya çalışırken öğrencinin ilgisini, ihtiyaçlarını ve yaratıcılığını geri plana itmesi, aşırı öğretmen otoritesiyle ezberciliğe ve katı bir sınıf iklimine yol açma riski taşıması bakımından eleştirilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlerlemecilik",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", geleneksel akımlara tepki olarak doğmuş olsa da \"aşırı serbestlik\" eleştirisiyle karşılaşır; öğrenci merkezlilik vurgusunun dengelenememesi durumunda temel konu disiplininin ve sistematik bilgi bütünlüğünün zayıflayabileceği, kalabalık sınıflarda uygulanmasının güç olduğu ve dezavantajlı öğrencilerin güçlü akademik bilgiye erişiminde eşitsizlik yaratabileceği tartışılır."
+              }
+            ],
+            "text": "İlerlemecilik, geleneksel akımlara tepki olarak doğmuş olsa da \"aşırı serbestlik\" eleştirisiyle karşılaşır; öğrenci merkezlilik vurgusunun dengelenememesi durumunda temel konu disiplininin ve sistematik bilgi bütünlüğünün zayıflayabileceği, kalabalık sınıflarda uygulanmasının güç olduğu ve dezavantajlı öğrencilerin güçlü akademik bilgiye erişiminde eşitsizlik yaratabileceği tartışılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yeniden Kurmacılık",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", okula toplumu baştan aşağı dönüştürme gibi aşırı bir yük bindirmesi ve öğretmen eliyle yürütülecek reform projelerinin ideolojik yönlendirme ya da endoktrinasyon tartışmalarına açık olması nedeniyle sorgulanır."
+              }
+            ],
+            "text": "Yeniden Kurmacılık, okula toplumu baştan aşağı dönüştürme gibi aşırı bir yük bindirmesi ve öğretmen eliyle yürütülecek reform projelerinin ideolojik yönlendirme ya da endoktrinasyon tartışmalarına açık olması nedeniyle sorgulanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Politeknik Eğitim",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", eğitimi yoğun biçimde ideoloji ve üretim eksenine bağlaması ve gerektiğinde cezayı da içeren disiplin anlayışıyla bireysel özgürlük alanını daraltabilmesi açısından eleştiriye açıktır."
+              }
+            ],
+            "text": "Politeknik Eğitim, eğitimi yoğun biçimde ideoloji ve üretim eksenine bağlaması ve gerektiğinde cezayı da içeren disiplin anlayışıyla bireysel özgürlük alanını daraltabilmesi açısından eleştiriye açıktır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-1-1-h-18",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sık Karıştırılan İkililer ve Ayırt Edici Ölçütler"
+          }
+        ],
+        "text": "Sık Karıştırılan İkililer ve Ayırt Edici Ölçütler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kavramların ve akımların yüzeysel benzerlikleri çoğu zaman yanlış eşleştirmelere yol açar. Dört temel ikiliyi birbirinden ayıran kesin ölçütler şunlardır:"
+          }
+        ],
+        "text": "Kavramların ve akımların yüzeysel benzerlikleri çoğu zaman yanlış eşleştirmelere yol açar. Dört temel ikiliyi birbirinden ayıran kesin ölçütler şunlardır:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Daimicilik ve Esasicilik:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Her ikisi de idealizm ve realizmden beslenir, öğretmen ve konu merkezlidir, öğrenciyi pasif alıcı konumunda görür ve zihinsel kapasiteyi geliştirmeyi önemser. Ancak "
+              },
+              {
+                "type": "text",
+                "text": "Daimicilik",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " değişmeyen evrensel hakikatlere, akıl eğitimine ve "
+              },
+              {
+                "type": "text",
+                "text": "büyük klasik eserlere",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " dayanarak sağlam karakterli seçkin bireyler yetiştirmeye odaklanırken; "
+              },
+              {
+                "type": "text",
+                "text": "Esasicilik",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " doğrudan bir felsefi sistemden ziyade bir eğitim hareketi olarak zihni "
+              },
+              {
+                "type": "text",
+                "text": "tabula rasa",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " kabul eder, pozitif bilimler ve zamanın süzgecinden geçmiş "
+              },
+              {
+                "type": "text",
+                "text": "temel derslerin",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " (okuma-yazma, matematik, fen, tarih) sıkı çalışma, tekrar ve ezber yoluyla özümsenmesini hedefler."
+              }
+            ],
+            "text": "Daimicilik ve Esasicilik: Her ikisi de idealizm ve realizmden beslenir, öğretmen ve konu merkezlidir, öğrenciyi pasif alıcı konumunda görür ve zihinsel kapasiteyi geliştirmeyi önemser. Ancak Daimicilik değişmeyen evrensel hakikatlere, akıl eğitimine ve büyük klasik eserlere dayanarak sağlam karakterli seçkin bireyler yetiştirmeye odaklanırken; Esasicilik doğrudan bir felsefi sistemden ziyade bir eğitim hareketi olarak zihni tabula rasa kabul eder, pozitif bilimler ve zamanın süzgecinden geçmiş temel derslerin (okuma-yazma, matematik, fen, tarih) sıkı çalışma, tekrar ve ezber yoluyla özümsenmesini hedefler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlerlemecilik ve Yeniden Kurmacılık:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Her ikisi de pragmatizme, demokratik sınıf ortamına, problem çözmeye ve aktif öğrenci katılımına dayanır. Aralarındaki temel fark odak noktasıdır: "
+              },
+              {
+                "type": "text",
+                "text": "İlerlemecilik",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "birey ve öğrenen merkezlidir",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ", bireyin kendi yaşantıları yoluyla sürekli gelişmesini amaçlar; "
+              },
+              {
+                "type": "text",
+                "text": "Yeniden Kurmacılık",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " ise ilerlemeciliğin tüm yöntemlerini devralmakla birlikte "
+              },
+              {
+                "type": "text",
+                "text": "toplum ve gelecek merkezlidir",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve okulu doğrudan toplumsal reformun motoru olarak konumlandırır."
+              }
+            ],
+            "text": "İlerlemecilik ve Yeniden Kurmacılık: Her ikisi de pragmatizme, demokratik sınıf ortamına, problem çözmeye ve aktif öğrenci katılımına dayanır. Aralarındaki temel fark odak noktasıdır: İlerlemecilik birey ve öğrenen merkezlidir, bireyin kendi yaşantıları yoluyla sürekli gelişmesini amaçlar; Yeniden Kurmacılık ise ilerlemeciliğin tüm yöntemlerini devralmakla birlikte toplum ve gelecek merkezlidir ve okulu doğrudan toplumsal reformun motoru olarak konumlandırır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örgün Eğitim ve Yaygın Eğitim:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İkisi de planlı ve programlı ("
+              },
+              {
+                "type": "text",
+                "text": "formal",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") eğitimdir. Buna karşılık örgün eğitim belirli yaş gruplarına yönelik, önkoşullu basamaklardan oluşan ve "
+              },
+              {
+                "type": "text",
+                "text": "diploma",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " odaklı bir süreçken; yaygın eğitim her yaş grubuna açık, esnek, ihtiyaç temelli ve "
+              },
+              {
+                "type": "text",
+                "text": "sertifika",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " odaklıdır."
+              }
+            ],
+            "text": "Örgün Eğitim ve Yaygın Eğitim: İkisi de planlı ve programlı (formal) eğitimdir. Buna karşılık örgün eğitim belirli yaş gruplarına yönelik, önkoşullu basamaklardan oluşan ve diploma odaklı bir süreçken; yaygın eğitim her yaş grubuna açık, esnek, ihtiyaç temelli ve sertifika odaklıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yaşanılmış Yaşantı – Kazanılmış Yaşantı ile Eğitim – Öğretim:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrencinin okulda ve çevrede maruz kaldığı tüm etkileşimler "
+              },
+              {
+                "type": "text",
+                "text": "yaşanılmış yaşantı",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "yı oluştururken, yalnızca kalıcı izli davranış değişikliği doğuran bölümü "
+              },
+              {
+                "type": "text",
+                "text": "kazanılmış yaşantı",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " sayılır. Benzer şekilde "
+              },
+              {
+                "type": "text",
+                "text": "eğitim",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", hem kasıtlı hem gelişigüzel kültürlemeyi kapsayan şemsiye kavramken; "
+              },
+              {
+                "type": "text",
+                "text": "öğretim",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " bunun yalnızca kurumsal, planlı ve programlı boyutunu ifade eder."
+              }
+            ],
+            "text": "Yaşanılmış Yaşantı – Kazanılmış Yaşantı ile Eğitim – Öğretim: Öğrencinin okulda ve çevrede maruz kaldığı tüm etkileşimler yaşanılmış yaşantıyı oluştururken, yalnızca kalıcı izli davranış değişikliği doğuran bölümü kazanılmış yaşantı sayılır. Benzer şekilde eğitim, hem kasıtlı hem gelişigüzel kültürlemeyi kapsayan şemsiye kavramken; öğretim bunun yalnızca kurumsal, planlı ve programlı boyutunu ifade eder.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu felsefi ayrımlar ve kavramsal sınırlar yalnızca kuramsal tartışmalar olarak kalmaz; bir eğitim sisteminin program tasarımından ölçme araçlarına ve ulusal eğitim politikalarına kadar tüm kurumsal yapısını doğrudan biçimlendirir."
+          }
+        ],
+        "text": "Bu felsefi ayrımlar ve kavramsal sınırlar yalnızca kuramsal tartışmalar olarak kalmaz; bir eğitim sisteminin program tasarımından ölçme araçlarına ve ulusal eğitim politikalarına kadar tüm kurumsal yapısını doğrudan biçimlendirir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-1-h-19",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kuramdan Sisteme: Program, Öğretim, Ölçme ve Türkiye Bağlamı"
+          }
+        ],
+        "text": "Kuramdan Sisteme: Program, Öğretim, Ölçme ve Türkiye Bağlamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim felsefesi, eğitim bilimlerinin tüm alt disiplinlerini birbirine bağlayan ana omurgadır. Bir eğitim sisteminde seçilen felsefi paradigma, program geliştirmeden ölçme-değerlendirmeye, sınıf yönetiminden rehberliğe kadar tüm kararların tutarlı zeminini belirler."
+          }
+        ],
+        "text": "Eğitim felsefesi, eğitim bilimlerinin tüm alt disiplinlerini birbirine bağlayan ana omurgadır. Bir eğitim sisteminde seçilen felsefi paradigma, program geliştirmeden ölçme-değerlendirmeye, sınıf yönetiminden rehberliğe kadar tüm kararların tutarlı zeminini belirler."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program geliştirme alanında felsefe, hedeflerin belirlenmesinde en kritik "
+          },
+          {
+            "type": "text",
+            "text": "hedef süzgeci",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " işlevini görür. Daimicilik ve Esasicilik konu merkezli ve sabit program tasarımlarını üretirken; İlerlemecilik öğrenen merkezli ve esnek tasarımlara, Yeniden Kurmacılık ise toplumsal sorun ve gelecek merkezli tasarımlara zemin hazırlar. Bu tercih doğrudan öğretim stratejilerine, ölçme anlayışına ve rehberlik hizmetlerine yansır: Geleneksel anlayışta öğretmen merkezli sunuş, tekrar, ezber, standart testler, tek tip eğitim ve sorunlu öğrencilere öncelik veren kriz yönelimli rehberlik öne çıkarken; çağdaş anlayışta araştırma-inceleme, proje tabanlı öğrenme, süreç/performans değerlendirme, bireysel farklılıkların önemsenmesi ve öğretim ile yönetim hizmetlerine eklenen "
+          },
+          {
+            "type": "text",
+            "text": "Öğrenci Kişilik Hizmetleri (Ö.K.H.)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kapsamındaki önleyici ve gelişimsel rehberlik aracılığıyla bireyin kendini gerçekleştirmesi hedeflenir."
+          }
+        ],
+        "text": "Program geliştirme alanında felsefe, hedeflerin belirlenmesinde en kritik hedef süzgeci işlevini görür. Daimicilik ve Esasicilik konu merkezli ve sabit program tasarımlarını üretirken; İlerlemecilik öğrenen merkezli ve esnek tasarımlara, Yeniden Kurmacılık ise toplumsal sorun ve gelecek merkezli tasarımlara zemin hazırlar. Bu tercih doğrudan öğretim stratejilerine, ölçme anlayışına ve rehberlik hizmetlerine yansır: Geleneksel anlayışta öğretmen merkezli sunuş, tekrar, ezber, standart testler, tek tip eğitim ve sorunlu öğrencilere öncelik veren kriz yönelimli rehberlik öne çıkarken; çağdaş anlayışta araştırma-inceleme, proje tabanlı öğrenme, süreç/performans değerlendirme, bireysel farklılıkların önemsenmesi ve öğretim ile yönetim hizmetlerine eklenen Öğrenci Kişilik Hizmetleri (Ö.K.H.) kapsamındaki önleyici ve gelişimsel rehberlik aracılığıyla bireyin kendini gerçekleştirmesi hedeflenir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Türkiye'nin eğitim tarihinde de bu felsefi gerilimlerin somut izleri görülür. 1980 sonrası neoliberal politikalar döneminde karakter, din, tarih ve sanat eğitimleri ile öğretmen ve konu merkezli geleneksel vurgular İdealizm, Realizm ve Esasicilik izleri taşırken; "
+          },
+          {
+            "type": "text",
+            "text": "2005 Programı ve sonrası",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " öğrenci merkezli öğrenme, yapılandırmacılık, aktif öğrenme, problem çözme ve eleştirel düşünme ilkeleriyle doğrudan "
+          },
+          {
+            "type": "text",
+            "text": "İlerlemecilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " felsefesine yaslanmıştır. Cumhuriyet döneminin özgün "
+          },
+          {
+            "type": "text",
+            "text": "Köy Enstitüleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " deneyimi ise \"yaparak-yaşayarak öğrenme\" ve üretimle bütünleşik okul yapısıyla hem İlerlemeci hem de yer yer Politeknik/topluluk okulu özelliklerini barındıran dikkat çekici bir sentez olarak öne çıkar. Sonuç olarak, \"Neden ve nasıl bir insan yetiştirmeliyiz?\" sorusuna verilen her yanıt, yalnızca sınıf içindeki bir dersi değil, bir toplumun kurumsal eğitim mimarisini baştan sona yeniden kurar."
+          }
+        ],
+        "text": "Türkiye'nin eğitim tarihinde de bu felsefi gerilimlerin somut izleri görülür. 1980 sonrası neoliberal politikalar döneminde karakter, din, tarih ve sanat eğitimleri ile öğretmen ve konu merkezli geleneksel vurgular İdealizm, Realizm ve Esasicilik izleri taşırken; 2005 Programı ve sonrası öğrenci merkezli öğrenme, yapılandırmacılık, aktif öğrenme, problem çözme ve eleştirel düşünme ilkeleriyle doğrudan İlerlemecilik felsefesine yaslanmıştır. Cumhuriyet döneminin özgün Köy Enstitüleri deneyimi ise \"yaparak-yaşayarak öğrenme\" ve üretimle bütünleşik okul yapısıyla hem İlerlemeci hem de yer yer Politeknik/topluluk okulu özelliklerini barındıran dikkat çekici bir sentez olarak öne çıkar. Sonuç olarak, \"Neden ve nasıl bir insan yetiştirmeliyiz?\" sorusuna verilen her yanıt, yalnızca sınıf içindeki bir dersi değil, bir toplumun kurumsal eğitim mimarisini baştan sona yeniden kurar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-1-1-h-r2-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eğitim vs. Öğretim: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Eğitim kasıtlı ve gelişigüzel kültürlemenin tümünü kapsayan şemsiye kavramdır; öğretim ise yalnızca okul/kurum içi planlı ve programlı boyutudur. "
+              },
+              {
+                "type": "text",
+                "text": "İpucu: ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "“Evde büyüklerinden görerek öğrenme” eğitimdir, öğretim değildir."
+              }
+            ],
+            "text": "Eğitim vs. Öğretim: Eğitim kasıtlı ve gelişigüzel kültürlemenin tümünü kapsayan şemsiye kavramdır; öğretim ise yalnızca okul/kurum içi planlı ve programlı boyutudur. İpucu: “Evde büyüklerinden görerek öğrenme” eğitimdir, öğretim değildir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yaşanılmış vs. Kazanılmış Yaşantı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Etkileşimin tamamı yaşanılmış yaşantıdır; yalnızca kalıcı izli davranış değişikliği yaratan bölümü kazanılmış yaşantıdır. "
+              },
+              {
+                "type": "text",
+                "text": "İpucu: ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "Sınavda kalıcılık/davranış değişikliği vurgusu varsa kazanılmış yaşantıyı seçin."
+              }
+            ],
+            "text": "Yaşanılmış vs. Kazanılmış Yaşantı: Etkileşimin tamamı yaşanılmış yaşantıdır; yalnızca kalıcı izli davranış değişikliği yaratan bölümü kazanılmış yaşantıdır. İpucu: Sınavda kalıcılık/davranış değişikliği vurgusu varsa kazanılmış yaşantıyı seçin.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örgün vs. Yaygın Eğitim: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İkisi de formal (planlı) eğitimdir. Örgün yaşa/önkoşula bağlı ve diploma odaklıdır; yaygın her yaşa açık, esnek ve sertifika odaklıdır. "
+              },
+              {
+                "type": "text",
+                "text": "İpucu: ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "Halk Eğitim kursu → yaygın; lise/üniversite → örgün."
+              }
+            ],
+            "text": "Örgün vs. Yaygın Eğitim: İkisi de formal (planlı) eğitimdir. Örgün yaşa/önkoşula bağlı ve diploma odaklıdır; yaygın her yaşa açık, esnek ve sertifika odaklıdır. İpucu: Halk Eğitim kursu → yaygın; lise/üniversite → örgün.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Daimicilik vs. Esasicilik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İkisi de öğretmen ve konu merkezlidir. Daimicilik değişmez evrensel hakikat, akıl ve klasik eser vurgular; Esasicilik temel dersler (okuma-yazma, matematik, fen), sıkı disiplin ve ezber/test odaklıdır."
+              }
+            ],
+            "text": "Daimicilik vs. Esasicilik: İkisi de öğretmen ve konu merkezlidir. Daimicilik değişmez evrensel hakikat, akıl ve klasik eser vurgular; Esasicilik temel dersler (okuma-yazma, matematik, fen), sıkı disiplin ve ezber/test odaklıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlerlemecilik vs. Yeniden Kurmacılık: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İkisi de pragmatizm ve aktif katılıma dayanır. İlerlemecilik birey ve yaşantı merkezlidir; Yeniden Kurmacılık ise okulu toplumsal reform ve gelecek inşasının motoru yapar (Brameld, Berkson)."
+              }
+            ],
+            "text": "İlerlemecilik vs. Yeniden Kurmacılık: İkisi de pragmatizm ve aktif katılıma dayanır. İlerlemecilik birey ve yaşantı merkezlidir; Yeniden Kurmacılık ise okulu toplumsal reform ve gelecek inşasının motoru yapar (Brameld, Berkson).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Educare vs. Educere: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Educare dışsal standartlarla biçimlendirme, educere ise bireyin içsel potansiyelini özgürce özneleştirerek açığa çıkarma sürecidir; zoraki kültürleme (propaganda) eğitim sayılmaz."
+              }
+            ],
+            "text": "Educare vs. Educere: Educare dışsal standartlarla biçimlendirme, educere ise bireyin içsel potansiyelini özgürce özneleştirerek açığa çıkarma sürecidir; zoraki kültürleme (propaganda) eğitim sayılmaz.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

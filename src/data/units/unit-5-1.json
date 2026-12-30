@@ -1,0 +1,4393 @@
+{
+  "id": "5.1",
+  "slug": "5-1",
+  "domainId": "5",
+  "sourceFile": "[MODÜL-5.1] Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20_21).docx",
+  "fullTitle": "Ünite 5.1: Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 5.1: Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)"
+    }
+  ],
+  "title": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+  "shortTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik",
+  "coreQuestion": "\"Bir ölçme aracının bilimsel niteliği nasıl kanıtlanır?\"",
+  "matrixTheorists": "Sınıflama, Sıralama, Eşit Aralıklı, Oranlı; Test-tekrar test, Paralel formlar, İki yarı, KR-20 / KR-21; Kapsam, Ölçüt, Yapı, Görünüş geçerliği",
+  "matrixCriticalConcepts": "Doğrudan/dolaylı/türetilmiş; sabit & sistematik hata (geçerliği bozar) vs. tesadüfi hata (güvenirliği bozar); KR-21 ≤ KR-20; güvenirlik geçerlik için gerekli ama yetersiz.",
+  "summaryExcerpt": "Bu ünite, eğitimde yapılan ölçme işlemlerinin bilimsel ve psikometrik temellerini kurar. Özelliklerin nasıl sayısallaştırıldığını (ölçme ve ölçek türleri), ölçme sonuçlarına karışan hata türlerini (sabit, sistematik, tesadüfi) ve iyi bir ölçme aracının taşıması gereken temel…",
+  "wordCount": 1077,
+  "readingMinutes": 6,
+  "tableCount": 3,
+  "mathCount": 2,
+  "glossaryCount": 12,
+  "distinctionCount": 4,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "3.2",
+    "4.2",
+    "4.3",
+    "6.1",
+    "8.3"
+  ],
+  "sections": [
+    {
+      "id": "5-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, eğitimde yapılan ölçme işlemlerinin bilimsel ve psikometrik temellerini kurar. Özelliklerin nasıl sayısallaştırıldığını ("
+            },
+            {
+              "type": "text",
+              "text": "ölçme ve ölçek türleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "), ölçme sonuçlarına karışan "
+            },
+            {
+              "type": "text",
+              "text": "hata türlerini",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (sabit, sistematik, tesadüfi) ve iyi bir ölçme aracının taşıması gereken temel nitelikleri ("
+            },
+            {
+              "type": "text",
+              "text": "geçerlik, güvenirlik ve kullanışlılık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ") inceler. Özellikle "
+            },
+            {
+              "type": "text",
+              "text": "KR-20 / KR-21",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", test-tekrar test, paralel formlar ve iki yarıya bölme yöntemleriyle güvenirlik kestirimini ve geçerlik–güvenirlik ilişkisini sistematik olarak ortaya koyar."
+            }
+          ],
+          "text": "Bu ünite, eğitimde yapılan ölçme işlemlerinin bilimsel ve psikometrik temellerini kurar. Özelliklerin nasıl sayısallaştırıldığını (ölçme ve ölçek türleri), ölçme sonuçlarına karışan hata türlerini (sabit, sistematik, tesadüfi) ve iyi bir ölçme aracının taşıması gereken temel nitelikleri (geçerlik, güvenirlik ve kullanışlılık) inceler. Özellikle KR-20 / KR-21, test-tekrar test, paralel formlar ve iki yarıya bölme yöntemleriyle güvenirlik kestirimini ve geçerlik–güvenirlik ilişkisini sistematik olarak ortaya koyar."
+        }
+      ]
+    },
+    {
+      "id": "5-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Measurement",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir özelliğin veya niteliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesidir."
+            }
+          ],
+          "text": "Ölçme (Measurement): Bir özelliğin veya niteliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Doğrudan (Temel) Ölçme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Direct Measurement",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ölçülmek istenen özelliğin kendisinin doğrudan, aynı türden bir birimle gözlenmesi ve sayısallaştırılmasıdır (örn. boy, kütle, öğrenci sayısı)."
+            }
+          ],
+          "text": "Doğrudan (Temel) Ölçme (Direct Measurement): Ölçülmek istenen özelliğin kendisinin doğrudan, aynı türden bir birimle gözlenmesi ve sayısallaştırılmasıdır (örn. boy, kütle, öğrenci sayısı)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dolaylı (Göstergeyle) Ölçme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Indirect Measurement",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim ve psikolojideki çoğu soyut özelliğin (zekâ, başarı, tutum, kaygı) doğrudan gözlenemediği için onunla ilişkili göstergeler/test maddeleri aracılığıyla ölçülmesidir."
+            }
+          ],
+          "text": "Dolaylı (Göstergeyle) Ölçme (Indirect Measurement): Eğitim ve psikolojideki çoğu soyut özelliğin (zekâ, başarı, tutum, kaygı) doğrudan gözlenemediği için onunla ilişkili göstergeler/test maddeleri aracılığıyla ölçülmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Türetilmiş Ölçme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Derived Measurement",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İki veya daha fazla ölçme sonucunun matematiksel bir formülle ilişkilendirilerek yeni bir değer elde edilmesidir (örn. hız, yoğunluk, başarı yüzdesi)."
+            }
+          ],
+          "text": "Türetilmiş Ölçme (Derived Measurement): İki veya daha fazla ölçme sonucunun matematiksel bir formülle ilişkilendirilerek yeni bir değer elde edilmesidir (örn. hız, yoğunluk, başarı yüzdesi)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçek (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Scale",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ölçme sonuçlarına uygulanan matematiksel ve istatistiksel işlemleri belirleyen sayı/sembol sistemidir ("
+            },
+            {
+              "type": "text",
+              "text": "Sınıflama, Sıralama, Eşit Aralıklı, Oranlı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Ölçek (Scale): Ölçme sonuçlarına uygulanan matematiksel ve istatistiksel işlemleri belirleyen sayı/sembol sistemidir (Sınıflama, Sıralama, Eşit Aralıklı, Oranlı)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sabit Hata (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Constant Error",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (örn. her öğrencinin sınav puanına +5 puan eklenmesi)."
+            }
+          ],
+          "text": "Sabit Hata (Constant Error): Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (örn. her öğrencinin sınav puanına +5 puan eklenmesi)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sistematik Hata (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Systematic Error",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ölçülen büyüklüğe, ölçme koşullarına veya ölçmeci yanlılığına bağlı olarak değişen miktarda karışan hatadır (örn. yazısı güzel olana veya belirli bir cinsiyete ek puan verilmesi)."
+            }
+          ],
+          "text": "Sistematik Hata (Systematic Error): Ölçülen büyüklüğe, ölçme koşullarına veya ölçmeci yanlılığına bağlı olarak değişen miktarda karışan hatadır (örn. yazısı güzel olana veya belirli bir cinsiyete ek puan verilmesi)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tesadüfi (Rastgele) Hata (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Random Error",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kaynağı, yönü ve miktarı önceden kestirilemeyen, şans eseri oluşan hatadır; doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "güvenirliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " düşürür."
+            }
+          ],
+          "text": "Tesadüfi (Rastgele) Hata (Random Error): Kaynağı, yönü ve miktarı önceden kestirilemeyen, şans eseri oluşan hatadır; doğrudan güvenirliği düşürür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Güvenirlik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Reliability",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir ölçme aracının ölçmek istediği özelliği tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı bir biçimde ölçme derecesidir."
+            }
+          ],
+          "text": "Güvenirlik (Reliability): Bir ölçme aracının ölçmek istediği özelliği tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı bir biçimde ölçme derecesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Duyarlılık ve Tutarlılık (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sensitivity & Consistency",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Duyarlılık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", daha az hatalı ve gerçeğe daha yakın ölçüm yapabilme; "
+            },
+            {
+              "type": "text",
+              "text": "tutarlılık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", aynı grubun farklı zamanlarda ölçülmesiyle elde edilen sonuçların birbirini tutmasıdır."
+            }
+          ],
+          "text": "Duyarlılık ve Tutarlılık (Sensitivity & Consistency): Duyarlılık, daha az hatalı ve gerçeğe daha yakın ölçüm yapabilme; tutarlılık, aynı grubun farklı zamanlarda ölçülmesiyle elde edilen sonuçların birbirini tutmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Geçerlik (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Validity",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir ölçme aracının ölçmeyi amaçladığı özelliği, başka hiçbir özellikle karıştırmadan ve amacına hizmet edecek şekilde doğru ölçme derecesidir."
+            }
+          ],
+          "text": "Geçerlik (Validity): Bir ölçme aracının ölçmeyi amaçladığı özelliği, başka hiçbir özellikle karıştırmadan ve amacına hizmet edecek şekilde doğru ölçme derecesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanışlılık (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Usability",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir ölçme aracının kolay geliştirilmesi, kolay uygulanıp puanlanması, zaman ve maliyet açısından ekonomik olmasıdır."
+            }
+          ],
+          "text": "Kullanışlılık (Usability): Bir ölçme aracının kolay geliştirilmesi, kolay uygulanıp puanlanması, zaman ve maliyet açısından ekonomik olmasıdır."
+        }
+      ]
+    },
+    {
+      "id": "5-1-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar, Ölçekler ve Yöntemler Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar, Ölçekler ve Yöntemler Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Ölçek Türleri ve İzin Verilen İstatistiksel İşlemler",
+              "bold": true
+            }
+          ],
+          "text": "A. Ölçek Türleri ve İzin Verilen İstatistiksel İşlemler"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ölçek Türü",
+                  "bold": true
+                }
+              ],
+              "text": "Ölçek Türü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Özelliği / Sıfır Noktası",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Özelliği / Sıfır Noktası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Örnekler",
+                  "bold": true
+                }
+              ],
+              "text": "Örnekler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kullanılabilen İstatistiksel Teknikler",
+                  "bold": true
+                }
+              ],
+              "text": "Kullanılabilen İstatistiksel Teknikler"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınıflama (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Nominal",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Sınıflama (Nominal)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En basit düzeydir; kategori, tip veya denklik belirler. Sıfır noktası yoktur."
+                  }
+                ],
+                "text": "En basit düzeydir; kategori, tip veya denklik belirler. Sıfır noktası yoktur."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Cinsiyet, din, meslek grupları, il kodları, forma numaraları"
+                  }
+                ],
+                "text": "Cinsiyet, din, meslek grupları, il kodları, forma numaraları"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Frekans sayısı, tepe değer ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "mod",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")"
+                  }
+                ],
+                "text": "Frekans sayısı, tepe değer (mod)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıralama (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Ordinal",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Sıralama (Ordinal)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Nesneleri azdan çoğa/çoktan aza sıralar; ancak aradaki "
+                  },
+                  {
+                    "type": "text",
+                    "text": "farkın miktarı bilinmez",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "Nesneleri azdan çoğa/çoktan aza sıralar; ancak aradaki farkın miktarı bilinmez."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başarı sırası, boy sırası"
+                  }
+                ],
+                "text": "Başarı sırası, boy sırası"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ortanca ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "medyan",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "), yüzdelik, sıra farkları korelasyonu"
+                  }
+                ],
+                "text": "Ortanca (medyan), yüzdelik, sıra farkları korelasyonu"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eşit Aralıklı (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Interval",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Eşit Aralıklı (Interval)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Birimler arası mesafe eşittir; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "göreceli (yapay) sıfır",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " noktası vardır (yokluk anlamına gelmez)."
+                  }
+                ],
+                "text": "Birimler arası mesafe eşittir; göreceli (yapay) sıfır noktası vardır (yokluk anlamına gelmez)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Termometre (°C), takvim, başarı testlerindeki standart puanlar"
+                  }
+                ],
+                "text": "Termometre (°C), takvim, başarı testlerindeki standart puanlar"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aritmetik ortalama, standart sapma, Pearson-momentler korelasyonu"
+                  }
+                ],
+                "text": "Aritmetik ortalama, standart sapma, Pearson-momentler korelasyonu"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Oranlı (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Ratio",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Oranlı (Ratio)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En gelişmiş düzeydir; "
+                  },
+                  {
+                    "type": "text",
+                    "text": "gerçek (mutlak) sıfır",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " noktası vardır ve oranların eşitliği belirlenebilir."
+                  }
+                ],
+                "text": "En gelişmiş düzeydir; gerçek (mutlak) sıfır noktası vardır ve oranların eşitliği belirlenebilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Metre, kilogram, güç ölçüleri, zaman ölçüleri"
+                  }
+                ],
+                "text": "Metre, kilogram, güç ölçüleri, zaman ölçüleri"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Her türlü matematiksel işlem (toplama, çıkarma, çarpma, bölme, oranlama)"
+                  }
+                ],
+                "text": "Her türlü matematiksel işlem (toplama, çıkarma, çarpma, bölme, oranlama)"
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Güvenirlik Kestirme Yöntemleri ve Katsayı Türleri",
+              "bold": true
+            }
+          ],
+          "text": "B. Güvenirlik Kestirme Yöntemleri ve Katsayı Türleri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yöntem",
+                  "bold": true
+                }
+              ],
+              "text": "Yöntem"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulama Biçimi",
+                  "bold": true
+                }
+              ],
+              "text": "Uygulama Biçimi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Verdiği Katsayı / Anlam",
+                  "bold": true
+                }
+              ],
+              "text": "Verdiği Katsayı / Anlam"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test–Tekrar Test",
+                    "bold": true
+                  }
+                ],
+                "text": "Test–Tekrar Test"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aynı test formunun aynı gruba aralıklı iki farklı zamanda uygulanması ve korelasyonunun hesaplanması."
+                  }
+                ],
+                "text": "Aynı test formunun aynı gruba aralıklı iki farklı zamanda uygulanması ve korelasyonunun hesaplanması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İstikrarlılık (Kararlılık) Katsayısı",
+                    "bold": true
+                  }
+                ],
+                "text": "İstikrarlılık (Kararlılık) Katsayısı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Paralel (Eşdeğer) Testler",
+                    "bold": true
+                  }
+                ],
+                "text": "Paralel (Eşdeğer) Testler"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İki eşdeğer formun aynı gruba aynı anda veya belirli aralıkla uygulanıp korelasyonun alınması."
+                  }
+                ],
+                "text": "İki eşdeğer formun aynı gruba aynı anda veya belirli aralıkla uygulanıp korelasyonun alınması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eşdeğerlik Katsayısı",
+                    "bold": true
+                  }
+                ],
+                "text": "Eşdeğerlik Katsayısı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İki Yarıya Bölme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Split-Half",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "İki Yarıya Bölme (Split-Half)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bir testin aynı anda uygulanıp iki eşdeğer yarıya bölünmesi ve iki yarı puanları arasındaki korelasyonun hesaplanması."
+                  }
+                ],
+                "text": "Bir testin aynı anda uygulanıp iki eşdeğer yarıya bölünmesi ve iki yarı puanları arasındaki korelasyonun hesaplanması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İç Tutarlılık Katsayısı",
+                    "bold": true
+                  }
+                ],
+                "text": "İç Tutarlılık Katsayısı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Madde Uyumuna Dayalı (KR-20 & KR-21)",
+                    "bold": true
+                  }
+                ],
+                "text": "Madde Uyumuna Dayalı (KR-20 & KR-21)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bütün maddelerin birbiriyle uyumunun tek uygulamada kestirilmesi (ikili/1–0 puanlanan testlerde)."
+                  }
+                ],
+                "text": "Bütün maddelerin birbiriyle uyumunun tek uygulamada kestirilmesi (ikili/1–0 puanlanan testlerde)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İç Tutarlılık Katsayısı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(KR-21 genellikle KR-20'nin alt sınırı olarak daha düşük çıkar)",
+                    "italic": true
+                  }
+                ],
+                "text": "İç Tutarlılık Katsayısı (KR-21 genellikle KR-20'nin alt sınırı olarak daha düşük çıkar)"
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "KR-20 Yüksekliğinin Anlamı:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " KR-20 güvenirlik katsayısı yüksek ise; puanlar tesadüfi hatalardan arınıktır, ölçülen değişken tek boyutludur, grup heterojendir (test grubu iyi ayırmıştır), maddeler homojendir (aynı davranışları ölçer) ve testin yapı geçerliği yüksektir."
+            }
+          ],
+          "text": "KR-20 Yüksekliğinin Anlamı: KR-20 güvenirlik katsayısı yüksek ise; puanlar tesadüfi hatalardan arınıktır, ölçülen değişken tek boyutludur, grup heterojendir (test grubu iyi ayırmıştır), maddeler homojendir (aynı davranışları ölçer) ve testin yapı geçerliği yüksektir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "C. Geçerlik Türleri",
+              "bold": true
+            }
+          ],
+          "text": "C. Geçerlik Türleri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Geçerlik Türü",
+                  "bold": true
+                }
+              ],
+              "text": "Geçerlik Türü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tanım",
+                  "bold": true
+                }
+              ],
+              "text": "Tanım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Doğrulama Yöntemleri",
+                  "bold": true
+                }
+              ],
+              "text": "Doğrulama Yöntemleri"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kapsam Geçerliği (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Content Validity",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Kapsam Geçerliği (Content Validity)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test maddelerinin ve formatının öğretilen konu alanındaki tüm hedef ve davranışları temsil etme derecesi."
+                  }
+                ],
+                "text": "Test maddelerinin ve formatının öğretilen konu alanındaki tüm hedef ve davranışları temsil etme derecesi."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Belirtke tablosu, madde geliştirme ve örnekleme prosedürleri, uzman görüşü."
+                  }
+                ],
+                "text": "Belirtke tablosu, madde geliştirme ve örnekleme prosedürleri, uzman görüşü."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ölçüt Geçerliği (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Criterion Validity",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Ölçüt Geçerliği (Criterion Validity)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test puanlarının belirlenmiş bir dış standart (kriter) puanıyla korelasyonu ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "eş zamanlı",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ve "
+                  },
+                  {
+                    "type": "text",
+                    "text": "yordayıcı",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " geçerlik dahil)."
+                  }
+                ],
+                "text": "Test puanlarının belirlenmiş bir dış standart (kriter) puanıyla korelasyonu (eş zamanlı ve yordayıcı geçerlik dahil)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Belirlenmiş bir standart/ölçüt puanla korelasyon."
+                  }
+                ],
+                "text": "Belirlenmiş bir standart/ölçüt puanla korelasyon."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yapı Geçerliği (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Construct Validity",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Yapı Geçerliği (Construct Validity)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Puanların altta yatan kuramsal/psikolojik yapıya göre beklenen şekilde değişmesi; tüm geçerlik türlerini kapsayıcı olarak da düşünülür (Noll, 1965)."
+                  }
+                ],
+                "text": "Puanların altta yatan kuramsal/psikolojik yapıya göre beklenen şekilde değişmesi; tüm geçerlik türlerini kapsayıcı olarak da düşünülür (Noll, 1965)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aynı yapıyı ölçen başka bir ölçekle korelasyon, faktör analizi, uzman–acemi karşılaştırmaları, zaman içi tutarlılık."
+                  }
+                ],
+                "text": "Aynı yapıyı ölçen başka bir ölçekle korelasyon, faktör analizi, uzman–acemi karşılaştırmaları, zaman içi tutarlılık."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Görünüş Geçerliği (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Face Validity",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Görünüş Geçerliği (Face Validity)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aracın gerçekten ne ölçtüğünden ziyade dışarıdan "
+                  },
+                  {
+                    "type": "text",
+                    "text": "ne ölçüyor göründüğü",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "yle ilgilidir."
+                  }
+                ],
+                "text": "Aracın gerçekten ne ölçtüğünden ziyade dışarıdan ne ölçüyor göründüğüyle ilgilidir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uzman veya katılımcıların testin biçimsel uygunluğuna dair değerlendirmesi."
+                  }
+                ],
+                "text": "Uzman veya katılımcıların testin biçimsel uygunluğuna dair değerlendirmesi."
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "5-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Geçerlik vs. Güvenirlik İlişkisi (Hedef Tahtası Analojisi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Güvenirlik, geçerlik için "
+            },
+            {
+              "type": "text",
+              "text": "gerekli bir koşuldur ancak yeterli değildir",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ". Düşük güvenirlikli (dağınık, tutarsız) bir ölçme aracının yüksek geçerliğe sahip olması mümkün değildir. Buna karşın bir araç yüksek güvenirliğe sahip olup yanlış özelliği ölçtüğü için "
+            },
+            {
+              "type": "text",
+              "text": "geçersiz",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " olabilir."
+            }
+          ],
+          "text": "Geçerlik vs. Güvenirlik İlişkisi (Hedef Tahtası Analojisi): Güvenirlik, geçerlik için gerekli bir koşuldur ancak yeterli değildir. Düşük güvenirlikli (dağınık, tutarsız) bir ölçme aracının yüksek geçerliğe sahip olması mümkün değildir. Buna karşın bir araç yüksek güvenirliğe sahip olup yanlış özelliği ölçtüğü için geçersiz olabilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sabit Hata vs. Sistematik Hata vs. Tesadüfi Hata:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Sabit hata",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (herkese +5) ve "
+            },
+            {
+              "type": "text",
+              "text": "sistematik hata",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (yazısı güzele +5) öncelikle "
+            },
+            {
+              "type": "text",
+              "text": "geçerliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " bozar. "
+            },
+            {
+              "type": "text",
+              "text": "Tesadüfi hata",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ise doğrudan "
+            },
+            {
+              "type": "text",
+              "text": "güvenirliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve dolaylı olarak geçerliği düşürür."
+            }
+          ],
+          "text": "Sabit Hata vs. Sistematik Hata vs. Tesadüfi Hata: Sabit hata (herkese +5) ve sistematik hata (yazısı güzele +5) öncelikle geçerliği bozar. Tesadüfi hata ise doğrudan güvenirliği ve dolaylı olarak geçerliği düşürür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "KR-20 vs. KR-21:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de aynı iç tutarlılık anlamını taşır ve 1–0 puanlanan testlerde kullanılır; ancak KR-21 maddelerin güçlük düzeylerinin eşit olduğu varsayımına dayandığı için "
+            },
+            {
+              "type": "text",
+              "text": "her zaman KR-20'den daha düşük veya ona eşit",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " bir değer verir ve güvenirlik katsayısının "
+            },
+            {
+              "type": "text",
+              "text": "alt değeri",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " olarak kabul edilir."
+            }
+          ],
+          "text": "KR-20 vs. KR-21: İkisi de aynı iç tutarlılık anlamını taşır ve 1–0 puanlanan testlerde kullanılır; ancak KR-21 maddelerin güçlük düzeylerinin eşit olduğu varsayımına dayandığı için her zaman KR-20'den daha düşük veya ona eşit bir değer verir ve güvenirlik katsayısının alt değeri olarak kabul edilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sıralama vs. Eşit Aralıklı Ölçek:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sıralama ölçeğinde (örn. yarışta 1., 2., 3. olma) farkın büyüklüğü bilinmez; bu yüzden aritmetik ortalama veya standart sapma hesaplanamaz. Eşit aralıklı ölçekte (örn. °C, standart test puanı) farklar eşittir ama sıfır noktası yokluk belirtmez."
+            }
+          ],
+          "text": "Sıralama vs. Eşit Aralıklı Ölçek: Sıralama ölçeğinde (örn. yarışta 1., 2., 3. olma) farkın büyüklüğü bilinmez; bu yüzden aritmetik ortalama veya standart sapma hesaplanamaz. Eşit aralıklı ölçekte (örn. °C, standart test puanı) farklar eşittir ama sıfır noktası yokluk belirtmez."
+        }
+      ]
+    },
+    {
+      "id": "5-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Hata Türü Ayrımı):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir öğretmen yazılı kâğıtlarını okurken sınıfın tamamına +5 puan verirse "
+            },
+            {
+              "type": "text",
+              "text": "sabit hata",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", yalnızca düzenli ve güzel yazan öğrencilere +5 puan verirse "
+            },
+            {
+              "type": "text",
+              "text": "sistematik hata",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", yorgunluktan dolayı bazı öğrencilerin sorularını yanlış toplayıp bazılarını doğru toplarsa "
+            },
+            {
+              "type": "text",
+              "text": "tesadüfi hata",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yapmış olur."
+            }
+          ],
+          "text": "Senaryo 1 (Hata Türü Ayrımı): Bir öğretmen yazılı kâğıtlarını okurken sınıfın tamamına +5 puan verirse sabit hata, yalnızca düzenli ve güzel yazan öğrencilere +5 puan verirse sistematik hata, yorgunluktan dolayı bazı öğrencilerin sorularını yanlış toplayıp bazılarını doğru toplarsa tesadüfi hata yapmış olur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Geçerlik vs. Güvenirlik):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir tarih öğretmeni, öğrencilerin tarihsel yorum yapma becerisini ölçmek yerine sadece tarih/yıl ezberi soran çok net ve tutarlı bir çoktan seçmeli test hazırlarsa; bu testin puanlama "
+            },
+            {
+              "type": "text",
+              "text": "güvenirliği yüksek",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", ancak hedeflenen beceriyi temsil etmediği için "
+            },
+            {
+              "type": "text",
+              "text": "kapsam ve yapı geçerliği düşük",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " olur."
+            }
+          ],
+          "text": "Senaryo 2 (Geçerlik vs. Güvenirlik): Bir tarih öğretmeni, öğrencilerin tarihsel yorum yapma becerisini ölçmek yerine sadece tarih/yıl ezberi soran çok net ve tutarlı bir çoktan seçmeli test hazırlarsa; bu testin puanlama güvenirliği yüksek, ancak hedeflenen beceriyi temsil etmediği için kapsam ve yapı geçerliği düşük olur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 3 (KR-20 Kullanımı):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir okul psikolojik danışmanı, 30 maddelik ve doğru/yanlış (1/0) puanlanan yeni bir başarı testi geliştirir; tek uygulamada maddelerin aynı tek boyutlu yapıyı ölçüp ölçmediğini kontrol etmek için "
+            },
+            {
+              "type": "text",
+              "text": "KR-20",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " hesaplar."
+            }
+          ],
+          "text": "Senaryo 3 (KR-20 Kullanımı): Bir okul psikolojik danışmanı, 30 maddelik ve doğru/yanlış (1/0) puanlanan yeni bir başarı testi geliştirir; tek uygulamada maddelerin aynı tek boyutlu yapıyı ölçüp ölçmediğini kontrol etmek için KR-20 hesaplar."
+        }
+      ]
+    },
+    {
+      "id": "5-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Kapsam geçerliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", Ünite 3.2'de incelenen Bloom taksonomisi ve "
+            },
+            {
+              "type": "text",
+              "text": "belirtke tablosu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ile doğrudan güvence altına alınır."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): Kapsam geçerliği, Ünite 3.2'de incelenen Bloom taksonomisi ve belirtke tablosu ile doğrudan güvence altına alınır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "ÖYT (Modül 4):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Tam Öğrenme'deki izleme testleri (Ünite 4.2) ile Dick & Carey'nin 5. adımındaki ölçüt dayalı ölçme araçları (Ünite 4.3), bu ünitedeki geçerlik ve güvenirlik standartlarına dayanır."
+            }
+          ],
+          "text": "ÖYT (Modül 4): Tam Öğrenme'deki izleme testleri (Ünite 4.2) ile Dick & Carey'nin 5. adımındaki ölçüt dayalı ölçme araçları (Ünite 4.3), bu ünitedeki geçerlik ve güvenirlik standartlarına dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Araştırma Yöntemleri (Modül 8):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Nicel araştırmalarda (Creswell) kullanılan ölçeklerin "
+            },
+            {
+              "type": "text",
+              "text": "yapı geçerliği",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (faktör analizi, uzman–acemi farkı) ve iç tutarlılığı doğrudan bilimsel bulguların güvenilirliğini belirler."
+            }
+          ],
+          "text": "Araştırma Yöntemleri (Modül 8): Nicel araştırmalarda (Creswell) kullanılan ölçeklerin yapı geçerliği (faktör analizi, uzman–acemi farkı) ve iç tutarlılığı doğrudan bilimsel bulguların güvenilirliğini belirler."
+        }
+      ]
+    },
+    {
+      "id": "5-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [ÖLÇME] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme Ders Notları (frmist.com)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (Fırat Üniversitesi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (GOP)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [ÖLÇME] kaynakları: Ölçme ve Değerlendirme Ders Notları (frmist.com), Ölçme ve Değerlendirme (Fırat Üniversitesi), Eğitimde Ölçme ve Değerlendirme (Pegem Akademi), Ölçme ve Değerlendirme (GOP)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bu oturumda "
+            },
+            {
+              "type": "text",
+              "text": "Cronbach alfa",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " katsayısı ve doğrudan/dolaylı/türetilmiş ölçme ayrımının ayrıntılı alt başlıkları defterdeki mevcut pasajlarda sınırlı yer aldığı için standart ders çerçevesiyle özetlenmiş; madde analizi, merkezi eğilim/yayılım ölçüleri, "
+            },
+            {
+              "type": "math",
+              "latex": "z"
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " standart puanları ile performans değerlendirme Ünite 5.2'de ele alınacaktır."
+            }
+          ],
+          "text": "Kapsam Notu: Bu oturumda Cronbach alfa katsayısı ve doğrudan/dolaylı/türetilmiş ölçme ayrımının ayrıntılı alt başlıkları defterdeki mevcut pasajlarda sınırlı yer aldığı için standart ders çerçevesiyle özetlenmiş; madde analizi, merkezi eğilim/yayılım ölçüleri, z ve T standart puanları ile performans değerlendirme Ünite 5.2'de ele alınacaktır."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "5.1-g-1",
+      "tr": "Ölçme",
+      "en": "Measurement",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir özelliğin veya niteliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesidir."
+        }
+      ],
+      "definitionText": "Bir özelliğin veya niteliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesidir.",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "Ö"
+    },
+    {
+      "id": "5.1-g-2",
+      "tr": "Doğrudan (Temel) Ölçme",
+      "en": "Direct Measurement",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ölçülmek istenen özelliğin kendisinin doğrudan, aynı türden bir birimle gözlenmesi ve sayısallaştırılmasıdır (örn. boy, kütle, öğrenci sayısı)."
+        }
+      ],
+      "definitionText": "Ölçülmek istenen özelliğin kendisinin doğrudan, aynı türden bir birimle gözlenmesi ve sayısallaştırılmasıdır (örn. boy, kütle, öğrenci sayısı).",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "D"
+    },
+    {
+      "id": "5.1-g-3",
+      "tr": "Dolaylı (Göstergeyle) Ölçme",
+      "en": "Indirect Measurement",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitim ve psikolojideki çoğu soyut özelliğin (zekâ, başarı, tutum, kaygı) doğrudan gözlenemediği için onunla ilişkili göstergeler/test maddeleri aracılığıyla ölçülmesidir."
+        }
+      ],
+      "definitionText": "Eğitim ve psikolojideki çoğu soyut özelliğin (zekâ, başarı, tutum, kaygı) doğrudan gözlenemediği için onunla ilişkili göstergeler/test maddeleri aracılığıyla ölçülmesidir.",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "D"
+    },
+    {
+      "id": "5.1-g-4",
+      "tr": "Türetilmiş Ölçme",
+      "en": "Derived Measurement",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İki veya daha fazla ölçme sonucunun matematiksel bir formülle ilişkilendirilerek yeni bir değer elde edilmesidir (örn. hız, yoğunluk, başarı yüzdesi)."
+        }
+      ],
+      "definitionText": "İki veya daha fazla ölçme sonucunun matematiksel bir formülle ilişkilendirilerek yeni bir değer elde edilmesidir (örn. hız, yoğunluk, başarı yüzdesi).",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "T"
+    },
+    {
+      "id": "5.1-g-5",
+      "tr": "Ölçek",
+      "en": "Scale",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ölçme sonuçlarına uygulanan matematiksel ve istatistiksel işlemleri belirleyen sayı/sembol sistemidir ("
+        },
+        {
+          "type": "text",
+          "text": "Sınıflama, Sıralama, Eşit Aralıklı, Oranlı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Ölçme sonuçlarına uygulanan matematiksel ve istatistiksel işlemleri belirleyen sayı/sembol sistemidir (Sınıflama, Sıralama, Eşit Aralıklı, Oranlı).",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "Ö"
+    },
+    {
+      "id": "5.1-g-6",
+      "tr": "Sabit Hata",
+      "en": "Constant Error",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (örn. her öğrencinin sınav puanına +5 puan eklenmesi)."
+        }
+      ],
+      "definitionText": "Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (örn. her öğrencinin sınav puanına +5 puan eklenmesi).",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "S"
+    },
+    {
+      "id": "5.1-g-7",
+      "tr": "Sistematik Hata",
+      "en": "Systematic Error",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ölçülen büyüklüğe, ölçme koşullarına veya ölçmeci yanlılığına bağlı olarak değişen miktarda karışan hatadır (örn. yazısı güzel olana veya belirli bir cinsiyete ek puan verilmesi)."
+        }
+      ],
+      "definitionText": "Ölçülen büyüklüğe, ölçme koşullarına veya ölçmeci yanlılığına bağlı olarak değişen miktarda karışan hatadır (örn. yazısı güzel olana veya belirli bir cinsiyete ek puan verilmesi).",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "S"
+    },
+    {
+      "id": "5.1-g-8",
+      "tr": "Tesadüfi (Rastgele) Hata",
+      "en": "Random Error",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Kaynağı, yönü ve miktarı önceden kestirilemeyen, şans eseri oluşan hatadır; doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "güvenirliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " düşürür."
+        }
+      ],
+      "definitionText": "Kaynağı, yönü ve miktarı önceden kestirilemeyen, şans eseri oluşan hatadır; doğrudan güvenirliği düşürür.",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "T"
+    },
+    {
+      "id": "5.1-g-9",
+      "tr": "Güvenirlik",
+      "en": "Reliability",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir ölçme aracının ölçmek istediği özelliği tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı bir biçimde ölçme derecesidir."
+        }
+      ],
+      "definitionText": "Bir ölçme aracının ölçmek istediği özelliği tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı bir biçimde ölçme derecesidir.",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "G"
+    },
+    {
+      "id": "5.1-g-10",
+      "tr": "Duyarlılık ve Tutarlılık",
+      "en": "Sensitivity & Consistency",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Duyarlılık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", daha az hatalı ve gerçeğe daha yakın ölçüm yapabilme; "
+        },
+        {
+          "type": "text",
+          "text": "tutarlılık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", aynı grubun farklı zamanlarda ölçülmesiyle elde edilen sonuçların birbirini tutmasıdır."
+        }
+      ],
+      "definitionText": "Duyarlılık, daha az hatalı ve gerçeğe daha yakın ölçüm yapabilme; tutarlılık, aynı grubun farklı zamanlarda ölçülmesiyle elde edilen sonuçların birbirini tutmasıdır.",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "D"
+    },
+    {
+      "id": "5.1-g-11",
+      "tr": "Geçerlik",
+      "en": "Validity",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir ölçme aracının ölçmeyi amaçladığı özelliği, başka hiçbir özellikle karıştırmadan ve amacına hizmet edecek şekilde doğru ölçme derecesidir."
+        }
+      ],
+      "definitionText": "Bir ölçme aracının ölçmeyi amaçladığı özelliği, başka hiçbir özellikle karıştırmadan ve amacına hizmet edecek şekilde doğru ölçme derecesidir.",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "G"
+    },
+    {
+      "id": "5.1-g-12",
+      "tr": "Kullanışlılık",
+      "en": "Usability",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir ölçme aracının kolay geliştirilmesi, kolay uygulanıp puanlanması, zaman ve maliyet açısından ekonomik olmasıdır."
+        }
+      ],
+      "definitionText": "Bir ölçme aracının kolay geliştirilmesi, kolay uygulanıp puanlanması, zaman ve maliyet açısından ekonomik olmasıdır.",
+      "unitId": "5.1",
+      "unitTitle": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+      "domainId": "5",
+      "letter": "K"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Geçerlik vs. Güvenirlik İlişkisi (Hedef Tahtası Analojisi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Güvenirlik, geçerlik için "
+        },
+        {
+          "type": "text",
+          "text": "gerekli bir koşuldur ancak yeterli değildir",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ". Düşük güvenirlikli (dağınık, tutarsız) bir ölçme aracının yüksek geçerliğe sahip olması mümkün değildir. Buna karşın bir araç yüksek güvenirliğe sahip olup yanlış özelliği ölçtüğü için "
+        },
+        {
+          "type": "text",
+          "text": "geçersiz",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " olabilir."
+        }
+      ],
+      "text": "Güvenirlik, geçerlik için gerekli bir koşuldur ancak yeterli değildir. Düşük güvenirlikli (dağınık, tutarsız) bir ölçme aracının yüksek geçerliğe sahip olması mümkün değildir. Buna karşın bir araç yüksek güvenirliğe sahip olup yanlış özelliği ölçtüğü için geçersiz olabilir."
+    },
+    {
+      "label": "Sabit Hata vs. Sistematik Hata vs. Tesadüfi Hata",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sabit hata",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (herkese +5) ve "
+        },
+        {
+          "type": "text",
+          "text": "sistematik hata",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (yazısı güzele +5) öncelikle "
+        },
+        {
+          "type": "text",
+          "text": "geçerliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " bozar. "
+        },
+        {
+          "type": "text",
+          "text": "Tesadüfi hata",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ise doğrudan "
+        },
+        {
+          "type": "text",
+          "text": "güvenirliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve dolaylı olarak geçerliği düşürür."
+        }
+      ],
+      "text": "Sabit hata (herkese +5) ve sistematik hata (yazısı güzele +5) öncelikle geçerliği bozar. Tesadüfi hata ise doğrudan güvenirliği ve dolaylı olarak geçerliği düşürür."
+    },
+    {
+      "label": "KR-20 vs. KR-21",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de aynı iç tutarlılık anlamını taşır ve 1–0 puanlanan testlerde kullanılır; ancak KR-21 maddelerin güçlük düzeylerinin eşit olduğu varsayımına dayandığı için "
+        },
+        {
+          "type": "text",
+          "text": "her zaman KR-20'den daha düşük veya ona eşit",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " bir değer verir ve güvenirlik katsayısının "
+        },
+        {
+          "type": "text",
+          "text": "alt değeri",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " olarak kabul edilir."
+        }
+      ],
+      "text": "İkisi de aynı iç tutarlılık anlamını taşır ve 1–0 puanlanan testlerde kullanılır; ancak KR-21 maddelerin güçlük düzeylerinin eşit olduğu varsayımına dayandığı için her zaman KR-20'den daha düşük veya ona eşit bir değer verir ve güvenirlik katsayısının alt değeri olarak kabul edilir."
+    },
+    {
+      "label": "Sıralama vs. Eşit Aralıklı Ölçek",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sıralama ölçeğinde (örn. yarışta 1., 2., 3. olma) farkın büyüklüğü bilinmez; bu yüzden aritmetik ortalama veya standart sapma hesaplanamaz. Eşit aralıklı ölçekte (örn. °C, standart test puanı) farklar eşittir ama sıfır noktası yokluk belirtmez."
+        }
+      ],
+      "text": "Sıralama ölçeğinde (örn. yarışta 1., 2., 3. olma) farkın büyüklüğü bilinmez; bu yüzden aritmetik ortalama veya standart sapma hesaplanamaz. Eşit aralıklı ölçekte (örn. °C, standart test puanı) farklar eşittir ama sıfır noktası yokluk belirtmez."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Hata Türü Ayrımı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir öğretmen yazılı kâğıtlarını okurken sınıfın tamamına +5 puan verirse "
+        },
+        {
+          "type": "text",
+          "text": "sabit hata",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", yalnızca düzenli ve güzel yazan öğrencilere +5 puan verirse "
+        },
+        {
+          "type": "text",
+          "text": "sistematik hata",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", yorgunluktan dolayı bazı öğrencilerin sorularını yanlış toplayıp bazılarını doğru toplarsa "
+        },
+        {
+          "type": "text",
+          "text": "tesadüfi hata",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " yapmış olur."
+        }
+      ],
+      "text": "Bir öğretmen yazılı kâğıtlarını okurken sınıfın tamamına +5 puan verirse sabit hata, yalnızca düzenli ve güzel yazan öğrencilere +5 puan verirse sistematik hata, yorgunluktan dolayı bazı öğrencilerin sorularını yanlış toplayıp bazılarını doğru toplarsa tesadüfi hata yapmış olur."
+    },
+    {
+      "label": "Senaryo 2 (Geçerlik vs. Güvenirlik)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir tarih öğretmeni, öğrencilerin tarihsel yorum yapma becerisini ölçmek yerine sadece tarih/yıl ezberi soran çok net ve tutarlı bir çoktan seçmeli test hazırlarsa; bu testin puanlama "
+        },
+        {
+          "type": "text",
+          "text": "güvenirliği yüksek",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", ancak hedeflenen beceriyi temsil etmediği için "
+        },
+        {
+          "type": "text",
+          "text": "kapsam ve yapı geçerliği düşük",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " olur."
+        }
+      ],
+      "text": "Bir tarih öğretmeni, öğrencilerin tarihsel yorum yapma becerisini ölçmek yerine sadece tarih/yıl ezberi soran çok net ve tutarlı bir çoktan seçmeli test hazırlarsa; bu testin puanlama güvenirliği yüksek, ancak hedeflenen beceriyi temsil etmediği için kapsam ve yapı geçerliği düşük olur."
+    },
+    {
+      "label": "Senaryo 3 (KR-20 Kullanımı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir okul psikolojik danışmanı, 30 maddelik ve doğru/yanlış (1/0) puanlanan yeni bir başarı testi geliştirir; tek uygulamada maddelerin aynı tek boyutlu yapıyı ölçüp ölçmediğini kontrol etmek için "
+        },
+        {
+          "type": "text",
+          "text": "KR-20",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " hesaplar."
+        }
+      ],
+      "text": "Bir okul psikolojik danışmanı, 30 maddelik ve doğru/yanlış (1/0) puanlanan yeni bir başarı testi geliştirir; tek uygulamada maddelerin aynı tek boyutlu yapıyı ölçüp ölçmediğini kontrol etmek için KR-20 hesaplar."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam geçerliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": ", Ünite 3.2'de incelenen Bloom taksonomisi ve "
+        },
+        {
+          "type": "text",
+          "text": "belirtke tablosu",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ile doğrudan güvence altına alınır."
+        }
+      ],
+      "text": "Kapsam geçerliği, Ünite 3.2'de incelenen Bloom taksonomisi ve belirtke tablosu ile doğrudan güvence altına alınır.",
+      "linkedUnitIds": [
+        "3.2"
+      ]
+    },
+    {
+      "label": "ÖYT (Modül 4)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tam Öğrenme'deki izleme testleri (Ünite 4.2) ile Dick & Carey'nin 5. adımındaki ölçüt dayalı ölçme araçları (Ünite 4.3), bu ünitedeki geçerlik ve güvenirlik standartlarına dayanır."
+        }
+      ],
+      "text": "Tam Öğrenme'deki izleme testleri (Ünite 4.2) ile Dick & Carey'nin 5. adımındaki ölçüt dayalı ölçme araçları (Ünite 4.3), bu ünitedeki geçerlik ve güvenirlik standartlarına dayanır.",
+      "linkedUnitIds": [
+        "4.2",
+        "4.3"
+      ]
+    },
+    {
+      "label": "Araştırma Yöntemleri (Modül 8)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Nicel araştırmalarda (Creswell) kullanılan ölçeklerin "
+        },
+        {
+          "type": "text",
+          "text": "yapı geçerliği",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " (faktör analizi, uzman–acemi farkı) ve iç tutarlılığı doğrudan bilimsel bulguların güvenilirliğini belirler."
+        }
+      ],
+      "text": "Nicel araştırmalarda (Creswell) kullanılan ölçeklerin yapı geçerliği (faktör analizi, uzman–acemi farkı) ve iç tutarlılığı doğrudan bilimsel bulguların güvenilirliğini belirler.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [ÖLÇME] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Ölçme ve Değerlendirme Ders Notları (frmist.com)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Ölçme ve Değerlendirme (Fırat Üniversitesi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Ölçme ve Değerlendirme (GOP)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [ÖLÇME] kaynakları: Ölçme ve Değerlendirme Ders Notları (frmist.com), Ölçme ve Değerlendirme (Fırat Üniversitesi), Eğitimde Ölçme ve Değerlendirme (Pegem Akademi), Ölçme ve Değerlendirme (GOP)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Bu oturumda "
+        },
+        {
+          "type": "text",
+          "text": "Cronbach alfa",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " katsayısı ve doğrudan/dolaylı/türetilmiş ölçme ayrımının ayrıntılı alt başlıkları defterdeki mevcut pasajlarda sınırlı yer aldığı için standart ders çerçevesiyle özetlenmiş; madde analizi, merkezi eğilim/yayılım ölçüleri, "
+        },
+        {
+          "type": "math",
+          "latex": "z"
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "math",
+          "latex": "T"
+        },
+        {
+          "type": "text",
+          "text": " standart puanları ile performans değerlendirme Ünite 5.2'de ele alınacaktır."
+        }
+      ],
+      "text": "Kapsam Notu: Bu oturumda Cronbach alfa katsayısı ve doğrudan/dolaylı/türetilmiş ölçme ayrımının ayrıntılı alt başlıkları defterdeki mevcut pasajlarda sınırlı yer aldığı için standart ders çerçevesiyle özetlenmiş; madde analizi, merkezi eğilim/yayılım ölçüleri, z ve T standart puanları ile performans değerlendirme Ünite 5.2'de ele alınacaktır."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-5.1] Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik.docx",
+    "title": "Tutarsızlığın ve Yanlış Hedefin Ötesinde: Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik",
+    "wordCount": 3086,
+    "readingMinutes": 15,
+    "headingCount": 15,
+    "tableCount": 0,
+    "mathCount": 72,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-5-1-h-1",
+        "level": 2,
+        "text": "Kusursuz Tutarlılık, Yanlış Hedef: Her Seferinde Aynı Sonucu Veren Sınav İkilemi"
+      },
+      {
+        "id": "lesson-5-1-h-2",
+        "level": 2,
+        "text": "Sayıların Taşıdığı Anlam ve Hatanın Anatomisi: Ölçme Türleri, Ölçekler ve Puan Örnekleri"
+      },
+      {
+        "id": "lesson-5-1-h-3",
+        "level": 3,
+        "text": "Doğrudan, Dolaylı ve Türetilmiş Ölçme"
+      },
+      {
+        "id": "lesson-5-1-h-4",
+        "level": 3,
+        "text": "Ölçek Türlerinde Hiyerarşi: Sınıflamadan Oranlıya"
+      },
+      {
+        "id": "lesson-5-1-h-5",
+        "level": 3,
+        "text": "Gerçek Puan Kuramı ve Hata Türlerinin Somut Puanlarla Çözümü"
+      },
+      {
+        "id": "lesson-5-1-h-6",
+        "level": 2,
+        "text": "Bir Testi Bilimsel Kılan Nitelikler: Güvenirlik, Geçerlik ve Kullanışlılık"
+      },
+      {
+        "id": "lesson-5-1-h-7",
+        "level": 3,
+        "text": "Güvenirlik: Tutarlılık, Duyarlılık ve Kestirim Yolları"
+      },
+      {
+        "id": "lesson-5-1-h-8",
+        "level": 3,
+        "text": "Geçerlik: Doğru Özelliği Ölçme İddiası ve Kanıt Türleri"
+      },
+      {
+        "id": "lesson-5-1-h-sb-sem",
+        "level": 3,
+        "text": "Spearman–Brown ve Ölçmenin Standart Hatası: Çözümlü Örnekler"
+      },
+      {
+        "id": "lesson-5-1-h-artirma",
+        "level": 3,
+        "text": "Geçerliği ve Güvenirliği Artırma Yolları"
+      },
+      {
+        "id": "lesson-5-1-h-9",
+        "level": 3,
+        "text": "Kullanışlılık Dengesi"
+      },
+      {
+        "id": "lesson-5-1-h-10",
+        "level": 2,
+        "text": "Eleştirel Hesaplaşma: Güvenirlik–Geçerlik Paradoksu ve KR-20 vs. KR-21 Kanıtı"
+      },
+      {
+        "id": "lesson-5-1-h-11",
+        "level": 3,
+        "text": "\"Güvenirlik Geçerlik İçin Gerekli Ama Yetersizdir\" İlkesinin Kanıtı"
+      },
+      {
+        "id": "lesson-5-1-h-12",
+        "level": 3,
+        "text": "KR-20 ve KR-21 Arasındaki Farkın Kuramsal ve Matematiksel Analizi"
+      },
+      {
+        "id": "lesson-5-1-h-quick",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-5-1-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kusursuz Tutarlılık, Yanlış Hedef: Her Seferinde Aynı Sonucu Veren Sınav İkilemi"
+          }
+        ],
+        "text": "Kusursuz Tutarlılık, Yanlış Hedef: Her Seferinde Aynı Sonucu Veren Sınav İkilemi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dönem sonunda öğrencilerinin tarihsel olaylar arasında neden-sonuç ilişkisi kurma ve tarihsel yorum yapma becerisini ölçmek isteyen bir tarih öğretmenini düşünün. Öğretmen, 40 soruluk son derece net, çeldiricileri açık ve tek doğru yanıtlı bir çoktan seçmeli test hazırlar. Sınavı sınıfa uygular; iki hafta sonra aynı grubu tekrar benzer koşullarda sınava aldığında öğrencilerin sıralamasının neredeyse hiç değişmediğini görür. Birinci olan öğrenci yine birinci, sonuncu olan yine sonuncudur; üstelik iki farklı gözetmen veya optik okuyucu kâğıtları puanladığında puanlar virgülüne kadar aynı çıkmaktadır. Dışarıdan bakıldığında bu sınav kusursuz işleyen bir ölçme aracı gibi görünür. Ancak sınav maddeleri yakından incelendiğinde ortada ciddi bir sorun olduğu anlaşılır: Soruların tamamı yalnızca antlaşma tarihlerini, savaş yıllarını ve padişah adlarını soran ezber maddeleridir; öğrencilerin tarihsel yorum yapma becerisini yoklayan tek bir soru bile yoktur."
+          }
+        ],
+        "text": "Dönem sonunda öğrencilerinin tarihsel olaylar arasında neden-sonuç ilişkisi kurma ve tarihsel yorum yapma becerisini ölçmek isteyen bir tarih öğretmenini düşünün. Öğretmen, 40 soruluk son derece net, çeldiricileri açık ve tek doğru yanıtlı bir çoktan seçmeli test hazırlar. Sınavı sınıfa uygular; iki hafta sonra aynı grubu tekrar benzer koşullarda sınava aldığında öğrencilerin sıralamasının neredeyse hiç değişmediğini görür. Birinci olan öğrenci yine birinci, sonuncu olan yine sonuncudur; üstelik iki farklı gözetmen veya optik okuyucu kâğıtları puanladığında puanlar virgülüne kadar aynı çıkmaktadır. Dışarıdan bakıldığında bu sınav kusursuz işleyen bir ölçme aracı gibi görünür. Ancak sınav maddeleri yakından incelendiğinde ortada ciddi bir sorun olduğu anlaşılır: Soruların tamamı yalnızca antlaşma tarihlerini, savaş yıllarını ve padişah adlarını soran ezber maddeleridir; öğrencilerin tarihsel yorum yapma becerisini yoklayan tek bir soru bile yoktur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu ikilem, eğitimde ölçme ve değerlendirme sürecinin en temel tuzağını gözler önüne serer: Bir sınav her uygulandığında aynı sonucu verebilir, puanlaması son derece kararlı ve tutarlı olabilir, ama yine de tamamen "
+          },
+          {
+            "type": "text",
+            "text": "yanlış şeyi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ölçüyor olabilir. Bu tuzağı çözebilmek için önce "
+          },
+          {
+            "type": "text",
+            "text": "ölçme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "ölçme kuralı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "ölçüt",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kavramlarını birbirinden ayırmak gerekir. Ölçme, bir özelliğin veya niteliğin gözlenip gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesidir; bu yönüyle nesnel bir betimleme işlemidir. Ölçmeyi gerçekleştirebilmek için konulan her sorunun 4 puan olması ya da sınav süresinin 30 dakika tutulması gibi kurallar "
+          },
+          {
+            "type": "text",
+            "text": "ölçme kuralı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "nı oluşturur. Ölçme sonuçları tek başına bir anlam ya da karar üretmez; bir yargıya ulaşmak için ölçme sonucunun bir referans noktasıyla, yani "
+          },
+          {
+            "type": "text",
+            "text": "ölçüt",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "le karşılaştırılması gerekir. Bu süreç "
+          },
+          {
+            "type": "text",
+            "text": "değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir ve ölçmeyi de içine alarak öznel bir değer yargısı üretir."
+          }
+        ],
+        "text": "Bu ikilem, eğitimde ölçme ve değerlendirme sürecinin en temel tuzağını gözler önüne serer: Bir sınav her uygulandığında aynı sonucu verebilir, puanlaması son derece kararlı ve tutarlı olabilir, ama yine de tamamen yanlış şeyi ölçüyor olabilir. Bu tuzağı çözebilmek için önce ölçme, ölçme kuralı, ölçüt ve değerlendirme kavramlarını birbirinden ayırmak gerekir. Ölçme, bir özelliğin veya niteliğin gözlenip gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesidir; bu yönüyle nesnel bir betimleme işlemidir. Ölçmeyi gerçekleştirebilmek için konulan her sorunun 4 puan olması ya da sınav süresinin 30 dakika tutulması gibi kurallar ölçme kuralını oluşturur. Ölçme sonuçları tek başına bir anlam ya da karar üretmez; bir yargıya ulaşmak için ölçme sonucunun bir referans noktasıyla, yani ölçütle karşılaştırılması gerekir. Bu süreç değerlendirmedir ve ölçmeyi de içine alarak öznel bir değer yargısı üretir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçütün seçimi ise verilen kararın doğasını kökten değiştirir. Karar vermek için başvurulan sınır kesin ve diğer öğrencilerin performansından bağımsızsa "
+          },
+          {
+            "type": "text",
+            "text": "mutlak ölçüt",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " söz konusudur; örneğin 100 üzerinden 60 ve üzeri puan alanların dersi geçmesi mutlak bir ölçüte dayanır. Buna karşılık karar sınırı grubun kendi puan dağılımına göre şekilleniyorsa, örneğin sınıf ortalamasının üstünde kalanların başarılı sayılması esas alınıyorsa "
+          },
+          {
+            "type": "text",
+            "text": "bağıl ölçüt",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " devreye girer. Ne var ki tarih öğretmeni ister mutlak ister bağıl ölçüt kullansın, başlangıçta yapılan ölçme işlemi amaçlanan beceriyi yakalayamamışsa, ardından gelen her değerlendirme kararı da temelden sakatlanır. Ölçme sürecinin neden böylesi hatalara açık olduğunu ve sayıların gerçeği nasıl çarpıtabildiğini anlamak için öncelikle eğitimde neyi, nasıl ve hangi ölçek düzeyiyle ölçtüğümüze bakmak gerekir."
+          }
+        ],
+        "text": "Ölçütün seçimi ise verilen kararın doğasını kökten değiştirir. Karar vermek için başvurulan sınır kesin ve diğer öğrencilerin performansından bağımsızsa mutlak ölçüt söz konusudur; örneğin 100 üzerinden 60 ve üzeri puan alanların dersi geçmesi mutlak bir ölçüte dayanır. Buna karşılık karar sınırı grubun kendi puan dağılımına göre şekilleniyorsa, örneğin sınıf ortalamasının üstünde kalanların başarılı sayılması esas alınıyorsa bağıl ölçüt devreye girer. Ne var ki tarih öğretmeni ister mutlak ister bağıl ölçüt kullansın, başlangıçta yapılan ölçme işlemi amaçlanan beceriyi yakalayamamışsa, ardından gelen her değerlendirme kararı da temelden sakatlanır. Ölçme sürecinin neden böylesi hatalara açık olduğunu ve sayıların gerçeği nasıl çarpıtabildiğini anlamak için öncelikle eğitimde neyi, nasıl ve hangi ölçek düzeyiyle ölçtüğümüze bakmak gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-5-1-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sayıların Taşıdığı Anlam ve Hatanın Anatomisi: Ölçme Türleri, Ölçekler ve Puan Örnekleri"
+          }
+        ],
+        "text": "Sayıların Taşıdığı Anlam ve Hatanın Anatomisi: Ölçme Türleri, Ölçekler ve Puan Örnekleri"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Doğrudan, Dolaylı ve Türetilmiş Ölçme"
+          }
+        ],
+        "text": "Doğrudan, Dolaylı ve Türetilmiş Ölçme"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitimde yapılan her ölçme aynı kesinlik düzeyine sahip değildir; bunun birincil nedeni ölçülen niteliğin doğasıdır. Ölçülmek istenen nitelik ile ölçmede kullanılan aracın niteliği aynıysa "
+          },
+          {
+            "type": "text",
+            "text": "doğrudan (temel) ölçme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gerçekleşir. Bir kumaşın boyunu cetvelle ölçmek, bir odanın uzunluğunu iple belirlemek ya da bir çuval patatesi kefeli teraziyle tartmak doğrudan ölçmedir; çünkü uzunluk başka bir uzunlukla, ağırlık başka bir ağırlıkla doğrudan gözlenmektedir."
+          }
+        ],
+        "text": "Eğitimde yapılan her ölçme aynı kesinlik düzeyine sahip değildir; bunun birincil nedeni ölçülen niteliğin doğasıdır. Ölçülmek istenen nitelik ile ölçmede kullanılan aracın niteliği aynıysa doğrudan (temel) ölçme gerçekleşir. Bir kumaşın boyunu cetvelle ölçmek, bir odanın uzunluğunu iple belirlemek ya da bir çuval patatesi kefeli teraziyle tartmak doğrudan ölçmedir; çünkü uzunluk başka bir uzunlukla, ağırlık başka bir ağırlıkla doğrudan gözlenmektedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ancak eğitim ve psikoloji alanındaki temel kavramların —başarı, zekâ, tutum, kaygı ya da tarihsel muhakeme gibi soyut özelliklerin— doğrudan gözlenmesi mümkün değildir. Bu yüzden eğitimde çoğunlukla "
+          },
+          {
+            "type": "text",
+            "text": "dolaylı (göstergeyle) ölçme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yapılır: Ölçülen özellik ile kullanılan aracın özelliği birbirinden farklıdır. Suyun sıcaklığını cıvanın genleşmesi üzerinden termometreyle, bir çuval soğanın ağırlığını yayın esnemesi üzerinden yaylı kantarla ya da bir çocuğun zekâsını renkli küpler ve test maddeleriyle ölçmek dolaylı ölçmedir."
+          }
+        ],
+        "text": "Ancak eğitim ve psikoloji alanındaki temel kavramların —başarı, zekâ, tutum, kaygı ya da tarihsel muhakeme gibi soyut özelliklerin— doğrudan gözlenmesi mümkün değildir. Bu yüzden eğitimde çoğunlukla dolaylı (göstergeyle) ölçme yapılır: Ölçülen özellik ile kullanılan aracın özelliği birbirinden farklıdır. Suyun sıcaklığını cıvanın genleşmesi üzerinden termometreyle, bir çuval soğanın ağırlığını yayın esnemesi üzerinden yaylı kantarla ya da bir çocuğun zekâsını renkli küpler ve test maddeleriyle ölçmek dolaylı ölçmedir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İki ya da daha fazla ölçme sonucunun matematiksel bir formülle ilişkilendirilerek hız, yoğunluk veya başarı yüzdesi gibi yeni bir değer üretilmesi ise "
+          },
+          {
+            "type": "text",
+            "text": "türetilmiş ölçme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak adlandırılır. Eğitimdeki ölçümlerin büyük bölümünün dolaylı olması, gözlenen davranış ile ölçülmek istenen içsel özellik arasına her zaman hata karışma ihtimalini doğurur."
+          }
+        ],
+        "text": "İki ya da daha fazla ölçme sonucunun matematiksel bir formülle ilişkilendirilerek hız, yoğunluk veya başarı yüzdesi gibi yeni bir değer üretilmesi ise türetilmiş ölçme olarak adlandırılır. Eğitimdeki ölçümlerin büyük bölümünün dolaylı olması, gözlenen davranış ile ölçülmek istenen içsel özellik arasına her zaman hata karışma ihtimalini doğurur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçek Türlerinde Hiyerarşi: Sınıflamadan Oranlıya"
+          }
+        ],
+        "text": "Ölçek Türlerinde Hiyerarşi: Sınıflamadan Oranlıya"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçme sonucunda nesnelere veya bireylere atanan sayılar her zaman bildiğimiz aritmetik sayılar gibi davranmaz. Sayıların matematiksel olarak ne ifade ettiğini ve hangi istatistiksel işlemlere izin verdiğini "
+          },
+          {
+            "type": "text",
+            "text": "ölçek düzeyi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " belirler. En temel düzey olan "
+          },
+          {
+            "type": "text",
+            "text": "sınıflama (nominal) ölçeği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bireyleri veya nesneleri yalnızca kategori, tip ya da denklik bakımından ayırır; burada bir büyüklük, sıralama ya da sıfır noktası yoktur. Cinsiyet, din, meslek grupları, il kodları ya da futbolcu forma numaraları sınıflama ölçeğine örnektir ve bu veriler üzerinde frekans sayımı ile tepe değer ("
+          },
+          {
+            "type": "text",
+            "text": "mod",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") dışında hiçbir matematiksel işlem yapılamaz."
+          }
+        ],
+        "text": "Ölçme sonucunda nesnelere veya bireylere atanan sayılar her zaman bildiğimiz aritmetik sayılar gibi davranmaz. Sayıların matematiksel olarak ne ifade ettiğini ve hangi istatistiksel işlemlere izin verdiğini ölçek düzeyi belirler. En temel düzey olan sınıflama (nominal) ölçeği, bireyleri veya nesneleri yalnızca kategori, tip ya da denklik bakımından ayırır; burada bir büyüklük, sıralama ya da sıfır noktası yoktur. Cinsiyet, din, meslek grupları, il kodları ya da futbolcu forma numaraları sınıflama ölçeğine örnektir ve bu veriler üzerinde frekans sayımı ile tepe değer (mod) dışında hiçbir matematiksel işlem yapılamaz."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir üst basamak olan "
+          },
+          {
+            "type": "text",
+            "text": "sıralama (ordinal) ölçeği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", nesneleri belirli bir özelliğe sahip oluş miktarına göre azdan çoğa veya çoktan aza sıraya koyar. Bir yarıştaki 1., 2., 3. dereceler ya da sınıf içi başarı ve boy sıralaması bu düzeydedir. Ancak sıralama ölçeğinde ardışık sıralar arasındaki "
+          },
+          {
+            "type": "text",
+            "text": "farkın miktarı bilinmez",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; birinci ile ikinci arasındaki fark, ikinci ile üçüncü arasındaki farkla eşit olmayabilir. Bu nedenle sıralama ölçeğinde aritmetik ortalama hesaplanamaz; yalnızca ortanca ("
+          },
+          {
+            "type": "text",
+            "text": "medyan",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "), yüzdelikler ve sıra farkları korelasyonu kullanılabilir."
+          }
+        ],
+        "text": "Bir üst basamak olan sıralama (ordinal) ölçeği, nesneleri belirli bir özelliğe sahip oluş miktarına göre azdan çoğa veya çoktan aza sıraya koyar. Bir yarıştaki 1., 2., 3. dereceler ya da sınıf içi başarı ve boy sıralaması bu düzeydedir. Ancak sıralama ölçeğinde ardışık sıralar arasındaki farkın miktarı bilinmez; birinci ile ikinci arasındaki fark, ikinci ile üçüncü arasındaki farkla eşit olmayabilir. Bu nedenle sıralama ölçeğinde aritmetik ortalama hesaplanamaz; yalnızca ortanca (medyan), yüzdelikler ve sıra farkları korelasyonu kullanılabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğer sıralar veya birimler arasındaki mesafelerin eşit olduğu kabul edilebiliyorsa "
+          },
+          {
+            "type": "text",
+            "text": "eşit aralıklı (interval) ölçeğe",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geçilmiş demektir. Termometredeki santigrat (°C) dereceleri, takvim ve başarı testlerindeki standart puanlar eşit aralıklı ölçeklerdir. Bu ölçeğin kritik sınırı, sahip olduğu sıfır noktasının "
+          },
+          {
+            "type": "text",
+            "text": "keyfi / saymaca (yapay) sıfır",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olmasıdır; yani sıfır noktası ölçülen özelliğin gerçek yokluğunu göstermez. Hava sıcaklığının 0 °C olması ısının tamamen yok olduğu anlamına gelmediği gibi, bir öğrencinin başarı testinden 0 puan alması o derse dair hiçbir şey bilmediğini kanıtlamaz. Bu yüzden eşit aralıklı ölçekte toplama, çıkarma, aritmetik ortalama, standart sapma ve Pearson-momentler korelasyon katsayısı hesaplanabilir; ancak oranlama (\"20 °C, 10 °C'nin iki katı sıcaktır\" veya \"80 puan alan, 40 puan alanın iki katı bilgilidir\" gibi) yapılamaz."
+          }
+        ],
+        "text": "Eğer sıralar veya birimler arasındaki mesafelerin eşit olduğu kabul edilebiliyorsa eşit aralıklı (interval) ölçeğe geçilmiş demektir. Termometredeki santigrat (°C) dereceleri, takvim ve başarı testlerindeki standart puanlar eşit aralıklı ölçeklerdir. Bu ölçeğin kritik sınırı, sahip olduğu sıfır noktasının keyfi / saymaca (yapay) sıfır olmasıdır; yani sıfır noktası ölçülen özelliğin gerçek yokluğunu göstermez. Hava sıcaklığının 0 °C olması ısının tamamen yok olduğu anlamına gelmediği gibi, bir öğrencinin başarı testinden 0 puan alması o derse dair hiçbir şey bilmediğini kanıtlamaz. Bu yüzden eşit aralıklı ölçekte toplama, çıkarma, aritmetik ortalama, standart sapma ve Pearson-momentler korelasyon katsayısı hesaplanabilir; ancak oranlama (\"20 °C, 10 °C'nin iki katı sıcaktır\" veya \"80 puan alan, 40 puan alanın iki katı bilgilidir\" gibi) yapılamaz."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "En gelişmiş düzey olan "
+          },
+          {
+            "type": "text",
+            "text": "oranlı (ratio) ölçek",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", eşit aralıklı ölçeğin üzerine "
+          },
+          {
+            "type": "text",
+            "text": "gerçek (mutlak) sıfır",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " noktasının eklenmesiyle oluşur. Metre, kilogram, fiziksel güç ve zaman ölçüleri gibi araçlarda sıfır, özelliğin gerçekten hiç bulunmadığını gösterir. Bu sayede farkların yanında oranların eşitliği de belirlenebilir ve her türlü matematiksel ile istatistiksel işlem yapılabilir. Uygulamada en sık yapılan hatalardan biri, ölçek düzeyini göz ardı etmektir: Örneğin öğrencilerin \"iyi, orta, zayıf\" şeklindeki düzeylerini 3, 2, 1 olarak kodlayıp bu sayılara aritmetik ortalama ve standart sapma uygulamak, sıralama düzeyindeki bir veriyi eşit aralıklı ölçek varsayımıyla zorlamak anlamına gelir ve geçersiz istatistiksel yorumlar üretir."
+          }
+        ],
+        "text": "En gelişmiş düzey olan oranlı (ratio) ölçek, eşit aralıklı ölçeğin üzerine gerçek (mutlak) sıfır noktasının eklenmesiyle oluşur. Metre, kilogram, fiziksel güç ve zaman ölçüleri gibi araçlarda sıfır, özelliğin gerçekten hiç bulunmadığını gösterir. Bu sayede farkların yanında oranların eşitliği de belirlenebilir ve her türlü matematiksel ile istatistiksel işlem yapılabilir. Uygulamada en sık yapılan hatalardan biri, ölçek düzeyini göz ardı etmektir: Örneğin öğrencilerin \"iyi, orta, zayıf\" şeklindeki düzeylerini 3, 2, 1 olarak kodlayıp bu sayılara aritmetik ortalama ve standart sapma uygulamak, sıralama düzeyindeki bir veriyi eşit aralıklı ölçek varsayımıyla zorlamak anlamına gelir ve geçersiz istatistiksel yorumlar üretir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gerçek Puan Kuramı ve Hata Türlerinin Somut Puanlarla Çözümü"
+          }
+        ],
+        "text": "Gerçek Puan Kuramı ve Hata Türlerinin Somut Puanlarla Çözümü"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Klasik Test Kuramı'na göre bir sınavdan elde edilen her "
+          },
+          {
+            "type": "text",
+            "text": "gözlenen puan (",
+            "bold": true
+          },
+          {
+            "type": "math",
+            "latex": "X"
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrencinin gerçek bilgi düzeyini temsil eden "
+          },
+          {
+            "type": "text",
+            "text": "gerçek puan (",
+            "bold": true
+          },
+          {
+            "type": "math",
+            "latex": "T"
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile ölçüme karışan "
+          },
+          {
+            "type": "text",
+            "text": "ölçme hatasının (",
+            "bold": true
+          },
+          {
+            "type": "math",
+            "latex": "E"
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " toplamıdır ("
+          },
+          {
+            "type": "math",
+            "latex": "X = T + E"
+          },
+          {
+            "type": "text",
+            "text": "). Gözlenen puan, gerçek puanın yalnızca bir kestirimidir; hata küçüldükçe gözlenen puan gerçek puana yaklaşır. Ancak her hata ölçme aracını aynı biçimde bozmaz. Aynı sınavda gerçek puanları sırasıyla "
+          },
+          {
+            "type": "math",
+            "latex": "T = 70"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "T = 55"
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "math",
+            "latex": "T = 40"
+          },
+          {
+            "type": "text",
+            "text": " olan üç öğrenci —Ayşe, Berk ve Can— üzerinden üç farklı hata senaryosunu incelemek bu farkı somutlaştırır:"
+          }
+        ],
+        "text": "Klasik Test Kuramı'na göre bir sınavdan elde edilen her gözlenen puan (X), öğrencinin gerçek bilgi düzeyini temsil eden gerçek puan (T) ile ölçüme karışan ölçme hatasının (E) toplamıdır (X = T + E). Gözlenen puan, gerçek puanın yalnızca bir kestirimidir; hata küçüldükçe gözlenen puan gerçek puana yaklaşır. Ancak her hata ölçme aracını aynı biçimde bozmaz. Aynı sınavda gerçek puanları sırasıyla T = 70, T = 55 ve T = 40 olan üç öğrenci —Ayşe, Berk ve Can— üzerinden üç farklı hata senaryosunu incelemek bu farkı somutlaştırır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sabit Hata:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır. Öğretmenin sınav kâğıtlarını okurken farkında olmadan sınıfın tamamına "
+              },
+              {
+                "type": "math",
+                "latex": "+5"
+              },
+              {
+                "type": "text",
+                "text": " puan eklediğini düşünelim. Bu durumda gözlenen puanlar Ayşe için "
+              },
+              {
+                "type": "math",
+                "latex": "75"
+              },
+              {
+                "type": "text",
+                "text": ", Berk için "
+              },
+              {
+                "type": "math",
+                "latex": "60"
+              },
+              {
+                "type": "text",
+                "text": " ve Can için "
+              },
+              {
+                "type": "math",
+                "latex": "45"
+              },
+              {
+                "type": "text",
+                "text": " olur. Öğrencilerin birbirine göre sıralaması ve puanlar arasındaki 15'er puanlık fark değişmemiştir; bu nedenle sabit hata tek başına "
+              },
+              {
+                "type": "text",
+                "text": "güvenirliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " doğrudan sarsmaz. Ancak okulda geçme barajı "
+              },
+              {
+                "type": "math",
+                "latex": "60"
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "mutlak ölçüt",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ") ise, gerçekte "
+              },
+              {
+                "type": "math",
+                "latex": "55"
+              },
+              {
+                "type": "text",
+                "text": " puanla barajın altında kalan Berk sırf sabit hata yüzünden dersi geçmiş sayılır. Dolayısıyla sabit hata, ölçme sonuçlarının amaca uygunluğunu ve kararların doğruluğunu zedelediği için doğrudan "
+              },
+              {
+                "type": "text",
+                "text": "geçerliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " bozar."
+              }
+            ],
+            "text": "Sabit Hata: Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır. Öğretmenin sınav kâğıtlarını okurken farkında olmadan sınıfın tamamına +5 puan eklediğini düşünelim. Bu durumda gözlenen puanlar Ayşe için 75, Berk için 60 ve Can için 45 olur. Öğrencilerin birbirine göre sıralaması ve puanlar arasındaki 15'er puanlık fark değişmemiştir; bu nedenle sabit hata tek başına güvenirliği doğrudan sarsmaz. Ancak okulda geçme barajı 60 (mutlak ölçüt) ise, gerçekte 55 puanla barajın altında kalan Berk sırf sabit hata yüzünden dersi geçmiş sayılır. Dolayısıyla sabit hata, ölçme sonuçlarının amaca uygunluğunu ve kararların doğruluğunu zedelediği için doğrudan geçerliği bozar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sistematik Hata:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Ölçülen büyüklüğe, ölçme koşullarına veya ölçmeci yanlılığına bağlı olarak ölçümden ölçüme değişen miktarda ve belirli bir kurala göre karışan hatadır. Öğretmenin yalnızca yazısı güzel olanlara "
+              },
+              {
+                "type": "math",
+                "latex": "+10"
+              },
+              {
+                "type": "text",
+                "text": " puan eklediğini ya da belirli bir cinsiyete daha yüksek puan verdiğini varsayalım. Bu senaryoda yazısı güzel olan Can ("
+              },
+              {
+                "type": "math",
+                "latex": "T = 40"
+              },
+              {
+                "type": "text",
+                "text": ") "
+              },
+              {
+                "type": "math",
+                "latex": "+10"
+              },
+              {
+                "type": "text",
+                "text": " puan alarak "
+              },
+              {
+                "type": "math",
+                "latex": "50"
+              },
+              {
+                "type": "text",
+                "text": "'ye çıkarken, yazısı kötü olan Berk ("
+              },
+              {
+                "type": "math",
+                "latex": "T = 55"
+              },
+              {
+                "type": "text",
+                "text": ") hiç ek puan alamaz ve aradaki gerçek fark suni olarak 15 puandan 5 puana daralır. Burada ölçülen tarih başarısına \"yazı güzelliği\" gibi konu dışı bir özellik sistematik biçimde karışmıştır. Bu durum hem mutlak ölçüt hem bağıl ölçüt kararlarını altüst eder ve doğrudan "
+              },
+              {
+                "type": "text",
+                "text": "geçerliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " tahrip eder."
+              }
+            ],
+            "text": "Sistematik Hata: Ölçülen büyüklüğe, ölçme koşullarına veya ölçmeci yanlılığına bağlı olarak ölçümden ölçüme değişen miktarda ve belirli bir kurala göre karışan hatadır. Öğretmenin yalnızca yazısı güzel olanlara +10 puan eklediğini ya da belirli bir cinsiyete daha yüksek puan verdiğini varsayalım. Bu senaryoda yazısı güzel olan Can (T = 40) +10 puan alarak 50'ye çıkarken, yazısı kötü olan Berk (T = 55) hiç ek puan alamaz ve aradaki gerçek fark suni olarak 15 puandan 5 puana daralır. Burada ölçülen tarih başarısına \"yazı güzelliği\" gibi konu dışı bir özellik sistematik biçimde karışmıştır. Bu durum hem mutlak ölçüt hem bağıl ölçüt kararlarını altüst eder ve doğrudan geçerliği tahrip eder.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tesadüfi (Rastgele) Hata:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Kaynağı, yönü ve miktarı önceden kestirilemeyen, şans eseri ortaya çıkan hatadır. Öğretmenin yorgunluktan veya dikkat dağınıklığından dolayı kâğıtları okurken Ayşe'nin bir sorusunu yanlışlıkla eksik toplayıp "
+              },
+              {
+                "type": "math",
+                "latex": "-7"
+              },
+              {
+                "type": "text",
+                "text": " puan ("
+              },
+              {
+                "type": "math",
+                "latex": "X = 63"
+              },
+              {
+                "type": "text",
+                "text": "), Berk'e puan aktarırken yanlışlıkla "
+              },
+              {
+                "type": "math",
+                "latex": "+6"
+              },
+              {
+                "type": "text",
+                "text": " puan ("
+              },
+              {
+                "type": "math",
+                "latex": "X = 61"
+              },
+              {
+                "type": "text",
+                "text": ") ve Can'a "
+              },
+              {
+                "type": "math",
+                "latex": "-2"
+              },
+              {
+                "type": "text",
+                "text": " puan ("
+              },
+              {
+                "type": "math",
+                "latex": "X = 38"
+              },
+              {
+                "type": "text",
+                "text": ") verdiğini düşünelim. Burada ne herkes aynı miktarda etkilenmiştir ne de öngörülebilir bir kural vardır; gerçekte Ayşe ("
+              },
+              {
+                "type": "math",
+                "latex": "70"
+              },
+              {
+                "type": "text",
+                "text": ") ile Berk ("
+              },
+              {
+                "type": "math",
+                "latex": "55"
+              },
+              {
+                "type": "text",
+                "text": ") arasında 15 puanlık net bir fark varken gözlenen puanlar ("
+              },
+              {
+                "type": "math",
+                "latex": "63"
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "math",
+                "latex": "61"
+              },
+              {
+                "type": "text",
+                "text": ") neredeyse eşitlenmiştir. Kaynağı kontrol edilemeyen bu rastgele dalgalanma doğrudan puanların tutarlılığını yok ettiği için "
+              },
+              {
+                "type": "text",
+                "text": "güvenirliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " düşürür ve puanlar gerçeği yansıtamaz hale geldiğinden dolaylı olarak "
+              },
+              {
+                "type": "text",
+                "text": "geçerliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " de aşağı çeker."
+              }
+            ],
+            "text": "Tesadüfi (Rastgele) Hata: Kaynağı, yönü ve miktarı önceden kestirilemeyen, şans eseri ortaya çıkan hatadır. Öğretmenin yorgunluktan veya dikkat dağınıklığından dolayı kâğıtları okurken Ayşe'nin bir sorusunu yanlışlıkla eksik toplayıp -7 puan (X = 63), Berk'e puan aktarırken yanlışlıkla +6 puan (X = 61) ve Can'a -2 puan (X = 38) verdiğini düşünelim. Burada ne herkes aynı miktarda etkilenmiştir ne de öngörülebilir bir kural vardır; gerçekte Ayşe (70) ile Berk (55) arasında 15 puanlık net bir fark varken gözlenen puanlar (63 ve 61) neredeyse eşitlenmiştir. Kaynağı kontrol edilemeyen bu rastgele dalgalanma doğrudan puanların tutarlılığını yok ettiği için güvenirliği düşürür ve puanlar gerçeği yansıtamaz hale geldiğinden dolaylı olarak geçerliği de aşağı çeker.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-5-1-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir Testi Bilimsel Kılan Nitelikler: Güvenirlik, Geçerlik ve Kullanışlılık"
+          }
+        ],
+        "text": "Bir Testi Bilimsel Kılan Nitelikler: Güvenirlik, Geçerlik ve Kullanışlılık"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Güvenirlik: Tutarlılık, Duyarlılık ve Kestirim Yolları"
+          }
+        ],
+        "text": "Güvenirlik: Tutarlılık, Duyarlılık ve Kestirim Yolları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir ölçme aracının ölçmek istediği özelliği tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı bir biçimde ölçme derecesine "
+          },
+          {
+            "type": "text",
+            "text": "güvenirlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " denir. Güvenirliğin içinde iki temel bileşen çalışır: Ölçme biriminin küçüklüğü sayesinde gerçeğe daha yakın ve az hatalı ölçüm yapabilme gücü olan "
+          },
+          {
+            "type": "text",
+            "text": "duyarlılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile aynı grubun farklı zamanlarda ölçülmesiyle elde edilen sonuçların birbirini tutması anlamına gelen "
+          },
+          {
+            "type": "text",
+            "text": "tutarlılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Klasik Test Kuramı'nda "
+          },
+          {
+            "type": "text",
+            "text": "güvenirlik katsayısı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", gerçek puan varyansının gözlenen puan varyansına oranı olarak tanımlanır ("
+          },
+          {
+            "type": "math",
+            "latex": "\\rho_{xx'} = \\sigma_T^2 / \\sigma_X^2"
+          },
+          {
+            "type": "text",
+            "text": "); bu katsayının karekökü ise gözlenen puan ile gerçek puan arasındaki korelasyonu veren "
+          },
+          {
+            "type": "text",
+            "text": "güvenirlik indeksidir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "\\rho_{XT} = \\sqrt{\\rho_{xx'}} = \\sigma_T / \\sigma_X"
+          },
+          {
+            "type": "text",
+            "text": "). Bu kuramsal değer doğrudan hesaplanamadığı için iki paralel ölçme arasındaki korelasyona dayanan ve "
+          },
+          {
+            "type": "math",
+            "latex": "0{,}00"
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "math",
+            "latex": "+1{,}00"
+          },
+          {
+            "type": "text",
+            "text": " arasında değişen bir kestirim katsayısı kullanılır."
+          }
+        ],
+        "text": "Bir ölçme aracının ölçmek istediği özelliği tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı bir biçimde ölçme derecesine güvenirlik denir. Güvenirliğin içinde iki temel bileşen çalışır: Ölçme biriminin küçüklüğü sayesinde gerçeğe daha yakın ve az hatalı ölçüm yapabilme gücü olan duyarlılık ile aynı grubun farklı zamanlarda ölçülmesiyle elde edilen sonuçların birbirini tutması anlamına gelen tutarlılık. Klasik Test Kuramı'nda güvenirlik katsayısı, gerçek puan varyansının gözlenen puan varyansına oranı olarak tanımlanır (\\rho_{xx'} = \\sigma_T^2 / \\sigma_X^2); bu katsayının karekökü ise gözlenen puan ile gerçek puan arasındaki korelasyonu veren güvenirlik indeksidir (\\rho_{XT} = \\sqrt{\\rho_{xx'}} = \\sigma_T / \\sigma_X). Bu kuramsal değer doğrudan hesaplanamadığı için iki paralel ölçme arasındaki korelasyona dayanan ve 0{,}00 ile +1{,}00 arasında değişen bir kestirim katsayısı kullanılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Güvenirlik katsayısı "
+          },
+          {
+            "type": "math",
+            "latex": "0{,}00"
+          },
+          {
+            "type": "text",
+            "text": " olduğunda gözlenen puanlardaki tüm değişkenlik hatadan kaynaklanır; "
+          },
+          {
+            "type": "math",
+            "latex": "+1{,}00"
+          },
+          {
+            "type": "text",
+            "text": " olduğunda ise hata varyansı sıfırdır ve gözlenen puan gerçek puana eşittir. Eğitimdeki ölçme araçları için bu katsayının genellikle "
+          },
+          {
+            "type": "math",
+            "latex": "0{,}70"
+          },
+          {
+            "type": "text",
+            "text": " ve üzerinde olması beklenir. Örneğin bir sınavın güvenirliği "
+          },
+          {
+            "type": "math",
+            "latex": "0{,}80"
+          },
+          {
+            "type": "text",
+            "text": " olarak hesaplandığında bu sayı somut bir anlam taşır: Gözlenen puan varyansının %80'i gerçek puanlardan, %20'si ölçme hatalarından kaynaklanır; gözlenen puanlar ile gerçek puanlar arasındaki korelasyon (güvenirlik indeksi) "
+          },
+          {
+            "type": "math",
+            "latex": "\\sqrt{0{,}80} \\approx 0{,}89"
+          },
+          {
+            "type": "text",
+            "text": "'dur ve aynı testin paralel bir formu uygulandığında puan varyansının %64'ü ("
+          },
+          {
+            "type": "math",
+            "latex": "0{,}80^2 = 0{,}64"
+          },
+          {
+            "type": "text",
+            "text": ") ilk testten tahmin edilebilir."
+          }
+        ],
+        "text": "Güvenirlik katsayısı 0{,}00 olduğunda gözlenen puanlardaki tüm değişkenlik hatadan kaynaklanır; +1{,}00 olduğunda ise hata varyansı sıfırdır ve gözlenen puan gerçek puana eşittir. Eğitimdeki ölçme araçları için bu katsayının genellikle 0{,}70 ve üzerinde olması beklenir. Örneğin bir sınavın güvenirliği 0{,}80 olarak hesaplandığında bu sayı somut bir anlam taşır: Gözlenen puan varyansının %80'i gerçek puanlardan, %20'si ölçme hatalarından kaynaklanır; gözlenen puanlar ile gerçek puanlar arasındaki korelasyon (güvenirlik indeksi) \\sqrt{0{,}80} \\approx 0{,}89'dur ve aynı testin paralel bir formu uygulandığında puan varyansının %64'ü (0{,}80^2 = 0{,}64) ilk testten tahmin edilebilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Araştırmacılar ve öğretmenler bu katsayıyı kestirmek için iki ana yola başvurur. "
+          },
+          {
+            "type": "text",
+            "text": "Birden çok uygulamaya dayalı yöntemler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasında, aynı testin aynı gruba belirli bir zaman aralığıyla iki kez uygulanıp korelasyonunun alındığı "
+          },
+          {
+            "type": "text",
+            "text": "test–tekrar test yöntemi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "istikrarlılık/kararlılık katsayısı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), iki eşdeğer formun aynı gruba uygulanmasına dayanan "
+          },
+          {
+            "type": "text",
+            "text": "paralel (eşdeğer) testler yöntemi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "eşdeğerlik katsayısı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ve bu ikisinin birleşimi olan "
+          },
+          {
+            "type": "text",
+            "text": "karma yöntem",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yer alır. Ancak bu yöntemlerin pratikte ciddi sınırlılıkları vardır: Test–tekrar testte öğrenciler ilk uygulamadaki soruları hatırlayabilir veya aradaki sürede yeni öğrenmeler gerçekleşebilir; paralel testlerde ise zorluk ve içerik bakımından gerçekten eşdeğer iki form hazırlamak yüksek maliyet ve emek gerektirir."
+          }
+        ],
+        "text": "Araştırmacılar ve öğretmenler bu katsayıyı kestirmek için iki ana yola başvurur. Birden çok uygulamaya dayalı yöntemler arasında, aynı testin aynı gruba belirli bir zaman aralığıyla iki kez uygulanıp korelasyonunun alındığı test–tekrar test yöntemi (istikrarlılık/kararlılık katsayısı), iki eşdeğer formun aynı gruba uygulanmasına dayanan paralel (eşdeğer) testler yöntemi (eşdeğerlik katsayısı) ve bu ikisinin birleşimi olan karma yöntem yer alır. Ancak bu yöntemlerin pratikte ciddi sınırlılıkları vardır: Test–tekrar testte öğrenciler ilk uygulamadaki soruları hatırlayabilir veya aradaki sürede yeni öğrenmeler gerçekleşebilir; paralel testlerde ise zorluk ve içerik bakımından gerçekten eşdeğer iki form hazırlamak yüksek maliyet ve emek gerektirir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu güçlükler nedeniyle çoğu zaman "
+          },
+          {
+            "type": "text",
+            "text": "tek uygulamaya dayalı yöntemler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tercih edilir ve bunlar "
+          },
+          {
+            "type": "text",
+            "text": "iç tutarlılık katsayısı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " üretir. Testi eşdeğer iki yarıya bölerek yarı puanları arasındaki korelasyonu ("
+          },
+          {
+            "type": "math",
+            "latex": "r_y"
+          },
+          {
+            "type": "text",
+            "text": ") hesaplayan "
+          },
+          {
+            "type": "text",
+            "text": "iki yarıya bölme yöntemi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", testin nasıl bölündüğüne duyarlıdır ve tüm testin güvenirliği "
+          },
+          {
+            "type": "text",
+            "text": "Spearman–Brown düzeltmesiyle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "r_{xx'} = \\frac{2r_y}{1 + r_y}"
+          },
+          {
+            "type": "text",
+            "text": ") kestirilir. Bu bölme duyarlılığını aşmak için ikili (1–0) puanlanan testlerde "
+          },
+          {
+            "type": "text",
+            "text": "Kuder–Richardson (KR-20 ve KR-21)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " formülleri, çok kategorili/Likert tipi dereceli ölçeklerde ise "
+          },
+          {
+            "type": "text",
+            "text": "Cronbach alfa",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " katsayısı ("
+          },
+          {
+            "type": "math",
+            "latex": "\\alpha = \\frac{k}{k-1}\\left(1 - \\frac{\\sum s_j^2}{S_x^2}\\right)"
+          },
+          {
+            "type": "text",
+            "text": ") geliştirilmiştir. Ayrıca testin standart sapması büyüdükçe —yani grup heterojenleşip bireyler arası farklar belirginleştikçe— testin güvenirliği artma eğilimi gösterir. Bir bireyin gözlenen puanının tekrarlı ölçümlerde gerçek puan çevresinde ne kadar sapabileceğini ise "
+          },
+          {
+            "type": "text",
+            "text": "ölçmenin standart hatası",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "S_e = S_x \\sqrt{1 - r_{xx'}}"
+          },
+          {
+            "type": "text",
+            "text": ") ifade eder."
+          }
+        ],
+        "text": "Bu güçlükler nedeniyle çoğu zaman tek uygulamaya dayalı yöntemler tercih edilir ve bunlar iç tutarlılık katsayısı üretir. Testi eşdeğer iki yarıya bölerek yarı puanları arasındaki korelasyonu (r_y) hesaplayan iki yarıya bölme yöntemi, testin nasıl bölündüğüne duyarlıdır ve tüm testin güvenirliği Spearman–Brown düzeltmesiyle (r_{xx'} = \\frac{2r_y}{1 + r_y}) kestirilir. Bu bölme duyarlılığını aşmak için ikili (1–0) puanlanan testlerde Kuder–Richardson (KR-20 ve KR-21) formülleri, çok kategorili/Likert tipi dereceli ölçeklerde ise Cronbach alfa katsayısı (\\alpha = \\frac{k}{k-1}\\left(1 - \\frac{\\sum s_j^2}{S_x^2}\\right)) geliştirilmiştir. Ayrıca testin standart sapması büyüdükçe —yani grup heterojenleşip bireyler arası farklar belirginleştikçe— testin güvenirliği artma eğilimi gösterir. Bir bireyin gözlenen puanının tekrarlı ölçümlerde gerçek puan çevresinde ne kadar sapabileceğini ise ölçmenin standart hatası (S_e = S_x \\sqrt{1 - r_{xx'}}) ifade eder."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geçerlik: Doğru Özelliği Ölçme İddiası ve Kanıt Türleri"
+          }
+        ],
+        "text": "Geçerlik: Doğru Özelliği Ölçme İddiası ve Kanıt Türleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Güvenirlik bir ölçme aracının ne kadar tutarlı çalıştığını gösterirken, "
+          },
+          {
+            "type": "text",
+            "text": "geçerlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " o aracın ölçmeyi amaçladığı özelliği başka hiçbir özellikle karıştırmadan ne derece doğru ölçtüğünü ve sonuçların amaca ne kadar hizmet ettiğini sorgular. Geçerlik farklı kanıt türleriyle doğrulanır. "
+          },
+          {
+            "type": "text",
+            "text": "Kapsam geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", test maddelerinin ve formatının öğretilen konu alanındaki tüm hedef ve davranışları temsil etme derecesidir; belirtke tablosu kullanımı, madde örnekleme prosedürleri ve uzman görüşü ile güvence altına alınır. Öğrencilere sınavdan önce çıkacak sorularla ilgili ipucu vermek, yalnızca son haftanın konularını sormak ya da aynı soruları hiç değiştirmeden yıllarca üst üste kullanmak geçerliği doğrudan düşürür."
+          }
+        ],
+        "text": "Güvenirlik bir ölçme aracının ne kadar tutarlı çalıştığını gösterirken, geçerlik o aracın ölçmeyi amaçladığı özelliği başka hiçbir özellikle karıştırmadan ne derece doğru ölçtüğünü ve sonuçların amaca ne kadar hizmet ettiğini sorgular. Geçerlik farklı kanıt türleriyle doğrulanır. Kapsam geçerliği, test maddelerinin ve formatının öğretilen konu alanındaki tüm hedef ve davranışları temsil etme derecesidir; belirtke tablosu kullanımı, madde örnekleme prosedürleri ve uzman görüşü ile güvence altına alınır. Öğrencilere sınavdan önce çıkacak sorularla ilgili ipucu vermek, yalnızca son haftanın konularını sormak ya da aynı soruları hiç değiştirmeden yıllarca üst üste kullanmak geçerliği doğrudan düşürür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçüt geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", test puanlarının belirlenmiş bir dış standart (kriter) puanıyla olan korelasyonudur ve iki alt boyutu vardır: dış ölçüt puanı testle aynı zamanda elde ediliyorsa "
+          },
+          {
+            "type": "text",
+            "text": "eş zamanlı (uyum) geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", gelecekteki bir performansı tahmin etmeye dönükse "
+          },
+          {
+            "type": "text",
+            "text": "yordayıcı (yordama) geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Örneğin üniversite seçme sınavına giren öğrencilerin büyük çoğunluğunun üniversitede başarısız olması, o sınavın gelecekteki performansı tahmin etme gücünün, yani yordama geçerliğinin düşük olduğunu gösterir. "
+          }
+        ],
+        "text": "Ölçüt geçerliği, test puanlarının belirlenmiş bir dış standart (kriter) puanıyla olan korelasyonudur ve iki alt boyutu vardır: dış ölçüt puanı testle aynı zamanda elde ediliyorsa eş zamanlı (uyum) geçerliği, gelecekteki bir performansı tahmin etmeye dönükse yordayıcı (yordama) geçerliği. Örneğin üniversite seçme sınavına giren öğrencilerin büyük çoğunluğunun üniversitede başarısız olması, o sınavın gelecekteki performansı tahmin etme gücünün, yani yordama geçerliğinin düşük olduğunu gösterir. "
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yapı geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise puanların altta yatan kuramsal ve psikolojik yapıya uygun biçimde değişip değişmediğini sınar; faktör analizi, aynı yapıyı ölçen başka bir ölçekle korelasyon, uzman–acemi gruplarının karşılaştırılması ve zaman içi tutarlılık bu geçerliğin temel kanıtlarıdır. Noll (1965) tarafından vurgulandığı üzere yapı geçerliği, diğer tüm geçerlik türlerini kapsayan en geniş kuramsal çerçeve olarak da ele alınabilir. Son olarak "
+          },
+          {
+            "type": "text",
+            "text": "görünüş geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", aracın gerçekte ne ölçtüğünden ziyade dışarıdan bakan uzmanlara veya katılımcılara "
+          },
+          {
+            "type": "text",
+            "text": "ne ölçüyor göründüğüyle",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ilgilidir. Bir KPSS kitapçığının kapağında \"Öğretmen Seçme Sınavı\" yazması görünüş geçerliğiyle ilgilidir; ancak görünüş geçerliği hedef kitle kabulü açısından önemli olsa da tek başına bilimsel bir geçerlik kanıtı değildir."
+          }
+        ],
+        "text": "Yapı geçerliği ise puanların altta yatan kuramsal ve psikolojik yapıya uygun biçimde değişip değişmediğini sınar; faktör analizi, aynı yapıyı ölçen başka bir ölçekle korelasyon, uzman–acemi gruplarının karşılaştırılması ve zaman içi tutarlılık bu geçerliğin temel kanıtlarıdır. Noll (1965) tarafından vurgulandığı üzere yapı geçerliği, diğer tüm geçerlik türlerini kapsayan en geniş kuramsal çerçeve olarak da ele alınabilir. Son olarak görünüş geçerliği, aracın gerçekte ne ölçtüğünden ziyade dışarıdan bakan uzmanlara veya katılımcılara ne ölçüyor göründüğüyle ilgilidir. Bir KPSS kitapçığının kapağında \"Öğretmen Seçme Sınavı\" yazması görünüş geçerliğiyle ilgilidir; ancak görünüş geçerliği hedef kitle kabulü açısından önemli olsa da tek başına bilimsel bir geçerlik kanıtı değildir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-sb-sem",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Spearman–Brown ve Ölçmenin Standart Hatası: Çözümlü Örnekler"
+          }
+        ],
+        "text": "Spearman–Brown ve Ölçmenin Standart Hatası: Çözümlü Örnekler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İki yarıya bölme sonrası tüm testin güvenirliğini bulmak veya soru sayısı "
+          },
+          {
+            "type": "math",
+            "latex": "k"
+          },
+          {
+            "type": "text",
+            "text": " katına çıkarıldığında güvenirliğin ne olacağını kestirmek için "
+          },
+          {
+            "type": "text",
+            "text": "genel Spearman–Brown formülü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kullanılır. Güvenirliği "
+          },
+          {
+            "type": "math",
+            "latex": "r_1 = 0{,}60"
+          },
+          {
+            "type": "text",
+            "text": " olan 20 maddelik bir testin soru sayısı iki katına ("
+          },
+          {
+            "type": "math",
+            "latex": "k = 2"
+          },
+          {
+            "type": "text",
+            "text": ", 40 madde) çıkarıldığında:"
+          }
+        ],
+        "text": "İki yarıya bölme sonrası tüm testin güvenirliğini bulmak veya soru sayısı k katına çıkarıldığında güvenirliğin ne olacağını kestirmek için genel Spearman–Brown formülü kullanılır. Güvenirliği r_1 = 0{,}60 olan 20 maddelik bir testin soru sayısı iki katına (k = 2, 40 madde) çıkarıldığında:"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "math",
+            "latex": "r_k = \\frac{k \\cdot r_1}{1 + (k - 1)r_1} = \\frac{2 \\times 0{,}60}{1 + (2 - 1) \\times 0{,}60} = \\frac{1{,}20}{1{,}60} = 0{,}75",
+            "display": true
+          }
+        ],
+        "text": "r_k = \\frac{k \\cdot r_1}{1 + (k - 1)r_1} = \\frac{2 \\times 0{,}60}{1 + (2 - 1) \\times 0{,}60} = \\frac{1{,}20}{1{,}60} = 0{,}75"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçmenin standart hatası (",
+            "bold": true
+          },
+          {
+            "type": "math",
+            "latex": "S_e"
+          },
+          {
+            "type": "text",
+            "text": ")",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise bir öğrencinin gözlenen puanının gerçek puanı çevresinde ne kadar sapabileceğini gösterir. Standart sapması "
+          },
+          {
+            "type": "math",
+            "latex": "S_x = 10"
+          },
+          {
+            "type": "text",
+            "text": " ve güvenirliği "
+          },
+          {
+            "type": "math",
+            "latex": "r_{xx'} = 0{,}84"
+          },
+          {
+            "type": "text",
+            "text": " olan bir sınavda "
+          },
+          {
+            "type": "math",
+            "latex": "X = 72"
+          },
+          {
+            "type": "text",
+            "text": " alan öğrencinin güven aralıkları şöyle hesaplanır:"
+          }
+        ],
+        "text": "Ölçmenin standart hatası (S_e) ise bir öğrencinin gözlenen puanının gerçek puanı çevresinde ne kadar sapabileceğini gösterir. Standart sapması S_x = 10 ve güvenirliği r_{xx'} = 0{,}84 olan bir sınavda X = 72 alan öğrencinin güven aralıkları şöyle hesaplanır:"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "math",
+            "latex": "S_e = S_x\\sqrt{1 - r_{xx'}} = 10\\sqrt{1 - 0{,}84} = 10 \\times 0{,}40 = 4",
+            "display": true
+          }
+        ],
+        "text": "S_e = S_x\\sqrt{1 - r_{xx'}} = 10\\sqrt{1 - 0{,}84} = 10 \\times 0{,}40 = 4"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "%68 Güven Aralığı ("
+              },
+              {
+                "type": "math",
+                "latex": "X \\pm 1S_e"
+              },
+              {
+                "type": "text",
+                "text": "): "
+              },
+              {
+                "type": "math",
+                "latex": "72 \\pm 4 \\Rightarrow [68,\\; 76]"
+              },
+              {
+                "type": "text",
+                "text": ". Öğrencinin gerçek puanı %68 olasılıkla bu aralıktadır."
+              }
+            ],
+            "text": "%68 Güven Aralığı (X \\pm 1S_e): 72 \\pm 4 \\Rightarrow [68,\\; 76]. Öğrencinin gerçek puanı %68 olasılıkla bu aralıktadır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "%95 Güven Aralığı ("
+              },
+              {
+                "type": "math",
+                "latex": "X \\pm 1{,}96S_e"
+              },
+              {
+                "type": "text",
+                "text": "): "
+              },
+              {
+                "type": "math",
+                "latex": "72 \\pm 7{,}84 \\Rightarrow [64{,}16,\\; 79{,}84]"
+              },
+              {
+                "type": "text",
+                "text": " (pratikte "
+              },
+              {
+                "type": "math",
+                "latex": "\\pm 2S_e \\Rightarrow [64,\\; 80]"
+              },
+              {
+                "type": "text",
+                "text": ")."
+              }
+            ],
+            "text": "%95 Güven Aralığı (X \\pm 1{,}96S_e): 72 \\pm 7{,}84 \\Rightarrow [64{,}16,\\; 79{,}84] (pratikte \\pm 2S_e \\Rightarrow [64,\\; 80]).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "%99 Güven Aralığı ("
+              },
+              {
+                "type": "math",
+                "latex": "X \\pm 2{,}58S_e"
+              },
+              {
+                "type": "text",
+                "text": "): "
+              },
+              {
+                "type": "math",
+                "latex": "72 \\pm 10{,}32 \\Rightarrow [61{,}68,\\; 82{,}32]"
+              },
+              {
+                "type": "text",
+                "text": ". Güven düzeyi arttıkça aralık genişler."
+              }
+            ],
+            "text": "%99 Güven Aralığı (X \\pm 2{,}58S_e): 72 \\pm 10{,}32 \\Rightarrow [61{,}68,\\; 82{,}32]. Güven düzeyi arttıkça aralık genişler.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-artirma",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geçerliği ve Güvenirliği Artırma Yolları"
+          }
+        ],
+        "text": "Geçerliği ve Güvenirliği Artırma Yolları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Madde sayısını (uzunluğunu) artırmak: "
+              },
+              {
+                "type": "text",
+                "text": "Sınavı yoruculuk eşiğine kadar uzatmak tesadüfi hatayı azaltıp güvenirliği (dolaylı olarak geçerliği) yükseltir; aşırı uzunluk ise yorgunluk hatası doğurur."
+              }
+            ],
+            "text": "Madde sayısını (uzunluğunu) artırmak: Sınavı yoruculuk eşiğine kadar uzatmak tesadüfi hatayı azaltıp güvenirliği (dolaylı olarak geçerliği) yükseltir; aşırı uzunluk ise yorgunluk hatası doğurur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Açık, anlaşılır ve homojen maddeler yazmak: "
+              },
+              {
+                "type": "text",
+                "text": "Belirsiz ifadeleri kaldırmak ve puanlayıcı öznelliğini önlemek için cevap anahtarı/rubrik kullanmak hem güvenirliği hem geçerliği artırır."
+              }
+            ],
+            "text": "Açık, anlaşılır ve homojen maddeler yazmak: Belirsiz ifadeleri kaldırmak ve puanlayıcı öznelliğini önlemek için cevap anahtarı/rubrik kullanmak hem güvenirliği hem geçerliği artırır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Belirtke tablosu ve dengeli güçlük: "
+              },
+              {
+                "type": "text",
+                "text": "Kapsam geçerliğini garanti altına alır; orta güçlük ("
+              },
+              {
+                "type": "math",
+                "latex": "p_j \\approx 0{,}50"
+              },
+              {
+                "type": "text",
+                "text": ") ve heterojen grup test varyansını ile güvenirliği büyütür."
+              }
+            ],
+            "text": "Belirtke tablosu ve dengeli güçlük: Kapsam geçerliğini garanti altına alır; orta güçlük (p_j \\approx 0{,}50) ve heterojen grup test varyansını ile güvenirliği büyütür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Şans başarısını ve kopyayı engellemek: "
+              },
+              {
+                "type": "text",
+                "text": "Çeldiricileri güçlü tutmak, düzeltme formülü uygulamak ve standart sınav yönergesi vermek geçerliği ve güvenirliği korur."
+              }
+            ],
+            "text": "Şans başarısını ve kopyayı engellemek: Çeldiricileri güçlü tutmak, düzeltme formülü uygulamak ve standart sınav yönergesi vermek geçerliği ve güvenirliği korur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tek başına KR-20/alfa'yı yükseltmeye odaklanmamak: "
+              },
+              {
+                "type": "text",
+                "text": "Sadece aynı alt konudan soru sormak güvenirliği yapay olarak şişirirken kapsam geçerliğini düşürür."
+              }
+            ],
+            "text": "Tek başına KR-20/alfa'yı yükseltmeye odaklanmamak: Sadece aynı alt konudan soru sormak güvenirliği yapay olarak şişirirken kapsam geçerliğini düşürür.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanışlılık Dengesi"
+          }
+        ],
+        "text": "Kullanışlılık Dengesi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İyi bir testin iki temel teknik niteliği geçerlik ve güvenirlik olsa da, gerçek sınıf koşullarında "
+          },
+          {
+            "type": "text",
+            "text": "kullanışlılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " da göz ardı edilemez. Kullanışlılık; ölçme aracının kolay geliştirilmesi, uygulanması ve puanlanması ile zaman ve maliyet açısından ekonomik olmasını ifade eder. Maddelerin açık, yalın ve anlaşılır bir dille yazılması, karmaşık veya belirsiz ifadelerden kaçınılması öğrencinin verilen görevi doğru anlamasını sağlayarak hem kullanışlılığı hem de ölçme niteliğini destekler. Ancak çoktan seçmeli bir testi sırf hızlı ve ucuz puanlanıyor diye seçip tarihsel yorum becerisini ölçmekten vazgeçmek, kullanışlılık uğruna geçerliği feda etmek anlamına gelir."
+          }
+        ],
+        "text": "İyi bir testin iki temel teknik niteliği geçerlik ve güvenirlik olsa da, gerçek sınıf koşullarında kullanışlılık da göz ardı edilemez. Kullanışlılık; ölçme aracının kolay geliştirilmesi, uygulanması ve puanlanması ile zaman ve maliyet açısından ekonomik olmasını ifade eder. Maddelerin açık, yalın ve anlaşılır bir dille yazılması, karmaşık veya belirsiz ifadelerden kaçınılması öğrencinin verilen görevi doğru anlamasını sağlayarak hem kullanışlılığı hem de ölçme niteliğini destekler. Ancak çoktan seçmeli bir testi sırf hızlı ve ucuz puanlanıyor diye seçip tarihsel yorum becerisini ölçmekten vazgeçmek, kullanışlılık uğruna geçerliği feda etmek anlamına gelir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-5-1-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eleştirel Hesaplaşma: Güvenirlik–Geçerlik Paradoksu ve KR-20 vs. KR-21 Kanıtı"
+          }
+        ],
+        "text": "Eleştirel Hesaplaşma: Güvenirlik–Geçerlik Paradoksu ve KR-20 vs. KR-21 Kanıtı"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "\"Güvenirlik Geçerlik İçin Gerekli Ama Yetersizdir\" İlkesinin Kanıtı"
+          }
+        ],
+        "text": "\"Güvenirlik Geçerlik İçin Gerekli Ama Yetersizdir\" İlkesinin Kanıtı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Giriş bölümündeki tarih sınavı ikilemine geri döndüğümüzde, ölçme ve değerlendirmenin en kritik ilkesiyle yüzleşiriz: "
+          },
+          {
+            "type": "text",
+            "text": "Güvenirlik, geçerlik için gerekli bir koşuldur ancak yeterli değildir.",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu ilke, hedef tahtasına yapılan atışlarla kusursuz biçimde kanıtlanır. Eğer bir atıcı oklarını hedef tahtasının her yerine dağınık biçimde saplıyorsa —merkezin sağına, soluna, altına ve üstüne rastgele dağılmışsa— burada ne tutarlılık vardır ne de hedefi vurma başarısı; bu durum hem güvenirliğin hem de geçerliğin düşük olduğu ("
+          },
+          {
+            "type": "text",
+            "text": "tutarsız ve hedefle ilgisiz",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") bir ölçümü gösterir. Noll (1965) ve Mohan'ın (2023) belirttiği gibi, bir test yalnızca güvenilir olduğu kadar geçerlidir; dolayısıyla düşük güvenirliğe sahip, yani tesadüfi hatalarla sarsılmış bir ölçme aracının yüksek geçerliğe ulaşması mantıksal olarak imkânsızdır."
+          }
+        ],
+        "text": "Giriş bölümündeki tarih sınavı ikilemine geri döndüğümüzde, ölçme ve değerlendirmenin en kritik ilkesiyle yüzleşiriz: Güvenirlik, geçerlik için gerekli bir koşuldur ancak yeterli değildir. Bu ilke, hedef tahtasına yapılan atışlarla kusursuz biçimde kanıtlanır. Eğer bir atıcı oklarını hedef tahtasının her yerine dağınık biçimde saplıyorsa —merkezin sağına, soluna, altına ve üstüne rastgele dağılmışsa— burada ne tutarlılık vardır ne de hedefi vurma başarısı; bu durum hem güvenirliğin hem de geçerliğin düşük olduğu (tutarsız ve hedefle ilgisiz) bir ölçümü gösterir. Noll (1965) ve Mohan'ın (2023) belirttiği gibi, bir test yalnızca güvenilir olduğu kadar geçerlidir; dolayısıyla düşük güvenirliğe sahip, yani tesadüfi hatalarla sarsılmış bir ölçme aracının yüksek geçerliğe ulaşması mantıksal olarak imkânsızdır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Buna karşın ikinci bir senaryoda atıcı bütün oklarını hedefin tam merkezine değil, sağ üst köşedeki küçük bir alana milimetrik bir tutarlılıkla toplayabilir. Atışlar birbirine çok yakın olduğu için "
+          },
+          {
+            "type": "text",
+            "text": "güvenirlik çok yüksektir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; ancak atışların hiçbiri hedef tahtasının merkezindeki siyah bölgeye (ölçülmek istenen özelliğe) isabet etmediği için araç "
+          },
+          {
+            "type": "text",
+            "text": "geçersizdir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". İlk bölümdeki tarih sınavı tam olarak bu senaryodur: Sınav her seferinde aynı tutarlı puanı üreterek yüksek güvenirlik sergilemiş, fakat tarihsel yorum yerine ezber ölçtüğü için kapsam ve yapı geçerliğini tamamen yitirmiştir."
+          }
+        ],
+        "text": "Buna karşın ikinci bir senaryoda atıcı bütün oklarını hedefin tam merkezine değil, sağ üst köşedeki küçük bir alana milimetrik bir tutarlılıkla toplayabilir. Atışlar birbirine çok yakın olduğu için güvenirlik çok yüksektir; ancak atışların hiçbiri hedef tahtasının merkezindeki siyah bölgeye (ölçülmek istenen özelliğe) isabet etmediği için araç geçersizdir. İlk bölümdeki tarih sınavı tam olarak bu senaryodur: Sınav her seferinde aynı tutarlı puanı üreterek yüksek güvenirlik sergilemiş, fakat tarihsel yorum yerine ezber ölçtüğü için kapsam ve yapı geçerliğini tamamen yitirmiştir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hata türlerinin etkileri de bu asimetriyi doğrular: Sabit ve sistematik hatalar puan sıralamasını ya da ölçüm tutarlılığını her zaman bozmadığı için güvenirliği doğrudan çökertmeyebilir ama ölçme amacını saptırarak doğrudan "
+          },
+          {
+            "type": "text",
+            "text": "geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yok eder; tesadüfi hata ise önce "
+          },
+          {
+            "type": "text",
+            "text": "güvenirliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " vurur ve zemin çöktüğü için geçerliği de beraberinde aşağı çeker. İdeal olan, okların hem birbirine sıkı sıkıya yakın hem de tam hedefin merkezinde toplandığı, yani hem güvenilir hem geçerli bir ölçme aracıdır."
+          }
+        ],
+        "text": "Hata türlerinin etkileri de bu asimetriyi doğrular: Sabit ve sistematik hatalar puan sıralamasını ya da ölçüm tutarlılığını her zaman bozmadığı için güvenirliği doğrudan çökertmeyebilir ama ölçme amacını saptırarak doğrudan geçerliği yok eder; tesadüfi hata ise önce güvenirliği vurur ve zemin çöktüğü için geçerliği de beraberinde aşağı çeker. İdeal olan, okların hem birbirine sıkı sıkıya yakın hem de tam hedefin merkezinde toplandığı, yani hem güvenilir hem geçerli bir ölçme aracıdır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-5-1-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "KR-20 ve KR-21 Arasındaki Farkın Kuramsal ve Matematiksel Analizi"
+          }
+        ],
+        "text": "KR-20 ve KR-21 Arasındaki Farkın Kuramsal ve Matematiksel Analizi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İç tutarlılık kestiriminde sıkça yan yana anılan ve birbirinin yerine kullanılma riski taşıyan "
+          },
+          {
+            "type": "text",
+            "text": "KR-20",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "KR-21",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " formülleri de benzer bir eleştirel ayrımı zorunlu kılar. Her iki formül de doğru/yanlış (1/0) biçiminde ikili puanlanan testlerde tek uygulama üzerinden maddelerin birbiriyle uyumunu ölçer ve kuramsal olarak aynı iç tutarlılık anlamını taşır. Buna karşın pratikte "
+          },
+          {
+            "type": "text",
+            "text": "KR-21 ile hesaplanan değer her zaman KR-20'den daha düşük (veya çok özel bir durumda ona eşit) çıkar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve bu nedenle güvenirlik katsayısının bir "
+          },
+          {
+            "type": "text",
+            "text": "alt sınırı (alt değeri)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olarak kabul edilir."
+          }
+        ],
+        "text": "İç tutarlılık kestiriminde sıkça yan yana anılan ve birbirinin yerine kullanılma riski taşıyan KR-20 ve KR-21 formülleri de benzer bir eleştirel ayrımı zorunlu kılar. Her iki formül de doğru/yanlış (1/0) biçiminde ikili puanlanan testlerde tek uygulama üzerinden maddelerin birbiriyle uyumunu ölçer ve kuramsal olarak aynı iç tutarlılık anlamını taşır. Buna karşın pratikte KR-21 ile hesaplanan değer her zaman KR-20'den daha düşük (veya çok özel bir durumda ona eşit) çıkar ve bu nedenle güvenirlik katsayısının bir alt sınırı (alt değeri) olarak kabul edilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu matematiksel farkın arkasındaki neden, iki formülün madde güçlüklerine ("
+          },
+          {
+            "type": "math",
+            "latex": "p_j"
+          },
+          {
+            "type": "text",
+            "text": ") yaklaşımındaki temel varsayım farkıdır. Klasik Test Kuramı'nda bir maddenin varyansı, o maddeyi doğru yanıtlayanların oranı ("
+          },
+          {
+            "type": "math",
+            "latex": "p_j"
+          },
+          {
+            "type": "text",
+            "text": ") ile yanlış yanıtlayanların oranının ("
+          },
+          {
+            "type": "math",
+            "latex": "q_j = 1 - p_j"
+          },
+          {
+            "type": "text",
+            "text": ") çarpımına eşittir ("
+          },
+          {
+            "type": "math",
+            "latex": "s_j^2 = p_j \\cdot q_j"
+          },
+          {
+            "type": "text",
+            "text": "). Madde güçlüğü "
+          },
+          {
+            "type": "math",
+            "latex": "0{,}50"
+          },
+          {
+            "type": "text",
+            "text": " olduğunda madde varyansı alabileceği maksimum değer olan "
+          },
+          {
+            "type": "math",
+            "latex": "0{,}25"
+          },
+          {
+            "type": "text",
+            "text": "'e ulaşır; madde çok kolay ("
+          },
+          {
+            "type": "math",
+            "latex": "p_j \\to 1"
+          },
+          {
+            "type": "text",
+            "text": ") ya da çok zor ("
+          },
+          {
+            "type": "math",
+            "latex": "p_j \\to 0"
+          },
+          {
+            "type": "text",
+            "text": ") hale geldikçe madde varyansı sıfıra yaklaşır. "
+          },
+          {
+            "type": "text",
+            "text": "KR-20",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", testteki her bir maddenin kendi gerçek varyansını tek tek hesaplayıp toplarken; "
+          },
+          {
+            "type": "text",
+            "text": "KR-21",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", hesaplamayı kolaylaştırmak için "
+          },
+          {
+            "type": "text",
+            "text": "bütün maddelerin güçlük düzeylerinin eşit olduğu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " varsayımıyla ortalama güçlüğü ("
+          },
+          {
+            "type": "math",
+            "latex": "\\bar{p} = \\bar{X}/k"
+          },
+          {
+            "type": "text",
+            "text": ") kullanır:"
+          }
+        ],
+        "text": "Bu matematiksel farkın arkasındaki neden, iki formülün madde güçlüklerine (p_j) yaklaşımındaki temel varsayım farkıdır. Klasik Test Kuramı'nda bir maddenin varyansı, o maddeyi doğru yanıtlayanların oranı (p_j) ile yanlış yanıtlayanların oranının (q_j = 1 - p_j) çarpımına eşittir (s_j^2 = p_j \\cdot q_j). Madde güçlüğü 0{,}50 olduğunda madde varyansı alabileceği maksimum değer olan 0{,}25'e ulaşır; madde çok kolay (p_j \\to 1) ya da çok zor (p_j \\to 0) hale geldikçe madde varyansı sıfıra yaklaşır. KR-20, testteki her bir maddenin kendi gerçek varyansını tek tek hesaplayıp toplarken; KR-21, hesaplamayı kolaylaştırmak için bütün maddelerin güçlük düzeylerinin eşit olduğu varsayımıyla ortalama güçlüğü (\\bar{p} = \\bar{X}/k) kullanır:"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "math",
+            "latex": "r_{\\text{KR-20}} = \\frac{k}{k-1}\\left(1 - \\frac{\\sum p_j q_j}{S_x^2}\\right) \\qquad r_{\\text{KR-21}} = \\frac{k}{k-1}\\left(1 - \\frac{\\bar{X}(k-\\bar{X})}{k S_x^2}\\right)",
+            "display": true
+          },
+          {
+            "type": "text",
+            "text": "Gerçek bir sınavda maddelerin güçlükleri farklılaştıkça "
+          },
+          {
+            "type": "math",
+            "latex": "\\sum p_j q_j \\le k\\bar{p}\\bar{q}"
+          },
+          {
+            "type": "text",
+            "text": " eşitsizliği oluşur (aradaki fark madde güçlüklerinin varyansıyla orantılıdır). Formülde testin toplam varyansından ("
+          },
+          {
+            "type": "math",
+            "latex": "S_x^2"
+          },
+          {
+            "type": "text",
+            "text": ") çıkarılan terim KR-21'de gerçekte olduğundan daha büyük kestirildiği için, KR-21 değeri daima "
+          },
+          {
+            "type": "text",
+            "text": "KR-20'ye eşit veya ondan küçüktür",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "r_{\\text{KR-21}} \\le r_{\\text{KR-20}}"
+          },
+          {
+            "type": "text",
+            "text": "). İki formül yalnızca testteki tüm maddelerin güçlük indeksleri birebir eşit olduğunda aynı sonucu verir."
+          }
+        ],
+        "text": "r_{\\text{KR-20}} = \\frac{k}{k-1}\\left(1 - \\frac{\\sum p_j q_j}{S_x^2}\\right) \\qquad r_{\\text{KR-21}} = \\frac{k}{k-1}\\left(1 - \\frac{\\bar{X}(k-\\bar{X})}{k S_x^2}\\right)Gerçek bir sınavda maddelerin güçlükleri farklılaştıkça \\sum p_j q_j \\le k\\bar{p}\\bar{q} eşitsizliği oluşur (aradaki fark madde güçlüklerinin varyansıyla orantılıdır). Formülde testin toplam varyansından (S_x^2) çıkarılan terim KR-21'de gerçekte olduğundan daha büyük kestirildiği için, KR-21 değeri daima KR-20'ye eşit veya ondan küçüktür (r_{\\text{KR-21}} \\le r_{\\text{KR-20}}). İki formül yalnızca testteki tüm maddelerin güçlük indeksleri birebir eşit olduğunda aynı sonucu verir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "KR-20 katsayısının yüksek çıkması puanların tesadüfi hatalardan görece arınık olduğunu ve maddelerin birbiriyle tutarlı biçimde çalıştığını destekler; grup heterojen olduğunda bu katsayı yükselme eğilimindedir. Ancak yüksek bir KR-20 veya Cronbach alfa tek başına testin "
+          },
+          {
+            "type": "text",
+            "text": "tek boyutlu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ya da "
+          },
+          {
+            "type": "text",
+            "text": "yapı geçerliği yüksek",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olduğunu kesin olarak kanıtlamaz; bunun için faktör analizi gibi yapı geçerliği kanıtları da gerekir. Tersinden bakıldığında, çok boyutlu bir testte (örneğin hem okuduğunu anlama hem matematiksel işlem) maddeler arası homojenlik düşeceği için iç tutarlılık katsayıları yapıyı olduğundan daha güvensiz gösterebilir; tüm maddeleri tek bir alt konudan seçilmiş bir test ise yüksek KR-20 üretmesine rağmen kapsam geçerliği bakımından yetersiz kalabilir. Sağlam bir ölçme kararı, tek bir katsayıya değil; ölçek düzeyine, hata kaynaklarına, iç tutarlılığa ve kapsam-yapı geçerliğine birlikte bakılarak kurulur."
+          }
+        ],
+        "text": "KR-20 katsayısının yüksek çıkması puanların tesadüfi hatalardan görece arınık olduğunu ve maddelerin birbiriyle tutarlı biçimde çalıştığını destekler; grup heterojen olduğunda bu katsayı yükselme eğilimindedir. Ancak yüksek bir KR-20 veya Cronbach alfa tek başına testin tek boyutlu ya da yapı geçerliği yüksek olduğunu kesin olarak kanıtlamaz; bunun için faktör analizi gibi yapı geçerliği kanıtları da gerekir. Tersinden bakıldığında, çok boyutlu bir testte (örneğin hem okuduğunu anlama hem matematiksel işlem) maddeler arası homojenlik düşeceği için iç tutarlılık katsayıları yapıyı olduğundan daha güvensiz gösterebilir; tüm maddeleri tek bir alt konudan seçilmiş bir test ise yüksek KR-20 üretmesine rağmen kapsam geçerliği bakımından yetersiz kalabilir. Sağlam bir ölçme kararı, tek bir katsayıya değil; ölçek düzeyine, hata kaynaklarına, iç tutarlılığa ve kapsam-yapı geçerliğine birlikte bakılarak kurulur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-5-1-h-quick",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Doğrudan vs. Dolaylı Ölçme: "
+              },
+              {
+                "type": "text",
+                "text": "Özellik ile araç aynı türdeyse doğrudan (cetvelle boy); göstergeyle ölçülüyorsa dolaylı (sınavla başarı, termometreyle sıcaklık)."
+              }
+            ],
+            "text": "Doğrudan vs. Dolaylı Ölçme: Özellik ile araç aynı türdeyse doğrudan (cetvelle boy); göstergeyle ölçülüyorsa dolaylı (sınavla başarı, termometreyle sıcaklık).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sabit/Sistematik vs. Tesadüfi Hata: "
+              },
+              {
+                "type": "text",
+                "text": "Sabit (herkese +5) ve sistematik (güzel yazana +10) hata öncelikle geçerliği bozar; tesadüfi hata önce güvenirliği, dolaylı olarak geçerliği düşürür."
+              }
+            ],
+            "text": "Sabit/Sistematik vs. Tesadüfi Hata: Sabit (herkese +5) ve sistematik (güzel yazana +10) hata öncelikle geçerliği bozar; tesadüfi hata önce güvenirliği, dolaylı olarak geçerliği düşürür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sıralama vs. Eşit Aralıklı Ölçek: "
+              },
+              {
+                "type": "text",
+                "text": "Sıralamada farklar bilinmez (ortalama alınamaz); eşit aralıklıda fark eşittir ama sıfır yapaydır (0 °C yokluk değil, oranlama yapılamaz)."
+              }
+            ],
+            "text": "Sıralama vs. Eşit Aralıklı Ölçek: Sıralamada farklar bilinmez (ortalama alınamaz); eşit aralıklıda fark eşittir ama sıfır yapaydır (0 °C yokluk değil, oranlama yapılamaz).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "KR-20 vs. KR-21 vs. Cronbach Alfa: "
+              },
+              {
+                "type": "text",
+                "text": "1/0 puanlamada KR-20/21 (her zaman KR-21 ≤ KR-20); çok dereceli/Likert ölçeklerde Cronbach alfa kullanılır."
+              }
+            ],
+            "text": "KR-20 vs. KR-21 vs. Cronbach Alfa: 1/0 puanlamada KR-20/21 (her zaman KR-21 ≤ KR-20); çok dereceli/Likert ölçeklerde Cronbach alfa kullanılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eş Zamanlı vs. Yordayıcı Geçerlik: "
+              },
+              {
+                "type": "text",
+                "text": "Dış ölçüt puanı testle aynı anda alınıyorsa eş zamanlı; gelecekteki başarı tahmin ediliyorsa yordayıcı geçerliktir."
+              }
+            ],
+            "text": "Eş Zamanlı vs. Yordayıcı Geçerlik: Dış ölçüt puanı testle aynı anda alınıyorsa eş zamanlı; gelecekteki başarı tahmin ediliyorsa yordayıcı geçerliktir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Güvenirlik–Geçerlik Kuralı: "
+              },
+              {
+                "type": "text",
+                "text": "Güvenirlik, geçerlik için gerekli ama yetersiz koşuldur; güvenilir olmayan test geçerli olamaz, ama tutarlı bir test yanlış şeyi ölçebilir."
+              }
+            ],
+            "text": "Güvenirlik–Geçerlik Kuralı: Güvenirlik, geçerlik için gerekli ama yetersiz koşuldur; güvenilir olmayan test geçerli olamaz, ama tutarlı bir test yanlış şeyi ölçebilir.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

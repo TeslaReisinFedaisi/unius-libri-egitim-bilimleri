@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+scripts/__pycache__/
+kaynak-moduller/
+kaynak-dersler/
+.DS_Store
+Thumbs.db

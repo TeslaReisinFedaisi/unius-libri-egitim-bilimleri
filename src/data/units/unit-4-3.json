@@ -1,0 +1,3319 @@
+{
+  "id": "4.3",
+  "slug": "4-3",
+  "domainId": "4",
+  "sourceFile": "[MODÜL-4.3] Öğretim Tasarımı Modelleri_ ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları.docx",
+  "fullTitle": "Ünite 4.3: Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 4.3: Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)"
+    }
+  ],
+  "title": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+  "shortTitle": "Öğretim Tasarımı Modelleri",
+  "coreQuestion": "\"Öğretim bir mühendislik süreci gibi nasıl tasarlanır?\"",
+  "matrixTheorists": "ADDIE, Dick & Carey (10 basamak), Gagné'nin 9 Öğretim Durumu",
+  "matrixCriticalConcepts": "ADDIE (makro şemsiye) vs. Dick & Carey (5. adımda ölçme aracı yazar) vs. Gagné (mikro ders akışı); 7. durum (biçimlendirici dönüt) vs. 8. durum (ipuçsuz değerlendirme).",
+  "summaryExcerpt": "Bu ünite, öğretim hedeflerini, içeriği, yöntemleri ve değerlendirmeyi rastlantısallıktan çıkarıp sistemli bir mühendislik ve tasarım sürecine dönüştüren üç temel öğretim tasarımı modelini inceler: genel şemsiye çerçeve olan ADDIE Modeli, sistem yaklaşımının en ayrıntılı örneği…",
+  "wordCount": 1095,
+  "readingMinutes": 6,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 9,
+  "distinctionCount": 3,
+  "scenarioCount": 2,
+  "relatedUnitIds": [
+    "2.3",
+    "3.1",
+    "8.1"
+  ],
+  "sections": [
+    {
+      "id": "4-3-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, öğretim hedeflerini, içeriği, yöntemleri ve değerlendirmeyi rastlantısallıktan çıkarıp "
+            },
+            {
+              "type": "text",
+              "text": "sistemli bir mühendislik ve tasarım sürecine",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " dönüştüren üç temel öğretim tasarımı modelini inceler: genel şemsiye çerçeve olan "
+            },
+            {
+              "type": "text",
+              "text": "ADDIE Modeli",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", sistem yaklaşımının en ayrıntılı örneği olan "
+            },
+            {
+              "type": "text",
+              "text": "Dick ve Carey Modeli",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (10 basamak) ve bilgiyi işleme kuramını ders içi mikro adımlara çeviren "
+            },
+            {
+              "type": "text",
+              "text": "Gagné'nin Öğretimin Dokuz Durumu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Nine Events of Instruction",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "). Bu modeller, bir dersin veya kapsamlı bir e-öğrenme programının analizden uygulamaya ve sürekli revizyona kadar nasıl planlanacağını ortaya koyar."
+            }
+          ],
+          "text": "Bu ünite, öğretim hedeflerini, içeriği, yöntemleri ve değerlendirmeyi rastlantısallıktan çıkarıp sistemli bir mühendislik ve tasarım sürecine dönüştüren üç temel öğretim tasarımı modelini inceler: genel şemsiye çerçeve olan ADDIE Modeli, sistem yaklaşımının en ayrıntılı örneği olan Dick ve Carey Modeli (10 basamak) ve bilgiyi işleme kuramını ders içi mikro adımlara çeviren Gagné'nin Öğretimin Dokuz Durumu (Nine Events of Instruction). Bu modeller, bir dersin veya kapsamlı bir e-öğrenme programının analizden uygulamaya ve sürekli revizyona kadar nasıl planlanacağını ortaya koyar."
+        }
+      ]
+    },
+    {
+      "id": "4-3-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Sistemleri Tasarımı (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Instructional Systems Design – ISD",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretim materyali, dersi veya programını analiz, tasarım, geliştirme, uygulama ve değerlendirme ilkeleriyle sistematik olarak oluşturma sürecidir."
+            }
+          ],
+          "text": "Öğretim Sistemleri Tasarımı (Instructional Systems Design – ISD): Öğretim materyali, dersi veya programını analiz, tasarım, geliştirme, uygulama ve değerlendirme ilkeleriyle sistematik olarak oluşturma sürecidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "ADDIE Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "ADDIE Model",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Çoğu güncel ISD modelinin temelini oluşturan beş aşamalı genel çerçevedir: "
+            },
+            {
+              "type": "text",
+              "text": "Analiz (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Analysis",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), Tasarım (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Design",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), Geliştirme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Development",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "), Uygulama (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Implementation",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve Değerlendirme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Evaluation",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "ADDIE Modeli (ADDIE Model): Çoğu güncel ISD modelinin temelini oluşturan beş aşamalı genel çerçevedir: Analiz (Analysis), Tasarım (Design), Geliştirme (Development), Uygulama (Implementation) ve Değerlendirme (Evaluation)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sistem Yaklaşımı Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Systems Approach Model",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Dick & Carey):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretim sürecini birbirine doğrudan ve dolaylı olarak bağlı 10 bileşenden oluşan bütüncül bir sistem olarak ele alan, hedeflerle ölçme araçlarının tasarım başlangıcında hizalanmasını öne çıkaran modeldir."
+            }
+          ],
+          "text": "Sistem Yaklaşımı Modeli (Systems Approach Model – Dick & Carey): Öğretim sürecini birbirine doğrudan ve dolaylı olarak bağlı 10 bileşenden oluşan bütüncül bir sistem olarak ele alan, hedeflerle ölçme araçlarının tasarım başlangıcında hizalanmasını öne çıkaran modeldir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Performans Hedefleri (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Performance Objectives",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenilecek görev veya beceriyi, başarı ölçütünü/standardını ve görevin yerine getirileceği koşulları açıkça tanımlayan davranışsal/ölçülebilir hedeflerdir."
+            }
+          ],
+          "text": "Performans Hedefleri (Performance Objectives): Öğrenilecek görev veya beceriyi, başarı ölçütünü/standardını ve görevin yerine getirileceği koşulları açıkça tanımlayan davranışsal/ölçülebilir hedeflerdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Giriş Davranışları (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Entry Behaviors",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenenlerin ön bilgileri, becerileri, güdülenme düzeyleri ve demografik özellikleridir; öğretimin doğru başlangıç noktasını ("
+            },
+            {
+              "type": "text",
+              "text": "scaffolding",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " zeminini) belirler."
+            }
+          ],
+          "text": "Giriş Davranışları (Entry Behaviors): Öğrenenlerin ön bilgileri, becerileri, güdülenme düzeyleri ve demografik özellikleridir; öğretimin doğru başlangıç noktasını (scaffolding zeminini) belirler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Biçimlendirici ve Düzey Belirleyici Değerlendirme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Formative & Summative Evaluation",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Biçimlendirici değerlendirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", öğretim materyalini gerçek kullanıma açmadan önce prototip ve küçük grup denemeleriyle iyileştirmek için yapılır; "
+            },
+            {
+              "type": "text",
+              "text": "düzey belirleyici değerlendirme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise programın tamamının hedeflerine ulaşıp ulaşmadığına karar verir."
+            }
+          ],
+          "text": "Biçimlendirici ve Düzey Belirleyici Değerlendirme (Formative & Summative Evaluation): Biçimlendirici değerlendirme, öğretim materyalini gerçek kullanıma açmadan önce prototip ve küçük grup denemeleriyle iyileştirmek için yapılır; düzey belirleyici değerlendirme ise programın tamamının hedeflerine ulaşıp ulaşmadığına karar verir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenme Koşulları / Dokuz Durum (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Conditions of Learning / Nine Events of Instruction",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Gagné):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Robert Gagné'nin "
+            },
+            {
+              "type": "text",
+              "text": "The Conditions of Learning",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (1965) eserinde bilgiyi işleme kuramına dayalı olarak tanımladığı, içsel zihinsel süreçlerle eşleşen 9 ardışık öğretim etkinliğidir."
+            }
+          ],
+          "text": "Öğrenme Koşulları / Dokuz Durum (Conditions of Learning / Nine Events of Instruction – Gagné): Robert Gagné'nin The Conditions of Learning (1965) eserinde bilgiyi işleme kuramına dayalı olarak tanımladığı, içsel zihinsel süreçlerle eşleşen 9 ardışık öğretim etkinliğidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenme Rehberliği (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Learning Guidance",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yeni bilginin uzun süreli belleğe anlamsal olarak kodlanmasını kolaylaştırmak için sunulan örnek, zıt örnek, vaka, grafik, anımsatıcı ("
+            },
+            {
+              "type": "text",
+              "text": "mnemonic",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve analoji destekleridir."
+            }
+          ],
+          "text": "Öğrenme Rehberliği (Learning Guidance): Yeni bilginin uzun süreli belleğe anlamsal olarak kodlanmasını kolaylaştırmak için sunulan örnek, zıt örnek, vaka, grafik, anımsatıcı (mnemonic) ve analoji destekleridir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hızlı Prototipleme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Rapid Prototyping",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Geleneksel doğrusal ISD süreçlerine alternatif olarak, materyalin erken bir taslağını hızla üretip kullanıcı dönütleriyle yinelemeli biçimde iyileştirme yaklaşımıdır."
+            }
+          ],
+          "text": "Hızlı Prototipleme (Rapid Prototyping): Geleneksel doğrusal ISD süreçlerine alternatif olarak, materyalin erken bir taslağını hızla üretip kullanıcı dönütleriyle yinelemeli biçimde iyileştirme yaklaşımıdır."
+        }
+      ]
+    },
+    {
+      "id": "4-3-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. ADDIE, Dick & Carey ve Gagné Modellerinin Karşılaştırılması",
+              "bold": true
+            }
+          ],
+          "text": "A. ADDIE, Dick & Carey ve Gagné Modellerinin Karşılaştırılması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "ADDIE Modeli",
+                  "bold": true
+                }
+              ],
+              "text": "ADDIE Modeli"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dick & Carey (Sistem Yaklaşımı)",
+                  "bold": true
+                }
+              ],
+              "text": "Dick & Carey (Sistem Yaklaşımı)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gagné'nin 9 Öğretim Durumu",
+                  "bold": true
+                }
+              ],
+              "text": "Gagné'nin 9 Öğretim Durumu"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Odak / Ölçek",
+                    "bold": true
+                  }
+                ],
+                "text": "Odak / Ölçek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Makro/Genel şemsiye çerçeve:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Kurs, müfredat ve eğitim programlarının tamamı."
+                  }
+                ],
+                "text": "Makro/Genel şemsiye çerçeve: Kurs, müfredat ve eğitim programlarının tamamı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Makro–Mezo sistem tasarımı:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " 10 bağlantılı adımla neyin ve nasıl öğretileceğinin planlanması."
+                  }
+                ],
+                "text": "Makro–Mezo sistem tasarımı: 10 bağlantılı adımla neyin ve nasıl öğretileceğinin planlanması."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mikro/Ders içi akış:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Tekil bir dersin veya e-öğrenme modülünün zihinsel işleme sırası."
+                  }
+                ],
+                "text": "Mikro/Ders içi akış: Tekil bir dersin veya e-öğrenme modülünün zihinsel işleme sırası."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kuramsal Köken",
+                    "bold": true
+                  }
+                ],
+                "text": "Kuramsal Köken"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Askeri ISD/IPISD (FSU, 1975; ADDIE adı 1980–90’larda yaygınlaştı), davranışçılık, bilişselcilik, yapılandırmacılık."
+                  }
+                ],
+                "text": "Askeri ISD/IPISD (FSU, 1975; ADDIE adı 1980–90’larda yaygınlaştı), davranışçılık, bilişselcilik, yapılandırmacılık."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sistem yaklaşımı, davranışsal hedefler ve ölçüt dayalı değerlendirme."
+                  }
+                ],
+                "text": "Sistem yaklaşımı, davranışsal hedefler ve ölçüt dayalı değerlendirme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilgiyi İşleme Kuramı (uyaran → bellek → kodlama → geri getirme)."
+                  }
+                ],
+                "text": "Bilgiyi İşleme Kuramı (uyaran → bellek → kodlama → geri getirme)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Aşamalar",
+                    "bold": true
+                  }
+                ],
+                "text": "Temel Aşamalar"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Analiz → 2. Tasarım → 3. Geliştirme → 4. Uygulama → 5. Değerlendirme "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(dinamik/döngüsel)",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "."
+                  }
+                ],
+                "text": "1. Analiz → 2. Tasarım → 3. Geliştirme → 4. Uygulama → 5. Değerlendirme (dinamik/döngüsel)."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Öğretim hedefleri, 2. Öğretim analizi, 3. Giriş davranışları/bağlam, 4. Performans hedefleri, 5. Ölçme araçları, 6. Öğretim stratejisi, 7. Materyal geliştirme, 8. Biçimlendirici değ., 9. Revizyon (sürekli geri besleme), 10. Düzey belirleyici değerlendirme."
+                  }
+                ],
+                "text": "1. Öğretim hedefleri, 2. Öğretim analizi, 3. Giriş davranışları/bağlam, 4. Performans hedefleri, 5. Ölçme araçları, 6. Öğretim stratejisi, 7. Materyal geliştirme, 8. Biçimlendirici değ., 9. Revizyon (sürekli geri besleme), 10. Düzey belirleyici değerlendirme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1. Dikkat çekme → 2. Hedeften haberdar etme → 3. Ön bilgileri hatırlatma → 4. İçeriği sunma → 5. Rehberlik sağlama → 6. Performansı ortaya çıkarma → 7. Dönüt verme → 8. Değerlendirme → 9. Kalıcılık ve transfer."
+                  }
+                ],
+                "text": "1. Dikkat çekme → 2. Hedeften haberdar etme → 3. Ön bilgileri hatırlatma → 4. İçeriği sunma → 5. Rehberlik sağlama → 6. Performansı ortaya çıkarma → 7. Dönüt verme → 8. Değerlendirme → 9. Kalıcılık ve transfer."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ayırt Edici Güçlü Yön",
+                    "bold": true
+                  }
+                ],
+                "text": "Ayırt Edici Güçlü Yön"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sade, evrensel ve hemen her modern modelin (Kemp, Dick & Carey, SAM) omurgasıdır."
+                  }
+                ],
+                "text": "Sade, evrensel ve hemen her modern modelin (Kemp, Dick & Carey, SAM) omurgasıdır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ölçme araçlarını strateji ve materyal geliştirmeden ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "önce",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " yazar",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "; hedef–ölçme uyumunu garantiye alır."
+                  }
+                ],
+                "text": "Ölçme araçlarını strateji ve materyal geliştirmeden önce yazar; hedef–ölçme uyumunu garantiye alır."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretim adımlarını doğrudan "
+                  },
+                  {
+                    "type": "text",
+                    "text": "içsel zihinsel süreçlerle",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " eşleştirir; ders planlamaya net yapı kazandırır."
+                  }
+                ],
+                "text": "Öğretim adımlarını doğrudan içsel zihinsel süreçlerle eşleştirir; ders planlamaya net yapı kazandırır."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınırlılık / Eleştiri",
+                    "bold": true
+                  }
+                ],
+                "text": "Sınırlılık / Eleştiri"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok genel olduğu için alt uygulama adımlarını tek başına detaylandırmaz; katı uygulanırsa esnekliğini yitirebilir."
+                  }
+                ],
+                "text": "Çok genel olduğu için alt uygulama adımlarını tek başına detaylandırmaz; katı uygulanırsa esnekliğini yitirebilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ayrıntılı diyagramı zaman alıcıdır; küçük/hızlı derslerde ağır kalabilir."
+                  }
+                ],
+                "text": "Ayrıntılı diyagramı zaman alıcıdır; küçük/hızlı derslerde ağır kalabilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Katı ve doğrusal uygulandığında öğretmenin yaratıcılığını ve esnekliğini kısıtlayabilir."
+                  }
+                ],
+                "text": "Katı ve doğrusal uygulandığında öğretmenin yaratıcılığını ve esnekliğini kısıtlayabilir."
+              }
+            ]
+          ],
+          "rowCount": 5,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Gagné'nin Öğretimin 9 Durumu ve Eşleşen Zihinsel Süreçler",
+              "bold": true
+            }
+          ],
+          "text": "B. Gagné'nin Öğretimin 9 Durumu ve Eşleşen Zihinsel Süreçler"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "#",
+                  "bold": true
+                }
+              ],
+              "text": "#"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğretim Durumu (Instructional Event)",
+                  "bold": true
+                }
+              ],
+              "text": "Öğretim Durumu (Instructional Event)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İçsel Zihinsel Süreç (Internal Mental Process)",
+                  "bold": true
+                }
+              ],
+              "text": "İçsel Zihinsel Süreç (Internal Mental Process)"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "1",
+                    "bold": true
+                  }
+                ],
+                "text": "1"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dikkat çekme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Gain attention",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Dikkat çekme (Gain attention)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uyaranların alıcıları ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "receptors",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ") harekete geçirmesi"
+                  }
+                ],
+                "text": "Uyaranların alıcıları (receptors) harekete geçirmesi"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "2",
+                    "bold": true
+                  }
+                ],
+                "text": "2"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hedeflerden haberdar etme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Inform learners of objectives",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Hedeflerden haberdar etme (Inform learners of objectives)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenme beklentisi ve güdülenme oluşması"
+                  }
+                ],
+                "text": "Öğrenme beklentisi ve güdülenme oluşması"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "3",
+                    "bold": true
+                  }
+                ],
+                "text": "3"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ön bilgileri hatırlatma (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Stimulate recall of prior learning",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Ön bilgileri hatırlatma (Stimulate recall of prior learning)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kısa süreli belleğin aktivasyonu ve geri getirme"
+                  }
+                ],
+                "text": "Kısa süreli belleğin aktivasyonu ve geri getirme"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "4",
+                    "bold": true
+                  }
+                ],
+                "text": "4"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İçeriği sunma (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Present the content",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "İçeriği sunma (Present the content)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İçeriğin seçici algılanması ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "selective perception",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")"
+                  }
+                ],
+                "text": "İçeriğin seçici algılanması (selective perception)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "5",
+                    "bold": true
+                  }
+                ],
+                "text": "5"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenme rehberliği sağlama (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Provide learning guidance",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Öğrenme rehberliği sağlama (Provide learning guidance)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uzun süreli belleğe anlamsal kodlama ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "semantic encoding",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")"
+                  }
+                ],
+                "text": "Uzun süreli belleğe anlamsal kodlama (semantic encoding)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6",
+                    "bold": true
+                  }
+                ],
+                "text": "6"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Performansı ortaya çıkarma / Uygulama (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Elicit performance",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Performansı ortaya çıkarma / Uygulama (Elicit performance)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kodlamayı ve doğrulamayı güçlendiren tepki üretimi"
+                  }
+                ],
+                "text": "Kodlamayı ve doğrulamayı güçlendiren tepki üretimi"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "7",
+                    "bold": true
+                  }
+                ],
+                "text": "7"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dönüt verme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Provide feedback",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Dönüt verme (Provide feedback)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Doğru performansın pekiştirilmesi ve biçimlendirici düzeltme"
+                  }
+                ],
+                "text": "Doğru performansın pekiştirilmesi ve biçimlendirici düzeltme"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "8",
+                    "bold": true
+                  }
+                ],
+                "text": "8"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Performansı değerlendirme (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Assess performance",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Performansı değerlendirme (Assess performance)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İçeriğin ipuçsuz/yardımsız geri getirilmesi (genelde %80–90 ustalık ölçütü)"
+                  }
+                ],
+                "text": "İçeriğin ipuçsuz/yardımsız geri getirilmesi (genelde %80–90 ustalık ölçütü)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "9",
+                    "bold": true
+                  }
+                ],
+                "text": "9"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kalıcılığı ve transferi artırma (",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Enhance retention and transfer",
+                    "bold": true,
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")",
+                    "bold": true
+                  }
+                ],
+                "text": "Kalıcılığı ve transferi artırma (Enhance retention and transfer)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenilen becerinin yeni durumlara genellenmesi (iş yardımcıları, özet kartlar)"
+                  }
+                ],
+                "text": "Öğrenilen becerinin yeni durumlara genellenmesi (iş yardımcıları, özet kartlar)"
+              }
+            ]
+          ],
+          "rowCount": 9,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "4-3-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "ADDIE vs. Dick & Carey:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ADDIE 5 genel fazdan oluşan esnek bir üst çerçevedir; Dick & Carey ise bu mantığı 10 somut adıma böler ve "
+            },
+            {
+              "type": "text",
+              "text": "5. adımda ölçme araçlarını öğretim stratejisinden önce",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " geliştirerek hedef–değerlendirme uyumunu zorunlu kılar."
+            }
+          ],
+          "text": "ADDIE vs. Dick & Carey: ADDIE 5 genel fazdan oluşan esnek bir üst çerçevedir; Dick & Carey ise bu mantığı 10 somut adıma böler ve 5. adımda ölçme araçlarını öğretim stratejisinden önce geliştirerek hedef–değerlendirme uyumunu zorunlu kılar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dick & Carey vs. Gagné:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Dick & Carey "
+            },
+            {
+              "type": "text",
+              "text": "\"Kurs ve sistem nasıl tasarlanır?\"",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " sorusuna (analiz, materyal, revizyon); Gagné ise "
+            },
+            {
+              "type": "text",
+              "text": "\"Tek bir ders saati/modül içinde öğrenci zihni hangi sırayla desteklenir?\"",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " sorusuna yanıt verir. Uygulamada Gagné'nin 9 durumu, Dick & Carey'nin "
+            },
+            {
+              "type": "text",
+              "text": "6. adımı (Öğretim Stratejisi Geliştirme)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " içinde doğrudan kullanılabilir."
+            }
+          ],
+          "text": "Dick & Carey vs. Gagné: Dick & Carey \"Kurs ve sistem nasıl tasarlanır?\" sorusuna (analiz, materyal, revizyon); Gagné ise \"Tek bir ders saati/modül içinde öğrenci zihni hangi sırayla desteklenir?\" sorusuna yanıt verir. Uygulamada Gagné'nin 9 durumu, Dick & Carey'nin 6. adımı (Öğretim Stratejisi Geliştirme) içinde doğrudan kullanılabilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "7. Adım (Dönüt) vs. 8. Adım (Değerlendirme) – Gagné:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Dönüt (7. durum)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " öğrenme ve kodlama amaçlıdır, puanlanmaz ("
+            },
+            {
+              "type": "text",
+              "text": "biçimlendirici",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "). "
+            },
+            {
+              "type": "text",
+              "text": "Değerlendirme (8. durum)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise ipucu, koçluk veya ek yardım olmadan yapılan son/düzey belirleyici testtir."
+            }
+          ],
+          "text": "7. Adım (Dönüt) vs. 8. Adım (Değerlendirme) – Gagné: Dönüt (7. durum) öğrenme ve kodlama amaçlıdır, puanlanmaz (biçimlendirici). Değerlendirme (8. durum) ise ipucu, koçluk veya ek yardım olmadan yapılan son/düzey belirleyici testtir."
+        }
+      ]
+    },
+    {
+      "id": "4-3-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (E-Öğrenme / Yazılım Eğitimi – Gagné'nin 9 Durumu):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yeni bir müşteri takip yazılımı öğretilirken; (1) kısa bir sorun/fayda videosuyla dikkat çekilir, (2) \"Ders sonunda rapor oluşturup yazdırabileceksiniz\" hedefi verilir, (3) öğrencinin eski program deneyimleri hatırlatılır, (4) ekran görüntüsü ve sesli anlatımla içerik parçalanarak sunulur, (5) kısayollar ve adım adım listelerle rehberlik edilir, (6) kontrollü simülasyonda rapor oluşturma pratiği yaptırılır, (7) hata yapıldığında anında açıklayıcı sesli/yazılı dönüt verilir, (8) ipuçsuz son testte %80+ başarı aranır ve (9) günlük kullanım için tek sayfalık hızlı başvuru kartı ("
+            },
+            {
+              "type": "text",
+              "text": "job-aid",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve arama indeksi sağlanır."
+            }
+          ],
+          "text": "Senaryo 1 (E-Öğrenme / Yazılım Eğitimi – Gagné'nin 9 Durumu): Yeni bir müşteri takip yazılımı öğretilirken; (1) kısa bir sorun/fayda videosuyla dikkat çekilir, (2) \"Ders sonunda rapor oluşturup yazdırabileceksiniz\" hedefi verilir, (3) öğrencinin eski program deneyimleri hatırlatılır, (4) ekran görüntüsü ve sesli anlatımla içerik parçalanarak sunulur, (5) kısayollar ve adım adım listelerle rehberlik edilir, (6) kontrollü simülasyonda rapor oluşturma pratiği yaptırılır, (7) hata yapıldığında anında açıklayıcı sesli/yazılı dönüt verilir, (8) ipuçsuz son testte %80+ başarı aranır ve (9) günlük kullanım için tek sayfalık hızlı başvuru kartı (job-aid) ve arama indeksi sağlanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Dick & Carey & Vygotsky Sentezi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Öğretmen Vygotsky'nin "
+            },
+            {
+              "type": "text",
+              "text": "ZPD",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kavramıyla materyali ve sosyal destek ortamını belirler, dersin akışını ise Gagné'nin 9 durumuyla yapılandırarak gereksiz zaman kaybını önler."
+            }
+          ],
+          "text": "Senaryo 2 (Dick & Carey & Vygotsky Sentezi): Öğretmen Vygotsky'nin ZPD kavramıyla materyali ve sosyal destek ortamını belirler, dersin akışını ise Gagné'nin 9 durumuyla yapılandırarak gereksiz zaman kaybını önler."
+        }
+      ]
+    },
+    {
+      "id": "4-3-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Geliştirme (Modül 3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Yeterliğe Dayalı Program Geliştirme Modeli (Ünite 3.1) ile ADDIE'nin 5 aşaması birebir örtüşür."
+            }
+          ],
+          "text": "Program Geliştirme (Modül 3): Yeterliğe Dayalı Program Geliştirme Modeli (Ünite 3.1) ile ADDIE'nin 5 aşaması birebir örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Gagné'nin 9 durumu doğrudan Bilgiyi İşleme Kuramı'ndaki (Ünite 2.3) duyusal bellek → çalışma belleği → uzun süreli bellek akışına; Dick & Carey'deki "
+            },
+            {
+              "type": "text",
+              "text": "giriş davranışları",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise Vygotsky'nin "
+            },
+            {
+              "type": "text",
+              "text": "ZPD",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve Bilişsel Yük Kuramı'ndaki ön bilgi/çözümlü örnek ilkelerine dayanır."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Gagné'nin 9 durumu doğrudan Bilgiyi İşleme Kuramı'ndaki (Ünite 2.3) duyusal bellek → çalışma belleği → uzun süreli bellek akışına; Dick & Carey'deki giriş davranışları ise Vygotsky'nin ZPD ve Bilişsel Yük Kuramı'ndaki ön bilgi/çözümlü örnek ilkelerine dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Teknolojileri (Modül 8):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ASSURE modeli, Gagné'nin 9 durumunu teknoloji ve medya entegrasyonuna uyarlayarak ADDIE'nin sınıf içi versiyonu gibi çalışır."
+            }
+          ],
+          "text": "Eğitim Teknolojileri (Modül 8): ASSURE modeli, Gagné'nin 9 durumunu teknoloji ve medya entegrasyonuna uyarlayarak ADDIE'nin sınıf içi versiyonu gibi çalışır."
+        }
+      ]
+    },
+    {
+      "id": "4-3-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [ÖYT] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Dick and Carey Instructional Model",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Dick, Carey and Carey Model (eGyanKosh)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Gagne's Nine Events of Instruction: An Introduction (K. Kruse)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Vygotsky & Gagne Learning Theories (E. Z. Khalaf)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "ADDIE Model (Wikipedia)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Design Models and Learning Theories for Adults (Darryl Sink)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [ÖYT] kaynakları: Dick and Carey Instructional Model, Dick, Carey and Carey Model (eGyanKosh), Gagne's Nine Events of Instruction: An Introduction (K. Kruse), Vygotsky & Gagne Learning Theories (E. Z. Khalaf), ADDIE Model (Wikipedia), Design Models and Learning Theories for Adults (Darryl Sink)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bu oturumda ADDIE sorgusu kota sınırı nedeniyle tekrar çalıştırılmamış; defterdeki ADDIE ve Darryl Sink kaynaklarından önceki turlarda doğrulanmış temel veriler senteze dahil edilmiştir."
+            }
+          ],
+          "text": "Kapsam Notu: Bu oturumda ADDIE sorgusu kota sınırı nedeniyle tekrar çalıştırılmamış; defterdeki ADDIE ve Darryl Sink kaynaklarından önceki turlarda doğrulanmış temel veriler senteze dahil edilmiştir."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "4.3-g-1",
+      "tr": "Öğretim Sistemleri Tasarımı",
+      "en": "Instructional Systems Design – ISD",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğretim materyali, dersi veya programını analiz, tasarım, geliştirme, uygulama ve değerlendirme ilkeleriyle sistematik olarak oluşturma sürecidir."
+        }
+      ],
+      "definitionText": "Öğretim materyali, dersi veya programını analiz, tasarım, geliştirme, uygulama ve değerlendirme ilkeleriyle sistematik olarak oluşturma sürecidir.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.3-g-2",
+      "tr": "ADDIE Modeli",
+      "en": "ADDIE Model",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çoğu güncel ISD modelinin temelini oluşturan beş aşamalı genel çerçevedir: "
+        },
+        {
+          "type": "text",
+          "text": "Analiz (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Analysis",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), Tasarım (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Design",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), Geliştirme (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Development",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "), Uygulama (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Implementation",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve Değerlendirme (",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Evaluation",
+          "bold": true,
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Çoğu güncel ISD modelinin temelini oluşturan beş aşamalı genel çerçevedir: Analiz (Analysis), Tasarım (Design), Geliştirme (Development), Uygulama (Implementation) ve Değerlendirme (Evaluation).",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "A"
+    },
+    {
+      "id": "4.3-g-3",
+      "tr": "Sistem Yaklaşımı Modeli",
+      "en": "Systems Approach Model – Dick & Carey",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğretim sürecini birbirine doğrudan ve dolaylı olarak bağlı 10 bileşenden oluşan bütüncül bir sistem olarak ele alan, hedeflerle ölçme araçlarının tasarım başlangıcında hizalanmasını öne çıkaran modeldir."
+        }
+      ],
+      "definitionText": "Öğretim sürecini birbirine doğrudan ve dolaylı olarak bağlı 10 bileşenden oluşan bütüncül bir sistem olarak ele alan, hedeflerle ölçme araçlarının tasarım başlangıcında hizalanmasını öne çıkaran modeldir.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "S"
+    },
+    {
+      "id": "4.3-g-4",
+      "tr": "Performans Hedefleri",
+      "en": "Performance Objectives",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenilecek görev veya beceriyi, başarı ölçütünü/standardını ve görevin yerine getirileceği koşulları açıkça tanımlayan davranışsal/ölçülebilir hedeflerdir."
+        }
+      ],
+      "definitionText": "Öğrenilecek görev veya beceriyi, başarı ölçütünü/standardını ve görevin yerine getirileceği koşulları açıkça tanımlayan davranışsal/ölçülebilir hedeflerdir.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "P"
+    },
+    {
+      "id": "4.3-g-5",
+      "tr": "Giriş Davranışları",
+      "en": "Entry Behaviors",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenenlerin ön bilgileri, becerileri, güdülenme düzeyleri ve demografik özellikleridir; öğretimin doğru başlangıç noktasını ("
+        },
+        {
+          "type": "text",
+          "text": "scaffolding",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " zeminini) belirler."
+        }
+      ],
+      "definitionText": "Öğrenenlerin ön bilgileri, becerileri, güdülenme düzeyleri ve demografik özellikleridir; öğretimin doğru başlangıç noktasını (scaffolding zeminini) belirler.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "G"
+    },
+    {
+      "id": "4.3-g-6",
+      "tr": "Biçimlendirici ve Düzey Belirleyici Değerlendirme",
+      "en": "Formative & Summative Evaluation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Biçimlendirici değerlendirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", öğretim materyalini gerçek kullanıma açmadan önce prototip ve küçük grup denemeleriyle iyileştirmek için yapılır; "
+        },
+        {
+          "type": "text",
+          "text": "düzey belirleyici değerlendirme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise programın tamamının hedeflerine ulaşıp ulaşmadığına karar verir."
+        }
+      ],
+      "definitionText": "Biçimlendirici değerlendirme, öğretim materyalini gerçek kullanıma açmadan önce prototip ve küçük grup denemeleriyle iyileştirmek için yapılır; düzey belirleyici değerlendirme ise programın tamamının hedeflerine ulaşıp ulaşmadığına karar verir.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "B"
+    },
+    {
+      "id": "4.3-g-7",
+      "tr": "Öğrenme Koşulları / Dokuz Durum",
+      "en": "Conditions of Learning / Nine Events of Instruction – Gagné",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Robert Gagné'nin "
+        },
+        {
+          "type": "text",
+          "text": "The Conditions of Learning",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (1965) eserinde bilgiyi işleme kuramına dayalı olarak tanımladığı, içsel zihinsel süreçlerle eşleşen 9 ardışık öğretim etkinliğidir."
+        }
+      ],
+      "definitionText": "Robert Gagné'nin The Conditions of Learning (1965) eserinde bilgiyi işleme kuramına dayalı olarak tanımladığı, içsel zihinsel süreçlerle eşleşen 9 ardışık öğretim etkinliğidir.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.3-g-8",
+      "tr": "Öğrenme Rehberliği",
+      "en": "Learning Guidance",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yeni bilginin uzun süreli belleğe anlamsal olarak kodlanmasını kolaylaştırmak için sunulan örnek, zıt örnek, vaka, grafik, anımsatıcı ("
+        },
+        {
+          "type": "text",
+          "text": "mnemonic",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve analoji destekleridir."
+        }
+      ],
+      "definitionText": "Yeni bilginin uzun süreli belleğe anlamsal olarak kodlanmasını kolaylaştırmak için sunulan örnek, zıt örnek, vaka, grafik, anımsatıcı (mnemonic) ve analoji destekleridir.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "Ö"
+    },
+    {
+      "id": "4.3-g-9",
+      "tr": "Hızlı Prototipleme",
+      "en": "Rapid Prototyping",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Geleneksel doğrusal ISD süreçlerine alternatif olarak, materyalin erken bir taslağını hızla üretip kullanıcı dönütleriyle yinelemeli biçimde iyileştirme yaklaşımıdır."
+        }
+      ],
+      "definitionText": "Geleneksel doğrusal ISD süreçlerine alternatif olarak, materyalin erken bir taslağını hızla üretip kullanıcı dönütleriyle yinelemeli biçimde iyileştirme yaklaşımıdır.",
+      "unitId": "4.3",
+      "unitTitle": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+      "domainId": "4",
+      "letter": "H"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "ADDIE vs. Dick & Carey",
+      "runs": [
+        {
+          "type": "text",
+          "text": "ADDIE 5 genel fazdan oluşan esnek bir üst çerçevedir; Dick & Carey ise bu mantığı 10 somut adıma böler ve "
+        },
+        {
+          "type": "text",
+          "text": "5. adımda ölçme araçlarını öğretim stratejisinden önce",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " geliştirerek hedef–değerlendirme uyumunu zorunlu kılar."
+        }
+      ],
+      "text": "ADDIE 5 genel fazdan oluşan esnek bir üst çerçevedir; Dick & Carey ise bu mantığı 10 somut adıma böler ve 5. adımda ölçme araçlarını öğretim stratejisinden önce geliştirerek hedef–değerlendirme uyumunu zorunlu kılar."
+    },
+    {
+      "label": "Dick & Carey vs. Gagné",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dick & Carey "
+        },
+        {
+          "type": "text",
+          "text": "\"Kurs ve sistem nasıl tasarlanır?\"",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " sorusuna (analiz, materyal, revizyon); Gagné ise "
+        },
+        {
+          "type": "text",
+          "text": "\"Tek bir ders saati/modül içinde öğrenci zihni hangi sırayla desteklenir?\"",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " sorusuna yanıt verir. Uygulamada Gagné'nin 9 durumu, Dick & Carey'nin "
+        },
+        {
+          "type": "text",
+          "text": "6. adımı (Öğretim Stratejisi Geliştirme)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " içinde doğrudan kullanılabilir."
+        }
+      ],
+      "text": "Dick & Carey \"Kurs ve sistem nasıl tasarlanır?\" sorusuna (analiz, materyal, revizyon); Gagné ise \"Tek bir ders saati/modül içinde öğrenci zihni hangi sırayla desteklenir?\" sorusuna yanıt verir. Uygulamada Gagné'nin 9 durumu, Dick & Carey'nin 6. adımı (Öğretim Stratejisi Geliştirme) içinde doğrudan kullanılabilir."
+    },
+    {
+      "label": "7. Adım (Dönüt) vs. 8. Adım (Değerlendirme) – Gagné",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dönüt (7. durum)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " öğrenme ve kodlama amaçlıdır, puanlanmaz ("
+        },
+        {
+          "type": "text",
+          "text": "biçimlendirici",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "). "
+        },
+        {
+          "type": "text",
+          "text": "Değerlendirme (8. durum)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise ipucu, koçluk veya ek yardım olmadan yapılan son/düzey belirleyici testtir."
+        }
+      ],
+      "text": "Dönüt (7. durum) öğrenme ve kodlama amaçlıdır, puanlanmaz (biçimlendirici). Değerlendirme (8. durum) ise ipucu, koçluk veya ek yardım olmadan yapılan son/düzey belirleyici testtir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (E-Öğrenme / Yazılım Eğitimi – Gagné'nin 9 Durumu)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yeni bir müşteri takip yazılımı öğretilirken; (1) kısa bir sorun/fayda videosuyla dikkat çekilir, (2) \"Ders sonunda rapor oluşturup yazdırabileceksiniz\" hedefi verilir, (3) öğrencinin eski program deneyimleri hatırlatılır, (4) ekran görüntüsü ve sesli anlatımla içerik parçalanarak sunulur, (5) kısayollar ve adım adım listelerle rehberlik edilir, (6) kontrollü simülasyonda rapor oluşturma pratiği yaptırılır, (7) hata yapıldığında anında açıklayıcı sesli/yazılı dönüt verilir, (8) ipuçsuz son testte %80+ başarı aranır ve (9) günlük kullanım için tek sayfalık hızlı başvuru kartı ("
+        },
+        {
+          "type": "text",
+          "text": "job-aid",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve arama indeksi sağlanır."
+        }
+      ],
+      "text": "Yeni bir müşteri takip yazılımı öğretilirken; (1) kısa bir sorun/fayda videosuyla dikkat çekilir, (2) \"Ders sonunda rapor oluşturup yazdırabileceksiniz\" hedefi verilir, (3) öğrencinin eski program deneyimleri hatırlatılır, (4) ekran görüntüsü ve sesli anlatımla içerik parçalanarak sunulur, (5) kısayollar ve adım adım listelerle rehberlik edilir, (6) kontrollü simülasyonda rapor oluşturma pratiği yaptırılır, (7) hata yapıldığında anında açıklayıcı sesli/yazılı dönüt verilir, (8) ipuçsuz son testte %80+ başarı aranır ve (9) günlük kullanım için tek sayfalık hızlı başvuru kartı (job-aid) ve arama indeksi sağlanır."
+    },
+    {
+      "label": "Senaryo 2 (Dick & Carey & Vygotsky Sentezi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretmen Vygotsky'nin "
+        },
+        {
+          "type": "text",
+          "text": "ZPD",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " kavramıyla materyali ve sosyal destek ortamını belirler, dersin akışını ise Gagné'nin 9 durumuyla yapılandırarak gereksiz zaman kaybını önler."
+        }
+      ],
+      "text": "Öğretmen Vygotsky'nin ZPD kavramıyla materyali ve sosyal destek ortamını belirler, dersin akışını ise Gagné'nin 9 durumuyla yapılandırarak gereksiz zaman kaybını önler."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Program Geliştirme (Modül 3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yeterliğe Dayalı Program Geliştirme Modeli (Ünite 3.1) ile ADDIE'nin 5 aşaması birebir örtüşür."
+        }
+      ],
+      "text": "Yeterliğe Dayalı Program Geliştirme Modeli (Ünite 3.1) ile ADDIE'nin 5 aşaması birebir örtüşür.",
+      "linkedUnitIds": [
+        "3.1"
+      ]
+    },
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Gagné'nin 9 durumu doğrudan Bilgiyi İşleme Kuramı'ndaki (Ünite 2.3) duyusal bellek → çalışma belleği → uzun süreli bellek akışına; Dick & Carey'deki "
+        },
+        {
+          "type": "text",
+          "text": "giriş davranışları",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise Vygotsky'nin "
+        },
+        {
+          "type": "text",
+          "text": "ZPD",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve Bilişsel Yük Kuramı'ndaki ön bilgi/çözümlü örnek ilkelerine dayanır."
+        }
+      ],
+      "text": "Gagné'nin 9 durumu doğrudan Bilgiyi İşleme Kuramı'ndaki (Ünite 2.3) duyusal bellek → çalışma belleği → uzun süreli bellek akışına; Dick & Carey'deki giriş davranışları ise Vygotsky'nin ZPD ve Bilişsel Yük Kuramı'ndaki ön bilgi/çözümlü örnek ilkelerine dayanır.",
+      "linkedUnitIds": [
+        "2.3"
+      ]
+    },
+    {
+      "label": "Eğitim Teknolojileri (Modül 8)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "ASSURE modeli, Gagné'nin 9 durumunu teknoloji ve medya entegrasyonuna uyarlayarak ADDIE'nin sınıf içi versiyonu gibi çalışır."
+        }
+      ],
+      "text": "ASSURE modeli, Gagné'nin 9 durumunu teknoloji ve medya entegrasyonuna uyarlayarak ADDIE'nin sınıf içi versiyonu gibi çalışır.",
+      "linkedUnitIds": []
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [ÖYT] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Dick and Carey Instructional Model",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Dick, Carey and Carey Model (eGyanKosh)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Gagne's Nine Events of Instruction: An Introduction (K. Kruse)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Vygotsky & Gagne Learning Theories (E. Z. Khalaf)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "ADDIE Model (Wikipedia)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Design Models and Learning Theories for Adults (Darryl Sink)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [ÖYT] kaynakları: Dick and Carey Instructional Model, Dick, Carey and Carey Model (eGyanKosh), Gagne's Nine Events of Instruction: An Introduction (K. Kruse), Vygotsky & Gagne Learning Theories (E. Z. Khalaf), ADDIE Model (Wikipedia), Design Models and Learning Theories for Adults (Darryl Sink)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Bu oturumda ADDIE sorgusu kota sınırı nedeniyle tekrar çalıştırılmamış; defterdeki ADDIE ve Darryl Sink kaynaklarından önceki turlarda doğrulanmış temel veriler senteze dahil edilmiştir."
+        }
+      ],
+      "text": "Kapsam Notu: Bu oturumda ADDIE sorgusu kota sınırı nedeniyle tekrar çalıştırılmamış; defterdeki ADDIE ve Darryl Sink kaynaklarından önceki turlarda doğrulanmış temel veriler senteze dahil edilmiştir."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-4.3] Öğretim Tasarımı Modelleri.docx",
+    "title": "İyi İçerik Yetmez: Öğretim Tasarımında ADDIE, Dick & Carey ve Gagné",
+    "wordCount": 2316,
+    "readingMinutes": 13,
+    "headingCount": 15,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-4-3-h-1",
+        "level": 2,
+        "text": "İyi İçerik ve Şık Sunuma Rağmen Başarısız Olan Tasarım Vakası"
+      },
+      {
+        "id": "lesson-4-3-h-2",
+        "level": 2,
+        "text": "Bir Çevrimiçi Ders Modülünü ADDIE'nin Beş Fazında Çerçevelemek"
+      },
+      {
+        "id": "lesson-4-3-h-3",
+        "level": 3,
+        "text": "Analiz: Sorunu ve Öğreneni Tanımak"
+      },
+      {
+        "id": "lesson-4-3-h-4",
+        "level": 3,
+        "text": "Tasarım: Kuramsal Omurgayı ve Hedefleri Kurmak"
+      },
+      {
+        "id": "lesson-4-3-h-5",
+        "level": 3,
+        "text": "Geliştirme, Uygulama ve Değerlendirme: Üretimden Sürekli İyileştirmeye"
+      },
+      {
+        "id": "lesson-4-3-h-6",
+        "level": 2,
+        "text": "Dick ve Carey Modelinde Ölçmeyi Stratejiden Önce Yazmanın Mantığı"
+      },
+      {
+        "id": "lesson-4-3-h-7",
+        "level": 2,
+        "text": "Tek Bir Ders Saatini Gagné'nin Dokuz Öğretim Durumuyla Kurgulamak"
+      },
+      {
+        "id": "lesson-4-3-h-8",
+        "level": 3,
+        "text": "Faz 1 — Öğrenmeye Hazırlık (1–3. Durumlar)"
+      },
+      {
+        "id": "lesson-4-3-h-9",
+        "level": 3,
+        "text": "Faz 2 — Edinme ve Performans: İçerik, Rehberlik, Uygulama ve Dönüt (4–7. Durumlar)"
+      },
+      {
+        "id": "lesson-4-3-h-10",
+        "level": 3,
+        "text": "Faz 3 — Değerlendirme, Aktarım ve Kalıcılık (8–9. Durumlar)"
+      },
+      {
+        "id": "lesson-4-3-h-11",
+        "level": 2,
+        "text": "Ölçek Farkları, Değerlendirme İncelikleri ve Katı Modellerin Sınırları"
+      },
+      {
+        "id": "lesson-4-3-h-12",
+        "level": 3,
+        "text": "Makro Sistem Tasarımından Mikro Ders Akışına: Ölçek Farkı"
+      },
+      {
+        "id": "lesson-4-3-h-13",
+        "level": 3,
+        "text": "Yedinci Durum ile Sekizinci Durum Arasındaki İnce Çizgi: Dönüt mü, Değerlendirme mi?"
+      },
+      {
+        "id": "lesson-4-3-h-14",
+        "level": 3,
+        "text": "Katı ve Doğrusal Tasarım Modellerine Yöneltilen Eleştiriler"
+      },
+      {
+        "id": "lesson-4-3-h-review",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-3-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İyi İçerik ve Şık Sunuma Rağmen Başarısız Olan Tasarım Vakası"
+          }
+        ],
+        "text": "İyi İçerik ve Şık Sunuma Rağmen Başarısız Olan Tasarım Vakası"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir üniversitenin veya kurumun yeni bir eğitim modülü hazırladığını düşünün: Alanın en yetkin uzmanları ders notlarını hazırlamış, stüdyoda yüksek çözünürlüklü videolar çekilmiş, ekranlara gösterişli animasyonlar yerleştirilmiş ve öğrencilere sayısız dijital doküman ile kaynak bağlantısı sunulmuştur. Dışarıdan bakıldığında hem içerik eksiksiz hem de sunum göz alıcıdır. Ancak dönem sonunda ya da eğitim bitiminde beklenen tablo ortaya çıkmaz: Katılımcılar videoları izlemiş görünse de öğrendiklerini gerçek görevlere aktaramaz, temel hataları yapmaya devam eder ve performans hedeflerine ulaşamaz."
+          }
+        ],
+        "text": "Bir üniversitenin veya kurumun yeni bir eğitim modülü hazırladığını düşünün: Alanın en yetkin uzmanları ders notlarını hazırlamış, stüdyoda yüksek çözünürlüklü videolar çekilmiş, ekranlara gösterişli animasyonlar yerleştirilmiş ve öğrencilere sayısız dijital doküman ile kaynak bağlantısı sunulmuştur. Dışarıdan bakıldığında hem içerik eksiksiz hem de sunum göz alıcıdır. Ancak dönem sonunda ya da eğitim bitiminde beklenen tablo ortaya çıkmaz: Katılımcılar videoları izlemiş görünse de öğrendiklerini gerçek görevlere aktaramaz, temel hataları yapmaya devam eder ve performans hedeflerine ulaşamaz."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu başarısızlığın arkasında çoğu zaman içerik eksikliği değil, tasarım körlüğü yatar. Robert Gagné literatüründe de vurgulandığı üzere gösterişli animasyonlar veya sınırsız web dokümanlarına erişim, sağlam bir öğretim tasarımının yerini tutmaz; bilişsel işlemeyi en üst düzeye çıkarmayan \"süs\" içerikler öğrenmeyi garanti etmez. Üstelik Dick ve Carey yaklaşımının işaret ettiği başka bir tehlike daha vardır: Bazen performans düşüklüğünün kökü öğretim eksikliği bile olmayabilir; örneğin bir üretim bandında çalışanların hedefleri tutturamaması kötü eğitimden değil, çok fazla zaman alan kötü tanımlanmış iş süreçlerinden kaynaklanabilir ya da okulda öğrencilerin geride kalması öğretmen yetersizliğinden değil, müfredata aşırı konu yığılmasından dolayı öğrencilerin bilgiyi zihinde tutamamasından doğabilir."
+          }
+        ],
+        "text": "Bu başarısızlığın arkasında çoğu zaman içerik eksikliği değil, tasarım körlüğü yatar. Robert Gagné literatüründe de vurgulandığı üzere gösterişli animasyonlar veya sınırsız web dokümanlarına erişim, sağlam bir öğretim tasarımının yerini tutmaz; bilişsel işlemeyi en üst düzeye çıkarmayan \"süs\" içerikler öğrenmeyi garanti etmez. Üstelik Dick ve Carey yaklaşımının işaret ettiği başka bir tehlike daha vardır: Bazen performans düşüklüğünün kökü öğretim eksikliği bile olmayabilir; örneğin bir üretim bandında çalışanların hedefleri tutturamaması kötü eğitimden değil, çok fazla zaman alan kötü tanımlanmış iş süreçlerinden kaynaklanabilir ya da okulda öğrencilerin geride kalması öğretmen yetersizliğinden değil, müfredata aşırı konu yığılmasından dolayı öğrencilerin bilgiyi zihinde tutamamasından doğabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İşte "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim Sistemleri Tasarımı (Instructional Systems Design – ISD)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tam bu noktada devreye girer. ISD; öğrenmeyi, öğretimi ve performansı iyileştirmek amacıyla analiz, tasarım, geliştirme, uygulama ve değerlendirme aşamalarını sistem yaklaşımıyla bütünleştiren bir mühendislik ve tasarım çerçevesidir. Bir başka deyişle, iyi niyetli bir \"konu anlatımı\"nı rastlantısallıktan kurtarıp "
+          },
+          {
+            "type": "text",
+            "text": "\"Kimin, hangi bağlamda, neyi öğrenmeye ihtiyacı var; bu öğrenmenin gerçekleştiğini nasıl kanıtlayacağız ve zihinsel işleme akışını nasıl kuracağız?\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " sorularına disiplinli yanıtlar arar. Tüm öğretim materyalleri aslında belirli bir bağlamda öğrenmeyi destekleyeceği varsayılan birer tasarım hipotezidir ve bu hipotezin sınanması, öğretim tasarımı modellerinin ana omurgasını oluşturur."
+          }
+        ],
+        "text": "İşte Öğretim Sistemleri Tasarımı (Instructional Systems Design – ISD) tam bu noktada devreye girer. ISD; öğrenmeyi, öğretimi ve performansı iyileştirmek amacıyla analiz, tasarım, geliştirme, uygulama ve değerlendirme aşamalarını sistem yaklaşımıyla bütünleştiren bir mühendislik ve tasarım çerçevesidir. Bir başka deyişle, iyi niyetli bir \"konu anlatımı\"nı rastlantısallıktan kurtarıp \"Kimin, hangi bağlamda, neyi öğrenmeye ihtiyacı var; bu öğrenmenin gerçekleştiğini nasıl kanıtlayacağız ve zihinsel işleme akışını nasıl kuracağız?\" sorularına disiplinli yanıtlar arar. Tüm öğretim materyalleri aslında belirli bir bağlamda öğrenmeyi destekleyeceği varsayılan birer tasarım hipotezidir ve bu hipotezin sınanması, öğretim tasarımı modellerinin ana omurgasını oluşturur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-3-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir Çevrimiçi Ders Modülünü ADDIE'nin Beş Fazında Çerçevelemek"
+          }
+        ],
+        "text": "Bir Çevrimiçi Ders Modülünü ADDIE'nin Beş Fazında Çerçevelemek"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Modern öğretim tasarımı modellerinin neredeyse tamamının üzerine kurulduğu genel şemsiye çerçeve "
+          },
+          {
+            "type": "text",
+            "text": "ADDIE",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " modelidir. Kökeni 1965–1970 yıllarında ABD Hava Kuvvetlerinin beş adımlı eğitim sistemine ve 1975'te Florida State University bünyesinde Robert Branson vd. tarafından geliştirilen askeri ISD/IPISD modeline uzanan ADDIE (Michael Molenda'nın 2003/2015 incelemesinde gösterdiği üzere bu kısaltma 1975 raporunda değil, 1980'ler ve 1990'larda beş fazı özetleyen ortak şemsiye ad olarak yaygınlaşmıştır), ilk yıllarında her aşamanın tamamlanıp bir sonrakine geçildiği katı ve hiyerarşik bir yapıdaydı. Ancak 1980'lerin ortasına gelindiğinde revizyonlarla çok daha dinamik, etkileşimli ve döngüsel bir karaktere büründü. Bugün adını "
+          },
+          {
+            "type": "text",
+            "text": "Analiz (Analysis), Tasarım (Design), Geliştirme (Development), Uygulama (Implementation) ve Değerlendirme (Evaluation)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " fazlarının baş harflerinden alan bu çerçeveyi, sıfırdan bir çevrimiçi ders modülü —örneğin öğretim elemanlarına "
+          },
+          {
+            "type": "text",
+            "text": "\"Rubrik Temelli Etkili Geri Bildirim Yazma\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " becerisi kazandıran bir e-öğrenme modülü— kurarak somutlaştırabiliriz."
+          }
+        ],
+        "text": "Modern öğretim tasarımı modellerinin neredeyse tamamının üzerine kurulduğu genel şemsiye çerçeve ADDIE modelidir. Kökeni 1965–1970 yıllarında ABD Hava Kuvvetlerinin beş adımlı eğitim sistemine ve 1975'te Florida State University bünyesinde Robert Branson vd. tarafından geliştirilen askeri ISD/IPISD modeline uzanan ADDIE (Michael Molenda'nın 2003/2015 incelemesinde gösterdiği üzere bu kısaltma 1975 raporunda değil, 1980'ler ve 1990'larda beş fazı özetleyen ortak şemsiye ad olarak yaygınlaşmıştır), ilk yıllarında her aşamanın tamamlanıp bir sonrakine geçildiği katı ve hiyerarşik bir yapıdaydı. Ancak 1980'lerin ortasına gelindiğinde revizyonlarla çok daha dinamik, etkileşimli ve döngüsel bir karaktere büründü. Bugün adını Analiz (Analysis), Tasarım (Design), Geliştirme (Development), Uygulama (Implementation) ve Değerlendirme (Evaluation) fazlarının baş harflerinden alan bu çerçeveyi, sıfırdan bir çevrimiçi ders modülü —örneğin öğretim elemanlarına \"Rubrik Temelli Etkili Geri Bildirim Yazma\" becerisi kazandıran bir e-öğrenme modülü— kurarak somutlaştırabiliriz."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Analiz: Sorunu ve Öğreneni Tanımak"
+          }
+        ],
+        "text": "Analiz: Sorunu ve Öğreneni Tanımak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tasarımcı, modül için tek bir slayt bile hazırlamadan önce analiz fazıyla başlar ve ilk olarak ortadaki sorunun gerçekten öğretimle çözülüp çözülemeyeceğini sorgular. Bu aşamada ihtiyaç analizi, görev analizi ve öğrenen analizi yürütülür. Hedef kitlenin mevcut ön bilgileri, teknik yeterlikleri, güdülenme düzeyleri ve öğrenme ortamının (örneğin kullanılacak Öğrenme Yönetim Sistemi – LMS altyapısının) kısıtları netleştirilir. Eğitmenlerin neden nitelikli geri bildirim yazamadığı incelendiğinde, sorunun zaman baskısından ziyade ölçüt temelli değerlendirme bilgisi eksikliği olduğu görülürse, öğretim hedefleri ve modülün çözmesi gereken problem bu veriye göre tanımlanır."
+          }
+        ],
+        "text": "Tasarımcı, modül için tek bir slayt bile hazırlamadan önce analiz fazıyla başlar ve ilk olarak ortadaki sorunun gerçekten öğretimle çözülüp çözülemeyeceğini sorgular. Bu aşamada ihtiyaç analizi, görev analizi ve öğrenen analizi yürütülür. Hedef kitlenin mevcut ön bilgileri, teknik yeterlikleri, güdülenme düzeyleri ve öğrenme ortamının (örneğin kullanılacak Öğrenme Yönetim Sistemi – LMS altyapısının) kısıtları netleştirilir. Eğitmenlerin neden nitelikli geri bildirim yazamadığı incelendiğinde, sorunun zaman baskısından ziyade ölçüt temelli değerlendirme bilgisi eksikliği olduğu görülürse, öğretim hedefleri ve modülün çözmesi gereken problem bu veriye göre tanımlanır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tasarım: Kuramsal Omurgayı ve Hedefleri Kurmak"
+          }
+        ],
+        "text": "Tasarım: Kuramsal Omurgayı ve Hedefleri Kurmak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Analizden gelen veriler tasarım fazında bir yol haritasına dönüşür. Bu aşamada öğrenme hedefleri açık ve ölçülebilir biçimde yazılır, uygun öğretim stratejileri ve ölçme yaklaşımları belirlenir. Tasarım fazı tek bir öğrenme kuramına hapsolmak zorunda değildir; aksine görevin gerektirdiği bilişsel işleme düzeyine göre "
+          },
+          {
+            "type": "text",
+            "text": "davranışçı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "bilişselci",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "yapılandırmacı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kuramların ilkelerinden yararlanılabilir. Örneğin rubrik kavramlarını tanımlamada bilişsel şemalar ve örnekler öne çıkarken, ölçütlere göre tutarlı puanlama pratiğinde davranışçı pekiştirme ve dönüt mekanizmaları, karmaşık öğrenci ödevlerine yapıcı yorum üretmede ise yapılandırmacı bağlam ve akran tartışması tasarıma entegre edilebilir."
+          }
+        ],
+        "text": "Analizden gelen veriler tasarım fazında bir yol haritasına dönüşür. Bu aşamada öğrenme hedefleri açık ve ölçülebilir biçimde yazılır, uygun öğretim stratejileri ve ölçme yaklaşımları belirlenir. Tasarım fazı tek bir öğrenme kuramına hapsolmak zorunda değildir; aksine görevin gerektirdiği bilişsel işleme düzeyine göre davranışçı, bilişselci ve yapılandırmacı kuramların ilkelerinden yararlanılabilir. Örneğin rubrik kavramlarını tanımlamada bilişsel şemalar ve örnekler öne çıkarken, ölçütlere göre tutarlı puanlama pratiğinde davranışçı pekiştirme ve dönüt mekanizmaları, karmaşık öğrenci ödevlerine yapıcı yorum üretmede ise yapılandırmacı bağlam ve akran tartışması tasarıma entegre edilebilir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geliştirme, Uygulama ve Değerlendirme: Üretimden Sürekli İyileştirmeye"
+          }
+        ],
+        "text": "Geliştirme, Uygulama ve Değerlendirme: Üretimden Sürekli İyileştirmeye"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tasarım planı onaylandığında "
+          },
+          {
+            "type": "text",
+            "text": "geliştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " fazına geçilir; burada tüm ders materyalleri, ekran şablonları, kısa videolar, etkileşimli simülasyonlar ve rubrik alıştırmaları fiilen üretilir. Ardından "
+          },
+          {
+            "type": "text",
+            "text": "uygulama",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " fazında modül öğrenenlere sunulur; bu sunum hem küçük gruplarla yapılan deneme (biçimlendirici) ortamında hem de gerçek ders/kurum (düzey belirleyici) ortamında gerçekleşebilir."
+          }
+        ],
+        "text": "Tasarım planı onaylandığında geliştirme fazına geçilir; burada tüm ders materyalleri, ekran şablonları, kısa videolar, etkileşimli simülasyonlar ve rubrik alıştırmaları fiilen üretilir. Ardından uygulama fazında modül öğrenenlere sunulur; bu sunum hem küçük gruplarla yapılan deneme (biçimlendirici) ortamında hem de gerçek ders/kurum (düzey belirleyici) ortamında gerçekleşebilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " fazı ise yalnızca en sonda yer alan bir kapanış adımı değildir; ADDIE'nin dinamik yapısında merkeze yerleşerek diğer dört fazın tamamıyla çift yönlü etkileşim kurar. Tasarım ve geliştirme sürerken aksaklıkları yakalayıp düzeltmeye yarayan süreç odaklı çalışma "
+          },
+          {
+            "type": "text",
+            "text": "biçimlendirici değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (formative evaluation) iken, modül tam olarak uygulandıktan sonra genel etkililiğini ve çıktılarını (örneğin Donald Kirkpatrick'in 1959'da tanımladığı dört düzey: 1. Tepki/memnuniyet, 2. Öğrenme/bilgi-beceri artışı, 3. Davranış/işe aktarım ve 4. Sonuçlar/kurumsal etki) ölçen çalışma "
+          },
+          {
+            "type": "text",
+            "text": "düzey belirleyici değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (summative evaluation) olarak işler. Böylece bir fazda tespit edilen aksaklık, başa dönülmeden doğrudan ilgili fazda iyileştirilebilir. Ancak ADDIE genel bir şemsiye sunduğu için tasarımın içindeki adımların birbirini nasıl kilitleyeceğini tek başına detaylandırmaz; bu ince mühendislik Dick ve Carey modeliyle kurulur."
+          }
+        ],
+        "text": "Değerlendirme fazı ise yalnızca en sonda yer alan bir kapanış adımı değildir; ADDIE'nin dinamik yapısında merkeze yerleşerek diğer dört fazın tamamıyla çift yönlü etkileşim kurar. Tasarım ve geliştirme sürerken aksaklıkları yakalayıp düzeltmeye yarayan süreç odaklı çalışma biçimlendirici değerlendirme (formative evaluation) iken, modül tam olarak uygulandıktan sonra genel etkililiğini ve çıktılarını (örneğin Donald Kirkpatrick'in 1959'da tanımladığı dört düzey: 1. Tepki/memnuniyet, 2. Öğrenme/bilgi-beceri artışı, 3. Davranış/işe aktarım ve 4. Sonuçlar/kurumsal etki) ölçen çalışma düzey belirleyici değerlendirme (summative evaluation) olarak işler. Böylece bir fazda tespit edilen aksaklık, başa dönülmeden doğrudan ilgili fazda iyileştirilebilir. Ancak ADDIE genel bir şemsiye sunduğu için tasarımın içindeki adımların birbirini nasıl kilitleyeceğini tek başına detaylandırmaz; bu ince mühendislik Dick ve Carey modeliyle kurulur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-3-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dick ve Carey Modelinde Ölçmeyi Stratejiden Önce Yazmanın Mantığı"
+          }
+        ],
+        "text": "Dick ve Carey Modelinde Ölçmeyi Stratejiden Önce Yazmanın Mantığı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Walter Dick ve Lou Carey (ilk baskı 1978; James O. Carey 2001’deki 5. baskıyla katılmıştır) tarafından geliştirilen "
+          },
+          {
+            "type": "text",
+            "text": "Sistem Yaklaşımı Modeli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", ADDIE'nin genel mantığını bağlam, içerik, öğrenme ve öğretim arasındaki karşılıklı bağımlılığı görünür kılan ayrıntılı bir mühendislik şemasına dönüştürür. Model, öğretim analizi ile öğrenen/bağlam analizinin tek adımda birleştirildiği kaynaklarda dokuz, ayrı basamaklar olarak sayıldığı yaygın on adımlı yapıda ise on bağlantılı bileşenden oluşan bütüncül bir sistem olarak çalışır; her iki gösterimde de en kritik karar noktası, ölçme araçlarının öğretim stratejisinden "
+          },
+          {
+            "type": "text",
+            "text": "önce",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " gelmesidir."
+          }
+        ],
+        "text": "Walter Dick ve Lou Carey (ilk baskı 1978; James O. Carey 2001’deki 5. baskıyla katılmıştır) tarafından geliştirilen Sistem Yaklaşımı Modeli, ADDIE'nin genel mantığını bağlam, içerik, öğrenme ve öğretim arasındaki karşılıklı bağımlılığı görünür kılan ayrıntılı bir mühendislik şemasına dönüştürür. Model, öğretim analizi ile öğrenen/bağlam analizinin tek adımda birleştirildiği kaynaklarda dokuz, ayrı basamaklar olarak sayıldığı yaygın on adımlı yapıda ise on bağlantılı bileşenden oluşan bütüncül bir sistem olarak çalışır; her iki gösterimde de en kritik karar noktası, ölçme araçlarının öğretim stratejisinden önce gelmesidir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Süreç ilk dört adımda zemini kurar: Birinci adımda ihtiyaç değerlendirmesine dayanarak genel "
+          },
+          {
+            "type": "text",
+            "text": "öğretim hedefleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " belirlenir. İkinci adımda bu hedefe ulaşmak için öğrenenin zihinsel veya fiziksel olarak hangi alt becerileri edinmesi gerektiğini ortaya çıkaran "
+          },
+          {
+            "type": "text",
+            "text": "öğretim analizi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yapılır. Üçüncü adımda öğrenenlerin halihazırda sahip olduğu "
+          },
+          {
+            "type": "text",
+            "text": "giriş davranışları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (ön bilgiler, beceriler, güdülenme) ve öğretimin gerçekleşeceği "
+          },
+          {
+            "type": "text",
+            "text": "bağlam",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " çözümlenir; böylece yapı iskelesinin tam olarak nereden kurulacağı anlaşılır. Dördüncü adımda ise öğrenilecek beceriyi, koşulu ve başarı ölçütünü açıkça belirten "
+          },
+          {
+            "type": "text",
+            "text": "performans hedefleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yazılır."
+          }
+        ],
+        "text": "Süreç ilk dört adımda zemini kurar: Birinci adımda ihtiyaç değerlendirmesine dayanarak genel öğretim hedefleri belirlenir. İkinci adımda bu hedefe ulaşmak için öğrenenin zihinsel veya fiziksel olarak hangi alt becerileri edinmesi gerektiğini ortaya çıkaran öğretim analizi yapılır. Üçüncü adımda öğrenenlerin halihazırda sahip olduğu giriş davranışları (ön bilgiler, beceriler, güdülenme) ve öğretimin gerçekleşeceği bağlam çözümlenir; böylece yapı iskelesinin tam olarak nereden kurulacağı anlaşılır. Dördüncü adımda ise öğrenilecek beceriyi, koşulu ve başarı ölçütünü açıkça belirten performans hedefleri yazılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tam bu noktada, "
+          },
+          {
+            "type": "text",
+            "text": "beşinci adımda",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", henüz dersin nasıl anlatılacağına karar verilmeden "
+          },
+          {
+            "type": "text",
+            "text": "ölçme araçları geliştirilir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "; "
+          },
+          {
+            "type": "text",
+            "text": "öğretim stratejisi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise ancak "
+          },
+          {
+            "type": "text",
+            "text": "altıncı adımda",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tasarlanır. Pek çok eğitimci için sezgisel olarak ters görünen bu sıralama, Dick ve Carey modelinin en güçlü güvencesidir. Bir tasarımcı önce \"hangi videoyu çekeceğim, hangi etkinliği yaptıracağım?\" sorusuna atlarsa, ders malzemesi kolayca konunun ilginç ama hedef dışı ayrıntılarına savrulabilir ve sınavda ya da final görevinde bambaşka bir beceri ölçülebilir. Oysa \"Rubrik temelli geri bildirim yazma\" modülünde eğitmen, performans hedefini yazdıktan hemen sonra final rubriğini ve örnek öğrenci ödevini puanlama görevini "
+          },
+          {
+            "type": "text",
+            "text": "henüz tek satır ders içeriği yazmadan",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " oluşturursa, altıncı adımda kuracağı öğretim stratejisini ve yedinci adımda seçip geliştireceği materyalleri doğrudan o ölçme görevinde kanıtlanacak performansa hizalamış olur. Böylece ders ile değerlendirme arasındaki kopukluk baştan engellenir."
+          }
+        ],
+        "text": "Tam bu noktada, beşinci adımda, henüz dersin nasıl anlatılacağına karar verilmeden ölçme araçları geliştirilir; öğretim stratejisi ise ancak altıncı adımda tasarlanır. Pek çok eğitimci için sezgisel olarak ters görünen bu sıralama, Dick ve Carey modelinin en güçlü güvencesidir. Bir tasarımcı önce \"hangi videoyu çekeceğim, hangi etkinliği yaptıracağım?\" sorusuna atlarsa, ders malzemesi kolayca konunun ilginç ama hedef dışı ayrıntılarına savrulabilir ve sınavda ya da final görevinde bambaşka bir beceri ölçülebilir. Oysa \"Rubrik temelli geri bildirim yazma\" modülünde eğitmen, performans hedefini yazdıktan hemen sonra final rubriğini ve örnek öğrenci ödevini puanlama görevini henüz tek satır ders içeriği yazmadan oluşturursa, altıncı adımda kuracağı öğretim stratejisini ve yedinci adımda seçip geliştireceği materyalleri doğrudan o ölçme görevinde kanıtlanacak performansa hizalamış olur. Böylece ders ile değerlendirme arasındaki kopukluk baştan engellenir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Modelin geri kalanı da aynı sistem titizliğiyle işler: Yedinci adımda belirlenen stratejiye uygun "
+          },
+          {
+            "type": "text",
+            "text": "öğretim materyalleri geliştirilir ve seçilir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Sekizinci adımda materyal henüz gerçek kitleye tamamen açılmadan birebir veya küçük grup denemeleriyle "
+          },
+          {
+            "type": "text",
+            "text": "biçimlendirici değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yürütülür. Özgün akış şemasında dokuzuncu işlev, en üstte durup tüm önceki basamaklara geri dönen "
+          },
+          {
+            "type": "text",
+            "text": "öğretimin revizyonu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (sürekli geri besleme) döngüsüdür; onuncu ve dışsal kutu ise tüm sistemin sahada hedeflerine ulaşıp ulaşmadığını sınayan "
+          },
+          {
+            "type": "text",
+            "text": "düzey belirleyici değerlendirmedir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (bazı Türkçe kaynaklarda 9. ve 10. adımların sırası yer değiştirerek verilir). Biçimlendirici değerlendirmeden gelen her veri, gerekirse öğretim analizine, performans hedeflerine, ölçme araçlarına, stratejiye veya materyallere geri dönük düzeltmeler yapılmasını sağlar. Bu sistem kurulduktan sonraki soru ise altıncı adımdaki öğretim stratejisinin tek bir ders saati içinde nasıl akacağıdır."
+          }
+        ],
+        "text": "Modelin geri kalanı da aynı sistem titizliğiyle işler: Yedinci adımda belirlenen stratejiye uygun öğretim materyalleri geliştirilir ve seçilir. Sekizinci adımda materyal henüz gerçek kitleye tamamen açılmadan birebir veya küçük grup denemeleriyle biçimlendirici değerlendirme yürütülür. Özgün akış şemasında dokuzuncu işlev, en üstte durup tüm önceki basamaklara geri dönen öğretimin revizyonu (sürekli geri besleme) döngüsüdür; onuncu ve dışsal kutu ise tüm sistemin sahada hedeflerine ulaşıp ulaşmadığını sınayan düzey belirleyici değerlendirmedir (bazı Türkçe kaynaklarda 9. ve 10. adımların sırası yer değiştirerek verilir). Biçimlendirici değerlendirmeden gelen her veri, gerekirse öğretim analizine, performans hedeflerine, ölçme araçlarına, stratejiye veya materyallere geri dönük düzeltmeler yapılmasını sağlar. Bu sistem kurulduktan sonraki soru ise altıncı adımdaki öğretim stratejisinin tek bir ders saati içinde nasıl akacağıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-3-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tek Bir Ders Saatini Gagné'nin Dokuz Öğretim Durumuyla Kurgulamak"
+          }
+        ],
+        "text": "Tek Bir Ders Saatini Gagné'nin Dokuz Öğretim Durumuyla Kurgulamak"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "ADDIE ve Dick & Carey modelleri bir kursun veya sistemin bütününü planlarken, \"Peki tek bir ders saatinde ya da kısa bir çevrimiçi oturumda öğrenenin zihnini dakikadan dakikaya nasıl yöneteceğiz?\" sorusu Robert Gagné tarafından yanıtlanır. Gagné'nin "
+          },
+          {
+            "type": "text",
+            "text": "The Conditions of Learning",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (1965) eserinde ortaya koyduğu "
+          },
+          {
+            "type": "text",
+            "text": "Dokuz Öğretim Durumu (Nine Events of Instruction)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", bilgiyi işleme kuramının tanımladığı içsel zihinsel süreçlerle dışsal öğretim etkinliklerini birebir eşleştirerek Dick & Carey'nin öğretim stratejisi basamağının içine doğrudan yerleştirilebilecek bir ders akışı sunar. Örneğin yeni bir "
+          },
+          {
+            "type": "text",
+            "text": "müşteri takip ve raporlama yazılımının",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " veya "
+          },
+          {
+            "type": "text",
+            "text": "rubrikle geri bildirim yazma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " becerisinin öğretildiği tek bir ders saatini bu dokuz durumla adım adım kurgulayalım."
+          }
+        ],
+        "text": "ADDIE ve Dick & Carey modelleri bir kursun veya sistemin bütününü planlarken, \"Peki tek bir ders saatinde ya da kısa bir çevrimiçi oturumda öğrenenin zihnini dakikadan dakikaya nasıl yöneteceğiz?\" sorusu Robert Gagné tarafından yanıtlanır. Gagné'nin The Conditions of Learning (1965) eserinde ortaya koyduğu Dokuz Öğretim Durumu (Nine Events of Instruction), bilgiyi işleme kuramının tanımladığı içsel zihinsel süreçlerle dışsal öğretim etkinliklerini birebir eşleştirerek Dick & Carey'nin öğretim stratejisi basamağının içine doğrudan yerleştirilebilecek bir ders akışı sunar. Örneğin yeni bir müşteri takip ve raporlama yazılımının veya rubrikle geri bildirim yazma becerisinin öğretildiği tek bir ders saatini bu dokuz durumla adım adım kurgulayalım."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Faz 1 — Öğrenmeye Hazırlık (1–3. Durumlar)"
+          }
+        ],
+        "text": "Faz 1 — Öğrenmeye Hazırlık (1–3. Durumlar)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dersin ilk dakikaları yeni bilgiyi yığmak için değil, zihnin kapılarını açmak için kullanılır. Birinci durum olan "
+          },
+          {
+            "type": "text",
+            "text": "dikkat çekme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında eğitmen, öğrencilerin önüne çarpıcı bir sorun veya kısa bir vaka videosu koyar —örneğin belirsiz yorumlar yüzünden öğrencinin ödevini düzeltemediği bir senaryo ya da eski yöntemle saatler süren bir raporun saniyeler içinde hazırlanabileceğini gösteren bir kesit. Bu uyaran duyusal alıcıları harekete geçirerek bilgiyi çalışma belleğine taşır."
+          }
+        ],
+        "text": "Dersin ilk dakikaları yeni bilgiyi yığmak için değil, zihnin kapılarını açmak için kullanılır. Birinci durum olan dikkat çekme adımında eğitmen, öğrencilerin önüne çarpıcı bir sorun veya kısa bir vaka videosu koyar —örneğin belirsiz yorumlar yüzünden öğrencinin ödevini düzeltemediği bir senaryo ya da eski yöntemle saatler süren bir raporun saniyeler içinde hazırlanabileceğini gösteren bir kesit. Bu uyaran duyusal alıcıları harekete geçirerek bilgiyi çalışma belleğine taşır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İkinci durum olan "
+          },
+          {
+            "type": "text",
+            "text": "hedeflerden haberdar etme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında eğitmen, "
+          },
+          {
+            "type": "text",
+            "text": "\"Bu dersin sonunda kendi rubriğinizi kullanarak bir öğrenci çalışmasına ölçüt temelli, yapıcı geri bildirim yazabileceksiniz\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (ya da "
+          },
+          {
+            "type": "text",
+            "text": "\"rapor oluşturup yazdırabileceksiniz\"",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") diyerek net bir beklenti ve güdülenme oluşturur. Üçüncü durum olan "
+          },
+          {
+            "type": "text",
+            "text": "ön öğrenmeleri hatırlatma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında ise öğrencilere daha önce kullandıkları değerlendirme ölçütleri veya bildikleri eski yazılım deneyimleri sorularak kısa süreli bellek aktive edilir ve uzun süreli bellekteki mevcut şemalar yeni bilgiye bağlanmak üzere çağrılır."
+          }
+        ],
+        "text": "İkinci durum olan hedeflerden haberdar etme adımında eğitmen, \"Bu dersin sonunda kendi rubriğinizi kullanarak bir öğrenci çalışmasına ölçüt temelli, yapıcı geri bildirim yazabileceksiniz\" (ya da \"rapor oluşturup yazdırabileceksiniz\") diyerek net bir beklenti ve güdülenme oluşturur. Üçüncü durum olan ön öğrenmeleri hatırlatma adımında ise öğrencilere daha önce kullandıkları değerlendirme ölçütleri veya bildikleri eski yazılım deneyimleri sorularak kısa süreli bellek aktive edilir ve uzun süreli bellekteki mevcut şemalar yeni bilgiye bağlanmak üzere çağrılır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Faz 2 — Edinme ve Performans: İçerik, Rehberlik, Uygulama ve Dönüt (4–7. Durumlar)"
+          }
+        ],
+        "text": "Faz 2 — Edinme ve Performans: İçerik, Rehberlik, Uygulama ve Dönüt (4–7. Durumlar)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Zihin hazırlandıktan sonra dördüncü durum olan "
+          },
+          {
+            "type": "text",
+            "text": "uyarıcı materyali/içeriği sunma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aşamasına geçilir. Eğitmen burada tüm bilgiyi tek seferde dökmek yerine, ayırt edici özellikleri vurgulayarak içeriği anlamlı parçalara böler —örneğin ekran görüntüleri, sesli anlatım veya kısa rubrik örnekleri üzerinden ölçüt–puan–yorum ilişkisini gösterir. Bu adım, seçici algı sürecini kolaylaştırır."
+          }
+        ],
+        "text": "Zihin hazırlandıktan sonra dördüncü durum olan uyarıcı materyali/içeriği sunma aşamasına geçilir. Eğitmen burada tüm bilgiyi tek seferde dökmek yerine, ayırt edici özellikleri vurgulayarak içeriği anlamlı parçalara böler —örneğin ekran görüntüleri, sesli anlatım veya kısa rubrik örnekleri üzerinden ölçüt–puan–yorum ilişkisini gösterir. Bu adım, seçici algı sürecini kolaylaştırır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beşinci durum olan "
+          },
+          {
+            "type": "text",
+            "text": "öğrenme rehberliği sağlama",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında ise bilgi yalnızca sunulmakla kalmaz, uzun süreli belleğe anlamsal olarak kodlanması için desteklenir. Eğitmen burada vaka örnekleri, zıt örnekler (kötü ve iyi geri bildirim karşılaştırması), kısayol listeleri, grafik düzenleyiciler veya analojiler sunarak öğrenene yapı iskelesi kurar."
+          }
+        ],
+        "text": "Beşinci durum olan öğrenme rehberliği sağlama adımında ise bilgi yalnızca sunulmakla kalmaz, uzun süreli belleğe anlamsal olarak kodlanması için desteklenir. Eğitmen burada vaka örnekleri, zıt örnekler (kötü ve iyi geri bildirim karşılaştırması), kısayol listeleri, grafik düzenleyiciler veya analojiler sunarak öğrenene yapı iskelesi kurar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Faz 3 — Değerlendirme, Aktarım ve Kalıcılık (8–9. Durumlar)"
+          }
+        ],
+        "text": "Faz 3 — Değerlendirme, Aktarım ve Kalıcılık (8–9. Durumlar)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Anlamsal kodlamanın kalıcı olması için öğrencinin pasif dinleyiciden aktif uygulayıcıya geçmesi gerekir. Altıncı durum olan "
+          },
+          {
+            "type": "text",
+            "text": "performansı ortaya çıkarma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında öğrenci, kontrollü bir simülasyonda veya sınıf içi uygulamada öğrendiğini bizzat dener: Örnek bir öğrenci ödevini puanlayıp geri bildirim yazar ya da yazılımda kendi raporunu oluşturur. Bu tepki üretimi, kodlamayı ve geri getirme pratiğini güçlendirir."
+          }
+        ],
+        "text": "Anlamsal kodlamanın kalıcı olması için öğrencinin pasif dinleyiciden aktif uygulayıcıya geçmesi gerekir. Altıncı durum olan performansı ortaya çıkarma adımında öğrenci, kontrollü bir simülasyonda veya sınıf içi uygulamada öğrendiğini bizzat dener: Örnek bir öğrenci ödevini puanlayıp geri bildirim yazar ya da yazılımda kendi raporunu oluşturur. Bu tepki üretimi, kodlamayı ve geri getirme pratiğini güçlendirir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yedinci durum olan "
+          },
+          {
+            "type": "text",
+            "text": "dönüt verme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında eğitmen veya sistem, öğrencinin bu denemesine anında açıklayıcı ve düzeltici geri bildirim sunar; doğru adımları pekiştirirken hataların nedenini gösterir. Sekizinci durum olan "
+          },
+          {
+            "type": "text",
+            "text": "performansı değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında ise öğrenci, bu kez hiçbir ipucu veya rehberlik almadan bağımsız bir değerlendirme görevini (örneğin yeni bir vakayı puanlamayı veya son testi) yerine getirir; burada genellikle yüzde 80–90 gibi bir ustalık ölçütü aranır. Dokuzuncu ve son durum olan "
+          },
+          {
+            "type": "text",
+            "text": "kalıcılığı ve transferi artırma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " adımında ise öğrenilen becerinin ders dışındaki gerçek yaşama ve yeni bağlamlara genellenmesi sağlanır; bunun için günlük kullanıma yönelik tek sayfalık hızlı başvuru kartları ("
+          },
+          {
+            "type": "text",
+            "text": "job-aid",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), özet kontrol listeleri, arama indeksleri ve farklı senaryolarda aralıklı tekrar görevleri sunulur."
+          }
+        ],
+        "text": "Yedinci durum olan dönüt verme adımında eğitmen veya sistem, öğrencinin bu denemesine anında açıklayıcı ve düzeltici geri bildirim sunar; doğru adımları pekiştirirken hataların nedenini gösterir. Sekizinci durum olan performansı değerlendirme adımında ise öğrenci, bu kez hiçbir ipucu veya rehberlik almadan bağımsız bir değerlendirme görevini (örneğin yeni bir vakayı puanlamayı veya son testi) yerine getirir; burada genellikle yüzde 80–90 gibi bir ustalık ölçütü aranır. Dokuzuncu ve son durum olan kalıcılığı ve transferi artırma adımında ise öğrenilen becerinin ders dışındaki gerçek yaşama ve yeni bağlamlara genellenmesi sağlanır; bunun için günlük kullanıma yönelik tek sayfalık hızlı başvuru kartları (job-aid), özet kontrol listeleri, arama indeksleri ve farklı senaryolarda aralıklı tekrar görevleri sunulur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-3-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçek Farkları, Değerlendirme İncelikleri ve Katı Modellerin Sınırları"
+          }
+        ],
+        "text": "Ölçek Farkları, Değerlendirme İncelikleri ve Katı Modellerin Sınırları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretim tasarımı modellerini yalnızca adımlarını ezberleyerek değil, birbirleriyle nasıl ilişkilendiklerini ve nerede tıkandıklarını görerek kullanmak gerekir. Bu üç model aynı amaca hizmet etse de farklı ölçeklerde çalışır, değerlendirmeyi farklı yerlere koyar ve katı biçimde uygulandıklarında önemli pedagojik tartışmalar doğurur."
+          }
+        ],
+        "text": "Öğretim tasarımı modellerini yalnızca adımlarını ezberleyerek değil, birbirleriyle nasıl ilişkilendiklerini ve nerede tıkandıklarını görerek kullanmak gerekir. Bu üç model aynı amaca hizmet etse de farklı ölçeklerde çalışır, değerlendirmeyi farklı yerlere koyar ve katı biçimde uygulandıklarında önemli pedagojik tartışmalar doğurur."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Makro Sistem Tasarımından Mikro Ders Akışına: Ölçek Farkı"
+          }
+        ],
+        "text": "Makro Sistem Tasarımından Mikro Ders Akışına: Ölçek Farkı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üç model arasındaki temel fark, baktıkları "
+          },
+          {
+            "type": "text",
+            "text": "ölçek ve odak düzeyidir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Bunlar birbirinin rakibi değil, farklı katmanlarda çalışan tamamlayıcı araçlardır:"
+          }
+        ],
+        "text": "Üç model arasındaki temel fark, baktıkları ölçek ve odak düzeyidir. Bunlar birbirinin rakibi değil, farklı katmanlarda çalışan tamamlayıcı araçlardır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "ADDIE (Makro Şemsiye): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bir kursun veya eğitim programının tamamını analizden değerlendirmeye yöneten beş fazlı genel çerçevedir."
+              }
+            ],
+            "text": "ADDIE (Makro Şemsiye): Bir kursun veya eğitim programının tamamını analizden değerlendirmeye yöneten beş fazlı genel çerçevedir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dick ve Carey (Makro–Mezo Sistem): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hedefler, analizler, ölçme araçları, materyaller ve revizyon döngüsü arasındaki sıkı bağlantıları tanımlar; tasarım mimarisine ağırlık verir."
+              }
+            ],
+            "text": "Dick ve Carey (Makro–Mezo Sistem): Hedefler, analizler, ölçme araçları, materyaller ve revizyon döngüsü arasındaki sıkı bağlantıları tanımlar; tasarım mimarisine ağırlık verir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Gagné’nin 9 Durumu (Mikro Ders Akışı): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tek bir ders saatinde öğrenci zihninin hangi sırayla destekleneceğini belirler; doğrudan Dick ve Carey’nin 6. adımına (öğretim stratejisi) yerleşebilir."
+              }
+            ],
+            "text": "Gagné’nin 9 Durumu (Mikro Ders Akışı): Tek bir ders saatinde öğrenci zihninin hangi sırayla destekleneceğini belirler; doğrudan Dick ve Carey’nin 6. adımına (öğretim stratejisi) yerleşebilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "ASSURE (Teknoloji Entegrasyonu): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Heinich, Molenda, Russell ve Smaldino tarafından geliştirilmiştir (Analiz, Hedef, Strateji/medya seçimi, Kullanım, Katılım, Değerlendirme). Gagné’den beslenir ve Vygotsky’nin ZPD’siyle birleştiğinde destek düzeyini netleştirir."
+              }
+            ],
+            "text": "ASSURE (Teknoloji Entegrasyonu): Heinich, Molenda, Russell ve Smaldino tarafından geliştirilmiştir (Analiz, Hedef, Strateji/medya seçimi, Kullanım, Katılım, Değerlendirme). Gagné’den beslenir ve Vygotsky’nin ZPD’siyle birleştiğinde destek düzeyini netleştirir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yedinci Durum ile Sekizinci Durum Arasındaki İnce Çizgi: Dönüt mü, Değerlendirme mi?"
+          }
+        ],
+        "text": "Yedinci Durum ile Sekizinci Durum Arasındaki İnce Çizgi: Dönüt mü, Değerlendirme mi?"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gagné'nin akışında sıkça birbirine karıştırılan iki ardışık basamak, yedinci durum (dönüt verme) ile sekizinci durumdur (performansı değerlendirme). Her ikisi de öğrencinin bir performans sergilemesini içerdiği için yüzeysel bakışta aynı görünse de pedagojik işlevleri tamamen farklıdır. "
+          },
+          {
+            "type": "text",
+            "text": "Yedinci durumdaki dönüt",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrenme ve anlamsal kodlama sürecinin bir parçasıdır; "
+          },
+          {
+            "type": "text",
+            "text": "biçimlendirici",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " nitelik taşır ve puanlanmaz. Öğrenci burada hata yapma özgürlüğüne sahiptir, ipuçları ve açıklamalar eşliğinde yanlışını düzeltir. "
+          },
+          {
+            "type": "text",
+            "text": "Sekizinci durumdaki değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise öğretimin hedefine ulaşılıp ulaşılmadığını doğrulayan "
+          },
+          {
+            "type": "text",
+            "text": "düzey belirleyici",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bir kontroldür. Burada artık ipucu, koçluk veya dış yardım yoktur; öğrencinin bilgiyi uzun süreli bellekten bağımsız ve yardımsız biçimde geri getirip getiremediği ölçütlere göre sınanır. Bu ayrım gözetilmediğinde, öğrenciye henüz öğrenme aşamasında puan verip cezalandırma ya da final değerlendirmesinde ipucu vererek sahte bir başarı algısı yaratma hatasına düşülür."
+          }
+        ],
+        "text": "Gagné'nin akışında sıkça birbirine karıştırılan iki ardışık basamak, yedinci durum (dönüt verme) ile sekizinci durumdur (performansı değerlendirme). Her ikisi de öğrencinin bir performans sergilemesini içerdiği için yüzeysel bakışta aynı görünse de pedagojik işlevleri tamamen farklıdır. Yedinci durumdaki dönüt, öğrenme ve anlamsal kodlama sürecinin bir parçasıdır; biçimlendirici nitelik taşır ve puanlanmaz. Öğrenci burada hata yapma özgürlüğüne sahiptir, ipuçları ve açıklamalar eşliğinde yanlışını düzeltir. Sekizinci durumdaki değerlendirme ise öğretimin hedefine ulaşılıp ulaşılmadığını doğrulayan düzey belirleyici bir kontroldür. Burada artık ipucu, koçluk veya dış yardım yoktur; öğrencinin bilgiyi uzun süreli bellekten bağımsız ve yardımsız biçimde geri getirip getiremediği ölçütlere göre sınanır. Bu ayrım gözetilmediğinde, öğrenciye henüz öğrenme aşamasında puan verip cezalandırma ya da final değerlendirmesinde ipucu vererek sahte bir başarı algısı yaratma hatasına düşülür."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-4-3-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Katı ve Doğrusal Tasarım Modellerine Yöneltilen Eleştiriler"
+          }
+        ],
+        "text": "Katı ve Doğrusal Tasarım Modellerine Yöneltilen Eleştiriler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu üç klasik model, öğretime bilimsel disiplin ve ölçülebilirlik kazandırsa da katı ve doğrusal biçimde uygulandıklarında ciddi eleştirilerle karşılaşır. "
+          },
+          {
+            "type": "text",
+            "text": "ADDIE",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", kuramsal olarak döngüsel hale getirilmiş olsa da pratikte çoğu kez bir faz bitmeden diğerine geçilemeyen katı bir süreç gibi algılanır ve tasarımcıya aşamaların içinde ne yapacağına dair ayrıntılı kontrol listeleri sunmaz. "
+          },
+          {
+            "type": "text",
+            "text": "Dick ve Carey",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " modeli, yüksek tutarlılığına karşın çok basamaklı ve sıkı bağlı yapısı nedeniyle küçük ölçekli ya da hızla hazırlanması gereken derslerde aşırı ağır ve zaman alıcı kalabilir. "
+          },
+          {
+            "type": "text",
+            "text": "Gagné'nin Dokuz Durumu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise adım adım reçeteci ve doğrusal yapısı nedeniyle öğretmenlerin yaratıcılığını ve ders içi esnekliğini kısıtlayabilir; özellikle açık uçlu, keşfe dayalı veya yüksek yaratıcılık gerektiren öğrenme ortamlarında öğrenciyi pasif bir alıcıya indirgeme riski taşır."
+          }
+        ],
+        "text": "Bu üç klasik model, öğretime bilimsel disiplin ve ölçülebilirlik kazandırsa da katı ve doğrusal biçimde uygulandıklarında ciddi eleştirilerle karşılaşır. ADDIE, kuramsal olarak döngüsel hale getirilmiş olsa da pratikte çoğu kez bir faz bitmeden diğerine geçilemeyen katı bir süreç gibi algılanır ve tasarımcıya aşamaların içinde ne yapacağına dair ayrıntılı kontrol listeleri sunmaz. Dick ve Carey modeli, yüksek tutarlılığına karşın çok basamaklı ve sıkı bağlı yapısı nedeniyle küçük ölçekli ya da hızla hazırlanması gereken derslerde aşırı ağır ve zaman alıcı kalabilir. Gagné'nin Dokuz Durumu ise adım adım reçeteci ve doğrusal yapısı nedeniyle öğretmenlerin yaratıcılığını ve ders içi esnekliğini kısıtlayabilir; özellikle açık uçlu, keşfe dayalı veya yüksek yaratıcılık gerektiren öğrenme ortamlarında öğrenciyi pasif bir alıcıya indirgeme riski taşır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu eleştirilere karşı güncel öğretim tasarımı yaklaşımları iki önemli çıkış yolu geliştirmiştir. İlki, geleneksel doğrusal süreçlerin hantallığını aşmak için materyalin erken bir taslağını hızla üretip kullanıcı dönütleriyle yinelemeli biçimde iyileştiren "
+          },
+          {
+            "type": "text",
+            "text": "Hızlı Prototipleme (Rapid Prototyping)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşımıdır. İkincisi ise tek başına öğrenme tasarımının öğrencinin süreç içi katılımını gösteremediği gerçeğinden hareketle, tasarıma "
+          },
+          {
+            "type": "text",
+            "text": "Öğrenme Analitikleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " verilerini entegre etmektir. Öğrenme Analitikleri (öğrenenlerin ve öğrenme bağlamının dijital verilerini öğrenmeyi iyileştirmek amacıyla ölçme, toplama, çözümleme ve raporlama süreci); ders süresince öğrencilerin tasarımla nasıl etkileşime girdiğini izleyerek erken müdahale anlarını belirler, yeniden kullanımdan önce hangi tasarım öğelerinin revize edilmesi gerektiğini ortaya koyar ve öğretim tasarımını sürekli iyileştirilen bir hipotez testine dönüştürür."
+          }
+        ],
+        "text": "Bu eleştirilere karşı güncel öğretim tasarımı yaklaşımları iki önemli çıkış yolu geliştirmiştir. İlki, geleneksel doğrusal süreçlerin hantallığını aşmak için materyalin erken bir taslağını hızla üretip kullanıcı dönütleriyle yinelemeli biçimde iyileştiren Hızlı Prototipleme (Rapid Prototyping) yaklaşımıdır. İkincisi ise tek başına öğrenme tasarımının öğrencinin süreç içi katılımını gösteremediği gerçeğinden hareketle, tasarıma Öğrenme Analitikleri verilerini entegre etmektir. Öğrenme Analitikleri (öğrenenlerin ve öğrenme bağlamının dijital verilerini öğrenmeyi iyileştirmek amacıyla ölçme, toplama, çözümleme ve raporlama süreci); ders süresince öğrencilerin tasarımla nasıl etkileşime girdiğini izleyerek erken müdahale anlarını belirler, yeniden kullanımdan önce hangi tasarım öğelerinin revize edilmesi gerektiğini ortaya koyar ve öğretim tasarımını sürekli iyileştirilen bir hipotez testine dönüştürür."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-4-3-h-review",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "ADDIE Kökeni: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "1975 FSU/IPISD askeri ISD modeline dayanır; ADDIE kısaltması 1980–90’larda yaygınlaşmıştır (Molenda, 2003/2015)."
+              }
+            ],
+            "text": "ADDIE Kökeni: 1975 FSU/IPISD askeri ISD modeline dayanır; ADDIE kısaltması 1980–90’larda yaygınlaşmıştır (Molenda, 2003/2015).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dick & Carey’nin İmza Adımı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "5. adımda ölçme araçları, 6. adımdaki öğretim stratejisinden önce yazılır; hedef–ölçme kopukluğu baştan önlenir."
+              }
+            ],
+            "text": "Dick & Carey’nin İmza Adımı: 5. adımda ölçme araçları, 6. adımdaki öğretim stratejisinden önce yazılır; hedef–ölçme kopukluğu baştan önlenir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dick & Carey 9. vs. 10. Kutu: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Özgün diyagramda sürekli geri beslemeli Öğretimin Revizyonu 9., dışsal Düzey Belirleyici Değerlendirme 10. kutudur."
+              }
+            ],
+            "text": "Dick & Carey 9. vs. 10. Kutu: Özgün diyagramda sürekli geri beslemeli Öğretimin Revizyonu 9., dışsal Düzey Belirleyici Değerlendirme 10. kutudur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Gagné 7. vs. 8. Durum: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "7. Dönüt = biçimlendirici, puanlanmaz, hata serbesttir. 8. Değerlendirme = ipuçsuz, yardımsız düzey belirleyici kontroldür."
+              }
+            ],
+            "text": "Gagné 7. vs. 8. Durum: 7. Dönüt = biçimlendirici, puanlanmaz, hata serbesttir. 8. Değerlendirme = ipuçsuz, yardımsız düzey belirleyici kontroldür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kirkpatrick (1959) 4 Düzey: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "1. Tepki → 2. Öğrenme → 3. Davranış (işe transfer) → 4. Sonuçlar (kurumsal etki)."
+              }
+            ],
+            "text": "Kirkpatrick (1959) 4 Düzey: 1. Tepki → 2. Öğrenme → 3. Davranış (işe transfer) → 4. Sonuçlar (kurumsal etki).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Katı Doğrusallığa Çözüm: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hızlı Prototipleme erken taslağı yinelemeli iyileştirir; Öğrenme Analitikleri gerçek katılım verisiyle revizyonu besler."
+              }
+            ],
+            "text": "Katı Doğrusallığa Çözüm: Hızlı Prototipleme erken taslağı yinelemeli iyileştirir; Öğrenme Analitikleri gerçek katılım verisiyle revizyonu besler.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

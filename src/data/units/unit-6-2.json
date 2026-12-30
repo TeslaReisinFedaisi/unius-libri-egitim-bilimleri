@@ -1,0 +1,4407 @@
+{
+  "id": "6.2",
+  "slug": "6-2",
+  "domainId": "6",
+  "sourceFile": "[MODÜL-6.2] Psikolojik Danışma Kuramları .docx",
+  "fullTitle": "Ünite 6.2: Psikolojik Danışma Kuramları",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 6.2: Psikolojik Danışma Kuramları"
+    }
+  ],
+  "title": "Psikolojik Danışma Kuramları",
+  "shortTitle": "Psikolojik Danışma Kuramları",
+  "coreQuestion": "\"Psikolojik yardım sürecinde değişim nasıl sağlanır?\"",
+  "matrixTheorists": "Freud (Psikanalitik), Skinner/Wolpe (Davranışçı), Rogers (Hümanistik), Beck/Ellis (CBT/REBT), Yalom/May/Frankl (Varoluşçu), Perls (Gestalt)",
+  "matrixCriticalConcepts": "Beck (kanıt/deney) vs. Ellis (akılcı tartışma); Rogers koşulsuz kabul (her davranışı onaylamak değil); sistematik duyarsızlaştırma vs. taşırma; bitirilmemiş işler & boş sandalye.",
+  "summaryExcerpt": "Bu ünite, psikolojik yardım sürecinde \"İnsan doğası nasıldır, sorunlar nasıl oluşur ve değişim hangi mekanizmalarla sağlanır?\" sorularına yanıt veren altı ana psikolojik danışma kuramını (Psikanalitik, Davranışçı, Hümanistik/Danışandan Hız Alan, Bilişsel-Davranışçı/Akılcı…",
+  "wordCount": 1202,
+  "readingMinutes": 7,
+  "tableCount": 1,
+  "mathCount": 0,
+  "glossaryCount": 10,
+  "distinctionCount": 4,
+  "scenarioCount": 5,
+  "relatedUnitIds": [
+    "2.2",
+    "6.1",
+    "6.3",
+    "7.2"
+  ],
+  "sections": [
+    {
+      "id": "6-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, psikolojik yardım sürecinde \"İnsan doğası nasıldır, sorunlar nasıl oluşur ve değişim hangi mekanizmalarla sağlanır?\" sorularına yanıt veren altı ana psikolojik danışma kuramını ("
+            },
+            {
+              "type": "text",
+              "text": "Psikanalitik, Davranışçı, Hümanistik/Danışandan Hız Alan, Bilişsel-Davranışçı/Akılcı Duygusal, Varoluşçu ve Gestalt",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ") karşılaştırmalı olarak inceler. Determinist ve bilinçdışı odaklı yaklaşımlardan şimdi-ve-burada farkındalığına, yapılandırılmış bilişsel yeniden yapılandırmadan anlam ve özgürlük arayışına uzanan bu yelpaze, okul psikolojik danışmanlığı ve eğitim ortamındaki müdahale seçimlerinin kuramsal temelini oluşturur."
+            }
+          ],
+          "text": "Bu ünite, psikolojik yardım sürecinde \"İnsan doğası nasıldır, sorunlar nasıl oluşur ve değişim hangi mekanizmalarla sağlanır?\" sorularına yanıt veren altı ana psikolojik danışma kuramını (Psikanalitik, Davranışçı, Hümanistik/Danışandan Hız Alan, Bilişsel-Davranışçı/Akılcı Duygusal, Varoluşçu ve Gestalt) karşılaştırmalı olarak inceler. Determinist ve bilinçdışı odaklı yaklaşımlardan şimdi-ve-burada farkındalığına, yapılandırılmış bilişsel yeniden yapılandırmadan anlam ve özgürlük arayışına uzanan bu yelpaze, okul psikolojik danışmanlığı ve eğitim ortamındaki müdahale seçimlerinin kuramsal temelini oluşturur."
+        }
+      ]
+    },
+    {
+      "id": "6-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bilinçdışı ve Katarsis (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Unconscious & Catharsis",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Freud):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Bilinçdışı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", bastırılmış anı, dürtü ve deneyimlerin yer aldığı zihinsel katmandır. "
+            },
+            {
+              "type": "text",
+              "text": "Katarsis",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise sıkışmış psişik enerjinin duygusal boşalım yoluyla serbest bırakılmasıdır."
+            }
+          ],
+          "text": "Bilinçdışı ve Katarsis (Unconscious & Catharsis – Freud): Bilinçdışı, bastırılmış anı, dürtü ve deneyimlerin yer aldığı zihinsel katmandır. Katarsis ise sıkışmış psişik enerjinin duygusal boşalım yoluyla serbest bırakılmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Savunma Mekanizmaları (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ego Defense Mechanisms",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ego'nun kaygıyla baş etmek için bilinçdışı kullandığı stratejilerdir: "
+            },
+            {
+              "type": "text",
+              "text": "bastırma (repression)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "yansıtma (projection)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "karşıt tepki geliştirme (reaction formation)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "gerileme (regression)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "inkâr (denial)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "yüceltme (sublimation)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "mantığa bürüme (rationalization)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "özdeşleşme (identification)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Savunma Mekanizmaları (Ego Defense Mechanisms): Ego'nun kaygıyla baş etmek için bilinçdışı kullandığı stratejilerdir: bastırma (repression), yansıtma (projection), karşıt tepki geliştirme (reaction formation), gerileme (regression), inkâr (denial), yüceltme (sublimation), mantığa bürüme (rationalization) ve özdeşleşme (identification)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Aktarım (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Transference",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir."
+            }
+          ],
+          "text": "Aktarım (Transference): Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sistematik Duyarsızlaştırma ve Karşılıklı Engelleme (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Systematic Desensitization & Reciprocal Inhibition",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Joseph Wolpe temelli, kaygıyla baş etmede (1) "
+            },
+            {
+              "type": "text",
+              "text": "gevşeme eğitimi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", (2) "
+            },
+            {
+              "type": "text",
+              "text": "kademeli kaygı hiyerarşisi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ve (3) "
+            },
+            {
+              "type": "text",
+              "text": "gevşemiş durumdayken kaygı verici uyarana maruz bırakma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " adımlarını izleyen yöntemdir. İnsan aynı anda hem gevşemiş hem kaygılı olamayacağı için ("
+            },
+            {
+              "type": "text",
+              "text": "karşılıklı engelleme",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") kaygı tepkisi söner."
+            }
+          ],
+          "text": "Sistematik Duyarsızlaştırma ve Karşılıklı Engelleme (Systematic Desensitization & Reciprocal Inhibition): Joseph Wolpe temelli, kaygıyla baş etmede (1) gevşeme eğitimi, (2) kademeli kaygı hiyerarşisi ve (3) gevşemiş durumdayken kaygı verici uyarana maruz bırakma adımlarını izleyen yöntemdir. İnsan aynı anda hem gevşemiş hem kaygılı olamayacağı için (karşılıklı engelleme) kaygı tepkisi söner."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Atılganlık Eğitimi ve Davranış Sözleşmesi (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Assertiveness Training & Contingency Contract",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Atılganlık eğitimi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", bireyin saldırganlık veya edilgenlik olmadan duygularını uygun biçimde ifade etmesini öğretir. "
+            },
+            {
+              "type": "text",
+              "text": "Davranış sözleşmesi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise özellikle çocuklarla istenen davranışların ve pekiştireçlerin yazılı olarak belirlendiği anlaşmadır."
+            }
+          ],
+          "text": "Atılganlık Eğitimi ve Davranış Sözleşmesi (Assertiveness Training & Contingency Contract): Atılganlık eğitimi, bireyin saldırganlık veya edilgenlik olmadan duygularını uygun biçimde ifade etmesini öğretir. Davranış sözleşmesi ise özellikle çocuklarla istenen davranışların ve pekiştireçlerin yazılı olarak belirlendiği anlaşmadır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Koşulsuz Olumlu Kabul, Empati ve Saydamlık (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Unconditional Positive Regard, Empathy & Congruence",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Rogers):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Danışandan hız alan terapinin üç temel koşuludur. "
+            },
+            {
+              "type": "text",
+              "text": "Saydamlık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", danışmanın rol/maske takmadan kendisi olması; "
+            },
+            {
+              "type": "text",
+              "text": "koşulsuz kabul",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", yargılamadan \"olduğu gibi\" değer vermesi (her davranışı onaylamak anlamına gelmez); "
+            },
+            {
+              "type": "text",
+              "text": "empati",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise danışanın duygusal dünyasını doğru anlayıp ona yansıtmasıdır."
+            }
+          ],
+          "text": "Koşulsuz Olumlu Kabul, Empati ve Saydamlık (Unconditional Positive Regard, Empathy & Congruence – Rogers): Danışandan hız alan terapinin üç temel koşuludur. Saydamlık, danışmanın rol/maske takmadan kendisi olması; koşulsuz kabul, yargılamadan \"olduğu gibi\" değer vermesi (her davranışı onaylamak anlamına gelmez); empati ise danışanın duygusal dünyasını doğru anlayıp ona yansıtmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Otomatik Düşünceler ve Bilişsel Çarpıtmalar (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Automatic Thoughts & Cognitive Distortions",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Beck):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Depresyon ve kaygı gibi durumlarda olayları olumsuz yorumlamaya yol açan katı, aşırı ve gerçek dışı kural/şemalardır ("
+            },
+            {
+              "type": "text",
+              "text": "bilişsel üçlü",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "text": "Otomatik Düşünceler ve Bilişsel Çarpıtmalar (Automatic Thoughts & Cognitive Distortions – Beck): Depresyon ve kaygı gibi durumlarda olayları olumsuz yorumlamaya yol açan katı, aşırı ve gerçek dışı kural/şemalardır (bilişsel üçlü)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Akılcı Olmayan İnançlar ve ABCDEF Modeli (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Irrational Beliefs",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Ellis):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Albert Ellis'e göre duygusal sıkıntının kaynağı olayların kendisi değil, onlara yönelik akılcı olmayan/mutlakçı ("
+            },
+            {
+              "type": "text",
+              "text": "-meli/-malı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") inançlardır; bu inançlar mantıklı tartışma ("
+            },
+            {
+              "type": "text",
+              "text": "disputing",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") yoluyla dönüştürülür."
+            }
+          ],
+          "text": "Akılcı Olmayan İnançlar ve ABCDEF Modeli (Irrational Beliefs – Ellis): Albert Ellis'e göre duygusal sıkıntının kaynağı olayların kendisi değil, onlara yönelik akılcı olmayan/mutlakçı (-meli/-malı) inançlardır; bu inançlar mantıklı tartışma (disputing) yoluyla dönüştürülür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Varoluşsal Verili Koşullar (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Existential Givens",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Yalom, May, Frankl):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İnsanın yüzleşmek zorunda olduğu dört temel temadır: "
+            },
+            {
+              "type": "text",
+              "text": "ölüm/sonluluk, özgürlük ve sorumluluk, varoluşsal yalnızlık ve anlam arayışı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Varoluşsal Verili Koşullar (Existential Givens – Yalom, May, Frankl): İnsanın yüzleşmek zorunda olduğu dört temel temadır: ölüm/sonluluk, özgürlük ve sorumluluk, varoluşsal yalnızlık ve anlam arayışı."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bitirilmemiş İşler ve Boş Sandalye (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Unfinished Business & Empty Chair",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " – Perls):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Bitirilmemiş işler",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", geçmişten kalan ve bugünkü farkındalığı engelleyen ifade edilmemiş duygu/çatışmalardır (öfke, suçluluk). "
+            },
+            {
+              "type": "text",
+              "text": "Boş sandalye",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise danışanın kişilik parçalarıyla veya önemli bir kişiyle \"şimdi ve burada\" diyalog kurarak bütünleşme sağladığı Gestalt tekniğidir."
+            }
+          ],
+          "text": "Bitirilmemiş İşler ve Boş Sandalye (Unfinished Business & Empty Chair – Perls): Bitirilmemiş işler, geçmişten kalan ve bugünkü farkındalığı engelleyen ifade edilmemiş duygu/çatışmalardır (öfke, suçluluk). Boş sandalye ise danışanın kişilik parçalarıyla veya önemli bir kişiyle \"şimdi ve burada\" diyalog kurarak bütünleşme sağladığı Gestalt tekniğidir."
+        }
+      ]
+    },
+    {
+      "id": "6-2-tables-3",
+      "kind": "tables",
+      "title": "3. Kuramlar ve Modeller Karşılaştırma Tablosu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Kuramlar ve Modeller Karşılaştırma Tablosu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kuram & Temsilciler",
+                  "bold": true
+                }
+              ],
+              "text": "Kuram & Temsilciler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İnsan Doğasına Bakış",
+                  "bold": true
+                }
+              ],
+              "text": "İnsan Doğasına Bakış"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Amaç",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Amaç"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öne Çıkan Kavramlar",
+                  "bold": true
+                }
+              ],
+              "text": "Öne Çıkan Kavramlar"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Başlıca Teknikler",
+                  "bold": true
+                }
+              ],
+              "text": "Başlıca Teknikler"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Psikanalitik / Psikodinamik",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(S. Freud, E. Erikson, C. Jung)",
+                    "italic": true
+                  }
+                ],
+                "text": "Psikanalitik / Psikodinamik (S. Freud, E. Erikson, C. Jung)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Determinist:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Davranışlar bilinçdışı dürtüler ve erken çocukluk yaşantılarıyla yönlendirilir."
+                  }
+                ],
+                "text": "Determinist: Davranışlar bilinçdışı dürtüler ve erken çocukluk yaşantılarıyla yönlendirilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilinçdışını bilince çıkarmak, bastırılmış çatışmaları çözmek ve kişiliği yeniden yapılandırmak."
+                  }
+                ],
+                "text": "Bilinçdışını bilince çıkarmak, bastırılmış çatışmaları çözmek ve kişiliği yeniden yapılandırmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İd/Ego/Süperego, savunma mekanizmaları, psikoseksüel evreler, aktarım, katarsis."
+                  }
+                ],
+                "text": "İd/Ego/Süperego, savunma mekanizmaları, psikoseksüel evreler, aktarım, katarsis."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Serbest çağrışım, rüya analizi, aktarım/karşı aktarım, yorumlama, direnç analizi."
+                  }
+                ],
+                "text": "Serbest çağrışım, rüya analizi, aktarım/karşı aktarım, yorumlama, direnç analizi."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Davranışçı",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(B. F. Skinner, J. Watson, J. Wolpe, Bandura)",
+                    "italic": true
+                  }
+                ],
+                "text": "Davranışçı (B. F. Skinner, J. Watson, J. Wolpe, Bandura)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Determinist:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Davranış çevre tarafından koşullanma ve öğrenme ilkeleriyle şekillenir."
+                  }
+                ],
+                "text": "Determinist: Davranış çevre tarafından koşullanma ve öğrenme ilkeleriyle şekillenir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uyumsuz davranışları söndürmek ve uyumlu davranışları pekiştirerek kazandırmak."
+                  }
+                ],
+                "text": "Uyumsuz davranışları söndürmek ve uyumlu davranışları pekiştirerek kazandırmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Klasik/edimsel koşullanma, pekiştirme, sönme, karşılıklı engelleme."
+                  }
+                ],
+                "text": "Klasik/edimsel koşullanma, pekiştirme, sönme, karşılıklı engelleme."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sistematik duyarsızlaştırma, atılganlık eğitimi, model alma, davranış sözleşmesi, taşırma ("
+                  },
+                  {
+                    "type": "text",
+                    "text": "flooding",
+                    "italic": true
+                  },
+                  {
+                    "type": "text",
+                    "text": ")."
+                  }
+                ],
+                "text": "Sistematik duyarsızlaştırma, atılganlık eğitimi, model alma, davranış sözleşmesi, taşırma (flooding)."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hümanistik / Danışandan Hız Alan",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(C. Rogers, A. Maslow)",
+                    "italic": true
+                  }
+                ],
+                "text": "Hümanistik / Danışandan Hız Alan (C. Rogers, A. Maslow)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Olumlu ve güvenilir:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Doğuştan kendini gerçekleştirme ve büyüme eğilimi taşır; determinist değildir."
+                  }
+                ],
+                "text": "Olumlu ve güvenilir: Doğuştan kendini gerçekleştirme ve büyüme eğilimi taşır; determinist değildir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gerçek benlik ile ideal benlik arasındaki farkı kapatmak; uyum ve kendini kabulü artırmak."
+                  }
+                ],
+                "text": "Gerçek benlik ile ideal benlik arasındaki farkı kapatmak; uyum ve kendini kabulü artırmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kendini gerçekleştirme, saydamlık, koşulsuz olumlu kabul, empati, değerlendirme odağı."
+                  }
+                ],
+                "text": "Kendini gerçekleştirme, saydamlık, koşulsuz olumlu kabul, empati, değerlendirme odağı."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aktif ve yansıtıcı dinleme, duygu yansıtma, koşulsuz kabul, açık uçlu diyalog."
+                  }
+                ],
+                "text": "Aktif ve yansıtıcı dinleme, duygu yansıtma, koşulsuz kabul, açık uçlu diyalog."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilişsel-Davranışçı / REBT",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(A. Beck, A. Ellis, D. Meichenbaum)",
+                    "italic": true
+                  }
+                ],
+                "text": "Bilişsel-Davranışçı / REBT (A. Beck, A. Ellis, D. Meichenbaum)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Determinist değil:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Bilişler duygu ve davranışa aracılık eder; birey düşüncelerini sorgulayıp değiştirebilir."
+                  }
+                ],
+                "text": "Determinist değil: Bilişler duygu ve davranışa aracılık eder; birey düşüncelerini sorgulayıp değiştirebilir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Otomatik olumsuz düşünceleri, bilişsel çarpıtmaları ve akılcı olmayan inançları yeniden yapılandırmak."
+                  }
+                ],
+                "text": "Otomatik olumsuz düşünceleri, bilişsel çarpıtmaları ve akılcı olmayan inançları yeniden yapılandırmak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilişsel üçlü, otomatik düşünceler, şemalar, ABCDEF modeli, işbirlikli deneycilik."
+                  }
+                ],
+                "text": "Bilişsel üçlü, otomatik düşünceler, şemalar, ABCDEF modeli, işbirlikli deneycilik."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilişsel yeniden yapılandırma, Sokratik sorgulama, düşünce kayıtları, ev ödevleri, stres aşılama, düşünce durdurma."
+                  }
+                ],
+                "text": "Bilişsel yeniden yapılandırma, Sokratik sorgulama, düşünce kayıtları, ev ödevleri, stres aşılama, düşünce durdurma."
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Varoluşçu",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(V. Frankl, R. May, I. Yalom)",
+                    "italic": true
+                  }
+                ],
+                "text": "Varoluşçu (V. Frankl, R. May, I. Yalom)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Özgür ve sorumlu:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Kendi anlamını arayan, öz-farkındalık sahibi ve seçim yapan varlık."
+                  }
+                ],
+                "text": "Özgür ve sorumlu: Kendi anlamını arayan, öz-farkındalık sahibi ve seçim yapan varlık."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Varoluşsal kaygı ve verili koşullarla yüzleşerek kişisel anlam ve sorumluluk üstlenmek."
+                  }
+                ],
+                "text": "Varoluşsal kaygı ve verili koşullarla yüzleşerek kişisel anlam ve sorumluluk üstlenmek."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Dört verili koşul (ölüm, özgürlük, yalnızlık, anlam), otantiklik, anlam istenci."
+                  }
+                ],
+                "text": "Dört verili koşul (ölüm, özgürlük, yalnızlık, anlam), otantiklik, anlam istenci."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Fenomenolojik sorgulama, logoterapi, paradoksal niyet, anlam keşfi. "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(Belirli bir teknik kılavuzu yoktur.)",
+                    "italic": true
+                  }
+                ],
+                "text": "Fenomenolojik sorgulama, logoterapi, paradoksal niyet, anlam keşfi. (Belirli bir teknik kılavuzu yoktur.)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gestalt",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "(F. Perls, L. Perls, P. Goodman)",
+                    "italic": true
+                  }
+                ],
+                "text": "Gestalt (F. Perls, L. Perls, P. Goodman)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bütüncül ve kendini düzenleyen:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " Düşünce, duygu ve davranış bütünlüğü arar; determinist değildir."
+                  }
+                ],
+                "text": "Bütüncül ve kendini düzenleyen: Düşünce, duygu ve davranış bütünlüğü arar; determinist değildir."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "\"Şimdi ve burada\"",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " farkındalığını artırmak, kutupları bütünleştirmek ve bitirilmemiş işleri tamamlamak."
+                  }
+                ],
+                "text": "\"Şimdi ve burada\" farkındalığını artırmak, kutupları bütünleştirmek ve bitirilmemiş işleri tamamlamak."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Şekil-zemin, temas/kaçınma, bitirilmemiş işler, kutuplar, kişisel sorumluluk."
+                  }
+                ],
+                "text": "Şekil-zemin, temas/kaçınma, bitirilmemiş işler, kutuplar, kişisel sorumluluk."
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Boş sandalye, iki sandalye diyaloğu, yüzleştirme, abartma, \"sorumluluğu alıyorum\" cümlesi, rüya çalışması."
+                  }
+                ],
+                "text": "Boş sandalye, iki sandalye diyaloğu, yüzleştirme, abartma, \"sorumluluğu alıyorum\" cümlesi, rüya çalışması."
+              }
+            ]
+          ],
+          "rowCount": 6,
+          "colCount": 5
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ek Not:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Literatürdeki diğer önemli çağdaş yaklaşımlar arasında "
+            },
+            {
+              "type": "text",
+              "text": "Adlerian/Bireysel Psikoloji",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", William Glasser'ın "
+            },
+            {
+              "type": "text",
+              "text": "Gerçeklik Terapisi (Seçim Teorisi / WDEP)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "Çözüm Odaklı Kısa Süreli Terapi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " yer alır."
+            }
+          ],
+          "text": "Ek Not: Literatürdeki diğer önemli çağdaş yaklaşımlar arasında Adlerian/Bireysel Psikoloji, William Glasser'ın Gerçeklik Terapisi (Seçim Teorisi / WDEP) ve Çözüm Odaklı Kısa Süreli Terapi yer alır."
+        }
+      ]
+    },
+    {
+      "id": "6-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Beck'in Bilişsel Terapisi vs. Ellis'in Akılcı Duygusal Davranış Terapisi (REBT):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İkisi de aktif, yönlendirici, zaman sınırlı, şimdi odaklı, yapılandırılmış ve ev ödevi kullanan eğitim modelleridir. Temel fark; "
+            },
+            {
+              "type": "text",
+              "text": "Ellis",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "'in akılcı tartışma ("
+            },
+            {
+              "type": "text",
+              "text": "rational disputation",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ile danışanı inançlarının "
+            },
+            {
+              "type": "text",
+              "text": "akıl dışı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " olduğuna ikna etmeye odaklanması, "
+            },
+            {
+              "type": "text",
+              "text": "Beck",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "'in ise inançları \"akıl dışı\"dan çok "
+            },
+            {
+              "type": "text",
+              "text": "gerçeğe aykırı/yanlı",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " görüp danışandan kanıt ve "
+            },
+            {
+              "type": "text",
+              "text": "davranışsal deneylerle",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " test etmesini istemesidir."
+            }
+          ],
+          "text": "Beck'in Bilişsel Terapisi vs. Ellis'in Akılcı Duygusal Davranış Terapisi (REBT): İkisi de aktif, yönlendirici, zaman sınırlı, şimdi odaklı, yapılandırılmış ve ev ödevi kullanan eğitim modelleridir. Temel fark; Ellis'in akılcı tartışma (rational disputation) ile danışanı inançlarının akıl dışı olduğuna ikna etmeye odaklanması, Beck'in ise inançları \"akıl dışı\"dan çok gerçeğe aykırı/yanlı görüp danışandan kanıt ve davranışsal deneylerle test etmesini istemesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Koşulsuz Kabul vs. Her Davranışı Onaylama (Rogers):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Rogers'ta koşulsuz olumlu kabul, danışanın duygu ve inançlarına sahip olma hakkını yargılamadan tanımaktır; ancak "
+            },
+            {
+              "type": "text",
+              "text": "tüm dışsal davranışların onaylanması anlamına gelmez",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Koşulsuz Kabul vs. Her Davranışı Onaylama (Rogers): Rogers'ta koşulsuz olumlu kabul, danışanın duygu ve inançlarına sahip olma hakkını yargılamadan tanımaktır; ancak tüm dışsal davranışların onaylanması anlamına gelmez."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hümanistik (Rogers) vs. Gestalt (Perls) vs. Varoluşçu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Üçü de insancıl/fenomenolojik ailedendir ve \"şimdi ve burada\"yı önemser. "
+            },
+            {
+              "type": "text",
+              "text": "Rogers",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " destekleyici, yargısız ilişkiye ("
+            },
+            {
+              "type": "text",
+              "text": "empati–kabul–saydamlık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "); "
+            },
+            {
+              "type": "text",
+              "text": "Perls (Gestalt)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " aktif yüzleştirme, beden farkındalığı, \"nasıl/ne\" soruları ve "
+            },
+            {
+              "type": "text",
+              "text": "bitirilmemiş işlere",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "; "
+            },
+            {
+              "type": "text",
+              "text": "Varoluşçu yaklaşım",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ise spesifik tekniklerden çok yaşamın anlamı, ölüm, özgürlük ve sorumluluk gibi felsefi temalara odaklanır."
+            }
+          ],
+          "text": "Hümanistik (Rogers) vs. Gestalt (Perls) vs. Varoluşçu: Üçü de insancıl/fenomenolojik ailedendir ve \"şimdi ve burada\"yı önemser. Rogers destekleyici, yargısız ilişkiye (empati–kabul–saydamlık); Perls (Gestalt) aktif yüzleştirme, beden farkındalığı, \"nasıl/ne\" soruları ve bitirilmemiş işlere; Varoluşçu yaklaşım ise spesifik tekniklerden çok yaşamın anlamı, ölüm, özgürlük ve sorumluluk gibi felsefi temalara odaklanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sistematik Duyarsızlaştırma vs. Taşarma (",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Flooding",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Sistematik duyarsızlaştırma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kademeli bir kaygı hiyerarşisiyle en düşükten en yükseğe adım adım ilerler ve gevşemeyle birleştirilir. "
+            },
+            {
+              "type": "text",
+              "text": "Taşarma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise danışanı doğrudan yoğun kaygı verici uyaranla yüzleştirir ve yeni başlayan danışmanlar için uygun değildir."
+            }
+          ],
+          "text": "Sistematik Duyarsızlaştırma vs. Taşarma (Flooding): Sistematik duyarsızlaştırma kademeli bir kaygı hiyerarşisiyle en düşükten en yükseğe adım adım ilerler ve gevşemeyle birleştirilir. Taşarma ise danışanı doğrudan yoğun kaygı verici uyaranla yüzleştirir ve yeni başlayan danışmanlar için uygun değildir."
+        }
+      ]
+    },
+    {
+      "id": "6-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Somut Sınıf İçi / Kurumsal Uygulama Senaryoları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 1 (Sınav Kaygısına 3 Farklı Kuramsal Müdahale):",
+              "bold": true
+            }
+          ],
+          "text": "Senaryo 1 (Sınav Kaygısına 3 Farklı Kuramsal Müdahale):"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Davranışçı:",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrenciye gevşeme eğitimi verilir, \"sınav tarihini duymak → denemeye girmek → gerçek sınav\" şeklinde kademeli hiyerarşiyle "
+            },
+            {
+              "type": "text",
+              "text": "sistematik duyarsızlaştırma",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " uygulanır."
+            }
+          ],
+          "text": "Davranışçı: Öğrenciye gevşeme eğitimi verilir, \"sınav tarihini duymak → denemeye girmek → gerçek sınav\" şeklinde kademeli hiyerarşiyle sistematik duyarsızlaştırma uygulanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bilişsel-Davranışçı (Beck/Ellis):",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Öğrencinin "
+            },
+            {
+              "type": "text",
+              "text": "\"Bu sınavda başarısız olursam hayatım biter\"",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " otomatik düşüncesi yakalanır; kanıt toplama ve Sokratik sorgulamayla "
+            },
+            {
+              "type": "text",
+              "text": "\"Zor bir sınav ama önceki denemelerde çalışınca başardım\"",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " şeklinde yeniden yapılandırılır."
+            }
+          ],
+          "text": "Bilişsel-Davranışçı (Beck/Ellis): Öğrencinin \"Bu sınavda başarısız olursam hayatım biter\" otomatik düşüncesi yakalanır; kanıt toplama ve Sokratik sorgulamayla \"Zor bir sınav ama önceki denemelerde çalışınca başardım\" şeklinde yeniden yapılandırılır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hümanistik (Rogers):",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " Danışman öğrenciyi performansından bağımsız olarak "
+            },
+            {
+              "type": "text",
+              "text": "koşulsuz kabul",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve empatiyle dinler; öğrencinin kendi kaygısını güvenle ifade ederek özsaygısını güçlendirmesine eşlik eder."
+            }
+          ],
+          "text": "Hümanistik (Rogers): Danışman öğrenciyi performansından bağımsız olarak koşulsuz kabul ve empatiyle dinler; öğrencinin kendi kaygısını güvenle ifade ederek özsaygısını güçlendirmesine eşlik eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Senaryo 2 (Gestalt \"Boş Sandalye\" ve Sorumluluk Dili):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ergenlik dönemindeki bir öğrenci sürekli \"Öğretmenler beni sinirlendiriyor\" dediğinde danışman, \"Bunu söyleyerek kendi tepkinin sorumluluğunu alıyorum\" ("
+            },
+            {
+              "type": "text",
+              "text": "I take responsibility",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") kalıbını denetebilir veya konuşamadığı bir aile üyesiyle yüzleşmek için "
+            },
+            {
+              "type": "text",
+              "text": "boş sandalye",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " diyaloğu kurabilir. "
+            },
+            {
+              "type": "text",
+              "text": "(Not: Boş sandalye ağır ruhsal bozukluğu olan bireylerde kullanılmaz.)",
+              "italic": true
+            }
+          ],
+          "text": "Senaryo 2 (Gestalt \"Boş Sandalye\" ve Sorumluluk Dili): Ergenlik dönemindeki bir öğrenci sürekli \"Öğretmenler beni sinirlendiriyor\" dediğinde danışman, \"Bunu söyleyerek kendi tepkinin sorumluluğunu alıyorum\" (I take responsibility) kalıbını denetebilir veya konuşamadığı bir aile üyesiyle yüzleşmek için boş sandalye diyaloğu kurabilir. (Not: Boş sandalye ağır ruhsal bozukluğu olan bireylerde kullanılmaz.)"
+        }
+      ]
+    },
+    {
+      "id": "6-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Davranışçı danışma",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " doğrudan Pavlov, Skinner ve Bandura'nın öğrenme ilkelerine (Ünite 2.2); "
+            },
+            {
+              "type": "text",
+              "text": "Gestalt terapi",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ise algısal bütünlük ve \"şekil-zemin\" kavramlarına dayanır."
+            }
+          ],
+          "text": "Gelişim ve Öğrenme Psikolojisi (Modül 2): Davranışçı danışma doğrudan Pavlov, Skinner ve Bandura'nın öğrenme ilkelerine (Ünite 2.2); Gestalt terapi ise algısal bütünlük ve \"şekil-zemin\" kavramlarına dayanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PDR Hizmetleri ve Sınıf Yönetimi (Ünite 6.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Rogers'ın "
+            },
+            {
+              "type": "text",
+              "text": "empati, saydamlık ve koşulsuz kabul",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " ilkeleri yalnızca terapi odasında değil, sınıf içinde olumlu öğretmen-öğrenci ilişkisi ve önlemsel sınıf yönetiminin temel iletişim becerisidir."
+            }
+          ],
+          "text": "PDR Hizmetleri ve Sınıf Yönetimi (Ünite 6.1): Rogers'ın empati, saydamlık ve koşulsuz kabul ilkeleri yalnızca terapi odasında değil, sınıf içinde olumlu öğretmen-öğrenci ilişkisi ve önlemsel sınıf yönetiminin temel iletişim becerisidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bireysel Farklılıklar ve Özel Eğitim (Ünite 6.3):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Freudyen "
+            },
+            {
+              "type": "text",
+              "text": "savunma mekanizmaları",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " (bastırma, yansıtma, gerileme, karşıt tepki), engelli bireylerin ve ailelerinin duruma uyum sürecini anlamada önemli bir kavramsal çerçeve sunar (Cook, 1992)."
+            }
+          ],
+          "text": "Bireysel Farklılıklar ve Özel Eğitim (Ünite 6.3): Freudyen savunma mekanizmaları (bastırma, yansıtma, gerileme, karşıt tepki), engelli bireylerin ve ailelerinin duruma uyum sürecini anlamada önemli bir kavramsal çerçeve sunar (Cook, 1992)."
+        }
+      ]
+    },
+    {
+      "id": "6-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı ve Kapsam Notu",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı ve Kapsam Notu"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kullanılan [REHBERLİK] kaynakları:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Theory and Practice of Counseling and Psychotherapy (G. Corey, 9th ed.)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Counseling Theories Comparison Sheet",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Module 7 Counseling Theories Final",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Theories of Counseling (upatras eclass)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Five Major Counseling Theories and Approaches",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Rehberlik Ders Notları (Alonot.com)",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "Existential Counselling and Psychotherapy In Practice",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Kullanılan [REHBERLİK] kaynakları: Theory and Practice of Counseling and Psychotherapy (G. Corey, 9th ed.), Counseling Theories Comparison Sheet, Module 7 Counseling Theories Final, Theories of Counseling (upatras eclass), Five Major Counseling Theories and Approaches, Rehberlik Ders Notları (Alonot.com), Existential Counselling and Psychotherapy In Practice."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam Notu:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "A Provider's Guide to Brief Cognitive Behavioral Therapy",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": " kaynağı klinik uygulama protokolü ağırlıklı olduğu için kuramsal karşılaştırma yerine Corey ve Comparison Sheet üzerindeki eğitim/rehberlik odaklı CBT çerçevesi esas alınmıştır. Kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreci Ünite 6.3'te işlenecektir."
+            }
+          ],
+          "text": "Kapsam Notu: A Provider's Guide to Brief Cognitive Behavioral Therapy kaynağı klinik uygulama protokolü ağırlıklı olduğu için kuramsal karşılaştırma yerine Corey ve Comparison Sheet üzerindeki eğitim/rehberlik odaklı CBT çerçevesi esas alınmıştır. Kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreci Ünite 6.3'te işlenecektir."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "6.2-g-1",
+      "tr": "Bilinçdışı ve Katarsis",
+      "en": "Unconscious & Catharsis – Freud",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bilinçdışı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", bastırılmış anı, dürtü ve deneyimlerin yer aldığı zihinsel katmandır. "
+        },
+        {
+          "type": "text",
+          "text": "Katarsis",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise sıkışmış psişik enerjinin duygusal boşalım yoluyla serbest bırakılmasıdır."
+        }
+      ],
+      "definitionText": "Bilinçdışı, bastırılmış anı, dürtü ve deneyimlerin yer aldığı zihinsel katmandır. Katarsis ise sıkışmış psişik enerjinin duygusal boşalım yoluyla serbest bırakılmasıdır.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "B"
+    },
+    {
+      "id": "6.2-g-2",
+      "tr": "Savunma Mekanizmaları",
+      "en": "Ego Defense Mechanisms",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ego'nun kaygıyla baş etmek için bilinçdışı kullandığı stratejilerdir: "
+        },
+        {
+          "type": "text",
+          "text": "bastırma (repression)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "yansıtma (projection)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "karşıt tepki geliştirme (reaction formation)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "gerileme (regression)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "inkâr (denial)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "yüceltme (sublimation)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "mantığa bürüme (rationalization)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve "
+        },
+        {
+          "type": "text",
+          "text": "özdeşleşme (identification)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "Ego'nun kaygıyla baş etmek için bilinçdışı kullandığı stratejilerdir: bastırma (repression), yansıtma (projection), karşıt tepki geliştirme (reaction formation), gerileme (regression), inkâr (denial), yüceltme (sublimation), mantığa bürüme (rationalization) ve özdeşleşme (identification).",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "S"
+    },
+    {
+      "id": "6.2-g-3",
+      "tr": "Aktarım",
+      "en": "Transference",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir."
+        }
+      ],
+      "definitionText": "Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "A"
+    },
+    {
+      "id": "6.2-g-4",
+      "tr": "Sistematik Duyarsızlaştırma ve Karşılıklı Engelleme",
+      "en": "Systematic Desensitization & Reciprocal Inhibition",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Joseph Wolpe temelli, kaygıyla baş etmede (1) "
+        },
+        {
+          "type": "text",
+          "text": "gevşeme eğitimi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", (2) "
+        },
+        {
+          "type": "text",
+          "text": "kademeli kaygı hiyerarşisi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ve (3) "
+        },
+        {
+          "type": "text",
+          "text": "gevşemiş durumdayken kaygı verici uyarana maruz bırakma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " adımlarını izleyen yöntemdir. İnsan aynı anda hem gevşemiş hem kaygılı olamayacağı için ("
+        },
+        {
+          "type": "text",
+          "text": "karşılıklı engelleme",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") kaygı tepkisi söner."
+        }
+      ],
+      "definitionText": "Joseph Wolpe temelli, kaygıyla baş etmede (1) gevşeme eğitimi, (2) kademeli kaygı hiyerarşisi ve (3) gevşemiş durumdayken kaygı verici uyarana maruz bırakma adımlarını izleyen yöntemdir. İnsan aynı anda hem gevşemiş hem kaygılı olamayacağı için (karşılıklı engelleme) kaygı tepkisi söner.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "S"
+    },
+    {
+      "id": "6.2-g-5",
+      "tr": "Atılganlık Eğitimi ve Davranış Sözleşmesi",
+      "en": "Assertiveness Training & Contingency Contract",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Atılganlık eğitimi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", bireyin saldırganlık veya edilgenlik olmadan duygularını uygun biçimde ifade etmesini öğretir. "
+        },
+        {
+          "type": "text",
+          "text": "Davranış sözleşmesi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise özellikle çocuklarla istenen davranışların ve pekiştireçlerin yazılı olarak belirlendiği anlaşmadır."
+        }
+      ],
+      "definitionText": "Atılganlık eğitimi, bireyin saldırganlık veya edilgenlik olmadan duygularını uygun biçimde ifade etmesini öğretir. Davranış sözleşmesi ise özellikle çocuklarla istenen davranışların ve pekiştireçlerin yazılı olarak belirlendiği anlaşmadır.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "A"
+    },
+    {
+      "id": "6.2-g-6",
+      "tr": "Koşulsuz Olumlu Kabul, Empati ve Saydamlık",
+      "en": "Unconditional Positive Regard, Empathy & Congruence – Rogers",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Danışandan hız alan terapinin üç temel koşuludur. "
+        },
+        {
+          "type": "text",
+          "text": "Saydamlık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", danışmanın rol/maske takmadan kendisi olması; "
+        },
+        {
+          "type": "text",
+          "text": "koşulsuz kabul",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", yargılamadan \"olduğu gibi\" değer vermesi (her davranışı onaylamak anlamına gelmez); "
+        },
+        {
+          "type": "text",
+          "text": "empati",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise danışanın duygusal dünyasını doğru anlayıp ona yansıtmasıdır."
+        }
+      ],
+      "definitionText": "Danışandan hız alan terapinin üç temel koşuludur. Saydamlık, danışmanın rol/maske takmadan kendisi olması; koşulsuz kabul, yargılamadan \"olduğu gibi\" değer vermesi (her davranışı onaylamak anlamına gelmez); empati ise danışanın duygusal dünyasını doğru anlayıp ona yansıtmasıdır.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "K"
+    },
+    {
+      "id": "6.2-g-7",
+      "tr": "Otomatik Düşünceler ve Bilişsel Çarpıtmalar",
+      "en": "Automatic Thoughts & Cognitive Distortions – Beck",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Depresyon ve kaygı gibi durumlarda olayları olumsuz yorumlamaya yol açan katı, aşırı ve gerçek dışı kural/şemalardır ("
+        },
+        {
+          "type": "text",
+          "text": "bilişsel üçlü",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "definitionText": "Depresyon ve kaygı gibi durumlarda olayları olumsuz yorumlamaya yol açan katı, aşırı ve gerçek dışı kural/şemalardır (bilişsel üçlü).",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "O"
+    },
+    {
+      "id": "6.2-g-8",
+      "tr": "Akılcı Olmayan İnançlar ve ABCDEF Modeli",
+      "en": "Irrational Beliefs – Ellis",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Albert Ellis'e göre duygusal sıkıntının kaynağı olayların kendisi değil, onlara yönelik akılcı olmayan/mutlakçı ("
+        },
+        {
+          "type": "text",
+          "text": "-meli/-malı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") inançlardır; bu inançlar mantıklı tartışma ("
+        },
+        {
+          "type": "text",
+          "text": "disputing",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") yoluyla dönüştürülür."
+        }
+      ],
+      "definitionText": "Albert Ellis'e göre duygusal sıkıntının kaynağı olayların kendisi değil, onlara yönelik akılcı olmayan/mutlakçı (-meli/-malı) inançlardır; bu inançlar mantıklı tartışma (disputing) yoluyla dönüştürülür.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "A"
+    },
+    {
+      "id": "6.2-g-9",
+      "tr": "Varoluşsal Verili Koşullar",
+      "en": "Existential Givens – Yalom, May, Frankl",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İnsanın yüzleşmek zorunda olduğu dört temel temadır: "
+        },
+        {
+          "type": "text",
+          "text": "ölüm/sonluluk, özgürlük ve sorumluluk, varoluşsal yalnızlık ve anlam arayışı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "definitionText": "İnsanın yüzleşmek zorunda olduğu dört temel temadır: ölüm/sonluluk, özgürlük ve sorumluluk, varoluşsal yalnızlık ve anlam arayışı.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "V"
+    },
+    {
+      "id": "6.2-g-10",
+      "tr": "Bitirilmemiş İşler ve Boş Sandalye",
+      "en": "Unfinished Business & Empty Chair – Perls",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bitirilmemiş işler",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", geçmişten kalan ve bugünkü farkındalığı engelleyen ifade edilmemiş duygu/çatışmalardır (öfke, suçluluk). "
+        },
+        {
+          "type": "text",
+          "text": "Boş sandalye",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise danışanın kişilik parçalarıyla veya önemli bir kişiyle \"şimdi ve burada\" diyalog kurarak bütünleşme sağladığı Gestalt tekniğidir."
+        }
+      ],
+      "definitionText": "Bitirilmemiş işler, geçmişten kalan ve bugünkü farkındalığı engelleyen ifade edilmemiş duygu/çatışmalardır (öfke, suçluluk). Boş sandalye ise danışanın kişilik parçalarıyla veya önemli bir kişiyle \"şimdi ve burada\" diyalog kurarak bütünleşme sağladığı Gestalt tekniğidir.",
+      "unitId": "6.2",
+      "unitTitle": "Psikolojik Danışma Kuramları",
+      "domainId": "6",
+      "letter": "B"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Beck'in Bilişsel Terapisi vs. Ellis'in Akılcı Duygusal Davranış Terapisi (REBT)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkisi de aktif, yönlendirici, zaman sınırlı, şimdi odaklı, yapılandırılmış ve ev ödevi kullanan eğitim modelleridir. Temel fark; "
+        },
+        {
+          "type": "text",
+          "text": "Ellis",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "'in akılcı tartışma ("
+        },
+        {
+          "type": "text",
+          "text": "rational disputation",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ile danışanı inançlarının "
+        },
+        {
+          "type": "text",
+          "text": "akıl dışı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " olduğuna ikna etmeye odaklanması, "
+        },
+        {
+          "type": "text",
+          "text": "Beck",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "'in ise inançları \"akıl dışı\"dan çok "
+        },
+        {
+          "type": "text",
+          "text": "gerçeğe aykırı/yanlı",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " görüp danışandan kanıt ve "
+        },
+        {
+          "type": "text",
+          "text": "davranışsal deneylerle",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " test etmesini istemesidir."
+        }
+      ],
+      "text": "İkisi de aktif, yönlendirici, zaman sınırlı, şimdi odaklı, yapılandırılmış ve ev ödevi kullanan eğitim modelleridir. Temel fark; Ellis'in akılcı tartışma (rational disputation) ile danışanı inançlarının akıl dışı olduğuna ikna etmeye odaklanması, Beck'in ise inançları \"akıl dışı\"dan çok gerçeğe aykırı/yanlı görüp danışandan kanıt ve davranışsal deneylerle test etmesini istemesidir."
+    },
+    {
+      "label": "Koşulsuz Kabul vs. Her Davranışı Onaylama (Rogers)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Rogers'ta koşulsuz olumlu kabul, danışanın duygu ve inançlarına sahip olma hakkını yargılamadan tanımaktır; ancak "
+        },
+        {
+          "type": "text",
+          "text": "tüm dışsal davranışların onaylanması anlamına gelmez",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Rogers'ta koşulsuz olumlu kabul, danışanın duygu ve inançlarına sahip olma hakkını yargılamadan tanımaktır; ancak tüm dışsal davranışların onaylanması anlamına gelmez."
+    },
+    {
+      "label": "Hümanistik (Rogers) vs. Gestalt (Perls) vs. Varoluşçu",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Üçü de insancıl/fenomenolojik ailedendir ve \"şimdi ve burada\"yı önemser. "
+        },
+        {
+          "type": "text",
+          "text": "Rogers",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " destekleyici, yargısız ilişkiye ("
+        },
+        {
+          "type": "text",
+          "text": "empati–kabul–saydamlık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "); "
+        },
+        {
+          "type": "text",
+          "text": "Perls (Gestalt)",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " aktif yüzleştirme, beden farkındalığı, \"nasıl/ne\" soruları ve "
+        },
+        {
+          "type": "text",
+          "text": "bitirilmemiş işlere",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "text",
+          "text": "Varoluşçu yaklaşım",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ise spesifik tekniklerden çok yaşamın anlamı, ölüm, özgürlük ve sorumluluk gibi felsefi temalara odaklanır."
+        }
+      ],
+      "text": "Üçü de insancıl/fenomenolojik ailedendir ve \"şimdi ve burada\"yı önemser. Rogers destekleyici, yargısız ilişkiye (empati–kabul–saydamlık); Perls (Gestalt) aktif yüzleştirme, beden farkındalığı, \"nasıl/ne\" soruları ve bitirilmemiş işlere; Varoluşçu yaklaşım ise spesifik tekniklerden çok yaşamın anlamı, ölüm, özgürlük ve sorumluluk gibi felsefi temalara odaklanır."
+    },
+    {
+      "label": "Sistematik Duyarsızlaştırma vs. Taşarma (Flooding)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sistematik duyarsızlaştırma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " kademeli bir kaygı hiyerarşisiyle en düşükten en yükseğe adım adım ilerler ve gevşemeyle birleştirilir. "
+        },
+        {
+          "type": "text",
+          "text": "Taşarma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise danışanı doğrudan yoğun kaygı verici uyaranla yüzleştirir ve yeni başlayan danışmanlar için uygun değildir."
+        }
+      ],
+      "text": "Sistematik duyarsızlaştırma kademeli bir kaygı hiyerarşisiyle en düşükten en yükseğe adım adım ilerler ve gevşemeyle birleştirilir. Taşarma ise danışanı doğrudan yoğun kaygı verici uyaranla yüzleştirir ve yeni başlayan danışmanlar için uygun değildir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Senaryo 1 (Sınav Kaygısına 3 Farklı Kuramsal Müdahale)",
+      "runs": [],
+      "text": ""
+    },
+    {
+      "label": "Davranışçı",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğrenciye gevşeme eğitimi verilir, \"sınav tarihini duymak → denemeye girmek → gerçek sınav\" şeklinde kademeli hiyerarşiyle "
+        },
+        {
+          "type": "text",
+          "text": "sistematik duyarsızlaştırma",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " uygulanır."
+        }
+      ],
+      "text": "Öğrenciye gevşeme eğitimi verilir, \"sınav tarihini duymak → denemeye girmek → gerçek sınav\" şeklinde kademeli hiyerarşiyle sistematik duyarsızlaştırma uygulanır."
+    },
+    {
+      "label": "Bilişsel-Davranışçı (Beck/Ellis)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğrencinin "
+        },
+        {
+          "type": "text",
+          "text": "\"Bu sınavda başarısız olursam hayatım biter\"",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " otomatik düşüncesi yakalanır; kanıt toplama ve Sokratik sorgulamayla "
+        },
+        {
+          "type": "text",
+          "text": "\"Zor bir sınav ama önceki denemelerde çalışınca başardım\"",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " şeklinde yeniden yapılandırılır."
+        }
+      ],
+      "text": "Öğrencinin \"Bu sınavda başarısız olursam hayatım biter\" otomatik düşüncesi yakalanır; kanıt toplama ve Sokratik sorgulamayla \"Zor bir sınav ama önceki denemelerde çalışınca başardım\" şeklinde yeniden yapılandırılır."
+    },
+    {
+      "label": "Hümanistik (Rogers)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Danışman öğrenciyi performansından bağımsız olarak "
+        },
+        {
+          "type": "text",
+          "text": "koşulsuz kabul",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " ve empatiyle dinler; öğrencinin kendi kaygısını güvenle ifade ederek özsaygısını güçlendirmesine eşlik eder."
+        }
+      ],
+      "text": "Danışman öğrenciyi performansından bağımsız olarak koşulsuz kabul ve empatiyle dinler; öğrencinin kendi kaygısını güvenle ifade ederek özsaygısını güçlendirmesine eşlik eder."
+    },
+    {
+      "label": "Senaryo 2 (Gestalt \"Boş Sandalye\" ve Sorumluluk Dili)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ergenlik dönemindeki bir öğrenci sürekli \"Öğretmenler beni sinirlendiriyor\" dediğinde danışman, \"Bunu söyleyerek kendi tepkinin sorumluluğunu alıyorum\" ("
+        },
+        {
+          "type": "text",
+          "text": "I take responsibility",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") kalıbını denetebilir veya konuşamadığı bir aile üyesiyle yüzleşmek için "
+        },
+        {
+          "type": "text",
+          "text": "boş sandalye",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " diyaloğu kurabilir. "
+        },
+        {
+          "type": "text",
+          "text": "(Not: Boş sandalye ağır ruhsal bozukluğu olan bireylerde kullanılmaz.)",
+          "italic": true
+        }
+      ],
+      "text": "Ergenlik dönemindeki bir öğrenci sürekli \"Öğretmenler beni sinirlendiriyor\" dediğinde danışman, \"Bunu söyleyerek kendi tepkinin sorumluluğunu alıyorum\" (I take responsibility) kalıbını denetebilir veya konuşamadığı bir aile üyesiyle yüzleşmek için boş sandalye diyaloğu kurabilir. (Not: Boş sandalye ağır ruhsal bozukluğu olan bireylerde kullanılmaz.)"
+    }
+  ],
+  "connections": [
+    {
+      "label": "Gelişim ve Öğrenme Psikolojisi (Modül 2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Davranışçı danışma",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " doğrudan Pavlov, Skinner ve Bandura'nın öğrenme ilkelerine (Ünite 2.2); "
+        },
+        {
+          "type": "text",
+          "text": "Gestalt terapi",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ise algısal bütünlük ve \"şekil-zemin\" kavramlarına dayanır."
+        }
+      ],
+      "text": "Davranışçı danışma doğrudan Pavlov, Skinner ve Bandura'nın öğrenme ilkelerine (Ünite 2.2); Gestalt terapi ise algısal bütünlük ve \"şekil-zemin\" kavramlarına dayanır.",
+      "linkedUnitIds": [
+        "2.2"
+      ]
+    },
+    {
+      "label": "PDR Hizmetleri ve Sınıf Yönetimi (Ünite 6.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Rogers'ın "
+        },
+        {
+          "type": "text",
+          "text": "empati, saydamlık ve koşulsuz kabul",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " ilkeleri yalnızca terapi odasında değil, sınıf içinde olumlu öğretmen-öğrenci ilişkisi ve önlemsel sınıf yönetiminin temel iletişim becerisidir."
+        }
+      ],
+      "text": "Rogers'ın empati, saydamlık ve koşulsuz kabul ilkeleri yalnızca terapi odasında değil, sınıf içinde olumlu öğretmen-öğrenci ilişkisi ve önlemsel sınıf yönetiminin temel iletişim becerisidir.",
+      "linkedUnitIds": [
+        "6.1"
+      ]
+    },
+    {
+      "label": "Bireysel Farklılıklar ve Özel Eğitim (Ünite 6.3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Freudyen "
+        },
+        {
+          "type": "text",
+          "text": "savunma mekanizmaları",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " (bastırma, yansıtma, gerileme, karşıt tepki), engelli bireylerin ve ailelerinin duruma uyum sürecini anlamada önemli bir kavramsal çerçeve sunar (Cook, 1992)."
+        }
+      ],
+      "text": "Freudyen savunma mekanizmaları (bastırma, yansıtma, gerileme, karşıt tepki), engelli bireylerin ve ailelerinin duruma uyum sürecini anlamada önemli bir kavramsal çerçeve sunar (Cook, 1992).",
+      "linkedUnitIds": [
+        "6.3"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kullanılan [REHBERLİK] kaynakları:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Theory and Practice of Counseling and Psychotherapy (G. Corey, 9th ed.)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Counseling Theories Comparison Sheet",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Module 7 Counseling Theories Final",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Theories of Counseling (upatras eclass)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Five Major Counseling Theories and Approaches",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Rehberlik Ders Notları (Alonot.com)",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "text": "Existential Counselling and Psychotherapy In Practice",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "text": "Kullanılan [REHBERLİK] kaynakları: Theory and Practice of Counseling and Psychotherapy (G. Corey, 9th ed.), Counseling Theories Comparison Sheet, Module 7 Counseling Theories Final, Theories of Counseling (upatras eclass), Five Major Counseling Theories and Approaches, Rehberlik Ders Notları (Alonot.com), Existential Counselling and Psychotherapy In Practice."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam Notu:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "A Provider's Guide to Brief Cognitive Behavioral Therapy",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": " kaynağı klinik uygulama protokolü ağırlıklı olduğu için kuramsal karşılaştırma yerine Corey ve Comparison Sheet üzerindeki eğitim/rehberlik odaklı CBT çerçevesi esas alınmıştır. Kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreci Ünite 6.3'te işlenecektir."
+        }
+      ],
+      "text": "Kapsam Notu: A Provider's Guide to Brief Cognitive Behavioral Therapy kaynağı klinik uygulama protokolü ağırlıklı olduğu için kuramsal karşılaştırma yerine Corey ve Comparison Sheet üzerindeki eğitim/rehberlik odaklı CBT çerçevesi esas alınmıştır. Kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreci Ünite 6.3'te işlenecektir."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "[DERS-6.2] Psikolojik Danışma Kuramları.docx",
+    "title": "Tek Öğrenci, Altı Pencere: Psikolojik Danışma Kuramlarıyla Sınav Kaygısını Çözümlemek",
+    "wordCount": 2600,
+    "readingMinutes": 13,
+    "headingCount": 15,
+    "tableCount": 0,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-6-2-h-1",
+        "level": 2,
+        "text": "Sınav Kapısında Donup Kalan Öğrenci: Bir Vaka, Altı Kuramsal Mercek"
+      },
+      {
+        "id": "lesson-6-2-h-2",
+        "level": 2,
+        "text": "Geçmişin İzleri ve Öğrenilmiş Tepkiler: Psikanalitik ve Davranışçı Seanslar"
+      },
+      {
+        "id": "lesson-6-2-h-3",
+        "level": 3,
+        "text": "Bilinçdışı Çatışmalar ve Savunmalar: Psikanalitik Danışman (Freud)"
+      },
+      {
+        "id": "lesson-6-2-h-4",
+        "level": 3,
+        "text": "Gevşeme ve Pekiştirme Zinciri: Davranışçı Danışman (Skinner ve Wolpe)"
+      },
+      {
+        "id": "lesson-6-2-h-5",
+        "level": 2,
+        "text": "İlişki, Düşünce, Anlam ve Şimdi-Burada: Hümanistik, Bilişsel, Varoluşçu ve Gestalt Seanslar"
+      },
+      {
+        "id": "lesson-6-2-h-6",
+        "level": 3,
+        "text": "Koşulsuz Alan Açmak: Kişi Merkezli Danışman (Rogers)"
+      },
+      {
+        "id": "lesson-6-2-h-7",
+        "level": 3,
+        "text": "Kanıt mı, Mantıksal Tartışma mı? Bilişsel-Davranışçı (Beck) ve Akılcı Duygusal (Ellis) Danışmanlar"
+      },
+      {
+        "id": "lesson-6-2-h-8",
+        "level": 3,
+        "text": "Özgürlük ve Anlamla Yüzleşmek: Varoluşçu Danışman"
+      },
+      {
+        "id": "lesson-6-2-h-9",
+        "level": 3,
+        "text": "Beden ve Yarım Kalan Duygu: Gestalt Danışman (Perls)"
+      },
+      {
+        "id": "lesson-6-2-h-glasser",
+        "level": 3,
+        "text": "Seçim ve Sorumluluk: Gerçeklik Terapisi (Glasser)"
+      },
+      {
+        "id": "lesson-6-2-h-10",
+        "level": 2,
+        "text": "Kuramların Hesaplaşması ve Okul Koridorlarındaki Sınırları"
+      },
+      {
+        "id": "lesson-6-2-h-11",
+        "level": 3,
+        "text": "Beck ve Ellis Ayrımı: İşbirlikli Kanıt Arayışına Karşı Akılcı Tartışma"
+      },
+      {
+        "id": "lesson-6-2-h-12",
+        "level": 3,
+        "text": "Koşulsuz Kabul Her Davranışı Onaylamak Değildir"
+      },
+      {
+        "id": "lesson-6-2-h-13",
+        "level": 3,
+        "text": "Okul Ortamında Uygulanabilirlik ve Kültürel Sınırlar"
+      },
+      {
+        "id": "lesson-6-2-h-quick",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-2-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınav Kapısında Donup Kalan Öğrenci: Bir Vaka, Altı Kuramsal Mercek"
+          }
+        ],
+        "text": "Sınav Kapısında Donup Kalan Öğrenci: Bir Vaka, Altı Kuramsal Mercek"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "On birinci sınıf öğrencisi Mert, deneme sınavlarının dağıtıldığı an kalp atışlarının hızlandığını, ellerinin terlediğini ve günlerce çalıştığı konuların zihninden bir anda silindiğini söyleyerek okul psikolojik danışma odasının kapısını çalar. Mert için mesele yalnızca birkaç soru kaçırmak değildir; masanın karşısına oturduğunda omuzları çöker, göz temasından kaçınır ve sesi titreyerek konuşur: \"Geçen hafta yine süreyi yetiştiremedim. Annemle babam benden tıp kazanmamı bekliyor, ben ise en basit sorularda bile donup kalıyorum. Bu sınavda başarısız olursam hayatım biter, kimsenin yüzüne bakamam.\""
+          }
+        ],
+        "text": "On birinci sınıf öğrencisi Mert, deneme sınavlarının dağıtıldığı an kalp atışlarının hızlandığını, ellerinin terlediğini ve günlerce çalıştığı konuların zihninden bir anda silindiğini söyleyerek okul psikolojik danışma odasının kapısını çalar. Mert için mesele yalnızca birkaç soru kaçırmak değildir; masanın karşısına oturduğunda omuzları çöker, göz temasından kaçınır ve sesi titreyerek konuşur: \"Geçen hafta yine süreyi yetiştiremedim. Annemle babam benden tıp kazanmamı bekliyor, ben ise en basit sorularda bile donup kalıyorum. Bu sınavda başarısız olursam hayatım biter, kimsenin yüzüne bakamam.\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert'in kapıyı çalmasıyla birlikte psikolojik danışma sürecinin en temel üç sorusu masanın üzerine konmuş olur: "
+          },
+          {
+            "type": "text",
+            "text": "İnsan doğası nasıldır, bu kaygı sorunu nasıl oluşmuştur ve değişim hangi mekanizmayla sağlanacaktır?",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu sorulara verilecek yanıt, danışmanın aynı odada, aynı öğrencinin karşısında kuracağı ilk cümleden itibaren bambaşka bir dünyaya açılır. Bir danışman Mert'in ellerinin titremesini erken çocukluktaki otorite çatışmalarının bugüne sızması olarak okurken, bir diğeri bunu öğrenilmiş bir koşullanma tepkisi olarak görür ve kaygı hiyerarşisi çıkarır. Bir üçüncüsü Mert'e hiçbir teknik uygulamadan yargısız bir kabul alanı açmayı seçerken, bir başkası zihnindeki felaketleştirici inançları kanıtlarla veya mantıksal tartışmayla çürütmeye girişir. Bir diğeri ise Mert'i \"başarısızlık korkusu\"nun ardındaki özgürlük ve anlam sorumluluğuyla ya da şu an odadaki beden duruşuyla yüzleştirir."
+          }
+        ],
+        "text": "Mert'in kapıyı çalmasıyla birlikte psikolojik danışma sürecinin en temel üç sorusu masanın üzerine konmuş olur: İnsan doğası nasıldır, bu kaygı sorunu nasıl oluşmuştur ve değişim hangi mekanizmayla sağlanacaktır? Bu sorulara verilecek yanıt, danışmanın aynı odada, aynı öğrencinin karşısında kuracağı ilk cümleden itibaren bambaşka bir dünyaya açılır. Bir danışman Mert'in ellerinin titremesini erken çocukluktaki otorite çatışmalarının bugüne sızması olarak okurken, bir diğeri bunu öğrenilmiş bir koşullanma tepkisi olarak görür ve kaygı hiyerarşisi çıkarır. Bir üçüncüsü Mert'e hiçbir teknik uygulamadan yargısız bir kabul alanı açmayı seçerken, bir başkası zihnindeki felaketleştirici inançları kanıtlarla veya mantıksal tartışmayla çürütmeye girişir. Bir diğeri ise Mert'i \"başarısızlık korkusu\"nun ardındaki özgürlük ve anlam sorumluluğuyla ya da şu an odadaki beden duruşuyla yüzleştirir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-2-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geçmişin İzleri ve Öğrenilmiş Tepkiler: Psikanalitik ve Davranışçı Seanslar"
+          }
+        ],
+        "text": "Geçmişin İzleri ve Öğrenilmiş Tepkiler: Psikanalitik ve Davranışçı Seanslar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert'in sorununu anlamaya çalışan yaklaşımların ilk kanadı "
+          },
+          {
+            "type": "text",
+            "text": "determinist",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bir insan doğası kabulünden hareket eder. Yani insanın bugünkü tepkileri rastgele değildir; ya geçmişteki bilinçdışı dinamikler ya da çevresel koşullanma süreçleri tarafından belirlenmiştir. Ancak bu iki ekolün zaman yönelimi ve müdahale aracı taban tabana zıttır."
+          }
+        ],
+        "text": "Mert'in sorununu anlamaya çalışan yaklaşımların ilk kanadı determinist bir insan doğası kabulünden hareket eder. Yani insanın bugünkü tepkileri rastgele değildir; ya geçmişteki bilinçdışı dinamikler ya da çevresel koşullanma süreçleri tarafından belirlenmiştir. Ancak bu iki ekolün zaman yönelimi ve müdahale aracı taban tabana zıttır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bilinçdışı Çatışmalar ve Savunmalar: Psikanalitik Danışman (Freud)"
+          }
+        ],
+        "text": "Bilinçdışı Çatışmalar ve Savunmalar: Psikanalitik Danışman (Freud)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sigmund Freud'un kurduğu Psikanalitik yaklaşıma göre Mert'in sınav kağıdı karşısında donup kalması yalnızca bugüne ait bir performans sorunu değildir; davranışlar bilinçdışı dürtüler, içgüdüler ve özellikle "
+          },
+          {
+            "type": "text",
+            "text": "yaşamın ilk altı yılındaki",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " erken çocukluk yaşantıları tarafından yönlendirilir. Kişilik yapısındaki üç katman —haz ilkesiyle çalışan ilkel "
+          },
+          {
+            "type": "text",
+            "text": "id",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", gerçeklik ilkesiyle denge kuran "
+          },
+          {
+            "type": "text",
+            "text": "ego",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve ahlak-vicdan kurallarını temsil eden "
+          },
+          {
+            "type": "text",
+            "text": "süperego",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "— arasındaki çatışmalar kaygı ürettiğinde, ego bilinçdışı "
+          },
+          {
+            "type": "text",
+            "text": "savunma mekanizmaları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geliştirir. Mert'in aslında başarısızlıktan korktuğu için \"Zaten bu sınav sistemi çok saçma, çalışmaya değmez\" diyerek "
+          },
+          {
+            "type": "text",
+            "text": "mantığa bürüme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "rationalization",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), korkusunu bilincinden uzaklaştırarak "
+          },
+          {
+            "type": "text",
+            "text": "bastırma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "repression",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ya da "
+          },
+          {
+            "type": "text",
+            "text": "inkâr",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "denial",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") kullanması, öfkesini öğretmenlere yönelterek "
+          },
+          {
+            "type": "text",
+            "text": "yansıtma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "projection",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") yapması bunlara örnektir. Danışman "
+          },
+          {
+            "type": "text",
+            "text": "serbest çağrışım, rüya analizi, direnç analizi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve danışanın ebeveynine yönelik duygularını danışmana yöneltmesi anlamına gelen "
+          },
+          {
+            "type": "text",
+            "text": "aktarım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "transference",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") üzerinden bilinçdışını bilince çıkarıp duygusal boşalım ("
+          },
+          {
+            "type": "text",
+            "text": "katarsis",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") sağlamayı hedefler."
+          }
+        ],
+        "text": "Sigmund Freud'un kurduğu Psikanalitik yaklaşıma göre Mert'in sınav kağıdı karşısında donup kalması yalnızca bugüne ait bir performans sorunu değildir; davranışlar bilinçdışı dürtüler, içgüdüler ve özellikle yaşamın ilk altı yılındaki erken çocukluk yaşantıları tarafından yönlendirilir. Kişilik yapısındaki üç katman —haz ilkesiyle çalışan ilkel id, gerçeklik ilkesiyle denge kuran ego ve ahlak-vicdan kurallarını temsil eden süperego— arasındaki çatışmalar kaygı ürettiğinde, ego bilinçdışı savunma mekanizmaları geliştirir. Mert'in aslında başarısızlıktan korktuğu için \"Zaten bu sınav sistemi çok saçma, çalışmaya değmez\" diyerek mantığa bürüme (rationalization), korkusunu bilincinden uzaklaştırarak bastırma (repression) ya da inkâr (denial) kullanması, öfkesini öğretmenlere yönelterek yansıtma (projection) yapması bunlara örnektir. Danışman serbest çağrışım, rüya analizi, direnç analizi ve danışanın ebeveynine yönelik duygularını danışmana yöneltmesi anlamına gelen aktarım (transference) üzerinden bilinçdışını bilince çıkarıp duygusal boşalım (katarsis) sağlamayı hedefler."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Sınav kağıdını görünce nefesim daralıyor, sanki babam arkamda durmuş her hatamı bekliyormuş gibi hissediyorum.\" "
+          },
+          {
+            "type": "text",
+            "text": "Psikanalitik Danışman:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Şu an aklına sansürlemeden gelen ilk düşünce ya da görüntü nedir? 'Babanın arkanda durup hata beklemesi' hissi, çocukluğunda ondan ya da otorite figürlerinden korktuğun hangi anılara dokunuyor?\" "
+          },
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"İlkokulda karnemdeki tek bir zayıf not yüzünden bütün hafta sonu odamda sessizce oturduğumu hatırladım...\" "
+          },
+          {
+            "type": "text",
+            "text": "Psikanalitik Danışman:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"O günlerde öfkeni ve korkunu bastırmak zorunda kalmışsın. Bugün sınav gözetmenine ya da bana karşı hissettiğin gerginlik, o eski çatışmayı şu an bu odada yeniden yaşamanla ilişkili olabilir.\""
+          }
+        ],
+        "text": "Mert: \"Sınav kağıdını görünce nefesim daralıyor, sanki babam arkamda durmuş her hatamı bekliyormuş gibi hissediyorum.\" Psikanalitik Danışman: \"Şu an aklına sansürlemeden gelen ilk düşünce ya da görüntü nedir? 'Babanın arkanda durup hata beklemesi' hissi, çocukluğunda ondan ya da otorite figürlerinden korktuğun hangi anılara dokunuyor?\" Mert: \"İlkokulda karnemdeki tek bir zayıf not yüzünden bütün hafta sonu odamda sessizce oturduğumu hatırladım...\" Psikanalitik Danışman: \"O günlerde öfkeni ve korkunu bastırmak zorunda kalmışsın. Bugün sınav gözetmenine ya da bana karşı hissettiğin gerginlik, o eski çatışmayı şu an bu odada yeniden yaşamanla ilişkili olabilir.\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu müdahale içgörüye dayanır; amaç Mert'in belirtisini hemen söndürmekten ziyade, bastırılmış çatışmaları çözerek kişilik yapısında kalıcı bir farkındalık ve yeniden yapılanma oluşturmaktır."
+          }
+        ],
+        "text": "Bu müdahale içgörüye dayanır; amaç Mert'in belirtisini hemen söndürmekten ziyade, bastırılmış çatışmaları çözerek kişilik yapısında kalıcı bir farkındalık ve yeniden yapılanma oluşturmaktır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gevşeme ve Pekiştirme Zinciri: Davranışçı Danışman (Skinner ve Wolpe)"
+          }
+        ],
+        "text": "Gevşeme ve Pekiştirme Zinciri: Davranışçı Danışman (Skinner ve Wolpe)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Davranışçı danışma (B. F. Skinner, John Watson, Joseph Wolpe ve sosyal öğrenme boyutuyla Albert Bandura) ise bilinçdışı arkeolojisini tamamen bir kenara bırakır. Bu yaklaşıma göre Mert'in sınav kaygısı da diğer tüm davranışlar gibi çevreyle etkileşim içinde "
+          },
+          {
+            "type": "text",
+            "text": "klasik ve edimsel koşullanma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilkeleriyle öğrenilmiştir; öyleyse öğrenme ilkelerinin sistematik biçimde uygulanmasıyla söndürülebilir ve yerine uyumlu davranışlar pekiştirilebilir. Davranışçı danışman \"neden\" sorusuyla geçmişe gitmez; sorular "
+          },
+          {
+            "type": "text",
+            "text": "\"ne, nasıl ve ne zaman\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " üzerine kuruludur. Başlangıçta bir değerlendirme yaparak kaygıyı tetikleyen durumları ölçer, ardından Joseph Wolpe'un "
+          },
+          {
+            "type": "text",
+            "text": "karşılıklı engelleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "reciprocal inhibition",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ilkesine dayanan "
+          },
+          {
+            "type": "text",
+            "text": "sistematik duyarsızlaştırma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tekniğini uygular: İnsan aynı anda hem fiziksel olarak derin bir gevşeme halinde hem de kaygılı olamayacağı için üç aşamalı bir yol izlenir: (1) gevşeme eğitimi verilir, (2) en düşükten en yükseğe kademeli bir kaygı hiyerarşisi oluşturulur ve (3) danışan gevşemiş durumdayken hiyerarşideki kaygı verici uyaranlarla adım adım yüzleştirilir."
+          }
+        ],
+        "text": "Davranışçı danışma (B. F. Skinner, John Watson, Joseph Wolpe ve sosyal öğrenme boyutuyla Albert Bandura) ise bilinçdışı arkeolojisini tamamen bir kenara bırakır. Bu yaklaşıma göre Mert'in sınav kaygısı da diğer tüm davranışlar gibi çevreyle etkileşim içinde klasik ve edimsel koşullanma ilkeleriyle öğrenilmiştir; öyleyse öğrenme ilkelerinin sistematik biçimde uygulanmasıyla söndürülebilir ve yerine uyumlu davranışlar pekiştirilebilir. Davranışçı danışman \"neden\" sorusuyla geçmişe gitmez; sorular \"ne, nasıl ve ne zaman\" üzerine kuruludur. Başlangıçta bir değerlendirme yaparak kaygıyı tetikleyen durumları ölçer, ardından Joseph Wolpe'un karşılıklı engelleme (reciprocal inhibition) ilkesine dayanan sistematik duyarsızlaştırma tekniğini uygular: İnsan aynı anda hem fiziksel olarak derin bir gevşeme halinde hem de kaygılı olamayacağı için üç aşamalı bir yol izlenir: (1) gevşeme eğitimi verilir, (2) en düşükten en yükseğe kademeli bir kaygı hiyerarşisi oluşturulur ve (3) danışan gevşemiş durumdayken hiyerarşideki kaygı verici uyaranlarla adım adım yüzleştirilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Deneme sınavı yaklaştıkça midem bulanıyor ve son akşam ders çalışmayı bırakıp bilgisayar başına geçiyorum.\" "
+          },
+          {
+            "type": "text",
+            "text": "Davranışçı Danışman:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Sınav tarihini duyduğun andan sınav salonuna oturduğun ana kadar seni kaygılandıran durumları 1'den 10'a kadar sıralayalım. Birlikte önce kas gevşetme egzersizini öğreneceğiz; ardından en düşük kaygı basamağını hayal ederken gevşek kalmayı çalışacağız. Ayrıca çalıştığın her 45 dakikanın ardından kendine küçük bir mola hakkı tanımlayan yazılı bir "
+          },
+          {
+            "type": "text",
+            "text": "davranış sözleşmesi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve haftalık ev ödevi hazırlayalım.\""
+          }
+        ],
+        "text": "Mert: \"Deneme sınavı yaklaştıkça midem bulanıyor ve son akşam ders çalışmayı bırakıp bilgisayar başına geçiyorum.\" Davranışçı Danışman: \"Sınav tarihini duyduğun andan sınav salonuna oturduğun ana kadar seni kaygılandıran durumları 1'den 10'a kadar sıralayalım. Birlikte önce kas gevşetme egzersizini öğreneceğiz; ardından en düşük kaygı basamağını hayal ederken gevşek kalmayı çalışacağız. Ayrıca çalıştığın her 45 dakikanın ardından kendine küçük bir mola hakkı tanımlayan yazılı bir davranış sözleşmesi ve haftalık ev ödevi hazırlayalım.\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Burada danışman aktif, yapılandırıcı ve deneysel bir rol üstlenir. Bilgisayara kaçmanın kaygıyı anlık düşürerek olumsuz pekiştirme yarattığını görür ve yerine kademeli maruz bırakma, gevşeme, "
+          },
+          {
+            "type": "text",
+            "text": "atılganlık eğitimi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (örneğin ailesine sınırlarını saldırganlık veya edilgenlik olmadan ifade etme) ve "
+          },
+          {
+            "type": "text",
+            "text": "pekiştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " düzeneklerini koyar."
+          }
+        ],
+        "text": "Burada danışman aktif, yapılandırıcı ve deneysel bir rol üstlenir. Bilgisayara kaçmanın kaygıyı anlık düşürerek olumsuz pekiştirme yarattığını görür ve yerine kademeli maruz bırakma, gevşeme, atılganlık eğitimi (örneğin ailesine sınırlarını saldırganlık veya edilgenlik olmadan ifade etme) ve pekiştirme düzeneklerini koyar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-2-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İlişki, Düşünce, Anlam ve Şimdi-Burada: Hümanistik, Bilişsel, Varoluşçu ve Gestalt Seanslar"
+          }
+        ],
+        "text": "İlişki, Düşünce, Anlam ve Şimdi-Burada: Hümanistik, Bilişsel, Varoluşçu ve Gestalt Seanslar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Determinist çizginin dışında kalan yaklaşımlar insanı yalnızca dürtülerin ya da çevresel uyaranların bir ürünü olarak görmez; ilişkiye, bilişe, özgür iradeye ve anlık farkındalığa odaklanır."
+          }
+        ],
+        "text": "Determinist çizginin dışında kalan yaklaşımlar insanı yalnızca dürtülerin ya da çevresel uyaranların bir ürünü olarak görmez; ilişkiye, bilişe, özgür iradeye ve anlık farkındalığa odaklanır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Koşulsuz Alan Açmak: Kişi Merkezli Danışman (Rogers)"
+          }
+        ],
+        "text": "Koşulsuz Alan Açmak: Kişi Merkezli Danışman (Rogers)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Carl Rogers'ın geliştirdiği Hümanistik / Kişi Merkezli yaklaşım, psikanalize ve yönlendirici tekniklere bir tepki olarak doğmuştur. İnsan doğasının özünde olumlu, güvenilir ve "
+          },
+          {
+            "type": "text",
+            "text": "kendini gerçekleştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "self-actualization",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") eğilimine sahip olduğunu savunur. Mert'in yaşadığı gerilim, başkalarının koyduğu "
+          },
+          {
+            "type": "text",
+            "text": "değer koşulları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "conditions of worth",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " — \"Ancak tıp kazanırsam değerliyim\") nedeniyle "
+          },
+          {
+            "type": "text",
+            "text": "gerçek benliği ile ideal benliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasındaki açının büyümesinden ve "
+          },
+          {
+            "type": "text",
+            "text": "değerlendirme odağının",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "locus of evaluation",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") dışarıya kaymasından kaynaklanır. Rogers'a göre değişimi sağlayan şey teknikler, teşhis testleri, soru yağmuru veya yorumlar değildir; danışmanın sunduğu üç temel tutumdur: "
+          },
+          {
+            "type": "text",
+            "text": "Saydamlık / Gerçeklik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "congruence",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " — maske takmadan içten olma), "
+          },
+          {
+            "type": "text",
+            "text": "koşulsuz olumlu kabul",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "unconditional positive regard",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ve "
+          },
+          {
+            "type": "text",
+            "text": "doğru empatik anlayış",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "accurate empathic understanding",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " — sempati duyup acımak değil, kendi kimliğini kaybetmeden danışanın öznel dünyasına girmek)."
+          }
+        ],
+        "text": "Carl Rogers'ın geliştirdiği Hümanistik / Kişi Merkezli yaklaşım, psikanalize ve yönlendirici tekniklere bir tepki olarak doğmuştur. İnsan doğasının özünde olumlu, güvenilir ve kendini gerçekleştirme (self-actualization) eğilimine sahip olduğunu savunur. Mert'in yaşadığı gerilim, başkalarının koyduğu değer koşulları (conditions of worth — \"Ancak tıp kazanırsam değerliyim\") nedeniyle gerçek benliği ile ideal benliği arasındaki açının büyümesinden ve değerlendirme odağının (locus of evaluation) dışarıya kaymasından kaynaklanır. Rogers'a göre değişimi sağlayan şey teknikler, teşhis testleri, soru yağmuru veya yorumlar değildir; danışmanın sunduğu üç temel tutumdur: Saydamlık / Gerçeklik (congruence — maske takmadan içten olma), koşulsuz olumlu kabul (unconditional positive regard) ve doğru empatik anlayış (accurate empathic understanding — sempati duyup acımak değil, kendi kimliğini kaybetmeden danışanın öznel dünyasına girmek)."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Annemle babam benden çok şey bekliyor, ben ise en basit sorularda bile donup kalıyorum. Başarısız olursam kimsenin yüzüne bakamam.\" "
+          },
+          {
+            "type": "text",
+            "text": "Kişi Merkezli Danışman:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Şu an üzerinde hem aileni hayal kırıklığına uğratma korkusu hem de kendine karşı büyük bir öfke ve çaresizlik var gibi görünüyor. Sanki başaramazsan değerini tamamen yitirecekmişsin gibi ağır bir yük taşıyorsun.\" "
+          },
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Evet, tam olarak öyle. Sanki benim ne istediğim değil, sadece o sınav sonucunun ne olacağı önemli.\" "
+          },
+          {
+            "type": "text",
+            "text": "Kişi Merkezli Danışman:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Senin için o sonucun ötesinde, kendi sesini duyabilmek şu an çok zor ve yorucu geliyor; ama burada olduğun halinle, kaygınla ve kararsızlığınla yargılanmadan konuşabileceğin bir alandasın.\""
+          }
+        ],
+        "text": "Mert: \"Annemle babam benden çok şey bekliyor, ben ise en basit sorularda bile donup kalıyorum. Başarısız olursam kimsenin yüzüne bakamam.\" Kişi Merkezli Danışman: \"Şu an üzerinde hem aileni hayal kırıklığına uğratma korkusu hem de kendine karşı büyük bir öfke ve çaresizlik var gibi görünüyor. Sanki başaramazsan değerini tamamen yitirecekmişsin gibi ağır bir yük taşıyorsun.\" Mert: \"Evet, tam olarak öyle. Sanki benim ne istediğim değil, sadece o sınav sonucunun ne olacağı önemli.\" Kişi Merkezli Danışman: \"Senin için o sonucun ötesinde, kendi sesini duyabilmek şu an çok zor ve yorucu geliyor; ama burada olduğun halinle, kaygınla ve kararsızlığınla yargılanmadan konuşabileceğin bir alandasın.\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Danışman burada yönlendirici hedefler belirlemez; "
+          },
+          {
+            "type": "text",
+            "text": "aktif ve yansıtıcı dinleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "duygu yansıtması",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaparak Mert'in savunmalarını gevşetmesini ve kendi çözüm yolunu bulmasını kolaylaştırır."
+          }
+        ],
+        "text": "Danışman burada yönlendirici hedefler belirlemez; aktif ve yansıtıcı dinleme ile duygu yansıtması yaparak Mert'in savunmalarını gevşetmesini ve kendi çözüm yolunu bulmasını kolaylaştırır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kanıt mı, Mantıksal Tartışma mı? Bilişsel-Davranışçı (Beck) ve Akılcı Duygusal (Ellis) Danışmanlar"
+          }
+        ],
+        "text": "Kanıt mı, Mantıksal Tartışma mı? Bilişsel-Davranışçı (Beck) ve Akılcı Duygusal (Ellis) Danışmanlar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bilişsel yaklaşımlar, Mert'i kaygılandıran şeyin sınavın kendisi değil, sınava yüklediği "
+          },
+          {
+            "type": "text",
+            "text": "düşünceler ve inançlar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " olduğunu savunur. Her iki ekol de aktif, yönlendirici, zaman sınırlı, şimdi odaklı, yapılandırılmış ve ev ödevi kullanan birer eğitim modelidir; ancak danışanın zihnine müdahale etme biçimleri birbirinden ayrılır."
+          }
+        ],
+        "text": "Bilişsel yaklaşımlar, Mert'i kaygılandıran şeyin sınavın kendisi değil, sınava yüklediği düşünceler ve inançlar olduğunu savunur. Her iki ekol de aktif, yönlendirici, zaman sınırlı, şimdi odaklı, yapılandırılmış ve ev ödevi kullanan birer eğitim modelidir; ancak danışanın zihnine müdahale etme biçimleri birbirinden ayrılır."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aaron Beck'in "
+          },
+          {
+            "type": "text",
+            "text": "Bilişsel-Davranışçı Terapisi (BDT/CBT)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", Mert'in zihnindeki "
+          },
+          {
+            "type": "text",
+            "text": "otomatik düşünceleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "bilişsel çarpıtmaları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve kendisi–dünyası–geleceği hakkındaki olumsuz "
+          },
+          {
+            "type": "text",
+            "text": "bilişsel üçlüyü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " inceler. Danışman, "
+          },
+          {
+            "type": "text",
+            "text": "işbirlikli deneycilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "collaborative empiricism",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ve "
+          },
+          {
+            "type": "text",
+            "text": "Sokratik sorgulama",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile Mert'in düşüncelerini birer hipotez gibi ele alıp kanıtlarla test etmesini sağlar."
+          }
+        ],
+        "text": "Aaron Beck'in Bilişsel-Davranışçı Terapisi (BDT/CBT), Mert'in zihnindeki otomatik düşünceleri, bilişsel çarpıtmaları ve kendisi–dünyası–geleceği hakkındaki olumsuz bilişsel üçlüyü inceler. Danışman, işbirlikli deneycilik (collaborative empiricism) ve Sokratik sorgulama ile Mert'in düşüncelerini birer hipotez gibi ele alıp kanıtlarla test etmesini sağlar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Bu sınavda başarısız olursam hayatım biter, hiçbir işe yaramam.\" "
+          },
+          {
+            "type": "text",
+            "text": "BDT Danışmanı (Beck):",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Böyle düşündüğünde yoğun bir çöküntü ve kaygı yaşaman çok anlaşılır. Gel bu düşünceyi birlikte bir bilim insanı gibi test edelim: 'Başarısız olursam hayatım biter' düşüncesini destekleyen somut kanıtlar neler? Peki, daha önce zorlandığın ama çalışınca üstesinden geldiğin veya bir sınavın bütün yaşamı belirlemediğini gördüğün karşıt örnekler var mı?\" "
+          },
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Aslında geçen dönem matematikten düşük aldıktan sonra ek çalışmayla notumu yükseltmiştim...\" "
+          },
+          {
+            "type": "text",
+            "text": "BDT Danışmanı:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"O halde düşünce kaydına şunu alternatif olarak yazabiliriz: 'Bu zor bir sınav ama önceki denemelerde çalışınca ilerleme kaydettim; tek bir sonuç tüm geleceğimi belirlemez.'\""
+          }
+        ],
+        "text": "Mert: \"Bu sınavda başarısız olursam hayatım biter, hiçbir işe yaramam.\" BDT Danışmanı (Beck): \"Böyle düşündüğünde yoğun bir çöküntü ve kaygı yaşaman çok anlaşılır. Gel bu düşünceyi birlikte bir bilim insanı gibi test edelim: 'Başarısız olursam hayatım biter' düşüncesini destekleyen somut kanıtlar neler? Peki, daha önce zorlandığın ama çalışınca üstesinden geldiğin veya bir sınavın bütün yaşamı belirlemediğini gördüğün karşıt örnekler var mı?\" Mert: \"Aslında geçen dönem matematikten düşük aldıktan sonra ek çalışmayla notumu yükseltmiştim...\" BDT Danışmanı: \"O halde düşünce kaydına şunu alternatif olarak yazabiliriz: 'Bu zor bir sınav ama önceki denemelerde çalışınca ilerleme kaydettim; tek bir sonuç tüm geleceğimi belirlemez.'\""
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Albert Ellis'in "
+          },
+          {
+            "type": "text",
+            "text": "Akılcı Duygusal Davranış Terapisi (ADDT/REBT)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise "
+          },
+          {
+            "type": "text",
+            "text": "ABCDEF modelini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " merkeze alır. Sınav ("
+          },
+          {
+            "type": "text",
+            "text": "A",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " – "
+          },
+          {
+            "type": "text",
+            "text": "activating event",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", harekete geçirici olay) doğrudan kaygıya ("
+          },
+          {
+            "type": "text",
+            "text": "C",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " – "
+          },
+          {
+            "type": "text",
+            "text": "consequence",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", duygusal ve davranışsal sonuç) yol açmaz; aradaki akılcı olmayan, mutlakçı "
+          },
+          {
+            "type": "text",
+            "text": "-meli/-malı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " dayatmaları ve felaketleştirici inançlar ("
+          },
+          {
+            "type": "text",
+            "text": "B",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " – "
+          },
+          {
+            "type": "text",
+            "text": "belief",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") duygusal yıkımı üretir. Ellis tarzı bir danışman öğretmen gibi daha doğrudan ve didaktiktir; "
+          },
+          {
+            "type": "text",
+            "text": "akılcı tartışma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "disputing",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " – "
+          },
+          {
+            "type": "text",
+            "text": "D",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") yoluyla bu inancın mantıksızlığını yüzleştirerek etkili yeni bir felsefe ("
+          },
+          {
+            "type": "text",
+            "text": "E",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") ve daha sağlıklı yeni bir duygu ("
+          },
+          {
+            "type": "text",
+            "text": "F",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") ile "
+          },
+          {
+            "type": "text",
+            "text": "koşulsuz öz-kabul",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kazandırmayı amaçlar."
+          }
+        ],
+        "text": "Albert Ellis'in Akılcı Duygusal Davranış Terapisi (ADDT/REBT) ise ABCDEF modelini merkeze alır. Sınav (A – activating event, harekete geçirici olay) doğrudan kaygıya (C – consequence, duygusal ve davranışsal sonuç) yol açmaz; aradaki akılcı olmayan, mutlakçı -meli/-malı dayatmaları ve felaketleştirici inançlar (B – belief) duygusal yıkımı üretir. Ellis tarzı bir danışman öğretmen gibi daha doğrudan ve didaktiktir; akılcı tartışma (disputing – D) yoluyla bu inancın mantıksızlığını yüzleştirerek etkili yeni bir felsefe (E) ve daha sağlıklı yeni bir duygu (F) ile koşulsuz öz-kabul kazandırmayı amaçlar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Kesinlikle en yüksek puanı almalıyım, yoksa tamamen başarısız ve değersiz biriyim.\" "
+          },
+          {
+            "type": "text",
+            "text": "REBT Danışmanı (Ellis):",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Sınavı kazanmayı çok istemekle 'kesinlikle kazanmalıyım, yoksa değersizim' demek arasında büyük bir fark var. Bir sınavda istediğin puanı alamamanın senin bir insan olarak değerini sıfırladığı kuralı nerede yazıyor? İstediğin hedefe ulaşamadığında bile kendini yanılabilir bir insan olarak koşulsuz kabul etmeni engelleyen mantıksal kanıt nedir?\""
+          }
+        ],
+        "text": "Mert: \"Kesinlikle en yüksek puanı almalıyım, yoksa tamamen başarısız ve değersiz biriyim.\" REBT Danışmanı (Ellis): \"Sınavı kazanmayı çok istemekle 'kesinlikle kazanmalıyım, yoksa değersizim' demek arasında büyük bir fark var. Bir sınavda istediğin puanı alamamanın senin bir insan olarak değerini sıfırladığı kuralı nerede yazıyor? İstediğin hedefe ulaşamadığında bile kendini yanılabilir bir insan olarak koşulsuz kabul etmeni engelleyen mantıksal kanıt nedir?\""
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Özgürlük ve Anlamla Yüzleşmek: Varoluşçu Danışman"
+          }
+        ],
+        "text": "Özgürlük ve Anlamla Yüzleşmek: Varoluşçu Danışman"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Viktor Frankl, Rollo May ve Irvin Yalom ile özdeşleşen Varoluşçu yaklaşım, terapiyi önceden tanımlanmış teknikler bütünü olarak görmeye karşı çıkar. İnsan özgürdür, öz-farkındalığa sahiptir ve "
+          },
+          {
+            "type": "text",
+            "text": "anlam istenciyle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kendi yolunu kurar; ancak yaşamın dört verili koşuluyla ("
+          },
+          {
+            "type": "text",
+            "text": "ölüm/sonluluk, özgürlük ve sorumluluk, varoluşsal yalnızlık ve anlam arayışı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ") yüzleşmek kaçınılmaz olarak "
+          },
+          {
+            "type": "text",
+            "text": "varoluşsal kaygı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " doğurur. Danışman teşhis veya ölçme araçlarını önemsemez; Mert'e hazır reçeteler sunmak yerine "
+          },
+          {
+            "type": "text",
+            "text": "fenomenolojik sorgulama",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile onun kendi seçimlerini ve sorumluluğunu görmesine eşlik eder, gerektiğinde Frankl'ın "
+          },
+          {
+            "type": "text",
+            "text": "logoterapi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "paradoksal niyet",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (kaygıdan kaçmaya çalıştıkça kaygının büyümesini kırmak için kaygıyla yüzleşme) perspektifinden yararlanabilir."
+          }
+        ],
+        "text": "Viktor Frankl, Rollo May ve Irvin Yalom ile özdeşleşen Varoluşçu yaklaşım, terapiyi önceden tanımlanmış teknikler bütünü olarak görmeye karşı çıkar. İnsan özgürdür, öz-farkındalığa sahiptir ve anlam istenciyle kendi yolunu kurar; ancak yaşamın dört verili koşuluyla (ölüm/sonluluk, özgürlük ve sorumluluk, varoluşsal yalnızlık ve anlam arayışı) yüzleşmek kaçınılmaz olarak varoluşsal kaygı doğurur. Danışman teşhis veya ölçme araçlarını önemsemez; Mert'e hazır reçeteler sunmak yerine fenomenolojik sorgulama ile onun kendi seçimlerini ve sorumluluğunu görmesine eşlik eder, gerektiğinde Frankl'ın logoterapi ve paradoksal niyet (kaygıdan kaçmaya çalıştıkça kaygının büyümesini kırmak için kaygıyla yüzleşme) perspektifinden yararlanabilir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Ailem ne derse onu yapmaya çalışıyorum ama sanki kendi hayatımı değil, onların yazdığı bir senaryoyu oynuyorum.\" "
+          },
+          {
+            "type": "text",
+            "text": "Varoluşçu Danışman:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Senaryoyu başkalarının yazdığını hissetmek seni koruyor ama aynı zamanda seni felç ediyor gibi. Ailenin beklentileri bir gerçeklik; ancak o beklentiler karşısında nasıl bir tutum alacağını seçmek hâlâ senin alanın. Bu sınavı geçsen de geçmesen de kendi yaşamına anlam katan, gerçekten senin seçimin olan yol ne?\""
+          }
+        ],
+        "text": "Mert: \"Ailem ne derse onu yapmaya çalışıyorum ama sanki kendi hayatımı değil, onların yazdığı bir senaryoyu oynuyorum.\" Varoluşçu Danışman: \"Senaryoyu başkalarının yazdığını hissetmek seni koruyor ama aynı zamanda seni felç ediyor gibi. Ailenin beklentileri bir gerçeklik; ancak o beklentiler karşısında nasıl bir tutum alacağını seçmek hâlâ senin alanın. Bu sınavı geçsen de geçmesen de kendi yaşamına anlam katan, gerçekten senin seçimin olan yol ne?\""
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beden ve Yarım Kalan Duygu: Gestalt Danışman (Perls)"
+          }
+        ],
+        "text": "Beden ve Yarım Kalan Duygu: Gestalt Danışman (Perls)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Fritz ve Laura Perls ile Paul Goodman'ın kurduğu Gestalt yaklaşımı, bireyi zihin ve beden bütünlüğü içinde ele alır ve değişimin geçmişi analiz etmekle değil, "
+          },
+          {
+            "type": "text",
+            "text": "\"şimdi ve burada\"",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " farkındalığını artırmakla gerçekleştiğini savunur. Mert'in zihnindeki sınav kaygısı, geçmişte ifade edemediği ve bugünkü temasını bozan "
+          },
+          {
+            "type": "text",
+            "text": "bitirilmemiş işler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "unfinished business",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") ya da içsel "
+          },
+          {
+            "type": "text",
+            "text": "kutuplar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (örneğin \"mükemmeliyetçi taraf\" ile \"tükenmiş taraf\") ile bağlantılı olabilir. Danışman \"niçin\" diye sormaz; beden farkındalığına ve "
+          },
+          {
+            "type": "text",
+            "text": "şekil-zemin",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ilişkisine odaklanır, "
+          },
+          {
+            "type": "text",
+            "text": "abartma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "sorumluluğu alıyorum",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "I-statements",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") dili veya "
+          },
+          {
+            "type": "text",
+            "text": "boş sandalye",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "empty chair",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") / "
+          },
+          {
+            "type": "text",
+            "text": "iki sandalye diyaloğu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " gibi deneyimsel çalışmalar kurgular."
+          }
+        ],
+        "text": "Fritz ve Laura Perls ile Paul Goodman'ın kurduğu Gestalt yaklaşımı, bireyi zihin ve beden bütünlüğü içinde ele alır ve değişimin geçmişi analiz etmekle değil, \"şimdi ve burada\" farkındalığını artırmakla gerçekleştiğini savunur. Mert'in zihnindeki sınav kaygısı, geçmişte ifade edemediği ve bugünkü temasını bozan bitirilmemiş işler (unfinished business) ya da içsel kutuplar (örneğin \"mükemmeliyetçi taraf\" ile \"tükenmiş taraf\") ile bağlantılı olabilir. Danışman \"niçin\" diye sormaz; beden farkındalığına ve şekil-zemin ilişkisine odaklanır, abartma, sorumluluğu alıyorum (I-statements) dili veya boş sandalye (empty chair) / iki sandalye diyaloğu gibi deneyimsel çalışmalar kurgular."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mert:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Sınav stresi yüzünden ellerim titriyor, öğretmenler ve ailem beni sürekli sıkıştırıyor.\" "
+          },
+          {
+            "type": "text",
+            "text": "Gestalt Danışman:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " \"Şu an konuşurken omuzlarının nasıl kapandığını ve yumruklarını sıktığını fark ettin mi? Bu gerginliği biraz abartıp sesli ifade etsen ne derdi? Bir de şu cümleyi kendi ağzından kurmayı dener misin: "
+          },
+          {
+            "type": "text",
+            "text": "'Ailemin beklentileri karşısında geriliyorum ve bu tepkimin sorumluluğunu alıyorum.'",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " İstersen karşımızdaki "
+          },
+          {
+            "type": "text",
+            "text": "boş sandalyeye",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " babanı ya da içindeki o acımasız eleştirmen sesini oturtup ona şu an söyleyemediklerini doğrudan söyle.\""
+          }
+        ],
+        "text": "Mert: \"Sınav stresi yüzünden ellerim titriyor, öğretmenler ve ailem beni sürekli sıkıştırıyor.\" Gestalt Danışman: \"Şu an konuşurken omuzlarının nasıl kapandığını ve yumruklarını sıktığını fark ettin mi? Bu gerginliği biraz abartıp sesli ifade etsen ne derdi? Bir de şu cümleyi kendi ağzından kurmayı dener misin: 'Ailemin beklentileri karşısında geriliyorum ve bu tepkimin sorumluluğunu alıyorum.' İstersen karşımızdaki boş sandalyeye babanı ya da içindeki o acımasız eleştirmen sesini oturtup ona şu an söyleyemediklerini doğrudan söyle.\""
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-glasser",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Seçim ve Sorumluluk: Gerçeklik Terapisi (Glasser)"
+          }
+        ],
+        "text": "Seçim ve Sorumluluk: Gerçeklik Terapisi (Glasser)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul ortamında sık başvurulan çağdaş yaklaşımlardan bir diğeri de William Glasser'ın "
+          },
+          {
+            "type": "text",
+            "text": "Gerçeklik Terapisi (Seçim Teorisi)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "dir. Glasser'a göre insanlar beş temel ihtiyacı —"
+          },
+          {
+            "type": "text",
+            "text": "hayatta kalma, sevgi ve ait olma, güç, özgürlük ve eğlence",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "— karşılamak için davranışlarını kendi seçimleriyle üretir; sorunlar geçmiş travmalardan değil, şimdiki doyumsuz ilişkilerden ve etkisiz seçimlerden doğar. Danışman mazeretleri kabul etmez, cezalandırmak yerine "
+          },
+          {
+            "type": "text",
+            "text": "WDEP",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " döngüsünü çalıştırır: "
+          },
+          {
+            "type": "text",
+            "text": "İstekler",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (W – Mert sınavda ve hayatında gerçekten ne istiyor?), "
+          },
+          {
+            "type": "text",
+            "text": "Yapılanlar",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (D – Şu an ne yapıyor?), "
+          },
+          {
+            "type": "text",
+            "text": "Değerlendirme",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (E – Yaptığı erteleme ve kaçınma ona istediği sonucu getiriyor mu?) ve "
+          },
+          {
+            "type": "text",
+            "text": "Planlama",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (P – Haftalık uygulanabilir, ölçülebilir yeni çalışma planı nedir?)."
+          }
+        ],
+        "text": "Okul ortamında sık başvurulan çağdaş yaklaşımlardan bir diğeri de William Glasser'ın Gerçeklik Terapisi (Seçim Teorisi)dir. Glasser'a göre insanlar beş temel ihtiyacı —hayatta kalma, sevgi ve ait olma, güç, özgürlük ve eğlence— karşılamak için davranışlarını kendi seçimleriyle üretir; sorunlar geçmiş travmalardan değil, şimdiki doyumsuz ilişkilerden ve etkisiz seçimlerden doğar. Danışman mazeretleri kabul etmez, cezalandırmak yerine WDEP döngüsünü çalıştırır: İstekler (W – Mert sınavda ve hayatında gerçekten ne istiyor?), Yapılanlar (D – Şu an ne yapıyor?), Değerlendirme (E – Yaptığı erteleme ve kaçınma ona istediği sonucu getiriyor mu?) ve Planlama (P – Haftalık uygulanabilir, ölçülebilir yeni çalışma planı nedir?)."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-2-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kuramların Hesaplaşması ve Okul Koridorlarındaki Sınırları"
+          }
+        ],
+        "text": "Kuramların Hesaplaşması ve Okul Koridorlarındaki Sınırları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Altı farklı danışmanın aynı öğrenciye verdiği bu tepkiler yan yana konduğunda, kuramların birbirine benzeyen kavramları arasındaki ince ayrımlar ve okul gerçekliği içindeki sınırları daha görünür hale gelir."
+          }
+        ],
+        "text": "Altı farklı danışmanın aynı öğrenciye verdiği bu tepkiler yan yana konduğunda, kuramların birbirine benzeyen kavramları arasındaki ince ayrımlar ve okul gerçekliği içindeki sınırları daha görünür hale gelir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beck ve Ellis Ayrımı: İşbirlikli Kanıt Arayışına Karşı Akılcı Tartışma"
+          }
+        ],
+        "text": "Beck ve Ellis Ayrımı: İşbirlikli Kanıt Arayışına Karşı Akılcı Tartışma"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hem Beck'in Bilişsel Terapisi hem de Ellis'in Akılcı Duygusal Davranış Terapisi, danışanın düşüncelerini ve inançlarını merkeze alan aktif, yapılandırılmış, kısa süreli, şimdi odaklı ve ev ödevi kullanan yaklaşımlardır. Bu yakınlık nedeniyle pratikte sıkça aynı çerçeve altında anılsalar da terapötik duruşları kritik bir noktada ayrılır. "
+          },
+          {
+            "type": "text",
+            "text": "Ellis",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", danışanın yaşadığı duygusal yıkımın kökünde "
+          },
+          {
+            "type": "text",
+            "text": "akılcı olmayan",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", mutlakçı ve kendini baltalayan inançlar bulunduğunu varsayar; bu nedenle danışman bir öğretmen gibi son derece yönlendirici bir tutumla "
+          },
+          {
+            "type": "text",
+            "text": "akılcı tartışmaya",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "rational disputation",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") girer ve danışanı bu inançların mantık dışı olduğuna ikna etmeye odaklanır. "
+          }
+        ],
+        "text": "Hem Beck'in Bilişsel Terapisi hem de Ellis'in Akılcı Duygusal Davranış Terapisi, danışanın düşüncelerini ve inançlarını merkeze alan aktif, yapılandırılmış, kısa süreli, şimdi odaklı ve ev ödevi kullanan yaklaşımlardır. Bu yakınlık nedeniyle pratikte sıkça aynı çerçeve altında anılsalar da terapötik duruşları kritik bir noktada ayrılır. Ellis, danışanın yaşadığı duygusal yıkımın kökünde akılcı olmayan, mutlakçı ve kendini baltalayan inançlar bulunduğunu varsayar; bu nedenle danışman bir öğretmen gibi son derece yönlendirici bir tutumla akılcı tartışmaya (rational disputation) girer ve danışanı bu inançların mantık dışı olduğuna ikna etmeye odaklanır. "
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Beck",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise bu inançları doğrudan \"akıl dışı\" diye etiketleyip çürütmek yerine "
+          },
+          {
+            "type": "text",
+            "text": "gerçeğe aykırı veya yanlı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " bilişsel çarpıtmalar olarak görür. Beckçi danışman, "
+          },
+          {
+            "type": "text",
+            "text": "işbirlikli deneycilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Sokratik diyalog",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aracılığıyla danışanı kendi düşüncelerine karşı çelişen kanıtları toplamaya, alternatif açıklamalar üretmeye ve bunları günlük yaşamda "
+          },
+          {
+            "type": "text",
+            "text": "davranışsal deneylerle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " test etmeye davet eder. Öte yandan her iki bilişsel yaklaşım da danışanın derin duygusal ve ilişkisel katmanlarını fazla hızlı biçimde \"mantığa çevirme\" riskini taşır."
+          }
+        ],
+        "text": "Beck ise bu inançları doğrudan \"akıl dışı\" diye etiketleyip çürütmek yerine gerçeğe aykırı veya yanlı bilişsel çarpıtmalar olarak görür. Beckçi danışman, işbirlikli deneycilik ve Sokratik diyalog aracılığıyla danışanı kendi düşüncelerine karşı çelişen kanıtları toplamaya, alternatif açıklamalar üretmeye ve bunları günlük yaşamda davranışsal deneylerle test etmeye davet eder. Öte yandan her iki bilişsel yaklaşım da danışanın derin duygusal ve ilişkisel katmanlarını fazla hızlı biçimde \"mantığa çevirme\" riskini taşır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Koşulsuz Kabul Her Davranışı Onaylamak Değildir"
+          }
+        ],
+        "text": "Koşulsuz Kabul Her Davranışı Onaylamak Değildir"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Carl Rogers'ın yaklaşımındaki "
+          },
+          {
+            "type": "text",
+            "text": "koşulsuz olumlu kabul",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "unconditional positive regard",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") kavramı, eğitim ortamlarında en sık yanlış yorumlanan ilkelerin başında gelir. Bir okul psikolojik danışmanının ya da öğretmenin öğrenciye koşulsuz olumlu kabul göstermesi, öğrencinin her yaptığı davranışı onaylaması, sınır koymaması veya zararlı eylemlere göz yumması anlamına "
+          },
+          {
+            "type": "text",
+            "text": "gelmez",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Kaynaklarda açıkça vurgulandığı üzere koşulsuz kabul, danışanın kendi duygu ve inançlarına sahip olma hakkını yargılamadan, değer koşullarına bağlamadan tanımak ve kişiye \"olduğu gibi\" değer vermektir; ancak "
+          },
+          {
+            "type": "text",
+            "text": "tüm dışsal davranışların onaylanmasını gerektirmez",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Öğrencinin sınavda kopya çekmesi ya da arkadaşına zarar vermesi kabul edilemez bir davranışken, onun o davranışı yaparken yaşadığı korku, yetersizlik veya öfke duygusunun yargılanmadan anlaşılması Rogersçı kabulün özüdür."
+          }
+        ],
+        "text": "Carl Rogers'ın yaklaşımındaki koşulsuz olumlu kabul (unconditional positive regard) kavramı, eğitim ortamlarında en sık yanlış yorumlanan ilkelerin başında gelir. Bir okul psikolojik danışmanının ya da öğretmenin öğrenciye koşulsuz olumlu kabul göstermesi, öğrencinin her yaptığı davranışı onaylaması, sınır koymaması veya zararlı eylemlere göz yumması anlamına gelmez. Kaynaklarda açıkça vurgulandığı üzere koşulsuz kabul, danışanın kendi duygu ve inançlarına sahip olma hakkını yargılamadan, değer koşullarına bağlamadan tanımak ve kişiye \"olduğu gibi\" değer vermektir; ancak tüm dışsal davranışların onaylanmasını gerektirmez. Öğrencinin sınavda kopya çekmesi ya da arkadaşına zarar vermesi kabul edilemez bir davranışken, onun o davranışı yaparken yaşadığı korku, yetersizlik veya öfke duygusunun yargılanmadan anlaşılması Rogersçı kabulün özüdür."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Benzer bir ayrım insancıl ve fenomenolojik aile içindeki "
+          },
+          {
+            "type": "text",
+            "text": "Rogers, Perls (Gestalt) ve Varoluşçu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " yaklaşımlar arasında da görülür: Üçü de \"şimdi ve burada\"yı önemser; ancak "
+          },
+          {
+            "type": "text",
+            "text": "Rogers",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " destekleyici, yargısız ilişki koşullarını merkeze alırken, "
+          },
+          {
+            "type": "text",
+            "text": "Perls",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " aktif yüzleştirme, beden farkındalığı ve "
+          },
+          {
+            "type": "text",
+            "text": "bitirilmemiş işlere",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " odaklanır; "
+          },
+          {
+            "type": "text",
+            "text": "Varoluşçu yaklaşım",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise spesifik tekniklerden çok yaşamın anlamı, ölüm, özgürlük ve sorumluluk gibi felsefi temaları işler."
+          }
+        ],
+        "text": "Benzer bir ayrım insancıl ve fenomenolojik aile içindeki Rogers, Perls (Gestalt) ve Varoluşçu yaklaşımlar arasında da görülür: Üçü de \"şimdi ve burada\"yı önemser; ancak Rogers destekleyici, yargısız ilişki koşullarını merkeze alırken, Perls aktif yüzleştirme, beden farkındalığı ve bitirilmemiş işlere odaklanır; Varoluşçu yaklaşım ise spesifik tekniklerden çok yaşamın anlamı, ölüm, özgürlük ve sorumluluk gibi felsefi temaları işler."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-6-2-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul Ortamında Uygulanabilirlik ve Kültürel Sınırlar"
+          }
+        ],
+        "text": "Okul Ortamında Uygulanabilirlik ve Kültürel Sınırlar"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kuramların hiçbiri tek başına her okul vakasını çözecek sihirli bir anahtar değildir; okul ortamının zaman, gelişim düzeyi ve etik sınırları her kuram için farklı kısıtlar doğurur:"
+          }
+        ],
+        "text": "Kuramların hiçbiri tek başına her okul vakasını çözecek sihirli bir anahtar değildir; okul ortamının zaman, gelişim düzeyi ve etik sınırları her kuram için farklı kısıtlar doğurur:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Zaman ve Kısa Süreli Müdahale Kısıtı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "Psikanalitik kuram",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ", bilinçdışı dinamikleri çözümlemek ve kişiliği yeniden yapılandırmak için uzun süreli bir çalışma gerektirir; bu nedenle ders saatleri arasına sıkışmış, hızlı ve kısa süreli müdahale bekleyen okul psikolojik danışma birimlerinde uygulanabilirliği oldukça sınırlıdır."
+              }
+            ],
+            "text": "Zaman ve Kısa Süreli Müdahale Kısıtı: Psikanalitik kuram, bilinçdışı dinamikleri çözümlemek ve kişiliği yeniden yapılandırmak için uzun süreli bir çalışma gerektirir; bu nedenle ders saatleri arasına sıkışmış, hızlı ve kısa süreli müdahale bekleyen okul psikolojik danışma birimlerinde uygulanabilirliği oldukça sınırlıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tekniklerin Etik ve Klinik Sınırları:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Davranışçı terapide kullanılan ve danışanı doğrudan yoğun kaygı uyaranıyla yüzleştiren "
+              },
+              {
+                "type": "text",
+                "text": "taşarma",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "text",
+                "text": "flooding",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") tekniği, kademeli ilerleyen sistematik duyarsızlaştırmanın aksine yeni başlayan veya deneyimsiz danışmanlar için uygun değildir. Benzer şekilde Gestalt kuramının güçlü müdahalesi olan "
+              },
+              {
+                "type": "text",
+                "text": "boş sandalye",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " tekniği, ağır ruhsal bozukluğu olan bireylerde kullanılmamalıdır; ayrıca Gestalt'ın doğrudan yapılandırılmış ölçüm ve kısa protokollerle uyumu sınırlı kalabilir."
+              }
+            ],
+            "text": "Tekniklerin Etik ve Klinik Sınırları: Davranışçı terapide kullanılan ve danışanı doğrudan yoğun kaygı uyaranıyla yüzleştiren taşarma (flooding) tekniği, kademeli ilerleyen sistematik duyarsızlaştırmanın aksine yeni başlayan veya deneyimsiz danışmanlar için uygun değildir. Benzer şekilde Gestalt kuramının güçlü müdahalesi olan boş sandalye tekniği, ağır ruhsal bozukluğu olan bireylerde kullanılmamalıdır; ayrıca Gestalt'ın doğrudan yapılandırılmış ölçüm ve kısa protokollerle uyumu sınırlı kalabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kriz ve Beceri Öğretimi Açığı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "Kişi Merkezli (Rogers)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " yaklaşım güvenli bir ilişki zemini kurmakta çok güçlü olsa da, acil kriz/risk müdahalelerinde veya sınav kaygısında somut ders çalışma ve gevşeme becerilerinin yapılandırılmış biçimde öğretilmesi gereken durumlarda tek başına yetersiz kalabilir. "
+              },
+              {
+                "type": "text",
+                "text": "Varoluşçu yaklaşım",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ise standart bir teknik el kitabına sahip olmadığı için uygulayıcıdan yüksek bir felsefi olgunluk ve ergenin soyut düşünme düzeyine uygunluk bekler."
+              }
+            ],
+            "text": "Kriz ve Beceri Öğretimi Açığı: Kişi Merkezli (Rogers) yaklaşım güvenli bir ilişki zemini kurmakta çok güçlü olsa da, acil kriz/risk müdahalelerinde veya sınav kaygısında somut ders çalışma ve gevşeme becerilerinin yapılandırılmış biçimde öğretilmesi gereken durumlarda tek başına yetersiz kalabilir. Varoluşçu yaklaşım ise standart bir teknik el kitabına sahip olmadığı için uygulayıcıdan yüksek bir felsefi olgunluk ve ergenin soyut düşünme düzeyine uygunluk bekler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kültürel Duyarlılık Gerçeği:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Gerald Corey'nin vurguladığı gibi hiçbir tekil kuram tüm kültürlerde eşit etkililikte değildir. Aile beklentilerinin, otorite ilişkilerinin ve bireysel özerkliğin kültürden kültüre değiştiği okul ortamlarında, danışanın kültürel arka planı problem tanımını ve terapötik ittifakı doğrudan şekillendirir. Bu nedenle okul psikolojik danışmanlığında tek bir kurama körü körüne bağlanmak yerine, vakanın ihtiyacına, gelişim düzeyine ve kültürel bağlama uygun kuramsal perspektifi seçebilmek mesleki yetkinliğin temelidir."
+              }
+            ],
+            "text": "Kültürel Duyarlılık Gerçeği: Gerald Corey'nin vurguladığı gibi hiçbir tekil kuram tüm kültürlerde eşit etkililikte değildir. Aile beklentilerinin, otorite ilişkilerinin ve bireysel özerkliğin kültürden kültüre değiştiği okul ortamlarında, danışanın kültürel arka planı problem tanımını ve terapötik ittifakı doğrudan şekillendirir. Bu nedenle okul psikolojik danışmanlığında tek bir kurama körü körüne bağlanmak yerine, vakanın ihtiyacına, gelişim düzeyine ve kültürel bağlama uygun kuramsal perspektifi seçebilmek mesleki yetkinliğin temelidir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-6-2-h-quick",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Beck (BDT) vs. Ellis (ADDT/REBT): "
+              },
+              {
+                "type": "text",
+                "text": "İkisi de yapılandırılmış ve şimdi odaklıdır; Beck düşünceleri kanıt/deneyle (işbirlikli deneycilik) test eder, Ellis akılcı tartışmayla (D) doğrudan çürütür."
+              }
+            ],
+            "text": "Beck (BDT) vs. Ellis (ADDT/REBT): İkisi de yapılandırılmış ve şimdi odaklıdır; Beck düşünceleri kanıt/deneyle (işbirlikli deneycilik) test eder, Ellis akılcı tartışmayla (D) doğrudan çürütür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sistematik Duyarsızlaştırma vs. Taşarma (Flooding): "
+              },
+              {
+                "type": "text",
+                "text": "Duyarsızlaştırma gevşeme + kademeli hiyerarşiyle ilerler; taşarma doğrudan yoğun uyaranla yüzleştirir (acemiler için uygun değil)."
+              }
+            ],
+            "text": "Sistematik Duyarsızlaştırma vs. Taşarma (Flooding): Duyarsızlaştırma gevşeme + kademeli hiyerarşiyle ilerler; taşarma doğrudan yoğun uyaranla yüzleştirir (acemiler için uygun değil).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Koşulsuz Olumlu Kabul (Rogers): "
+              },
+              {
+                "type": "text",
+                "text": "Kişiyi ve duygusunu yargılamadan kabul etmektir; her zararlı veya kural dışı davranışı onaylamak anlamına gelmez."
+              }
+            ],
+            "text": "Koşulsuz Olumlu Kabul (Rogers): Kişiyi ve duygusunu yargılamadan kabul etmektir; her zararlı veya kural dışı davranışı onaylamak anlamına gelmez.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Aktarım vs. Karşı Aktarım (Freud): "
+              },
+              {
+                "type": "text",
+                "text": "Danışanın geçmiş duygularını danışmana yöneltmesi aktarım; danışmanın kendi tepkilerini danışana yansıtması karşı aktarımdır."
+              }
+            ],
+            "text": "Aktarım vs. Karşı Aktarım (Freud): Danışanın geçmiş duygularını danışmana yöneltmesi aktarım; danışmanın kendi tepkilerini danışana yansıtması karşı aktarımdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Gestalt vs. Varoluşçu Yaklaşım: "
+              },
+              {
+                "type": "text",
+                "text": "Gestalt (Perls) beden farkındalığı, şimdi-burada ve boş sandalyeyi; Varoluşçu yaklaşım (Frankl/Yalom) özgürlük, ölüm, yalnızlık ve anlamı vurgular."
+              }
+            ],
+            "text": "Gestalt vs. Varoluşçu Yaklaşım: Gestalt (Perls) beden farkındalığı, şimdi-burada ve boş sandalyeyi; Varoluşçu yaklaşım (Frankl/Yalom) özgürlük, ölüm, yalnızlık ve anlamı vurgular.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Glasser Gerçeklik Terapisi (WDEP): "
+              },
+              {
+                "type": "text",
+                "text": "Geçmiş yerine şimdiki seçim ve sorumluluğa odaklanır: İstekler (W) – Yapılanlar (D) – Değerlendirme (E) – Planlama (P)."
+              }
+            ],
+            "text": "Glasser Gerçeklik Terapisi (WDEP): Geçmiş yerine şimdiki seçim ve sorumluluğa odaklanır: İstekler (W) – Yapılanlar (D) – Değerlendirme (E) – Planlama (P).",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

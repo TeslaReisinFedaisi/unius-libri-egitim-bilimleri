@@ -1,0 +1,2476 @@
+[
+  {
+    "unitId": "1.1",
+    "domainId": "1",
+    "title": "Eğitimin Temel Kavramları ve Eğitim Felsefesi Akımları",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [TEMEL] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimin Temelleri (Pegem)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Felsefesi (Akademisyen Yayınevi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "EF.7 Eğitim Felsefesi Akımları (A. Gurbetoğlu)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Felsefesi (M. Ergün – Pegem)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [TEMEL] kaynakları: Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları, Eğitimin Temelleri (Pegem), Eğitim Felsefesi (Akademisyen Yayınevi), EF.7 Eğitim Felsefesi Akımları (A. Gurbetoğlu), Eğitim Felsefesi (M. Ergün – Pegem)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Varoluşçu eğitim ve eleştirel/radikal pedagoji defterdeki [TEMEL] kaynaklarında temel felsefe ve genel atıflar düzeyinde geçtiği için burada ana çerçeve içinde özetlendi; eğitimin politik ve eleştirel boyutu Ünite 1.2'de derinleştirilecek."
+          }
+        ],
+        "text": "Kapsam Notu: Varoluşçu eğitim ve eleştirel/radikal pedagoji defterdeki [TEMEL] kaynaklarında temel felsefe ve genel atıflar düzeyinde geçtiği için burada ana çerçeve içinde özetlendi; eğitimin politik ve eleştirel boyutu Ünite 1.2'de derinleştirilecek."
+      }
+    ]
+  },
+  {
+    "unitId": "1.2",
+    "domainId": "1",
+    "title": "Eğitimin Sosyolojik, Ekonomik ve Politik Temelleri",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [TEMEL] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimin Sosyolojik Temelleri (Education and Science)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Ekonomik Gelişmenin Anahtarı Olarak Eğitim: İnsan Sermayesi Kuramına Dayalı Bir Analiz (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Harcamaları ve Ekonomik Büyüme İlişkisi (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Neoliberalizm ve Küreselleşmenin Eğitim Üzerindeki Etkisi (A. Uçkaç – Mülkiye Dergisi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Kapitalist Toplumda Eğitim: Kuram ve Gerçekliğe Genel Bir Bakış (L. I. Ünal – Praksis)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimin Demokratik Katılıma ve Demokrasiye Etkisi (M. A. Saral & S. Kaya – DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [TEMEL] kaynakları: Eğitimin Sosyolojik Temelleri (Education and Science), Ekonomik Gelişmenin Anahtarı Olarak Eğitim: İnsan Sermayesi Kuramına Dayalı Bir Analiz (DergiPark), Eğitim Harcamaları ve Ekonomik Büyüme İlişkisi (DergiPark), Neoliberalizm ve Küreselleşmenin Eğitim Üzerindeki Etkisi (A. Uçkaç – Mülkiye Dergisi), Kapitalist Toplumda Eğitim: Kuram ve Gerçekliğe Genel Bir Bakış (L. I. Ünal – Praksis), Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS), Eğitimin Demokratik Katılıma ve Demokrasiye Etkisi (M. A. Saral & S. Kaya – DergiPark)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Türkiye özelindeki ekonometrik harcama–büyüme testlerinin teknik istatistiksel ayrıntıları ve STÖ mülakat dökümleri, ünitenin kuramsal bütünlüğünü korumak adına özet çerçevede bırakılmıştır."
+          }
+        ],
+        "text": "Kapsam Notu: Türkiye özelindeki ekonometrik harcama–büyüme testlerinin teknik istatistiksel ayrıntıları ve STÖ mülakat dökümleri, ünitenin kuramsal bütünlüğünü korumak adına özet çerçevede bırakılmıştır."
+      }
+    ]
+  },
+  {
+    "unitId": "1.3",
+    "domainId": "1",
+    "title": "Osmanlı'dan Cumhuriyet'e Türk Eğitim Tarihi",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [TEMEL] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Osmanlı Eğitiminde Modernleşme (Devlet Arşivleri)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Tevhid-i Tedrisat ve Laik Eğitim (A. Arı – DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Tevhid-i Tedrisat Kanunu'nun Hazırlanmasının Gerekçeleri (ULUM – DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Millet Mektepleri (1928–1935) (D. & N. Çakıcı – DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Erken Cumhuriyet Dönemi Türk Resminde Okuma Yazma Seferberliğine Dair Yansımalar (A. Dalkıran – DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Osmanlı'dan Türkiye Cumhuriyeti'ne Harf İnkılabı (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Türkiye'nin Modernleşmesinde Harf Devriminin Rolü ve Tekirdağ",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Türk Eğitim Tarihinde Alternatif Bir Model: Köy Enstitüleri (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Köy Enstitülerinin Türk Eğitim Tarihindeki Yeri ve Önemi (Belgi Dergisi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Dönemin Ruhunun Türk Milli Eğitim Şûralarına (1939–2014) Etkileri (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [TEMEL] kaynakları: Osmanlı Eğitiminde Modernleşme (Devlet Arşivleri), Tevhid-i Tedrisat ve Laik Eğitim (A. Arı – DergiPark), Tevhid-i Tedrisat Kanunu'nun Hazırlanmasının Gerekçeleri (ULUM – DergiPark), Millet Mektepleri (1928–1935) (D. & N. Çakıcı – DergiPark), Erken Cumhuriyet Dönemi Türk Resminde Okuma Yazma Seferberliğine Dair Yansımalar (A. Dalkıran – DergiPark), Osmanlı'dan Türkiye Cumhuriyeti'ne Harf İnkılabı (DergiPark), Türkiye'nin Modernleşmesinde Harf Devriminin Rolü ve Tekirdağ, Türk Eğitim Tarihinde Alternatif Bir Model: Köy Enstitüleri (DergiPark), Köy Enstitülerinin Türk Eğitim Tarihindeki Yeri ve Önemi (Belgi Dergisi), Dönemin Ruhunun Türk Milli Eğitim Şûralarına (1939–2014) Etkileri (DergiPark)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Harf İnkılabı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Tekirdağ",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " makalelerinde Millet Mekteplerinin açılış yılına dair maddi yazım hataları (1924 / 1 Ocak 1928) tespit edilmiş olup, modülde arşiv belgelerine dayanan "
+          },
+          {
+            "type": "text",
+            "text": "Millet Mektepleri (1928–1935)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " makalesindeki doğru kronoloji (1 Kasım 1928 kabul, 24 Kasım 1928 talimatname, 1 Ocak 1929 açılış) esas alınmıştır. 2014 sonrası (XX. Şûra – 2021 ve Türkiye Yüzyılı Maarif Modeli) mevcut [TEMEL] kaynaklarında yer almadığı için kapsam dışında tutulmuştur."
+          }
+        ],
+        "text": "Kapsam Notu: Harf İnkılabı ve Tekirdağ makalelerinde Millet Mekteplerinin açılış yılına dair maddi yazım hataları (1924 / 1 Ocak 1928) tespit edilmiş olup, modülde arşiv belgelerine dayanan Millet Mektepleri (1928–1935) makalesindeki doğru kronoloji (1 Kasım 1928 kabul, 24 Kasım 1928 talimatname, 1 Ocak 1929 açılış) esas alınmıştır. 2014 sonrası (XX. Şûra – 2021 ve Türkiye Yüzyılı Maarif Modeli) mevcut [TEMEL] kaynaklarında yer almadığı için kapsam dışında tutulmuştur."
+      }
+    ]
+  },
+  {
+    "unitId": "2.1",
+    "domainId": "2",
+    "title": "Fiziksel, Motor, Dil, Bilişsel, Psikososyal ve Ahlaki Gelişim Kuramları",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [GELİŞİM-ÖĞRENME] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Psikomotor Gelişim (A. D. Mirzeoğlu)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Çocukluk Döneminde Motor Becerilerin Gelişimi (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Psikolinguistik Kuram (KÜRE Ansiklopedi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Noam Chomsky ve Psiko-Linguistik Dil Gelişim Kuramı (Turkish Studies)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Dilin Doğuştanlığı ve Uyaran Eksikliği Argümanı (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Erikson's 8 Stages of Psychosocial Development (Gandhinagar)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Vygotsky's Theory of Cognitive Development (Simply Psychology)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Psychology of Development and Learning (Netaji Subhas Open University)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Kohlberg's Stages of Moral Development",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [GELİŞİM-ÖĞRENME] kaynakları: Psikomotor Gelişim (A. D. Mirzeoğlu), Çocukluk Döneminde Motor Becerilerin Gelişimi (DergiPark), Psikolinguistik Kuram (KÜRE Ansiklopedi), Noam Chomsky ve Psiko-Linguistik Dil Gelişim Kuramı (Turkish Studies), Dilin Doğuştanlığı ve Uyaran Eksikliği Argümanı (DergiPark), Erikson's 8 Stages of Psychosocial Development (Gandhinagar), Vygotsky's Theory of Cognitive Development (Simply Psychology), Psychology of Development and Learning (Netaji Subhas Open University), Kohlberg's Stages of Moral Development."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Defterdeki gelisim-psikolojisi.pdf kaynağı taranabilir metin katmanı içermediği için doğrudan metin çekilememiş; bu nedenle gelişimin genel ilkeleri (baştan ayağa, içten dışa vb.) ve bebeklik dil evreleri (agulama, telegrafik konuşma vb.) metin katmanlı kaynakların kapsadığı ölçüde tutulmuş, kuramsal ağırlık Gallahue, Chomsky, Piaget, Vygotsky, Erikson ve Kohlberg üzerine oturtulmuştur."
+          }
+        ],
+        "text": "Kapsam Notu: Defterdeki gelisim-psikolojisi.pdf kaynağı taranabilir metin katmanı içermediği için doğrudan metin çekilememiş; bu nedenle gelişimin genel ilkeleri (baştan ayağa, içten dışa vb.) ve bebeklik dil evreleri (agulama, telegrafik konuşma vb.) metin katmanlı kaynakların kapsadığı ölçüde tutulmuş, kuramsal ağırlık Gallahue, Chomsky, Piaget, Vygotsky, Erikson ve Kohlberg üzerine oturtulmuştur."
+      }
+    ]
+  },
+  {
+    "unitId": "2.2",
+    "domainId": "2",
+    "title": "Davranışçı, Sosyal ve Gestalt Öğrenme Kuramları",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [GELİŞİM-ÖĞRENME] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Psychology of Development and Learning (Netaji Subhas Open University)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Erikson's 8 Stages of Psychosocial Development (Gandhinagar)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Educational Learning Theories (NMU)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Learning: Theory and Research (Berkeley GSI)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Unit 17: Adult Learning Theory (eGyanKosh)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Gestalt Theory of Learning (Testbook)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Gestalt Psychology (Wikipedia)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [GELİŞİM-ÖĞRENME] kaynakları: Psychology of Development and Learning (Netaji Subhas Open University), Erikson's 8 Stages of Psychosocial Development (Gandhinagar), Educational Learning Theories (NMU), Learning: Theory and Research (Berkeley GSI), Unit 17: Adult Learning Theory (eGyanKosh), Gestalt Theory of Learning (Testbook), Gestalt Psychology (Wikipedia)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Berkeley kaynağı ("
+          },
+          {
+            "type": "text",
+            "text": "Learning: Theory and Research",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") içinde olumsuz pekiştirmenin \"olumlu geri bildirim vermemek\" şeklinde hatalı örneklendirildiği tespit edilmiş olup, modülde Skinner'ın özgün tanımına uygun doğru kavramsallaştırma (rahatsız edici uyaranın ortamdan çıkarılması) esas alınmıştır."
+          }
+        ],
+        "text": "Kapsam Notu: Berkeley kaynağı (Learning: Theory and Research) içinde olumsuz pekiştirmenin \"olumlu geri bildirim vermemek\" şeklinde hatalı örneklendirildiği tespit edilmiş olup, modülde Skinner'ın özgün tanımına uygun doğru kavramsallaştırma (rahatsız edici uyaranın ortamdan çıkarılması) esas alınmıştır."
+      }
+    ]
+  },
+  {
+    "unitId": "2.3",
+    "domainId": "2",
+    "title": "Bilgiyi İşleme Kuramı, Bilişsel Yük, Bellek ve Güdülenme Kuramları",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [GELİŞİM-ÖĞRENME] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Information Processing Theory (Open Oregon)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Chapter 9: Memory and Information Processing (openNCCC)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Information Processing and Memory: Theory and Applications",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Encoding and Retrieval from Long-Term Memory",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "The Science of Memory: Strategies to Enhance Long-Term Retention (education-ni.gov.uk)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Cognitive Architecture and Instructional Design: 20 Years Later (Sweller, van Merriënboer & Paas, 2019)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Cognitive Load Theory: Learning & Instructional Design (Harvard)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Motivation Theories in Education: From Classical to Contemporary Perspectives",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Learning Motivation From an Educational Psychology Perspective (Akbar vd., 2026)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Self-Determined Motivation Profiles Among Undergraduate Students (Litalien vd., 2019)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Attribution Theory: How Is It Used? (Ask IFAS)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [GELİŞİM-ÖĞRENME] kaynakları: Information Processing Theory (Open Oregon), Chapter 9: Memory and Information Processing (openNCCC), Information Processing and Memory: Theory and Applications, Encoding and Retrieval from Long-Term Memory, The Science of Memory: Strategies to Enhance Long-Term Retention (education-ni.gov.uk), Cognitive Architecture and Instructional Design: 20 Years Later (Sweller, van Merriënboer & Paas, 2019), Cognitive Load Theory: Learning & Instructional Design (Harvard), Motivation Theories in Education: From Classical to Contemporary Perspectives, Learning Motivation From an Educational Psychology Perspective (Akbar vd., 2026), Self-Determined Motivation Profiles Among Undergraduate Students (Litalien vd., 2019), Attribution Theory: How Is It Used? (Ask IFAS)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Nörobilimsel bellek ayrıntıları (medial temporal lob ve frontal lob lezyon vakaları) ile dijital ortamda görev-spesifik güdülenme modellerinin teknik alt parametreleri, ünitenin eğitim bilimleri odağını korumak amacıyla kuramsal özetiyle sınırlı tutulmuştur."
+          }
+        ],
+        "text": "Kapsam Notu: Nörobilimsel bellek ayrıntıları (medial temporal lob ve frontal lob lezyon vakaları) ile dijital ortamda görev-spesifik güdülenme modellerinin teknik alt parametreleri, ünitenin eğitim bilimleri odağını korumak amacıyla kuramsal özetiyle sınırlı tutulmuştur."
+      }
+    ]
+  },
+  {
+    "unitId": "3.1",
+    "domainId": "3",
+    "title": "Program Türleri, Temelleri ve Program Geliştirme Modelleri",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan kaynaklar:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Program Geliştirme Modelleri Üzerine Bir İnceleme (Y. Erişen, 1998 – DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimde Program Geliştirme (GOP)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimde Bloom Taksonomisi (Kent Üni.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "BDMS302 Eğitimde Program Geliştirme (ÇÜ)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim İlke ve Yöntemleri (Asos)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan kaynaklar: Program Geliştirme Modelleri Üzerine Bir İnceleme (Y. Erişen, 1998 – DergiPark), Eğitimde Program Geliştirme (GOP), Eğitimde Bloom Taksonomisi (Kent Üni.), BDMS302 Eğitimde Program Geliştirme (ÇÜ), Eğitim Bilimine Giriş 1. Ders – Eğitimin Temel Kavramları, Eğitimin Siyasal İşlevleri ve Türkiye'deki Sivil Toplum Örgütlerinin Bu İşlevlere İlişkin Görüşleri (AVESİS), Öğretim İlke ve Yöntemleri (Asos)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Defterdeki GOP ve TEDÜ program geliştirme PDF'lerinin bazı slaytları görsel/şema ağırlıklı olduğu için Posner'ın 5'li program sınıflamasının alt detayları (ihmal edilen ve ekstra program) ile konu merkezli tasarım alt türleri (disiplin, geniş alan, korelasyon, süreç) özet düzeyde tutulmuş; metin olarak en zengin dayanak olan 13 program geliştirme modeli, örtük programın kuramsal boyutu ve ana tasarım yaklaşımları derinlemesine işlenmiştir. İhtiyaç analizi, Bloom taksonomileri ve içerik düzenleme yaklaşımları Ünite 3.2'de ele alınacaktır."
+          }
+        ],
+        "text": "Kapsam Notu: Defterdeki GOP ve TEDÜ program geliştirme PDF'lerinin bazı slaytları görsel/şema ağırlıklı olduğu için Posner'ın 5'li program sınıflamasının alt detayları (ihmal edilen ve ekstra program) ile konu merkezli tasarım alt türleri (disiplin, geniş alan, korelasyon, süreç) özet düzeyde tutulmuş; metin olarak en zengin dayanak olan 13 program geliştirme modeli, örtük programın kuramsal boyutu ve ana tasarım yaklaşımları derinlemesine işlenmiştir. İhtiyaç analizi, Bloom taksonomileri ve içerik düzenleme yaklaşımları Ünite 3.2'de ele alınacaktır."
+      }
+    ]
+  },
+  {
+    "unitId": "3.2",
+    "domainId": "3",
+    "title": "İhtiyaç Analizi, Hedef Taksonomileri ve İçerik Düzenleme Yaklaşımları",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [PROGRAM] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimde Program Geliştirme (GOP)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimde Bloom Taksonomisi (Kent Üni.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Program Geliştirme – Öğretme-Öğrenme Merkezi (TEDÜ)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Taksonomileri (E. Yeşilyurt ed. & Ç. Semerci – Bartın Üni.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [PROGRAM] kaynakları: Eğitimde Program Geliştirme (GOP), Eğitimde Bloom Taksonomisi (Kent Üni.), Program Geliştirme – Öğretme-Öğrenme Merkezi (TEDÜ), Eğitim Taksonomileri (E. Yeşilyurt ed. & Ç. Semerci – Bartın Üni.)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " GOP ve TEDÜ kaynaklarında ihtiyaç belirleme yaklaşımlarının (Farklar, Demokratik, Analitik, Betimsel) ve içerik düzenlemede ilk iki yaklaşımın (Doğrusal ve Sarmal programlama) yer aldığı bazı slaytlar görsel tabanlı olduğu için metin katmanından doğrudan çekilememiştir; bu nedenle ünitede metin olarak tam doğrulanan 3 temel ihtiyaç belirleme tekniği, 5 içerik düzenleme yaklaşımı ve tüm taksonomi çerçeveleri derinleştirilmiştir."
+          }
+        ],
+        "text": "Kapsam Notu: GOP ve TEDÜ kaynaklarında ihtiyaç belirleme yaklaşımlarının (Farklar, Demokratik, Analitik, Betimsel) ve içerik düzenlemede ilk iki yaklaşımın (Doğrusal ve Sarmal programlama) yer aldığı bazı slaytlar görsel tabanlı olduğu için metin katmanından doğrudan çekilememiştir; bu nedenle ünitede metin olarak tam doğrulanan 3 temel ihtiyaç belirleme tekniği, 5 içerik düzenleme yaklaşımı ve tüm taksonomi çerçeveleri derinleştirilmiştir."
+      }
+    ]
+  },
+  {
+    "unitId": "4.1",
+    "domainId": "4",
+    "title": "Öğretim İlkeleri ve Öğretim Stratejileri",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [ÖYT] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Komisyon KPSS Eğitim Bilimleri Konu Anlatımı / Öğretim İlke ve Yöntemleri (Pegem Akademi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "OIY.5 Öğretim İlke ve Stratejileri (A. Gurbetoğlu)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim Stratejileri (Hacettepe Üni.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim Yöntemleri, Teknikleri, Stratejileri (Hacettepe Üni.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [ÖYT] kaynakları: Komisyon KPSS Eğitim Bilimleri Konu Anlatımı / Öğretim İlke ve Yöntemleri (Pegem Akademi), OIY.5 Öğretim İlke ve Stratejileri (A. Gurbetoğlu), Öğretim Stratejileri (Hacettepe Üni.), Öğretim Yöntemleri, Teknikleri, Stratejileri (Hacettepe Üni.)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Pegem kaynağının önizleme sınırında kaldığı son 4 ilke ("
+          },
+          {
+            "type": "text",
+            "text": "Ekonomiklik, Bütünlük, Sosyallik, Bilgi ve Becerilerin Güvence Altına Alınması",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") temel tanımlarıyla özetlenmiş; metin olarak tam erişilen ilk 10 ilke, kavramsal hiyerarşi ve üç öğretim stratejisi derinlemesine işlenmiştir. Öğretim yöntemleri, teknikleri ve çağdaş modeller (Tam Öğrenme, PBL, Ters Yüz Sınıf) Ünite 4.2'de ele alınacaktır."
+          }
+        ],
+        "text": "Kapsam Notu: Pegem kaynağının önizleme sınırında kaldığı son 4 ilke (Ekonomiklik, Bütünlük, Sosyallik, Bilgi ve Becerilerin Güvence Altına Alınması) temel tanımlarıyla özetlenmiş; metin olarak tam erişilen ilk 10 ilke, kavramsal hiyerarşi ve üç öğretim stratejisi derinlemesine işlenmiştir. Öğretim yöntemleri, teknikleri ve çağdaş modeller (Tam Öğrenme, PBL, Ters Yüz Sınıf) Ünite 4.2'de ele alınacaktır."
+      }
+    ]
+  },
+  {
+    "unitId": "4.2",
+    "domainId": "4",
+    "title": "Öğretim Yöntemleri, Teknikleri ve Çağdaş Modeller",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [ÖYT] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Mastery Learning (Thomas R. Guskey & Associates)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Proje Tabanlı Öğrenme Yaklaşımı (Hatice Vatansever Bayraktar – İZÜ)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "A Field Guide for Implementing a Flipped Classroom (HAL)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim Stratejileri, Yöntemleri ve Teknikleri (Özkan Ergene)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Öğretim İlke ve Yöntemleri (Asos)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Akvaryum Tekniği (Prezi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Altı Şapkalı Düşünme Tekniği",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [ÖYT] kaynakları: Mastery Learning (Thomas R. Guskey & Associates), Proje Tabanlı Öğrenme Yaklaşımı (Hatice Vatansever Bayraktar – İZÜ), A Field Guide for Implementing a Flipped Classroom (HAL), Öğretim Stratejileri, Yöntemleri ve Teknikleri (Özkan Ergene), Öğretim İlke ve Yöntemleri (Asos), Akvaryum Tekniği (Prezi), Altı Şapkalı Düşünme Tekniği."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " AERO Mastery Learning ve Lucas PBL kaynaklarının bu sorgu turunda önizleme/bağlam sınırında kalan detayları Guskey ve İZÜ tam metinleriyle tamamlanmış; "
+          },
+          {
+            "type": "text",
+            "text": "istasyon",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "konuşma halkası",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " tekniklerinin ayrıntılı adım listeleri mevcut kaynaklardaki özet çerçeveyle sınırlandırılmıştır."
+          }
+        ],
+        "text": "Kapsam Notu: AERO Mastery Learning ve Lucas PBL kaynaklarının bu sorgu turunda önizleme/bağlam sınırında kalan detayları Guskey ve İZÜ tam metinleriyle tamamlanmış; istasyon ve konuşma halkası tekniklerinin ayrıntılı adım listeleri mevcut kaynaklardaki özet çerçeveyle sınırlandırılmıştır."
+      }
+    ]
+  },
+  {
+    "unitId": "4.3",
+    "domainId": "4",
+    "title": "Öğretim Tasarımı Modelleri (ADDIE, Dick & Carey ve Gagné'nin Öğretim Durumları)",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [ÖYT] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Dick and Carey Instructional Model",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Dick, Carey and Carey Model (eGyanKosh)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Gagne's Nine Events of Instruction: An Introduction (K. Kruse)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Vygotsky & Gagne Learning Theories (E. Z. Khalaf)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "ADDIE Model (Wikipedia)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Design Models and Learning Theories for Adults (Darryl Sink)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [ÖYT] kaynakları: Dick and Carey Instructional Model, Dick, Carey and Carey Model (eGyanKosh), Gagne's Nine Events of Instruction: An Introduction (K. Kruse), Vygotsky & Gagne Learning Theories (E. Z. Khalaf), ADDIE Model (Wikipedia), Design Models and Learning Theories for Adults (Darryl Sink)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu oturumda ADDIE sorgusu kota sınırı nedeniyle tekrar çalıştırılmamış; defterdeki ADDIE ve Darryl Sink kaynaklarından önceki turlarda doğrulanmış temel veriler senteze dahil edilmiştir."
+          }
+        ],
+        "text": "Kapsam Notu: Bu oturumda ADDIE sorgusu kota sınırı nedeniyle tekrar çalıştırılmamış; defterdeki ADDIE ve Darryl Sink kaynaklarından önceki turlarda doğrulanmış temel veriler senteze dahil edilmiştir."
+      }
+    ]
+  },
+  {
+    "unitId": "5.1",
+    "domainId": "5",
+    "title": "Ölçme Türleri, Ölçekler, Hata, Geçerlik ve Güvenirlik (KR-20/21)",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [ÖLÇME] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Ölçme ve Değerlendirme Ders Notları (frmist.com)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Ölçme ve Değerlendirme (Fırat Üniversitesi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Ölçme ve Değerlendirme (GOP)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [ÖLÇME] kaynakları: Ölçme ve Değerlendirme Ders Notları (frmist.com), Ölçme ve Değerlendirme (Fırat Üniversitesi), Eğitimde Ölçme ve Değerlendirme (Pegem Akademi), Ölçme ve Değerlendirme (GOP)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu oturumda "
+          },
+          {
+            "type": "text",
+            "text": "Cronbach alfa",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " katsayısı ve doğrudan/dolaylı/türetilmiş ölçme ayrımının ayrıntılı alt başlıkları defterdeki mevcut pasajlarda sınırlı yer aldığı için standart ders çerçevesiyle özetlenmiş; madde analizi, merkezi eğilim/yayılım ölçüleri, "
+          },
+          {
+            "type": "math",
+            "latex": "z"
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "math",
+            "latex": "T"
+          },
+          {
+            "type": "text",
+            "text": " standart puanları ile performans değerlendirme Ünite 5.2'de ele alınacaktır."
+          }
+        ],
+        "text": "Kapsam Notu: Bu oturumda Cronbach alfa katsayısı ve doğrudan/dolaylı/türetilmiş ölçme ayrımının ayrıntılı alt başlıkları defterdeki mevcut pasajlarda sınırlı yer aldığı için standart ders çerçevesiyle özetlenmiş; madde analizi, merkezi eğilim/yayılım ölçüleri, z ve T standart puanları ile performans değerlendirme Ünite 5.2'de ele alınacaktır."
+      }
+    ]
+  },
+  {
+    "unitId": "5.2",
+    "domainId": "5",
+    "title": "Madde Analizi, Merkezi Eğilim / Yayılım Ölçüleri, Standart Puanlar (z/T) ve Performans Değerlendirme",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [ÖLÇME] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Ölçme ve Değerlendirme Ders Notları (frmist.com)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Performans Değerlendirme (Hacettepe)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Ölçme ve Değerlendirme (Fırat Üniversitesi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [ÖLÇME] kaynakları: Ölçme ve Değerlendirme Ders Notları (frmist.com), Eğitimde Ölçme ve Değerlendirme (Pegem Akademi), Performans Değerlendirme (Hacettepe), Ölçme ve Değerlendirme (Fırat Üniversitesi)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bu oturumda Hacettepe Madde_Analizi.pdf sunusunun metin katmanı doğrudan çekilemediği için madde güçlük ("
+          },
+          {
+            "type": "math",
+            "latex": "{p}_{j}"
+          },
+          {
+            "type": "text",
+            "text": "), madde ayırt edicilik ("
+          },
+          {
+            "type": "math",
+            "latex": "{r}_{jx}"
+          },
+          {
+            "type": "text",
+            "text": ") ve çeldirici analizi temel tanımları düzeyinde tutulmuş; merkezi eğilim/yayılım, standart puanlar ("
+          },
+          {
+            "type": "math",
+            "latex": "z/T"
+          },
+          {
+            "type": "text",
+            "text": ") ve performans değerlendirme (kontrol listesi, rubrik, portfolyo) derinlemesine işlenmiştir."
+          }
+        ],
+        "text": "Kapsam Notu: Bu oturumda Hacettepe Madde_Analizi.pdf sunusunun metin katmanı doğrudan çekilemediği için madde güçlük (p_j), madde ayırt edicilik (r_jx) ve çeldirici analizi temel tanımları düzeyinde tutulmuş; merkezi eğilim/yayılım, standart puanlar (z/T) ve performans değerlendirme (kontrol listesi, rubrik, portfolyo) derinlemesine işlenmiştir."
+      }
+    ]
+  },
+  {
+    "unitId": "6.1",
+    "domainId": "6",
+    "title": "PDR Hizmetleri, Bireyi Tanıma Teknikleri ve Sınıf Yönetimi Modelleri",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [REHBERLİK] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Rehberlik Ders Notları (Alonot.com)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "İlköğretimde Psikolojik Danışma ve Rehberlik (PDR) Hizmetleri Özet (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Tokat Gaziosmanpaşa Üniversitesi Okullarda RPD Uygulamaları I Kılavuzu",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Sınıf Öğretmenlerinin Kullandığı Sınıf Yönetim Modelleri (Babaoğlan & Yıldırım, 2011 – DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [REHBERLİK] kaynakları: Rehberlik Ders Notları (Alonot.com), İlköğretimde Psikolojik Danışma ve Rehberlik (PDR) Hizmetleri Özet (DergiPark), Tokat Gaziosmanpaşa Üniversitesi Okullarda RPD Uygulamaları I Kılavuzu, Sınıf Öğretmenlerinin Kullandığı Sınıf Yönetim Modelleri (Babaoğlan & Yıldırım, 2011 – DergiPark)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Psikolojik danışma kuramları (Corey, CBT, Rogers, Varoluşçu, Gestalt) Ünite 6.2'de; kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreçleri Ünite 6.3'te derinlemesine ele alınacaktır."
+          }
+        ],
+        "text": "Kapsam Notu: Psikolojik danışma kuramları (Corey, CBT, Rogers, Varoluşçu, Gestalt) Ünite 6.2'de; kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreçleri Ünite 6.3'te derinlemesine ele alınacaktır."
+      }
+    ]
+  },
+  {
+    "unitId": "6.2",
+    "domainId": "6",
+    "title": "Psikolojik Danışma Kuramları",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [REHBERLİK] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Theory and Practice of Counseling and Psychotherapy (G. Corey, 9th ed.)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Counseling Theories Comparison Sheet",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Module 7 Counseling Theories Final",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Theories of Counseling (upatras eclass)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Five Major Counseling Theories and Approaches",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Rehberlik Ders Notları (Alonot.com)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Existential Counselling and Psychotherapy In Practice",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [REHBERLİK] kaynakları: Theory and Practice of Counseling and Psychotherapy (G. Corey, 9th ed.), Counseling Theories Comparison Sheet, Module 7 Counseling Theories Final, Theories of Counseling (upatras eclass), Five Major Counseling Theories and Approaches, Rehberlik Ders Notları (Alonot.com), Existential Counselling and Psychotherapy In Practice."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "A Provider's Guide to Brief Cognitive Behavioral Therapy",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " kaynağı klinik uygulama protokolü ağırlıklı olduğu için kuramsal karşılaştırma yerine Corey ve Comparison Sheet üzerindeki eğitim/rehberlik odaklı CBT çerçevesi esas alınmıştır. Kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreci Ünite 6.3'te işlenecektir."
+          }
+        ],
+        "text": "Kapsam Notu: A Provider's Guide to Brief Cognitive Behavioral Therapy kaynağı klinik uygulama protokolü ağırlıklı olduğu için kuramsal karşılaştırma yerine Corey ve Comparison Sheet üzerindeki eğitim/rehberlik odaklı CBT çerçevesi esas alınmıştır. Kapsayıcı eğitim, özel eğitim yetersizlik türleri (OSB, DEHB, ÖÖG) ve BEP hazırlama süreci Ünite 6.3'te işlenecektir."
+      }
+    ]
+  },
+  {
+    "unitId": "6.3",
+    "domainId": "6",
+    "title": "Kapsayıcı Eğitim, Özel Eğitim (OSB, DEHB, ÖÖG) ve BEP Hazırlama Süreci",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [REHBERLİK] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Uzman Öğretmenlik Ders Notları – Modül 5 Eğitimde Kapsayıcılık",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu (Sabancı Vakfı)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Kapsayıcı Eğitimin Psikolojisi (DergiPark)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu (Gazi Üniversitesi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "İlkokul Özel Öğrenme Güçlüğü BEP Dosyası (Öğretmenler Odası Network)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Özel Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [REHBERLİK] kaynakları: Uzman Öğretmenlik Ders Notları – Modül 5 Eğitimde Kapsayıcılık, Kaynaştırma/Bütünleştirme Yoluyla Eğitim Destek Modeli Kılavuzu (Sabancı Vakfı), Kapsayıcı Eğitimin Psikolojisi (DergiPark), Dikkat Eksikliği ve Hiperaktivite Bozukluğu (Gazi Üniversitesi), İlkokul Özel Öğrenme Güçlüğü BEP Dosyası (Öğretmenler Odası Network), Özel Eğitimde Ölçme ve Değerlendirme (Pegem Akademi)."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " 2-Otizm spektrum bozukluğu EĞİTİM.pdf ve Zihin Yetersizliği kaynakları bu sorgu turunda ayrıntılı pasaj döndürmediği için OSB ve Zihin Yetersizliği başlıkları genel kapsam düzeyinde tutulmuş; yasal dayanak olarak 07/07/2018 tarihli Özel Eğitim Hizmetleri Yönetmeliği'nin yayım metni esas alınmıştır."
+          }
+        ],
+        "text": "Kapsam Notu: 2-Otizm spektrum bozukluğu EĞİTİM.pdf ve Zihin Yetersizliği kaynakları bu sorgu turunda ayrıntılı pasaj döndürmediği için OSB ve Zihin Yetersizliği başlıkları genel kapsam düzeyinde tutulmuş; yasal dayanak olarak 07/07/2018 tarihli Özel Eğitim Hizmetleri Yönetmeliği'nin yayım metni esas alınmıştır."
+      }
+    ]
+  },
+  {
+    "unitId": "7.1",
+    "domainId": "7",
+    "title": "Örgüt Kuramları (Klasik, İnsan İlişkileri, Sistem) ve Liderlik Modelleri",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kullanılan [YÖNETİM] kaynakları:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Unit One: Introduction to Educational Management (nti)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Contextualizing Fayol's 14 Principles in Managing School Systems (ERIC)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Development of Administrative Theory (Lunenburg & Ornstein, 2000)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Systems Perspectives in Organization and Management Research (Preprints)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Application of Human Relations Elements by Secondary School Principals",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Evolution of Leadership Theories (HU-Journals)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "School Leadership Models (EdUHK)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "How Principals' Instructional Leadership Impacts Schools' Middle Leadership (Shaked)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Unit 7: Transformational Leadership in Educational Management (eGyanKosh)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "A Review of Leadership Theories, Principles and Styles",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ],
+        "text": "Kullanılan [YÖNETİM] kaynakları: Unit One: Introduction to Educational Management (nti), Contextualizing Fayol's 14 Principles in Managing School Systems (ERIC), Development of Administrative Theory (Lunenburg & Ornstein, 2000), Systems Perspectives in Organization and Management Research (Preprints), Application of Human Relations Elements by Secondary School Principals, Evolution of Leadership Theories (HU-Journals), School Leadership Models (EdUHK), How Principals' Instructional Leadership Impacts Schools' Middle Leadership (Shaked), Unit 7: Transformational Leadership in Educational Management (eGyanKosh), A Review of Leadership Theories, Principles and Styles."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Okul kültürü, okul iklimi, örgütsel iletişim ve çatışma yönetimi Ünite 7.2'de; Türk Eğitim Sistemi, MEB teşkilat yapısı ve 1739 Sayılı Millî Eğitim Temel Kanunu ise Ünite 7.3'te derinlemesine ele alınacaktır."
+          }
+        ],
+        "text": "Kapsam Notu: Okul kültürü, okul iklimi, örgütsel iletişim ve çatışma yönetimi Ünite 7.2'de; Türk Eğitim Sistemi, MEB teşkilat yapısı ve 1739 Sayılı Millî Eğitim Temel Kanunu ise Ünite 7.3'te derinlemesine ele alınacaktır."
+      }
+    ]
+  },
+  {
+    "unitId": "7.2",
+    "domainId": "7",
+    "title": "Okul Kültürü, Okul İklimi, Örgütsel İletişim ve Çatışma Yönetimi",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+          }
+        ],
+        "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okullardaki Örgüt Kültürü ve Örgüt İklimi İlişkisine Dair İlişkisel Araştırmaların Değerlendirilmesi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Ş. Uysal: Deal & Peterson, Erickson, Halpin, Hoy & Miskel 4 iklim tipi, okul iklimi–şiddet ilişkisi)"
+          }
+        ],
+        "text": "Okullardaki Örgüt Kültürü ve Örgüt İklimi İlişkisine Dair İlişkisel Araştırmaların Değerlendirilmesi (Ş. Uysal: Deal & Peterson, Erickson, Halpin, Hoy & Miskel 4 iklim tipi, okul iklimi–şiddet ilişkisi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim Örgütlerinde Örgüt Kültürüne Yönelik Lisansüstü Tezlerin İncelenmesi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (DergiPark: kültür–iklim disipliner ayrımı, antropoloji vs. sosyal psikoloji, güçlü okul kültürü çıktıları)"
+          }
+        ],
+        "text": "Eğitim Örgütlerinde Örgüt Kültürüne Yönelik Lisansüstü Tezlerin İncelenmesi (DergiPark: kültür–iklim disipliner ayrımı, antropoloji vs. sosyal psikoloji, güçlü okul kültürü çıktıları)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Systematic Investigation of Organizational Culture and Climate Studies",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (DergiPark: içerik analizi ve iklim/kültürün liderlik, zorbalık, başarı ve bağlılıkla ilişkisi)"
+          }
+        ],
+        "text": "Systematic Investigation of Organizational Culture and Climate Studies (DergiPark: içerik analizi ve iklim/kültürün liderlik, zorbalık, başarı ve bağlılıkla ilişkisi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul Müdürlerinin İletişim Becerileri ile Okul İklimi ve Okul Kültürü Arasındaki İlişki",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (AVESİS: Çelik 2009 okul kültürü sınıflaması, Uzun & Ayık örgütsel sinizm, Casiadi iletişim-çatışma ilişkisi)"
+          }
+        ],
+        "text": "Okul Müdürlerinin İletişim Becerileri ile Okul İklimi ve Okul Kültürü Arasındaki İlişki (AVESİS: Çelik 2009 okul kültürü sınıflaması, Uzun & Ayık örgütsel sinizm, Casiadi iletişim-çatışma ilişkisi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim Örgütlerinde İletişim Sürecinin Yönetici Yetkinlikleri Bağlamında İncelenmesi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (DergiPark: Akıncı \"kurum kültürü iletişimdir\", alt kültürler ve yönetici yetkinlikleri)"
+          }
+        ],
+        "text": "Eğitim Örgütlerinde İletişim Sürecinin Yönetici Yetkinlikleri Bağlamında İncelenmesi (DergiPark: Akıncı \"kurum kültürü iletişimdir\", alt kültürler ve yönetici yetkinlikleri)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul Müdürlerinin İletişim Becerilerini İnceleyen Lisansüstü Çalışmaların Analizi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Socrates Journal: iletişim becerilerinin motivasyon, tükenmişlik ve performansla ilişkisi)"
+          }
+        ],
+        "text": "Okul Müdürlerinin İletişim Becerilerini İnceleyen Lisansüstü Çalışmaların Analizi (Socrates Journal: iletişim becerilerinin motivasyon, tükenmişlik ve performansla ilişkisi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul Yöneticilerinin Çatışma Yönetim Stratejileri ile Okul Kültürü Arasındaki İlişki",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Özkara & Tunç: İkili İlgi Kuramı, Rahim/Thomas/Blake & Mouton 5 strateji, hükmetme–kültür ters ilişkisi ve kademe bulguları)"
+          }
+        ],
+        "text": "Okul Yöneticilerinin Çatışma Yönetim Stratejileri ile Okul Kültürü Arasındaki İlişki (Özkara & Tunç: İkili İlgi Kuramı, Rahim/Thomas/Blake & Mouton 5 strateji, hükmetme–kültür ters ilişkisi ve kademe bulguları)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim Kurumlarında Örgütsel Çatışma Yönetimi Sürecinin Oluşturulması",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (SADAB: çatışmanın kaçınılmazlığı ve okul müdürünün rolü)"
+          }
+        ],
+        "text": "Eğitim Kurumlarında Örgütsel Çatışma Yönetimi Sürecinin Oluşturulması (SADAB: çatışmanın kaçınılmazlığı ve okul müdürünün rolü)"
+      }
+    ]
+  },
+  {
+    "unitId": "7.3",
+    "domainId": "7",
+    "title": "Türk Eğitim Sistemi, MEB Teşkilatı ve 1739 Sayılı Millî Eğitim Temel Kanunu",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+          }
+        ],
+        "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [YÖNETİM] kaynaklarından sentezlenmiştir:"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "1739 Sayılı Millî Eğitim Temel Kanunu Çalışma Notu (evrakburada)",
+            "italic": true
+          }
+        ],
+        "text": "1739 Sayılı Millî Eğitim Temel Kanunu Çalışma Notu (evrakburada)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Millî Eğitim Temel Kanunu (Resmî Gazete 24.6.1973 – TBMM)",
+            "italic": true
+          }
+        ],
+        "text": "Millî Eğitim Temel Kanunu (Resmî Gazete 24.6.1973 – TBMM)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Türk Millî Eğitim Sistemi Mevzuat (Pegem Akademi)",
+            "italic": true
+          }
+        ],
+        "text": "Türk Millî Eğitim Sistemi Mevzuat (Pegem Akademi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Türk Eğitim Sistemi ve Okul Yönetimi (Pegem Akademi)",
+            "italic": true
+          }
+        ],
+        "text": "Türk Eğitim Sistemi ve Okul Yönetimi (Pegem Akademi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "MEB Yaygın Eğitim Kurumları Yönetmeliği",
+            "italic": true
+          }
+        ],
+        "text": "MEB Yaygın Eğitim Kurumları Yönetmeliği"
+      }
+    ]
+  },
+  {
+    "unitId": "8.1",
+    "domainId": "8",
+    "title": "Teknoloji Entegrasyonu (TPACK, SAMR, PICRAT, ASSURE) ve Çoklu Ortam Öğrenme Kuramı",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+          }
+        ],
+        "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "PICRAT vs SAMR: The Key Differences, and Which to Use When",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " & "
+          },
+          {
+            "type": "text",
+            "text": "Technology integration models compared: SAMR, TPACK, PICRAT",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (A. Perryer)"
+          }
+        ],
+        "text": "PICRAT vs SAMR: The Key Differences, and Which to Use When & Technology integration models compared: SAMR, TPACK, PICRAT (A. Perryer)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "PICRAT",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " & "
+          },
+          {
+            "type": "text",
+            "text": "The PICRAT Model for Technology Integration in Teacher Preparation (CITE Journal)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Kimmons, Graham & West, 2020)"
+          }
+        ],
+        "text": "PICRAT & The PICRAT Model for Technology Integration in Teacher Preparation (CITE Journal) (Kimmons, Graham & West, 2020)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "A Framework for Technology Integration in Education (SAMR)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " & "
+          },
+          {
+            "type": "text",
+            "text": "Integration of TPACK and SAMR Models",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Puentedura 4 basamağı, GeoGebra örneği)"
+          }
+        ],
+        "text": "A Framework for Technology Integration in Education (SAMR) & Integration of TPACK and SAMR Models (Puentedura 4 basamağı, GeoGebra örneği)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Instructional Design – ASSURE",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Heinich vd. 6 adımlı model ve Gagné bağlantısı)"
+          }
+        ],
+        "text": "Instructional Design – ASSURE (Heinich vd. 6 adımlı model ve Gagné bağlantısı)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Cognitive Theory of Multimedia Learning (Harvard University)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Waxman & Goldie; Mayer 2009)"
+          }
+        ],
+        "text": "Cognitive Theory of Multimedia Learning (Harvard University) (Waxman & Goldie; Mayer 2009)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Uzaktan/harmanlanmış eğitim (CoI, Moore Transaksiyonel Uzaklık) ve öğrenme analitikleri Ünite 8.2'de; Creswell bilimsel araştırma desenleri ise Ünite 8.3'te derinlemesine ele alınacaktır."
+          }
+        ],
+        "text": "Kapsam Notu: Uzaktan/harmanlanmış eğitim (CoI, Moore Transaksiyonel Uzaklık) ve öğrenme analitikleri Ünite 8.2'de; Creswell bilimsel araştırma desenleri ise Ünite 8.3'te derinlemesine ele alınacaktır."
+      }
+    ]
+  },
+  {
+    "unitId": "8.2",
+    "domainId": "8",
+    "title": "Uzaktan/Harmanlanmış Eğitim, Community of Inquiry, Transaksiyonel Uzaklık ve Öğrenme Analitikleri",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+          }
+        ],
+        "text": "Bu modül, eğitim bilimleri bütün konular defterindeki şu [ARAŞTIRMA-EDTECH] kaynaklarından sentezlenmiştir:"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "The Theory and Practice of Online Learning, second edition (Athabasca University Press)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (T. Anderson: CoI modeli, Garrison, Anderson & Archer 2000/2001)"
+          }
+        ],
+        "text": "The Theory and Practice of Online Learning, second edition (Athabasca University Press) (T. Anderson: CoI modeli, Garrison, Anderson & Archer 2000/2001)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Teaching in Blended Learning Environments",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Vaughan vd., 2013: harmanlanmış öğrenme, kolaylaştırma vs. doğrudan öğretim)"
+          }
+        ],
+        "text": "Teaching in Blended Learning Environments (Vaughan vd., 2013: harmanlanmış öğrenme, kolaylaştırma vs. doğrudan öğretim)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Online and Blended Communities of Inquiry (AVESİS)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Akyol, Garrison & Özden, 2009: çevrimiçi vs. harmanlanmış CoI karşılaştırması)"
+          }
+        ],
+        "text": "Online and Blended Communities of Inquiry (AVESİS) (Akyol, Garrison & Özden, 2009: çevrimiçi vs. harmanlanmış CoI karşılaştırması)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Distance and Presence in Interdisciplinary Online Learning",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " & "
+          },
+          {
+            "type": "text",
+            "text": "Student Engagement, Community of Inquiry, and Transactional Distance (ERIC)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Moore TD: diyalog, yapı, özerklik)"
+          }
+        ],
+        "text": "Distance and Presence in Interdisciplinary Online Learning & Student Engagement, Community of Inquiry, and Transactional Distance (ERIC) (Moore TD: diyalog, yapı, özerklik)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Learning Design and Learning Analytics to Improve Higher Education (ERIC)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Jayashanka vd.: 55 yayınlık sistematik derleme, LD–LA sinerjisi, mikro/mezo/makro düzeyler)"
+          }
+        ],
+        "text": "Learning Design and Learning Analytics to Improve Higher Education (ERIC) (Jayashanka vd.: 55 yayınlık sistematik derleme, LD–LA sinerjisi, mikro/mezo/makro düzeyler)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Learning Analytics for Assessment Design and Pedagogical Decision-Making (IntechOpen)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Canvas VLE quiz madde analizi)"
+          }
+        ],
+        "text": "Learning Analytics for Assessment Design and Pedagogical Decision-Making (IntechOpen) (Canvas VLE quiz madde analizi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Identifying Critical LMS Features for Predicting At-risk Students (arXiv)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (ağaç tabanlı algoritmalarla erken risk tespiti)"
+          }
+        ],
+        "text": "Identifying Critical LMS Features for Predicting At-risk Students (arXiv) (ağaç tabanlı algoritmalarla erken risk tespiti)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Student-centric Model of LMS Activity and Academic Performance: from Correlation to Causation (arXiv)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (giriş düzenliliği, kronotip, LIME, nedensel çıkarım)"
+          }
+        ],
+        "text": "Student-centric Model of LMS Activity and Academic Performance: from Correlation to Causation (arXiv) (giriş düzenliliği, kronotip, LIME, nedensel çıkarım)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": true,
+        "runs": [
+          {
+            "type": "text",
+            "text": "EVA-LA: An Explainable Value-Added Learning Analytics Framework",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " & "
+          },
+          {
+            "type": "text",
+            "text": "Pedagogical Design: Bridging Learning Theory and Learning Analytics (CJLT)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Elastic Net, Bi-Lens açıklayıcı ve BLA eleştirisi)"
+          }
+        ],
+        "text": "EVA-LA: An Explainable Value-Added Learning Analytics Framework & Pedagogical Design: Bridging Learning Theory and Learning Analytics (CJLT) (Elastic Net, Bi-Lens açıklayıcı ve BLA eleştirisi)"
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Eğitimde bilimsel araştırma desenleri (Nicel, Nitel ve Karma Yöntemler – Creswell) müfredatın 20. ve son ünitesi olan "
+          },
+          {
+            "type": "text",
+            "text": "Ünite 8.3",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "'te ele alınacaktır."
+          }
+        ],
+        "text": "Kapsam Notu: Eğitimde bilimsel araştırma desenleri (Nicel, Nitel ve Karma Yöntemler – Creswell) müfredatın 20. ve son ünitesi olan Ünite 8.3'te ele alınacaktır."
+      }
+    ]
+  },
+  {
+    "unitId": "8.3",
+    "domainId": "8",
+    "title": "Eğitimde Bilimsel Araştırma Desenleri (Nicel, Nitel, Karma Yöntemler – Creswell)",
+    "items": [
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu modül, eğitim bilimleri bütün konular defterindeki [ARAŞTIRMA-EDTECH] Research design: Qualitative, quantitative, and mixed methods approaches (John W. Creswell) kaynağı temel alınarak hazırlanmıştır."
+          }
+        ],
+        "text": "Bu modül, eğitim bilimleri bütün konular defterindeki [ARAŞTIRMA-EDTECH] Research design: Qualitative, quantitative, and mixed methods approaches (John W. Creswell) kaynağı temel alınarak hazırlanmıştır."
+      },
+      {
+        "type": "paragraph",
+        "style": "Normal",
+        "isList": false,
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsam Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Defterdeki version-nueva-Creswell-2008-Research-Design.pdf dosyasından bu oturumda otomatik metin katmanı parçaları döndürülemediği için ünite içeriği, Creswell'in standart "
+          },
+          {
+            "type": "text",
+            "text": "Research Design",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " çerçevesindeki (dört dünya görüşü, nicel/nitel/karma desen sınıflaması ve temel karma yöntem stratejileri) yerleşik kuramsal yapı doğrultusunda oluşturulmuştur."
+          }
+        ],
+        "text": "Kapsam Notu: Defterdeki version-nueva-Creswell-2008-Research-Design.pdf dosyasından bu oturumda otomatik metin katmanı parçaları döndürülemediği için ünite içeriği, Creswell'in standart Research Design çerçevesindeki (dört dünya görüşü, nicel/nitel/karma desen sınıflaması ve temel karma yöntem stratejileri) yerleşik kuramsal yapı doğrultusunda oluşturulmuştur."
+      }
+    ]
+  }
+]

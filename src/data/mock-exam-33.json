@@ -1,0 +1,662 @@
+[
+  {
+    "id": "deneme-1",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Posner · Örtük Program",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir ortaokulda resmî öğretim programında yer almadığı hâlde, okul koridorlarına bilim insanlarının ve topluma katkı sunmuş kişilerin yaşam öykülerini içeren panoların asılması ve öğrencilerin teneffüslerde bu panoları inceleyerek rol model edinmeleri sağlanmaktadır.\nPosner’ın program sınıflamasına göre, öğrencilerin bu panolar aracılığıyla edindikleri değer ve tutumlar aşağıdaki program türlerinden hangisinin kapsamındadır?",
+    "options": [
+      "Örtük program",
+      "Resmî program",
+      "Ekstra program",
+      "Uygulamadaki program",
+      "İhmal edilen program"
+    ],
+    "correctIndex": 0,
+    "explanation": "Örtük program; resmî programda yazılı olmayan ancak okul iklimi, koridor düzeni, panolar, kurallar ve etkileşimler aracılığıyla öğrencilere aktarılan değer ve tutumları kapsar. Ekstra program ise ders dışı fakat planlı, gönüllü ve okulca ilan edilen etkinliklerdir (kulüp, gezi, spor turnuvası).",
+    "examHint": "Planlı ve ilan edilmiş ders dışı etkinlik ekstra, yazılı olmayan okul atmosferi aktarımı örtük programdır.",
+    "sourceLabel": "Karma Deneme · Soru 1"
+  },
+  {
+    "id": "deneme-2",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "vaka",
+    "topicTag": "Posner · İhmal Edilen Program",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir öğretmen, hazırladığı yıllık ders planında ünite kazanımlarını belirlemiş ancak yıl içinde zaman darlığı gerekçesiyle programda yer alan bazı tartışma ve araştırma konularını hiç işlemeden geçmiştir.\nPosner’ın program türleri dikkate alındığında, öğretmenin yer vermediği ve öğrencilere aktarmadığı bu konular aşağıdakilerden hangisiyle adlandırılır?",
+    "options": [
+      "Ekstra program",
+      "İhmal edilen program",
+      "Örtük program",
+      "Resmî program",
+      "İşlevsel program"
+    ],
+    "correctIndex": 1,
+    "explanation": "Posner’a göre resmî programda bulunduğu hâlde zaman darlığı, kaynak yetersizliği veya öncelik tercihi nedeniyle hiç işlenmeden atlanan konular ihmal edilen (geçersiz) program olarak adlandırılır. İşlevsel (uygulamadaki) program ise sınıfta fiilen işlenen ve ölçülen bölümdür.",
+    "examHint": "“Atlandı, işlenmeden geçildi, sınavda sorulmayacağı için çıkarıldı” ipuçları doğrudan ihmal edilen programı gösterir.",
+    "sourceLabel": "Karma Deneme · Soru 2"
+  },
+  {
+    "id": "deneme-3",
+    "unitId": "1.2",
+    "domainId": "1",
+    "type": "mevzuat",
+    "topicTag": "TMES · TTKB Yetkisi",
+    "examStyle": "Karma Deneme · Kurumsal Yapı",
+    "question": "Türk millî eğitim sisteminde bir dersin öğretim programının hazırlanması, güncellenmesi ve ülke genelinde uygulamaya konulmak üzere onaylanması konusunda yetkili olan merkezî birim aşağıdakilerden hangisidir?",
+    "options": [
+      "Okul zümre öğretmenler kurulu",
+      "İl millî eğitim müdürlükleri",
+      "Talim ve Terbiye Kurulu",
+      "Okul yönetim kurulu",
+      "Rehberlik ve araştırma merkezi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Eğitim-öğretim plan ve programlarının hazırlanması, incelenmesi, geliştirilmesi ve onaylanmasından sorumlu merkezî danışma ve karar organı Talim ve Terbiye Kurulu Başkanlığıdır (TTKB). Zümre kurulları ve il müdürlükleri mevcut programın yerel uygulamasını koordine eder, ulusal düzeyde program onaylayamaz.",
+    "examHint": "“Ülke genelinde öğretim programı, ders kitabı ve çizelge onayı” sorulduğunda yanıt TTKB’dir.",
+    "sourceLabel": "Karma Deneme · Soru 3"
+  },
+  {
+    "id": "deneme-4",
+    "unitId": "2.1",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Eğitim Felsefesi · Daimîcilik",
+    "examStyle": "Karma Deneme · Kuram–Uygulama",
+    "question": "Bir eğitim sisteminde evrensel ve değişmeyen doğruların klasik eserler aracılığıyla yeni kuşaklara aktarılması gerektiği savunulmakta; öğretmenin temel rolünün ise bu kesin doğruları öğrencilere sistemli biçimde iletmek ve üstün zihni yetiştirmek olduğu vurgulanmaktadır.\nBu anlayış, aşağıdaki eğitim felsefesi akımlarından hangisinin görüşleriyle örtüşmektedir?",
+    "options": [
+      "İlerlemecilik",
+      "Varoluşçuluk",
+      "Yeniden kurmacılık",
+      "Daimîcilik",
+      "Politeknik eğitim"
+    ],
+    "correctIndex": 3,
+    "explanation": "Daimîcilik; değişmeyen evrensel doğruları, klasik eserleri ve entelektüel/ahlaki seçkin eğitimi merkeze alır. Esasicilikte kültürel mirasın korunması ve temel bilgi-beceri disiplini ağır basarken, ilerlemecilik ve yeniden kurmacılık değişime ve toplumsal deneyime odaklanır.",
+    "examHint": "“Büyük/klasik eserler + değişmeyen evrensel doğrular + akıl eğitimi” üçlüsü Daimîciliğin imzasıdır.",
+    "sourceLabel": "Karma Deneme · Soru 4"
+  },
+  {
+    "id": "deneme-5",
+    "unitId": "2.1",
+    "domainId": "2",
+    "type": "ayrim",
+    "topicTag": "Felsefe Alanları · Aksiyoloji",
+    "examStyle": "Karma Deneme · Kavram Ayrımı",
+    "question": "Bir felsefe tartışmasında, insan eylemlerindeki ahlaki ve sanatsal değerlerin kaynağı araştırılmakta; bu değerlerin doğuştan mı getirildiği yoksa çevre etkileşimiyle sonradan mı kazanıldığı sorgulanmaktadır.\nYukarıda tanıtılan felsefe alanı aşağıdakilerden hangisidir?",
+    "options": [
+      "Ontoloji",
+      "Epistemoloji",
+      "Kozmoloji",
+      "Mantık",
+      "Aksiyoloji"
+    ],
+    "correctIndex": 4,
+    "explanation": "Aksiyoloji (değerler felsefesi), etik (ahlaki değerler) ve estetik (sanatsal değerler) sorularını inceler. Ontoloji varlığın doğasını, epistemoloji bilginin kaynağını ve sınırlarını, mantık ise doğru akıl yürütme ilkelerini ele alır.",
+    "examHint": "İyi–kötü, doğru–yanlış ve güzel–çirkin yargılarının kaynağı sorulduğunda yanıt Aksiyolojidir.",
+    "sourceLabel": "Karma Deneme · Soru 5"
+  },
+  {
+    "id": "deneme-6",
+    "unitId": "2.2",
+    "domainId": "2",
+    "type": "vaka",
+    "topicTag": "Programın Temelleri · Psikolojik",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir öğretim programı hazırlanırken temel eserlerin ezberlenmesi yerine, öğrencilerin hazırbulunuşluk düzeylerinin, ilgi ve ihtiyaçlarının esas alınması ve Bandura’nın sosyal öğrenme ilkelerinden yararlanılarak örnek davranış videolarının sürece eklenmesi kararlaştırılmıştır.\nBu program değişikliği, program geliştirmenin aşağıdaki temellerinden hangisiyle doğrudan ilişkilidir?",
+    "options": [
+      "Psikolojik temel",
+      "Tarihî temel",
+      "Ekonomik temel",
+      "Toplumsal temel",
+      "Hukuki temel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Öğrenenin gelişim özellikleri, hazırbulunuşluğu, ilgi-ihtiyaçları ve öğrenme kuramlarının (Bandura vb.) programa yansıtılması psikolojik temelin kapsamındadır. Toplumsal temel kültür ve toplumsal beklentileri, ekonomik temel ise iş gücü ve kaynak verimliliğini inceler.",
+    "examHint": "“Hazırbulunuşluk, gelişim dönemi, öğrenme kuramı, ulaşılabilirlik süzgeci” psikolojik temeli işaret eder.",
+    "sourceLabel": "Karma Deneme · Soru 6"
+  },
+  {
+    "id": "deneme-7",
+    "unitId": "3.1",
+    "domainId": "3",
+    "type": "yorum",
+    "topicTag": "TYMM · Bütüncül Eğitim",
+    "examStyle": "Karma Deneme · Kavramsal Yorum",
+    "question": "Türkiye Yüzyılı Maarif Modeli’nin genel yapısı ve temel anlayışı doğrultusunda; öğrencinin yalnızca akademik bilgi birikimini değil, kavramsal becerilerini, eğilimlerini, sosyal-duygusal öğrenme becerilerini ve değerlerini bir bütün olarak geliştirmeyi hedefleyen yaklaşım aşağıdakilerden hangisiyle ifade edilir?",
+    "options": [
+      "Tek yönlü bilişsel aktarım",
+      "Bütüncül eğitim ve öğrenme çıktıları çerçevesi",
+      "Yalnızca ürün odaklı ölçme anlayışı",
+      "Katı konu merkezli içerik sıralaması",
+      "Standartlaştırılmış tek tip öğretim"
+    ],
+    "correctIndex": 1,
+    "explanation": "TYMM’nin temel felsefesi; öğrenciyi zihinsel, sosyal-duygusal, ahlaki ve fiziksel boyutlarıyla bir bütün olarak ele alan bütüncül eğitim ve öğrenme çıktıları çerçevesine dayanır. Diğer şıklar modelin terk etmeyi amaçladığı tek boyutlu ve ezberci yaklaşımları yansıtır.",
+    "examHint": "TYMM sorularında bilgi + beceri + eğilim + değer bileşimini birlikte gören ifade her zaman bütüncül çerçevedir.",
+    "sourceLabel": "Karma Deneme · Soru 7"
+  },
+  {
+    "id": "deneme-8",
+    "unitId": "3.3",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "TYMM · Farklılaştırma",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Türkiye Yüzyılı Maarif Modeli’nde ders içi uygulamalar tasarlanırken aynı sınıftaki öğrencilerin ilgi, hazırbulunuşluk ve öğrenme ihtiyaçlarına göre öğretim yaşantılarının zenginleştirilmesi veya desteklenmesi hedeflenmektedir.\nBu uygulama, modelin aşağıdaki hangi bileşeni kapsamında ele alınmaktadır?",
+    "options": [
+      "İçerik çerçevesinin daraltılması",
+      "Merkezî sınav odaklılık",
+      "Farklılaştırma",
+      "Standart tekrar uygulamaları",
+      "Sabit zamanlı anlatım"
+    ],
+    "correctIndex": 2,
+    "explanation": "TYMM’de farklılaştırma; akranlarından ileri düzeyde olan öğrencilere yönelik zenginleştirme ile ek desteğe ihtiyaç duyan öğrencilere yönelik destekleme uygulamalarını kapsar. İçerik çerçevesinin daraltılması veya sabit zamanlı anlatım bireysel farklılıkları göz ardı eder.",
+    "examHint": "“Zenginleştirme” ve “destekleme” kelimeleri birlikte geçiyorsa yanıt TYMM’de Farklılaştırmadır.",
+    "sourceLabel": "Karma Deneme · Soru 8"
+  },
+  {
+    "id": "deneme-9",
+    "unitId": "3.3",
+    "domainId": "3",
+    "type": "vaka",
+    "topicTag": "TYMM · Kanıt ve Yansıtma",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Türkiye Yüzyılı Maarif Modeli çerçevesinde bir öğretmenin, işlediği konunun sonunda öğrencilerin hedeflenen beceri ve değerlere ne düzeyde ulaştığını somut göstergeler üzerinden izlemesi ve ardından kendi öğretim pratiğini gözden geçirmesi beklenmektedir.\nTürkiye Yüzyılı Maarif Modeli’nin program bileşenleri açısından öğretmenin başvurduğu bu iki unsur aşağıdakilerden hangisidir?",
+    "options": [
+      "Kavramsal beceriler ve tarihî temel",
+      "Ekonomik temel ve ekstra program",
+      "Bilişsel alan ve psikomotor alan",
+      "Öğrenme kanıtları ve öğretmen yansıtmaları",
+      "Öğrenme kuramları ve pekiştirme tarifeleri"
+    ],
+    "correctIndex": 3,
+    "explanation": "Modelin ölçme-değerlendirme boyutunda öğrencinin gelişimini belgeleyen performans görevleri, rubrik ve öz/akran değerlendirme araçları ‘öğrenme kanıtları’ olarak adlandırılır. Öğretmenin süreç sonrası öz değerlendirmesi ise ‘öğretmen yansıtmaları’ bileşenidir.",
+    "examHint": "Öğrenci çıktısını belgelemek = öğrenme kanıtları; öğretmenin kendi dersini gözden geçirmesi = öğretmen yansıtmaları.",
+    "sourceLabel": "Karma Deneme · Soru 9"
+  },
+  {
+    "id": "deneme-10",
+    "unitId": "4.2",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "EdTech · Materyal Seçimi",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Dersinde kullanmak üzere hazır bir bilgisayar yazılımı veya dijital öğretim materyali seçmek isteyen bir öğretmenin, eğitsel açıdan öncelikle dikkate alması gereken ölçüt aşağıdakilerden hangisidir?",
+    "options": [
+      "Materyalin renkli ve animasyonlu olması",
+      "Öğrencilerin boş zamanlarını doldurması",
+      "Yalnızca yazılı metinlerden oluşması",
+      "Ders dışındaki konuları kapsaması",
+      "Yazılımın öğretim programındaki kazanımlara uygun olması"
+    ],
+    "correctIndex": 4,
+    "explanation": "Öğretim teknolojilerinde araç seçiminin birinci ve vazgeçilmez ölçütü, materyalin öğretim programındaki hedeflere/kazanımlara uygunluğudur. Renkli animasyon veya görsel gösteriş, hedefle örtüşmediğinde Mayer’in tutarlılık ilkesine göre dışsal bilişsel yük yaratır.",
+    "examHint": "Teknoloji ve materyal seçiminde ilk ölçüt her zaman hedefe/kazanıma uygunluktur.",
+    "sourceLabel": "Karma Deneme · Soru 10"
+  },
+  {
+    "id": "deneme-11",
+    "unitId": "4.3",
+    "domainId": "4",
+    "type": "vaka",
+    "topicTag": "Mayer · Çoklu Ortam Tasarımı",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir öğretmen, fen bilimleri dersinde soyut bir konuyu öğretirken yalnızca tek bir yazılı metin kullanmak yerine; ses, görsel, metin ve hareketli materyalleri bilişsel yükü gözeterek öğretim hedefleriyle tutarlı bir tasarım düzeni içinde birleştirmektedir.\nÖğretmenin bu materyal hazırlama yaklaşımı, eğitim teknolojileri alanındaki hangi temel çerçeveyle doğrudan örtüşmektedir?",
+    "options": [
+      "Çoklu ortam tasarım ilkeleri",
+      "Sınıfın yapısal özellikleri",
+      "Klasik koşullanma ilkeleri",
+      "Bireyi tanıma teknikleri",
+      "Program değerlendirme modelleri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Görsel, işitsel ve sözel öğelerin çalışma belleğinin kapasitesini aşmadan hedefe uygun biçimde bütünleştirilmesi Mayer’in Çoklu Ortam Öğrenme Kuramı ve tasarım ilkelerinin (tutarlılık, işaretleme, uzamsal/zamansal yakınlık, bölümleme vb.) doğrudan konusudur.",
+    "examHint": "Metin + görsel + sesin bilişsel yük dengesiyle birlikte tasarlanması çoklu ortam tasarım ilkelerini gösterir.",
+    "sourceLabel": "Karma Deneme · Soru 11"
+  },
+  {
+    "id": "deneme-12",
+    "unitId": "4.1",
+    "domainId": "4",
+    "type": "mevzuat",
+    "topicTag": "TMES · Öğretmen Rolü",
+    "examStyle": "Karma Deneme · Kurumsal Yapı",
+    "question": "Türk millî eğitim sisteminin örgütsel ve yapısal düzeni içinde, sınıf ortamında öğrencilerin ilgi ve yeteneklerini gözeterek rehberlik etmenin yanı sıra öğretim programlarını fiilen uygulamak ve öğrenme süreçlerini değerlendirmekle yükümlü temel uygulayıcı aşağıdakilerden hangisidir?",
+    "options": [
+      "Talim ve Terbiye Kurulu üyesi",
+      "Öğretmen",
+      "İl millî eğitim müdürü",
+      "Eğitim müfettişi",
+      "Rehberlik ve araştırma merkezi müdürü"
+    ],
+    "correctIndex": 1,
+    "explanation": "Öğretim programlarının sınıf içinde uygulanması, öğrenciye rehberlik edilmesi ve öğrenmenin ölçülüp değerlendirilmesinden doğrudan sorumlu temel aktör öğretmendir. TTKB üyesi program onayından, il müdürü ve müfettişler ise yönetim ve denetimden sorumludur.",
+    "examHint": "Merkezde politika/program onayı TTKB, sahada uygulama ve öğrenciyle doğrudan etkileşim öğretmendir.",
+    "sourceLabel": "Karma Deneme · Soru 12"
+  },
+  {
+    "id": "deneme-13",
+    "unitId": "5.2",
+    "domainId": "5",
+    "type": "vaka",
+    "topicTag": "ÖYT · Görsel Öğretim Araçları",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir öğretmen, fen bilimleri dersinde işlediği konuyu pekiştirmek amacıyla tahtaya iki boyutlu bir tablo çizer. Tablonun ilk sütununa canlı dokularını, ilk satırına ise bu dokuların özelliklerini yazar. Öğrencilerden, kavramlarla özelliklerin eşleştiği kutucuklara işaret koymalarını ister.\nÖğretmenin kullandığı bu görsel öğretim aracı aşağıdakilerden hangisidir?",
+    "options": [
+      "V diyagramı",
+      "Kavram haritası",
+      "Anlam çözümleme tablosu",
+      "Balık kılçığı diyagramı",
+      "Yapılandırılmış grid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bir eksende kavramların/nesnelerin, diğer eksende özelliklerin yer aldığı ve kesişim kutucuklarının işaretlendiği iki boyutlu araç anlam çözümleme tablosudur. Balık kılçığı neden–sonuç analizi, kavram haritası hiyerarşik ilişki ağı, yapılandırılmış grid ise numaralı kutucuklardan seçim yapma aracıdır.",
+    "examHint": "Satırda kavramlar + sütunda özellikler + kesişimde işaretleme = Anlam çözümleme tablosu.",
+    "sourceLabel": "Karma Deneme · Soru 13"
+  },
+  {
+    "id": "deneme-14",
+    "unitId": "5.2",
+    "domainId": "5",
+    "type": "vaka",
+    "topicTag": "ÖYT · Tartışma Teknikleri",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Sosyal bilgiler dersinde öğrenciler arasında enerji kaynaklarının kullanımı konusunda görüş ayrılıkları olduğunu fark eden bir öğretmen, sınıfı iki gruba ayırır. Gruplardan birine konuyla ilgili soru hazırlama, diğerine ise bu soruları yanıtlama görevi verir ve 15 dakikalık hazırlık süresinin ardından tartışmayı başlatır.\nÖğretmenin uyguladığı bu öğretim tekniği aşağıdakilerden hangisidir?",
+    "options": [
+      "Münazara",
+      "Akvaryum",
+      "Konuşma halkası",
+      "Zıt panel",
+      "Köşelenme"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sınıfın ‘soru soran’ ve ‘cevaplayan’ iki gruba ayrılarak hazırlık sonrası karşılıklı tartışması zıt panel tekniğidir. Münazarada tez–antitez savunan iki küçük grup jüri önünde yarışır; akvaryumda ise çember içindekiler tartışırken dışarıdakiler gözlem yapar.",
+    "examHint": "“Soru grubu + cevap grubu + 10–15 dk hazırlık” yapısı doğrudan zıt paneli verir.",
+    "sourceLabel": "Karma Deneme · Soru 14"
+  },
+  {
+    "id": "deneme-15",
+    "unitId": "5.1",
+    "domainId": "5",
+    "type": "vaka",
+    "topicTag": "Tam Öğrenme · Giriş Davranışları",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir ünitede tam öğrenme modelini uygulayan öğretmen, öğrencilere ünite boyunca düzenli dönüt, düzeltme ve ipucu vermiş; buna karşın ünite sonundaki değerlendirmede hedeflediği tam öğrenme düzeyine ulaşamamıştır. Yapılan incelemede, öğrencilerin yeni üniteye başlamak için gerekli ön bilgilere sahip olmadan sürece alındıkları görülmüştür.\nBuna göre öğretmen, tam öğrenme modelinin aşağıdaki temel ögelerinden hangisini göz ardı etmiştir?",
+    "options": [
+      "Pekiştirme yapma",
+      "Etkin katılımı sağlama",
+      "Ek süre tanıma",
+      "İzleme testi uygulama",
+      "Giriş davranışlarını tamamlama"
+    ],
+    "correctIndex": 4,
+    "explanation": "Bloom’un tam öğrenme modelinde öğrenci niteliklerinin (bilişsel ve duyuşsal giriş davranışları) ünite başında yeterli düzeyde olmaması, süreçte ipucu ve dönüt verilse bile hedef başarıya ulaşılmasını engeller. Diğer şıklar süreç içi öğretim hizmeti niteliği veya ölçme öğeleridir.",
+    "examHint": "Yeni ünite öncesi ön bilgi eksikliği nedeniyle tam öğrenmenin düşmesi doğrudan giriş davranışları sorunudur.",
+    "sourceLabel": "Karma Deneme · Soru 15"
+  },
+  {
+    "id": "deneme-16",
+    "unitId": "6.2",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Sınıf Yönetimi · Bütünsel Model",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Sene başında sınıf kurallarını öğrencileriyle birlikte belirleyen bir öğretmen, yıl içinde küçük bir kural ihlaliyle karşılaştığında soğukkanlılığını koruyarak sorunun nedenini anlamaya çalışmakta; gerektiğinde oturma düzenini değiştirmekte ve her aşamada öğrencilerin yaş ve gelişim özelliklerini gözetmektedir.\nBu öğretmenin uygulamaları aşağıdaki sınıf yönetimi modellerinden hangisiyle en iyi açıklanır?",
+    "options": [
+      "Bütünsel yaklaşım",
+      "Geleneksel yaklaşım",
+      "Tepkisel yaklaşım",
+      "Önlemsel yaklaşım",
+      "Gelişimsel yaklaşım"
+    ],
+    "correctIndex": 0,
+    "explanation": "Öğretmenin kural belirleme ve oturma düzeniyle önlemsel, ihlalin nedenini soğukkanlı biçimde çözmeye çalışmasıyla tepkisel, yaş ve gelişim düzeyini gözetmesiyle gelişimsel modelleri birlikte kullanması bütünsel (sistem) yaklaşımı yansıtır. Tek bir model şıkkı, üç boyutun tamamını kapsamaz.",
+    "examHint": "Soru kökünde önlemsel + tepkisel + gelişimsel özellikler birlikte veriliyorsa yanıt bütünsel yaklaşımdır.",
+    "sourceLabel": "Karma Deneme · Soru 16"
+  },
+  {
+    "id": "deneme-17",
+    "unitId": "6.1",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Doyle · Sınıfın Yapısal Özellikleri",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "İlkokul 4. sınıf öğrencileri mezuniyet pikniğinde bir araya gelip sohbet ederken, öğrencilerden biri bir önceki yıl öğretmenlerine yaptıkları 1 Nisan şakasını hatırlatır ve bütün sınıf aynı anda gülmeye başlar.\nÖğrencilerin geçmişte yaşadıkları bu ortak anıyı paylaşmaları, Doyle’un sınıfın yapısal özelliklerinden hangisine örnek oluşturur?",
+    "options": [
+      "Çok boyutluluk",
+      "Ortak tarih",
+      "Tahmin edememe",
+      "Açıklık",
+      "Eş zamanlılık"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ortak tarih, sınıf üyelerinin uzun süre bir arada bulunmaları sonucu biriken ortak anıları, normları ve deneyim geçmişini ifade eder. Çok boyutluluk görev çeşitliliğini, eş zamanlılık olayların aynı anda gerçekleşmesini, açıklık ise sınıf içi davranışların herkesçe gözlenebilmesini anlatır.",
+    "examHint": "Birikmiş sınıf içi anılar, şakalar ve “geçen yılki olay” göndermeleri ortak tarihtir.",
+    "sourceLabel": "Karma Deneme · Soru 17"
+  },
+  {
+    "id": "deneme-18",
+    "unitId": "6.2",
+    "domainId": "6",
+    "type": "vaka",
+    "topicTag": "Sınıf Yönetimi · Zaman Tuzakları",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Ders sırasında öğretmenin gereksiz ayrıntılara uzun süre yer vermesi, etkinlikler arası geçişlerde akıcılığı sağlayamaması ve tüm sınıfın cevaplayabileceği bir soruyu her öğrenciye tek tek yöneltmesi, ders süresinin verimli kullanılmasını engellemektedir.\nSınıfta zaman yönetimi açısından bu durum aşağıdakilerden hangisiyle adlandırılır?",
+    "options": [
+      "Ayrılan süre",
+      "Etkin katılım süresi",
+      "Zaman tuzakları",
+      "Akademik öğrenme süresi",
+      "Geçiş akıcılığı"
+    ],
+    "correctIndex": 2,
+    "explanation": "Amaçsız sohbet, gereksiz ayrıntıya takılma, düzensiz geçişler ve her öğrenciye aynı soruyu tek tek sorma gibi verimli zamanı eriten hatalar ‘zaman tuzakları’ olarak adlandırılır. Akademik öğrenme süresi ve etkin katılım süresi ise zamanın verimli kullanıldığı dilimleri ifade eder.",
+    "examHint": "Ders içi verimli süreyi çalan öğretmen kaynaklı alışkanlıklar zaman tuzakları kapsamında sorulur.",
+    "sourceLabel": "Karma Deneme · Soru 18"
+  },
+  {
+    "id": "deneme-19",
+    "unitId": "7.2",
+    "domainId": "7",
+    "type": "yorum",
+    "topicTag": "Bronfenbrenner · Ekolojik Sistemler",
+    "examStyle": "Karma Deneme · Kavramsal Yorum",
+    "question": "Bir çocuğun gelişimini açıklarken yalnızca bireysel özelliklere ve içsel süreçlere odaklanan kuramları yetersiz bulan; çocuğun içinde yaşadığı aile, okul, akran grubu, medya ve toplumsal yapıların birbirleriyle etkileşimini bütüncül olarak ele alan yaklaşım aşağıdakilerden hangisidir?",
+    "options": [
+      "Psikanalitik kuram",
+      "Olgunlaşma kuramı",
+      "Davranışçı kuram",
+      "Ekolojik sistemler kuramı",
+      "Bilgiyi işleme kuramı"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bronfenbrenner’in ekolojik sistemler kuramı, gelişimi bireyin merkezde olduğu iç içe geçmiş çevresel sistemlerin (mikro, mezo, ekzo, makro ve kronosistem) karşılıklı etkileşimiyle açıklar. Olgunlaşma ve psikanalitik kuramlar biyolojik/içsel süreçlere daha fazla ağırlık verir.",
+    "examHint": "Aile–okul–medya–kültür–zaman katmanlarının karşılıklı etkileşimi Ekolojik Sistemler Kuramını işaret eder.",
+    "sourceLabel": "Karma Deneme · Soru 19"
+  },
+  {
+    "id": "deneme-20",
+    "unitId": "7.1",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Piaget · Sayı Korunumu",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Okul öncesi öğretmeni, beş yaşındaki Kerem’in önüne eşit aralıklarla dizilmiş iki sıra hâlinde yedişer adet özdeş ahşap blok koyar. Kerem iki sıranın da eşit olduğunu söyler. Öğretmen ardından blok eklemeden veya çıkarmadan üst sıradaki blokların arasını açar. Kerem bu kez “Üst sırada daha çok blok var, çünkü sıra uzadı.” diye yanıt verir.\nPiaget’nin bilişsel gelişim kuramına göre Kerem’in bu tepkisi, aşağıdaki kavramlardan hangisini henüz kazanamadığını gösterir?",
+    "options": [
+      "Nesne sürekliliği",
+      "Hipotetik düşünme",
+      "Tümdengelim",
+      "Soyut işlem",
+      "Sayı korunumu"
+    ],
+    "correctIndex": 4,
+    "explanation": "Aynı nesne kümesine ekleme-çıkarma yapılmadığı hâlde yalnızca mekânsal diziliş/aralık değiştiği için sayının arttığını sanmak, sayı korunumunun henüz kazanılmadığını gösterir. Nesne sürekliliği ise duyusal-motor dönemde nesnenin görüş alanından çıkınca varlığını sürdürdüğünü kavramaktır.",
+    "examHint": "Nesne sayısı değişmeden dizilişin uzatılmasıyla miktarın arttığını sanmak klasik sayı korunumu eksikliğidir.",
+    "sourceLabel": "Karma Deneme · Soru 20"
+  },
+  {
+    "id": "deneme-21",
+    "unitId": "7.2",
+    "domainId": "7",
+    "type": "vaka",
+    "topicTag": "Kohlberg · Ceza ve İtaat",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Teneffüste arkadaşının sırasında sahipsiz duran renkli kalemleri çok beğenen ve almayı düşünen Kerem, yanındaki arkadaşına dönerek “Bunu alırsam nöbetçi öğretmen görür, beni müdüre götürür ve ceza alırım; en iyisi dokunmayayım.” der.\nKohlberg’in ahlak gelişimi kuramına göre Kerem’in bu davranışı, hangi evrenin özelliklerini yansıtmaktadır?",
+    "options": [
+      "Ceza ve itaat eğilimi",
+      "İyi çocuk eğilimi",
+      "Kanun ve düzen eğilimi",
+      "Toplumsal sözleşme eğilimi",
+      "Evrensel ahlak ilkeleri"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gelenek öncesi düzeyin ilk evresi olan ceza ve itaat eğiliminde, davranışın doğru ya da yanlışlığı doğrudan otoriteden görülecek cezadan kaçınma ölçütüyle belirlenir. Kanun ve düzen evresinde ise toplumsal düzenin korunması ve kurala görev bilinciyle uyma esastır.",
+    "examHint": "Kohlberg Evre 1’de temel gerekçe başkalarının hakkı ya da kural değil, yakalanıp ceza almaktan kaçınmaktır.",
+    "sourceLabel": "Karma Deneme · Soru 21"
+  },
+  {
+    "id": "deneme-22",
+    "unitId": "8.1",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Edimsel · Pekiştirme Tarifeleri",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir öğretmen, öğrencilerinin derse aktif katılımını artırmak amacıyla her 5 doğru yanıt veren öğrenciye çalışma kâğıdına eklenmek üzere 2 artı puan vermektedir.\nÖğretmenin uyguladığı bu pekiştirme tarifesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Sabit aralıklı pekiştirme",
+      "Sabit oranlı pekiştirme",
+      "Değişken aralıklı pekiştirme",
+      "Değişken oranlı pekiştirme",
+      "Sürekli pekiştirme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pekiştireç geçen süreye değil sabit bir davranış sayısına (“her 5 doğru yanıt”) bağlı olduğundan sabit oranlı (FR) tarife söz konusudur. Süreye bağlı olsaydı aralıklı, sayı değişseydi değişken oranlı tarife olurdu.",
+    "examHint": "“Sayı sabit = sabit oranlı”; “zaman sabit = sabit aralıklı” ayrımını kökteki birimden (adet vs. dakika) yakalayın.",
+    "sourceLabel": "Karma Deneme · Soru 22"
+  },
+  {
+    "id": "deneme-23",
+    "unitId": "8.2",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Bandura · Öz Düzenleme",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Okuldan eve gelen bir öğrenci, kimsenin uyarısına gerek kalmadan ellerini yıkamakta, yemeğini yemekte, ardından ödevlerini bitirip kalan süresinde kitap okumaktadır. Ailesi bu süreçte öğrenciyi sürekli denetlemek zorunda kalmamaktadır.\nBandura’nın sosyal öğrenme kuramına göre bu öğrencide aşağıdaki kapasitelerden hangisinin geliştiği söylenebilir?",
+    "options": [
+      "Dolaylı ceza kapasitesi",
+      "Tepkisel koşullanma",
+      "Öz düzenleme kapasitesi",
+      "Kendiliğinden geri gelme",
+      "İşleve takılma"
+    ],
+    "correctIndex": 2,
+    "explanation": "Öz düzenleme kapasitesi, bireyin dışsal denetim veya anlık ödül beklemeksizin kendi davranışını gözlemleyip standartlarına göre yönlendirmesi ve yönetmesidir. Dolaylı ceza ise başkasının cezalandırılmasını gözlemleyerek davranıştan kaçınmadır.",
+    "examHint": "“Kimsenin uyarısına/denetimine gerek kalmadan kendini yönetme” ifadesi öz düzenleme kapasitesidir.",
+    "sourceLabel": "Karma Deneme · Soru 23"
+  },
+  {
+    "id": "deneme-24",
+    "unitId": "8.2",
+    "domainId": "8",
+    "type": "vaka",
+    "topicTag": "Gestalt · İşleve Takılma",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Görsel sanatlar etkinliğinde düz bir çizgi çekmek için cetvelini evde unutan bir öğrenci, çantasının yanında duran sert ve düzgün kenarlı kütüphane kartını kullanmak yerine “Bu sadece kitap ödünç almak için, cetvel değil.” diyerek uzun süre cetvel aramaya devam etmektedir.\nÖğrencinin bu tutumu, problem çözme ve yaratıcı düşünme önündeki engellerden hangisine örnektir?",
+    "options": [
+      "Bilişsel harita oluşturma",
+      "Olumlu aktarma",
+      "Sönme",
+      "İşleve takılma",
+      "Örtük öğrenme"
+    ],
+    "correctIndex": 3,
+    "explanation": "İşleve takılma, bir nesneyi yalnızca alışılmış ve tanımlı işlevi içinde düşünerek alternatif bir çözüm aracı olarak kullanamama durumudur. Olumlu aktarma eski öğrenmenin yeni görevi kolaylaştırmasıdır; burada ise tam tersine zihinsel esneklik eksikliği vardır.",
+    "examHint": "“Bu sadece X işi için kullanılır, Y için olmaz” cümlesi işlevsel sabitliğin (işleve takılmanın) klasik işaretidir.",
+    "sourceLabel": "Karma Deneme · Soru 24"
+  },
+  {
+    "id": "deneme-25",
+    "unitId": "9.1",
+    "domainId": "9",
+    "type": "vaka",
+    "topicTag": "PDR · Eğitsel Rehberlik",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir okulun rehberlik servisi tarafından 400 öğrenciye uygulanan problem tarama anketinde; öğrencilerin büyük çoğunluğunun “verimli ders çalışma yollarını bilmiyorum”, “zamanı iyi kullanamıyorum” ve “sınav kaygısını yönetemiyorum” maddelerini işaretlediği, aile ve arkadaş ilişkilerine yönelik maddelerin ise düşük sıklıkta kaldığı görülmüştür.\nBu sonuçlara göre okul rehberlik servisinin öncelik vermesi gereken rehberlik alanı aşağıdakilerden hangisidir?",
+    "options": [
+      "Mesleki rehberlik",
+      "Kişisel-sosyal rehberlik",
+      "Krize müdahale",
+      "İzleme hizmeti",
+      "Eğitsel rehberlik"
+    ],
+    "correctIndex": 4,
+    "explanation": "Verimli ders çalışma alışkanlıkları, zaman planlaması ve sınav kaygısıyla baş etme doğrudan öğrenme ve akademik başarı süreçlerine yönelik eğitsel rehberlik alanı kapsamındadır. Aile/arkadaş ilişkileri kişisel-sosyal, meslek seçimi ise mesleki rehberliktir.",
+    "examHint": "Anket/tablo sorularında “çalışma yöntemi + zaman + sınav kaygısı” yoğunluğu eğitsel rehberliği önceliklendirir.",
+    "sourceLabel": "Karma Deneme · Soru 25"
+  },
+  {
+    "id": "deneme-26",
+    "unitId": "9.1",
+    "domainId": "9",
+    "type": "vaka",
+    "topicTag": "PDR · Müşavirlik Hizmeti",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Sınıfta derslerinde yeterince başarılı olamayan bir öğrencinin ailesi, durumu öğretmenin ilgisizliğine bağlamakta; öğretmen ise öğrencide dikkat dağınıklığı bulunduğunu ileri sürmektedir. Okul psikolojik danışmanı, aile ile öğretmen arasında ortak bir anlayış ve iş birliği oluşturmak amacıyla her iki tarafla görüşmeler yürütmektedir.\nOkul psikolojik danışmanının yürüttüğü bu çalışma aşağıdaki rehberlik hizmetlerinden hangisinin kapsamındadır?",
+    "options": [
+      "Müşavirlik (konsültasyon)",
+      "Oryantasyon",
+      "Bilgi toplama ve yayma",
+      "Yöneltme ve yerleştirme",
+      "Bireyi tanıma"
+    ],
+    "correctIndex": 0,
+    "explanation": "Müşavirlik (konsültasyon), doğrudan öğrenciyle değil; öğrenci yararına öğretmen, veli ve yöneticiler arasında ortak anlayış, bilgi paylaşımı ve iş birliği kurmak amacıyla yürütülen dolaylı PDR hizmetidir. Oryantasyon ise okula ve çevreye yeni gelen öğrencilerin uyumunu sağlar.",
+    "examHint": "Danışmanın öğrenci dışında anne-baba, öğretmen veya idareciye destek vermesi dolaylı bir müşavirlik hizmetidir.",
+    "sourceLabel": "Karma Deneme · Soru 26"
+  },
+  {
+    "id": "deneme-27",
+    "unitId": "9.2",
+    "domainId": "9",
+    "type": "vaka",
+    "topicTag": "İletişim · Empatik Tepki",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "“Matematik dersine çok çalışıyorum ama bir türlü istediğim notu alamıyorum, artık başaramayacağım diye çok korkuyorum.” diyen bir öğrenciye öğretmeninin aşağıdakilerden hangisini söylemesi empatik bir tepki olur?",
+    "options": [
+      "“Daha düzenli çalışırsan kesinlikle başaracağından eminim.”",
+      "“Çaba göstermene rağmen istediğin sonucu alamadığın için kaygılanıyorsun.”",
+      "“Bunda korkulacak ne var, herkes zaman zaman düşük not alabilir.”",
+      "“Sence neden yeterince çalışamadığını düşündün mü?”",
+      "“Bu konuyu ailenle konuşup özel ders almayı denemelisin.”"
+    ],
+    "correctIndex": 1,
+    "explanation": "Empatik tepki; öğüt vermeden, küçümsemeden, yargılamadan ve sorgulamadan öğrencinin duygu ve düşüncesini doğru biçimde yansıtmaktır. Diğer seçenekler sırasıyla güvence verme, küçümseme, sorgulama ve çözüm önerme (Gordon’un iletişim engelleri) örnekleridir.",
+    "examHint": "Empatik cümle çoğunlukla “... olduğu için ... hissediyorsun/kaygılanıyorsun” şeklinde duygu + neden yansıtır.",
+    "sourceLabel": "Karma Deneme · Soru 27"
+  },
+  {
+    "id": "deneme-28",
+    "unitId": "10.2",
+    "domainId": "10",
+    "type": "islem",
+    "topicTag": "Ölçme · Madde İstatistikleri",
+    "examStyle": "Karma Deneme · Hesaplama",
+    "question": "Bir öğretmen, hazırladığı 5 seçenekli çoktan seçmeli bir maddenin analizini yaptığında, maddeyi üst gruptaki 30 öğrenciden 18’inin, alt gruptaki 30 öğrenciden ise 6’sının doğru yanıtladığını hesaplamıştır.\nBuna göre bu maddenin güçlük indeksi ($p_j$) ve ayırıcılık gücü indeksi ($r_{jx}$) aşağıdakilerden hangisinde doğru verilmiştir?",
+    "options": [
+      "$p_j = 0{,}50$, $r_{jx} = 0{,}30$",
+      "$p_j = 0{,}60$, $r_{jx} = 0{,}20$",
+      "$p_j = 0{,}40$, $r_{jx} = 0{,}40$",
+      "$p_j = 0{,}40$, $r_{jx} = 0{,}60$",
+      "$p_j = 0{,}80$, $r_{jx} = 0{,}40$"
+    ],
+    "correctIndex": 2,
+    "explanation": "Madde güçlüğü $p_j = (18 + 6) / (30 + 30) = 24 / 60 = 0{,}40$ (orta-zor) ve madde ayırıcılık gücü $r_{jx} = (18 - 6) / 30 = 12 / 30 = 0{,}40$ (çok iyi ayırt edici) olarak bulunur. En sık yapılan hata paydaya $r_{jx}$ hesabında $60$ ($2n$) yazarak $0{,}20$ bulmaktır.",
+    "examHint": "$p_j$’de payda üst+alt toplam ($2n$), $r_{jx}$’de ise tek grubun öğrenci sayısıdır ($n$).",
+    "sourceLabel": "Karma Deneme · Soru 28"
+  },
+  {
+    "id": "deneme-29",
+    "unitId": "10.1",
+    "domainId": "10",
+    "type": "vaka",
+    "topicTag": "Ölçme · Puanlama Nesnelliği",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "İl genelinde düzenlenen bir tarih kompozisyon yarışmasında, değerlendirme sürecinde öğrenci adları gizlenerek kâğıtlara yalnızca kod numarası verilmiş; her kâğıt iki farklı alan öğretmeni tarafından ayrıntılı bir analitik rubrik kullanılarak bağımsız biçimde puanlanmıştır.\nBu uygulamalar, ölçme sonuçlarının öncelikle hangi niteliğini iyileştirmeye yöneliktir?",
+    "options": [
+      "Kullanışlılık",
+      "Kapsam geçerliği",
+      "Yordama geçerliği",
+      "Objektiflik (puanlama nesnelliği)",
+      "Görünüş geçerliği"
+    ],
+    "correctIndex": 3,
+    "explanation": "Öğrenci kimliğinin gizlenmesi, birden fazla bağımsız puanlayıcının görev alması ve analitik rubrik kullanılması, puanlayıcıdan kaynaklanan öznel hataları azaltarak puanlama objektifliğini (nesnelliğini) artırır. Kullanışlılık ise süreçteki zaman, maliyet ve uygulama kolaylığıyla ilgilidir.",
+    "examHint": "İsim gizleme, kodlama, çoklu puanlayıcı ve rubrik birlikte verildiğinde hedef objektifliktir.",
+    "sourceLabel": "Karma Deneme · Soru 29"
+  },
+  {
+    "id": "deneme-30",
+    "unitId": "10.1",
+    "domainId": "10",
+    "type": "vaka",
+    "topicTag": "Ölçme · Madde Yanlılığı",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir matematik testindeki bir problem incelendiğinde, sorunun günlük hayatta yalnızca belirli bir ilgi grubunun aşina olduğu teknik bir bağlamda kurgulandığı ve bu nedenle aynı matematik becerisine sahip farklı gruplar arasında doğru yanıtlanma oranının haksız biçimde farklılaştığı tespit edilmiştir.\nYapılan bu inceleme, maddenin aşağıdaki özelliklerinden hangisi hakkında bilgi vermektedir?",
+    "options": [
+      "Kullanışlılık",
+      "İç tutarlık",
+      "Test-tekrar test güvenirliği",
+      "Ortalama güçlük",
+      "Yansızlık (madde yanlılığı)"
+    ],
+    "correctIndex": 4,
+    "explanation": "Ölçülen temel beceriyle ilgisiz bir bağlam nedeniyle aynı yetenek düzeyindeki grupların bir maddeyi farklı oranlarda doğru yanıtlaması madde yanlılığı (yansızlık ihlali / DIF) sorunudur. Test-tekrar test güvenirliği ise aynı testin farklı zamanlarda verdiği puan kararlılığını ölçer.",
+    "examHint": "“Aynı beceri düzeyindeki iki grubun ilgisiz bağlam nedeniyle farklı başarı göstermesi” madde yanlılığıdır.",
+    "sourceLabel": "Karma Deneme · Soru 30"
+  },
+  {
+    "id": "deneme-31",
+    "unitId": "11.2",
+    "domainId": "11",
+    "type": "vaka",
+    "topicTag": "İçerik · Modüler Yaklaşım",
+    "examStyle": "Karma Deneme · Vaka Analizi",
+    "question": "Bir uzaktan eğitim programında ders içeriği birbirinden bağımsız anlamlı bölümler hâlinde paketlenmiş ve öğrenenlerin kendi hazırbulunuşluk düzeylerine uygun olan bölümden başlayarak ilerleyebilmelerine olanak tanınmıştır.\nBu programda kullanılan içerik düzenleme yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Modüler yaklaşım",
+      "Doğrusal yaklaşım",
+      "Piramitsel yaklaşım",
+      "Çekirdek yaklaşım",
+      "Konu ağı yaklaşımı"
+    ],
+    "correctIndex": 0,
+    "explanation": "Modüler yaklaşımda konular ön koşul zincirine sıkı sıkıya bağlı olmayan, kendi içinde anlamlı ve bağımsız öbekler (modüller) hâlinde sunulur; öğrenen ihtiyacına göre sırayı seçebilir. Doğrusal yaklaşım katı ardışıklık isterken, piramitsel yaklaşım geniş tabandan uzmanlaşmaya daralır.",
+    "examHint": "“Birbirinden bağımsız anlamlı üniteler/paketler ve esnek sıralama” ifadesi modüler yaklaşımdır.",
+    "sourceLabel": "Karma Deneme · Soru 31"
+  },
+  {
+    "id": "deneme-32",
+    "unitId": "11.2",
+    "domainId": "11",
+    "type": "yorum",
+    "topicTag": "Program Değ. · Tyler Modeli",
+    "examStyle": "Karma Deneme · Model Seçimi",
+    "question": "Bir öğretim programının uygulama sonunda belirlenen amaç ve hedeflere ne düzeyde ulaştığını saptamak amacıyla, doğrudan hedefler ile öğrenci çıktılarının karşılaştırılmasına odaklanan bir değerlendirme çalışması yürütülmektedir.\nBu amaçla kullanılması en uygun olan program değerlendirme modeli aşağıdakilerden hangisidir?",
+    "options": [
+      "Eisner – Eğitsel eleştiri modeli",
+      "Tyler – Hedefe dayalı değerlendirme modeli",
+      "Stufflebeam – CIPP modeli",
+      "Stake – İhtiyaca cevap verici model",
+      "Provus – Farklar yaklaşımı modeli"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tyler’ın hedefe dayalı değerlendirme modeli, belirlenen hedeflerin davranış/çıktı düzeyinde ne ölçüde gerçekleştiğini sınamaya odaklanır. Stufflebeam’in CIPP modeli bağlam-girdi-süreç-ürün kararlarına, Eisner’in modeli ise nitel eleştirel yargıya dayanır.",
+    "examHint": "Yalnızca “önceden konan hedef vs. ulaşılan çıktı” karşılaştırması sorulduğunda yanıt Tyler’dır.",
+    "sourceLabel": "Karma Deneme · Soru 32"
+  },
+  {
+    "id": "deneme-33",
+    "unitId": "11.1",
+    "domainId": "11",
+    "type": "vaka",
+    "topicTag": "Yenilenmiş Bloom · Değerlendirme",
+    "examStyle": "Karma Deneme · Taksonomi Analizi",
+    "question": "Yenilenmiş Bloom taksonomisine göre yazılmış olan “Öğrenciler, verilen bir testin belirtke tablosuna uygun olup olmadığına ölçütler doğrultusunda karar verir.” kazanımı hangi bilişsel süreç düzeyinde yer almaktadır?",
+    "options": [
+      "Hatırlama",
+      "Anlama",
+      "Uygulama",
+      "Analiz etme",
+      "Değerlendirme"
+    ],
+    "correctIndex": 4,
+    "explanation": "Bir ürünün ya da testin belirli ölçütlere (belirtke tablosu) uygunluğunu yargılayıp karar vermek, Yenilenmiş Bloom taksonomisinin ‘değerlendirme’ basamağıdır. Analiz etme ögelere ayırıp ilişkileri saptama, uygulama ise öğrenilen kuralı yeni durumda kullanma düzeyidir.",
+    "examHint": "“Ölçütlere göre yargıya/karara varma” fiili doğrudan Değerlendirme basamağını gösterir.",
+    "sourceLabel": "Karma Deneme · Soru 33"
+  }
+]

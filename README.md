@@ -12,7 +12,7 @@ Hacettepe Üniversitesi Beytepe Yerleşkesi’ndeki **İnsanın Yükselişi** he
 
 - **11 ana alan, 24 ünite, 125 müfredat konusu:** Eğitimin temel kavramları ve TMES, eğitimin temelleri, Türkiye Yüzyılı Maarif Modeli (TYMM), eğitim yönetimi/öğretmenlik ve eğitim teknolojileri (Mayer’in 12 ilkesi dahil), ÖYT, sınıf yönetimi, gelişim ve öğrenme psikolojisi, rehberlik–iletişim–özel eğitim, ölçme-değerlendirme ve program okuryazarlığı.
 - **41 özel SVG görsel:** Açık, sepya ve koyu temalara uyumlu, bağlam içi yerleştirilmiş sade diyagram ve infografikler.
-- **120 özgün sınav sorusu:** Her ünitenin sonunda ve Çalışma Alanı’nda 5 şıklı (`A–E`), çözümlü, çeldirici analizli KPSS / MEB-AGS tarzı vaka soruları.
+- **153 özgün sınav sorusu:** Her ünitenin sonunda 5’er soru (`120` soru) ve Çalışma Alanı’nda 11 alanın tamamını tarayan **`33` soruluk Karma AGS/KPSS Denemesi** — tümü 5 şıklı (`A–E`), çözümlü ve çeldirici analizli.
 - **Çapraz Başvuru Dizini (`178` kayıt):** `127` kuramcı (`47` doğrulanmış Wikimedia Commons portresi + sade baş harf simgeleri), `33` model/kuram/çerçeve ve `18` yasa/belge.
 - **Etkileşimli araçlar:** Ana Matris ve `6` disiplinlerarası köprü, `24` düğümlü bilgi ağı, `288` kavramlık TR/EN sözlük, bilgi kartları, `126` karşılaştırma tablosu, `83` KaTeX formülü, `Ctrl+K` hızlı arama, kişisel notlar ve yerel ilerleme yedekleme.
 

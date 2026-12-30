@@ -8,12 +8,13 @@ Hacettepe Üniversitesi Beytepe Yerleşkesi’ndeki **İnsanın Yükselişi** he
 
 - **GitHub Pages:** https://teslareisinfedaisi.github.io/unius-libri-egitim-bilimleri/
 
-## İçerik ve Özellikler
+## İçerik ve Özellikler (v2.0)
 
-- **8 ana alan, 22 ünite:** Eğitim felsefesi, sosyolojisi, ekonomisi ve tarihinden gelişim ve öğrenme psikolojisine, program geliştirmeden ölçme-değerlendirmeye, PDR ve özel eğitimden yönetim, mevzuat, eğitim teknolojileri ve araştırma yöntemlerine.
-- **32 özel ünite görseli:** Açık, sepya ve koyu temalara uyumlu sade SVG/React diyagram ve infografikler.
-- **110 özgün sınav sorusu:** Her ünitenin sonunda ve Çalışma Alanı’nda 5 şıklı (`A–E`), çözümlü, çeldirici analizli KPSS / MEB-AGS tarzı vaka soruları.
-- **Etkileşimli araçlar:** Ana Matris ve 5 disiplinlerarası köprü, bilgi ağı, TR/EN kavram sözlüğü, kuramcı dizini, bilgi kartları, KaTeX formül desteği, `Ctrl+K` hızlı arama, kişisel notlar ve yerel ilerleme yedekleme.
+- **11 ana alan, 24 ünite, 125 müfredat konusu:** Eğitimin temel kavramları ve TMES, eğitimin temelleri, Türkiye Yüzyılı Maarif Modeli (TYMM), eğitim yönetimi/öğretmenlik ve eğitim teknolojileri (Mayer’in 12 ilkesi dahil), ÖYT, sınıf yönetimi, gelişim ve öğrenme psikolojisi, rehberlik–iletişim–özel eğitim, ölçme-değerlendirme ve program okuryazarlığı.
+- **41 özel SVG görsel:** Açık, sepya ve koyu temalara uyumlu, bağlam içi yerleştirilmiş sade diyagram ve infografikler.
+- **120 özgün sınav sorusu:** Her ünitenin sonunda ve Çalışma Alanı’nda 5 şıklı (`A–E`), çözümlü, çeldirici analizli KPSS / MEB-AGS tarzı vaka soruları.
+- **Çapraz Başvuru Dizini (`178` kayıt):** `127` kuramcı (`47` doğrulanmış Wikimedia Commons portresi + sade baş harf simgeleri), `33` model/kuram/çerçeve ve `18` yasa/belge.
+- **Etkileşimli araçlar:** Ana Matris ve `6` disiplinlerarası köprü, `24` düğümlü bilgi ağı, `288` kavramlık TR/EN sözlük, bilgi kartları, `126` karşılaştırma tablosu, `83` KaTeX formülü, `Ctrl+K` hızlı arama, kişisel notlar ve yerel ilerleme yedekleme.
 
 ## Teknoloji Yığını
 
@@ -38,4 +39,4 @@ npm run preview
 
 ## Telif ve Kaynak Notu
 
-Ünite sonu ve Çalışma Alanı’ndaki sınav soruları telif haklarına saygı gereği ÖSYM metinlerinden kopyalanmamış, sınav mantığına uygun olarak özgün biçimde hazırlanmıştır. Bu site bir son durak değil, birincil kitap ve makalelere açılan bir başlangıç noktasıdır.
+Ünite sonu ve Çalışma Alanı’ndaki sınav soruları telif haklarına saygı gereği ÖSYM metinlerinden kopyalanmamış, sınav mantığına uygun olarak özgün biçimde hazırlanmıştır. Kuramcı portreleri Wikimedia Commons açık kaynak arşivlerinden derlenmiştir. Bu site bir son durak değil, birincil kitap ve makalelere açılan bir başlangıç noktasıdır.

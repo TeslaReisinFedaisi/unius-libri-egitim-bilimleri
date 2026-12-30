@@ -879,7 +879,7 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
 
   return (
     <div className="max-w-[1480px] mx-auto flex min-h-[calc(100vh-4rem)]">
-      {/* ========== LEFT SIDEBAR: 8 Domains / 22 Units ========== */}
+      {/* ========== LEFT SIDEBAR: Domains / Units ========== */}
       {showLeftPanel && (
         <aside
           className="hidden lg:block w-[280px] xl:w-[295px] shrink-0 border-r sticky top-16 h-[calc(100vh-4rem)] overflow-y-auto p-4 no-print"
@@ -887,10 +887,10 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
         >
           <div className="flex items-center justify-between mb-3 px-1">
             <span className="text-[11px] font-bold uppercase tracking-[0.14em]" style={{ color: 'var(--muted)' }}>
-              İçindekiler · 22 Ünite
+              İçindekiler · {manifest.totals.units} Ünite
             </span>
             <span className="text-[11px] font-mono-code font-semibold" style={{ color: 'var(--accent)' }}>
-              {completedUnits.length}/22
+              {completedUnits.length}/{manifest.totals.units}
             </span>
           </div>
 

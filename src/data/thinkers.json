@@ -1,1983 +1,1106 @@
 [
   {
-    "id": "th-1-s-cbk",
-    "name": "1 s. CBK",
-    "displayLabel": "1 s. CBK (2018)",
-    "category": "yasa",
-    "primaryUnitIds": [
-      "7.3"
-    ],
-    "mentionedUnitIds": [
-      "7.3"
-    ],
-    "contextNotes": [
-      "2018"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-14-ogretim-ilkesi",
-    "name": "14 Öğretim İlkesi",
-    "displayLabel": "14 Öğretim İlkesi",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.1"
-    ],
-    "mentionedUnitIds": [
-      "4.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-1739-s-kanun",
-    "name": "1739 s. Kanun",
-    "displayLabel": "1739 s. Kanun (3 Genel Amaç: YKM, 14 Temel İlke)",
-    "category": "yasa",
-    "primaryUnitIds": [
-      "7.3"
-    ],
-    "mentionedUnitIds": [
-      "7.3"
-    ],
-    "contextNotes": [
-      "3 Genel Amaç: YKM, 14 Temel İlke"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-1924-tevhid-i-tedrisat",
-    "name": "1924 Tevhid-i Tedrisat",
-    "displayLabel": "1924 Tevhid-i Tedrisat",
-    "category": "yasa",
-    "primaryUnitIds": [
-      "1.3"
-    ],
-    "mentionedUnitIds": [
-      "1.3",
-      "7.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-1928-harf-inkilabi",
-    "name": "1928 Harf İnkılabı",
-    "displayLabel": "1928 Harf İnkılabı",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.3"
-    ],
-    "mentionedUnitIds": [
-      "1.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-1939-2014-suralari",
-    "name": "1939–2014 Şûraları",
-    "displayLabel": "1939–2014 Şûraları",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.3"
-    ],
-    "mentionedUnitIds": [
-      "1.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-1982-anayasasi",
-    "name": "1982 Anayasası",
-    "displayLabel": "1982 Anayasası (md. 24, 42)",
-    "category": "yasa",
-    "primaryUnitIds": [
-      "7.3"
-    ],
-    "mentionedUnitIds": [
-      "1.3",
-      "7.3"
-    ],
-    "contextNotes": [
-      "md. 24, 42"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-6-sapka",
-    "name": "6 şapka",
-    "displayLabel": "6 şapka",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2",
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-7528-s-kanun",
-    "name": "7528 s. Kanun",
-    "displayLabel": "7528 s. Kanun",
-    "category": "yasa",
-    "primaryUnitIds": [
-      "7.3"
-    ],
-    "mentionedUnitIds": [
-      "7.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-addie",
-    "name": "ADDIE",
-    "displayLabel": "ADDIE",
+    "id": "skinner",
+    "name": "B. F. Skinner",
+    "displayLabel": "B. F. Skinner",
     "category": "kuramci",
     "primaryUnitIds": [
-      "4.3"
-    ],
-    "mentionedUnitIds": [
-      "3.1",
-      "4.3",
+      "5.1",
+      "6.2",
+      "7.1",
       "8.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 3
-  },
-  {
-    "id": "th-akvaryum",
-    "name": "akvaryum",
-    "displayLabel": "akvaryum",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-assure",
-    "name": "ASSURE",
-    "displayLabel": "ASSURE (Heinich vd.)",
-    "category": "model",
-    "primaryUnitIds": [
-      "8.1"
-    ],
-    "mentionedUnitIds": [
-      "4.3",
-      "8.1"
-    ],
-    "contextNotes": [
-      "Heinich vd."
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-atkinson-shiffrin",
-    "name": "Atkinson–Shiffrin",
-    "displayLabel": "Atkinson–Shiffrin",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ausubel",
-    "name": "Ausubel",
-    "displayLabel": "Ausubel (Sunuş)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "4.1"
-    ],
-    "mentionedUnitIds": [
-      "4.1"
-    ],
-    "contextNotes": [
-      "Sunuş"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-baddeley-hitch",
-    "name": "Baddeley–Hitch",
-    "displayLabel": "Baddeley–Hitch",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-bandura",
-    "name": "Bandura",
-    "displayLabel": "Bandura (Sosyal Bilişsel)",
-    "category": "model",
-    "primaryUnitIds": [
-      "2.2"
-    ],
-    "mentionedUnitIds": [
-      "2.2",
-      "3.2",
-      "6.2"
-    ],
-    "contextNotes": [
-      "Sosyal Bilişsel"
-    ],
-    "unitCount": 3
-  },
-  {
-    "id": "th-beck-ellis",
-    "name": "Beck/Ellis",
-    "displayLabel": "Beck/Ellis (CBT/REBT)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "6.2"
-    ],
-    "mentionedUnitIds": [
-      "6.2"
-    ],
-    "contextNotes": [
-      "CBT/REBT"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-beyin-firtinasi",
-    "name": "beyin fırtınası",
-    "displayLabel": "beyin fırtınası",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2",
-      "4.1",
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 3
-  },
-  {
-    "id": "th-bruner",
-    "name": "Bruner",
-    "displayLabel": "Bruner (Buluş)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "4.1"
-    ],
-    "mentionedUnitIds": [
-      "2.1",
-      "4.1",
-      "4.2"
-    ],
-    "contextNotes": [
-      "Buluş"
-    ],
-    "unitCount": 3
-  },
-  {
-    "id": "th-catismaci-marksist",
-    "name": "Çatışmacı/Marksist",
-    "displayLabel": "Çatışmacı/Marksist (Althusser, Bourdieu, Bowles & Gintis)",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.2"
-    ],
-    "mentionedUnitIds": [
-      "1.2"
-    ],
-    "contextNotes": [
-      "Althusser, Bourdieu, Bowles & Gintis"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-celik",
-    "name": "Çelik",
-    "displayLabel": "Çelik (2009)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.2"
-    ],
-    "mentionedUnitIds": [
-      "7.2"
-    ],
-    "contextNotes": [
-      "2009"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-chomsky",
-    "name": "Chomsky",
-    "displayLabel": "Chomsky (LAD, Evrensel Dilbilgisi)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.1"
-    ],
-    "mentionedUnitIds": [
-      "2.1"
-    ],
-    "contextNotes": [
-      "LAD, Evrensel Dilbilgisi"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-coi",
-    "name": "CoI",
-    "displayLabel": "CoI (Garrison, Anderson & Archer)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "8.2"
-    ],
-    "mentionedUnitIds": [
-      "8.2"
-    ],
-    "contextNotes": [
-      "Garrison, Anderson & Archer"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-creswell",
-    "name": "Creswell",
-    "displayLabel": "Creswell (4 Dünya Görüşü, Nicel, Nitel, Karma Yöntemler)",
-    "category": "model",
-    "primaryUnitIds": [
-      "8.3"
     ],
     "mentionedUnitIds": [
       "5.1",
-      "8.1",
-      "8.2",
-      "8.3"
-    ],
-    "contextNotes": [
-      "4 Dünya Görüşü, Nicel, Nitel, Karma Yöntemler"
-    ],
-    "unitCount": 4
-  },
-  {
-    "id": "th-ctml",
-    "name": "CTML",
-    "displayLabel": "CTML (Mayer)",
-    "category": "model",
-    "primaryUnitIds": [
-      "8.1"
-    ],
-    "mentionedUnitIds": [
-      "8.1"
-    ],
-    "contextNotes": [
-      "Mayer"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-daimicilik",
-    "name": "Daimicilik",
-    "displayLabel": "Daimicilik",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.1"
-    ],
-    "mentionedUnitIds": [
-      "1.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-dale-yasanti-konisi",
-    "name": "Dale Yaşantı Konisi",
-    "displayLabel": "Dale Yaşantı Konisi",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "4.1"
-    ],
-    "mentionedUnitIds": [
-      "4.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-davies",
-    "name": "Davies",
-    "displayLabel": "Davies",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1",
-      "3.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-deal-peterson",
-    "name": "Deal & Peterson",
-    "displayLabel": "Deal & Peterson",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.2"
-    ],
-    "mentionedUnitIds": [
-      "7.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-deci-ryan",
-    "name": "Deci & Ryan",
-    "displayLabel": "Deci & Ryan (SDT)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3"
-    ],
-    "contextNotes": [
-      "SDT"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-dehb",
-    "name": "DEHB",
-    "displayLabel": "DEHB (eş tanılar)",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.3"
-    ],
-    "mentionedUnitIds": [
-      "6.3"
-    ],
-    "contextNotes": [
-      "eş tanılar"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-delphi",
-    "name": "Delphi",
-    "displayLabel": "Delphi",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-demokratik-katilim",
-    "name": "Demokratik Katılım",
-    "displayLabel": "Demokratik Katılım",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "1.2"
-    ],
-    "mentionedUnitIds": [
-      "1.2",
-      "1.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-dewey",
-    "name": "Dewey",
-    "displayLabel": "Dewey (Araştırma–İnceleme)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "4.1"
-    ],
-    "mentionedUnitIds": [
-      "1.1",
-      "1.3",
-      "4.1",
-      "4.2"
-    ],
-    "contextNotes": [
-      "Araştırma–İnceleme"
-    ],
-    "unitCount": 4
-  },
-  {
-    "id": "th-dick-carey",
-    "name": "Dick & Carey",
-    "displayLabel": "Dick & Carey (10 basamak)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "4.3"
-    ],
-    "mentionedUnitIds": [
-      "4.3",
-      "5.1"
-    ],
-    "contextNotes": [
-      "10 basamak"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-dogrudan-dolayli-pdr-hizmetleri",
-    "name": "Doğrudan/Dolaylı PDR hizmetleri",
-    "displayLabel": "Doğrudan/Dolaylı PDR hizmetleri",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.1"
-    ],
-    "mentionedUnitIds": [
-      "6.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-dweck-elliot",
-    "name": "Dweck/Elliot",
-    "displayLabel": "Dweck/Elliot (2×2)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3"
-    ],
-    "contextNotes": [
-      "2×2"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-eccles-wigfield",
-    "name": "Eccles & Wigfield",
-    "displayLabel": "Eccles & Wigfield",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-edtaks",
-    "name": "EDTAKS",
-    "displayLabel": "EDTAKS (Semerci)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2"
-    ],
-    "contextNotes": [
-      "Semerci"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-erikson",
-    "name": "Erikson",
-    "displayLabel": "Erikson (8 kriz)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.1"
-    ],
-    "mentionedUnitIds": [
-      "2.1",
-      "2.2",
-      "6.1",
-      "6.2"
-    ],
-    "contextNotes": [
-      "8 kriz"
-    ],
-    "unitCount": 4
-  },
-  {
-    "id": "th-esasicilik",
-    "name": "Esasicilik",
-    "displayLabel": "Esasicilik (Bagley)",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.1"
-    ],
-    "mentionedUnitIds": [
-      "1.1",
-      "1.2",
-      "8.3"
-    ],
-    "contextNotes": [
-      "Bagley"
-    ],
-    "unitCount": 3
-  },
-  {
-    "id": "th-esit-aralikli",
-    "name": "Eşit Aralıklı",
-    "displayLabel": "Eşit Aralıklı",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "5.1",
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-eva-la",
-    "name": "EVA-LA",
-    "displayLabel": "EVA-LA",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "8.2"
-    ],
-    "mentionedUnitIds": [
-      "8.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-fayol",
-    "name": "Fayol",
-    "displayLabel": "Fayol (14 ilke, PODCC)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.1"
-    ],
-    "mentionedUnitIds": [
-      "7.1"
-    ],
-    "contextNotes": [
-      "14 ilke, PODCC"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-freud",
-    "name": "Freud",
-    "displayLabel": "Freud (Psikanalitik)",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.2"
-    ],
-    "mentionedUnitIds": [
-      "2.1",
-      "6.2"
-    ],
-    "contextNotes": [
-      "Psikanalitik"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-gagn-nin-9-ogretim-durumu",
-    "name": "Gagné'nin 9 Öğretim Durumu",
-    "displayLabel": "Gagné'nin 9 Öğretim Durumu",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.3"
-    ],
-    "mentionedUnitIds": [
-      "4.3",
-      "8.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-gallahue",
-    "name": "Gallahue",
-    "displayLabel": "Gallahue (4 motor evre)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.1"
-    ],
-    "mentionedUnitIds": [
-      "2.1"
-    ],
-    "contextNotes": [
-      "4 motor evre"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-geleneksel-tepkisel-onlemsel-gelisimsel-butunsel-modeller",
-    "name": "Geleneksel/Tepkisel/Önlemsel/Gelişimsel/Bütünsel Modeller",
-    "displayLabel": "Geleneksel/Tepkisel/Önlemsel/Gelişimsel/Bütünsel Modeller (Başar)",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.1"
-    ],
-    "mentionedUnitIds": [
-      "6.1"
-    ],
-    "contextNotes": [
-      "Başar"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-gorunus-gecerligi",
-    "name": "Görünüş geçerliği",
-    "displayLabel": "Görünüş geçerliği",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "5.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-gosterip-yaptirma",
-    "name": "Gösterip yaptırma",
-    "displayLabel": "Gösterip yaptırma",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "2.2",
-      "4.1",
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 3
-  },
-  {
-    "id": "th-gulick-urwick",
-    "name": "Gulick & Urwick",
-    "displayLabel": "Gulick & Urwick (POSDCORB)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.1"
-    ],
-    "mentionedUnitIds": [
-      "7.1"
-    ],
-    "contextNotes": [
-      "POSDCORB"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-halpin",
-    "name": "Halpin",
-    "displayLabel": "Halpin",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.2"
-    ],
-    "mentionedUnitIds": [
-      "7.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-hoy-miskel",
-    "name": "Hoy & Miskel",
-    "displayLabel": "Hoy & Miskel (4 iklim)",
-    "category": "model",
-    "primaryUnitIds": [
-      "7.2"
-    ],
-    "mentionedUnitIds": [
-      "7.2"
-    ],
-    "contextNotes": [
-      "4 iklim"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-hunkins",
-    "name": "Hunkins",
-    "displayLabel": "Hunkins",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-iki-yari",
-    "name": "İki yarı",
-    "displayLabel": "İki yarı",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "5.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ikili-ilgi-kurami",
-    "name": "İkili İlgi Kuramı",
-    "displayLabel": "İkili İlgi Kuramı (Blake & Mouton, Thomas, Rahim, Gümüşeli)",
-    "category": "model",
-    "primaryUnitIds": [
-      "7.2"
-    ],
-    "mentionedUnitIds": [
-      "7.2"
-    ],
-    "contextNotes": [
-      "Blake & Mouton, Thomas, Rahim, Gümüşeli"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ilerlemecilik",
-    "name": "İlerlemecilik",
-    "displayLabel": "İlerlemecilik (Dewey)",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.1"
-    ],
-    "mentionedUnitIds": [
-      "1.1",
-      "1.2",
-      "1.3",
-      "4.1",
-      "8.3"
-    ],
-    "contextNotes": [
-      "Dewey"
-    ],
-    "unitCount": 5
-  },
-  {
-    "id": "th-insan-sermayesi",
-    "name": "İnsan Sermayesi",
-    "displayLabel": "İnsan Sermayesi (Schultz, Becker)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "1.2"
-    ],
-    "mentionedUnitIds": [
-      "1.2"
-    ],
-    "contextNotes": [
-      "Schultz, Becker"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-istasyon",
-    "name": "istasyon",
-    "displayLabel": "istasyon",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "4.1",
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-kapsam",
-    "name": "Kapsam",
-    "displayLabel": "Kapsam",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "1.1",
-      "1.2",
-      "1.3",
-      "2.1",
-      "2.2",
-      "2.3",
-      "3.1",
-      "3.2",
-      "4.1",
-      "4.2",
-      "4.3",
-      "5.1",
-      "5.2",
       "6.1",
       "6.2",
-      "6.3",
       "7.1",
       "7.2",
       "8.1",
-      "8.2",
-      "8.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 21
-  },
-  {
-    "id": "th-kapsayici-egitim",
-    "name": "Kapsayıcı Eğitim",
-    "displayLabel": "Kapsayıcı Eğitim (Erişim, Katılım, Destek)",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.3"
-    ],
-    "mentionedUnitIds": [
-      "1.2",
-      "6.1",
-      "6.2",
-      "6.3",
-      "7.3",
-      "8.3"
+      "9.2"
     ],
     "contextNotes": [
-      "Erişim, Katılım, Destek"
+      "Edimsel koşullanma, pekiştirme tarifeleri ve programlı öğretim."
     ],
-    "unitCount": 6
-  },
-  {
-    "id": "th-katz-kahn",
-    "name": "Katz & Kahn",
-    "displayLabel": "Katz & Kahn (Açık Sistem)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.1"
-    ],
-    "mentionedUnitIds": [
-      "7.1"
-    ],
-    "contextNotes": [
-      "Açık Sistem"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-kerr",
-    "name": "Kerr",
-    "displayLabel": "Kerr",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-koffka",
-    "name": "Koffka",
-    "displayLabel": "Koffka",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.2"
-    ],
-    "mentionedUnitIds": [
-      "2.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-kohlberg",
-    "name": "Kohlberg",
-    "displayLabel": "Kohlberg (3 düzey/6 evre)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.1"
-    ],
-    "mentionedUnitIds": [
-      "2.1"
-    ],
-    "contextNotes": [
-      "3 düzey/6 evre"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-kohler",
-    "name": "Köhler",
-    "displayLabel": "Köhler (Sultan)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.2"
-    ],
-    "mentionedUnitIds": [
-      "2.2"
-    ],
-    "contextNotes": [
-      "Sultan"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-kontrol-listesi",
-    "name": "Kontrol Listesi",
-    "displayLabel": "Kontrol Listesi",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-koy-enstituleri",
-    "name": "Köy Enstitüleri",
-    "displayLabel": "Köy Enstitüleri (Tonguç, Yücel)",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.3"
-    ],
-    "mentionedUnitIds": [
-      "1.1",
-      "1.3"
-    ],
-    "contextNotes": [
-      "Tonguç, Yücel"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-kr-20-kr-21",
-    "name": "KR-20 / KR-21",
-    "displayLabel": "KR-20 / KR-21",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "5.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-krathwohl",
-    "name": "Krathwohl",
-    "displayLabel": "Krathwohl (duyuşsal)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2"
-    ],
-    "contextNotes": [
-      "duyuşsal"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ld-la-sinerjisi",
-    "name": "LD–LA Sinerjisi",
-    "displayLabel": "LD–LA Sinerjisi",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "8.2"
-    ],
-    "mentionedUnitIds": [
-      "8.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-liderlik",
-    "name": "Liderlik",
-    "displayLabel": "Liderlik (4I, Öğretimsel)",
-    "category": "model",
-    "primaryUnitIds": [
-      "7.1"
-    ],
-    "mentionedUnitIds": [
-      "7.1",
-      "7.2",
-      "7.3"
-    ],
-    "contextNotes": [
-      "4I, Öğretimsel"
-    ],
-    "unitCount": 3
-  },
-  {
-    "id": "th-mahiroglu",
-    "name": "Mahiroğlu",
-    "displayLabel": "Mahiroğlu",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-mayo",
-    "name": "Mayo",
-    "displayLabel": "Mayo (Hawthorne)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.1"
-    ],
-    "mentionedUnitIds": [
-      "7.1"
-    ],
-    "contextNotes": [
-      "Hawthorne"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-mcgregor",
-    "name": "McGregor",
-    "displayLabel": "McGregor (X/Y)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.1"
-    ],
-    "mentionedUnitIds": [
-      "2.3",
-      "7.1"
-    ],
-    "contextNotes": [
-      "X/Y"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-medyan",
-    "name": "Medyan",
-    "displayLabel": "Medyan",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.1",
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-meslek-is-analizi",
-    "name": "Meslek-İş Analizi",
-    "displayLabel": "Meslek-İş Analizi",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-mikro-ogretim",
-    "name": "mikro öğretim",
-    "displayLabel": "mikro öğretim",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-miller-seller",
-    "name": "Miller & Seller",
-    "displayLabel": "Miller & Seller",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-millet-mektepleri",
-    "name": "Millet Mektepleri",
-    "displayLabel": "Millet Mektepleri",
-    "category": "model",
-    "primaryUnitIds": [
-      "1.3"
-    ],
-    "mentionedUnitIds": [
-      "1.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-mod",
-    "name": "Mod",
-    "displayLabel": "Mod",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-neoliberalizm",
-    "name": "Neoliberalizm",
-    "displayLabel": "Neoliberalizm",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "1.2"
-    ],
-    "mentionedUnitIds": [
-      "1.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-olcut",
-    "name": "Ölçüt",
-    "displayLabel": "Ölçüt",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "4.2",
-      "4.3",
-      "5.1",
-      "5.2",
-      "8.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 5
-  },
-  {
-    "id": "th-oog",
-    "name": "ÖÖG",
-    "displayLabel": "ÖÖG",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.3"
-    ],
-    "mentionedUnitIds": [
-      "6.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-oranli",
-    "name": "Oranlı",
-    "displayLabel": "Oranlı",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "2.2",
-      "5.1",
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 3
-  },
-  {
-    "id": "th-orijinal-yenilenmis-bloom",
-    "name": "Orijinal/Yenilenmiş Bloom",
-    "displayLabel": "Orijinal/Yenilenmiş Bloom",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ornek-olay",
-    "name": "örnek olay",
-    "displayLabel": "örnek olay",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "4.1",
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-osb",
-    "name": "OSB",
-    "displayLabel": "OSB",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.3"
-    ],
-    "mentionedUnitIds": [
-      "6.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-oz-akran-degerlendirme",
-    "name": "Öz/Akran Değerlendirme",
-    "displayLabel": "Öz/Akran Değerlendirme",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ozel-egitim-hiz-yon",
-    "name": "Özel Eğitim Hiz. Yön.",
-    "displayLabel": "Özel Eğitim Hiz. Yön. (2018)",
-    "category": "yasa",
-    "primaryUnitIds": [
-      "6.3"
-    ],
-    "mentionedUnitIds": [
-      "6.3"
-    ],
-    "contextNotes": [
-      "2018"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-p-j",
-    "name": "p_j",
-    "displayLabel": "p_j",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-paivio",
-    "name": "Paivio",
-    "displayLabel": "Paivio",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3",
-      "8.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-paralel-formlar",
-    "name": "Paralel formlar",
-    "displayLabel": "Paralel formlar",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "5.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-pavlov",
-    "name": "Pavlov",
-    "displayLabel": "Pavlov",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.2"
-    ],
-    "mentionedUnitIds": [
-      "2.2",
-      "6.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-pbl",
-    "name": "PBL",
-    "displayLabel": "PBL",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "4.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-perls",
-    "name": "Perls",
-    "displayLabel": "Perls (Gestalt)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "6.2"
-    ],
-    "mentionedUnitIds": [
-      "6.2"
-    ],
-    "contextNotes": [
-      "Gestalt"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-piaget",
-    "name": "Piaget",
-    "displayLabel": "Piaget (4 bilişsel evre)",
-    "category": "model",
-    "primaryUnitIds": [
-      "2.1"
-    ],
-    "mentionedUnitIds": [
-      "2.1",
-      "3.1",
-      "4.1",
-      "6.1"
-    ],
-    "contextNotes": [
-      "4 bilişsel evre"
-    ],
-    "unitCount": 4
-  },
-  {
-    "id": "th-picrat",
-    "name": "PICRAT",
-    "displayLabel": "PICRAT (Kimmons vd.)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "8.1"
-    ],
-    "mentionedUnitIds": [
-      "8.1"
-    ],
-    "contextNotes": [
-      "Kimmons vd."
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-politeknik",
-    "name": "Politeknik",
-    "displayLabel": "Politeknik (Marx)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "1.1"
-    ],
-    "mentionedUnitIds": [
-      "1.1",
-      "1.2"
-    ],
-    "contextNotes": [
-      "Marx"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-portfolyo",
-    "name": "Portfolyo",
-    "displayLabel": "Portfolyo",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "4.2",
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-problem-cozme",
-    "name": "problem çözme",
-    "displayLabel": "problem çözme",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "1.1",
-      "2.2",
-      "2.3",
-      "4.1",
-      "4.2",
-      "7.2",
-      "8.3"
-    ],
-    "contextNotes": [],
     "unitCount": 7
   },
   {
-    "id": "th-progel",
-    "name": "Progel",
-    "displayLabel": "Progel (DACUM)",
-    "category": "kuramci",
+    "id": "kanun-1739",
+    "name": "1739 Sayılı Millî Eğitim Temel Kanunu",
+    "displayLabel": "1739 Sayılı Millî Eğitim Temel Kanunu",
+    "category": "yasa",
     "primaryUnitIds": [
-      "3.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2"
-    ],
-    "contextNotes": [
-      "DACUM"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-r-jx",
-    "name": "r_jx",
-    "displayLabel": "r_jx",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ram",
-    "name": "RAM",
-    "displayLabel": "RAM",
-    "category": "model",
-    "primaryUnitIds": [
-      "6.1"
-    ],
-    "mentionedUnitIds": [
-      "6.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-random-forest-xgboost-lime",
-    "name": "Random Forest/XGBoost/LIME",
-    "displayLabel": "Random Forest/XGBoost/LIME",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "8.2"
-    ],
-    "mentionedUnitIds": [
-      "8.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-ranj",
-    "name": "Ranj",
-    "displayLabel": "Ranj",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-rogers",
-    "name": "Rogers",
-    "displayLabel": "Rogers (Hümanistik)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "6.2"
-    ],
-    "mentionedUnitIds": [
-      "6.1",
-      "6.2"
-    ],
-    "contextNotes": [
-      "Hümanistik"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-rubrik",
-    "name": "Rubrik",
-    "displayLabel": "Rubrik",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-samr",
-    "name": "SAMR",
-    "displayLabel": "SAMR (Puentedura)",
-    "category": "model",
-    "primaryUnitIds": [
-      "8.1"
-    ],
-    "mentionedUnitIds": [
-      "8.1"
-    ],
-    "contextNotes": [
-      "Puentedura"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-saylor-alexander-lewis",
-    "name": "Saylor-Alexander-Lewis",
-    "displayLabel": "Saylor-Alexander-Lewis",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-sezgin",
-    "name": "Sezgin",
-    "displayLabel": "Sezgin",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1",
-      "3.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-simpson",
-    "name": "Simpson",
-    "displayLabel": "Simpson (psikomotor)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.2"
-    ],
-    "mentionedUnitIds": [
-      "3.2"
-    ],
-    "contextNotes": [
-      "psikomotor"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-siniflama",
-    "name": "Sınıflama",
-    "displayLabel": "Sınıflama",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "5.1",
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-siralama",
-    "name": "Sıralama",
-    "displayLabel": "Sıralama",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.1"
-    ],
-    "mentionedUnitIds": [
-      "5.1",
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-skinner",
-    "name": "Skinner",
-    "displayLabel": "Skinner (Edimsel Koşullanma)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.2"
-    ],
-    "mentionedUnitIds": [
-      "2.1",
+      "1.2",
       "2.2",
-      "4.1",
-      "6.1",
-      "6.2",
-      "7.1"
-    ],
-    "contextNotes": [
-      "Edimsel Koşullanma"
-    ],
-    "unitCount": 6
-  },
-  {
-    "id": "th-skinner-wolpe",
-    "name": "Skinner/Wolpe",
-    "displayLabel": "Skinner/Wolpe (Davranışçı)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "6.2"
+      "3.1",
+      "4.1"
     ],
     "mentionedUnitIds": [
-      "6.2"
+      "1.1",
+      "1.2",
+      "2.2",
+      "3.1",
+      "4.1"
     ],
     "contextNotes": [
-      "Davranışçı"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-sweller",
-    "name": "Sweller",
-    "displayLabel": "Sweller (CLT 2019)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3",
-      "8.1"
-    ],
-    "contextNotes": [
-      "CLT 2019"
-    ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-taba",
-    "name": "Taba",
-    "displayLabel": "Taba",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-taba-tyler",
-    "name": "Taba–Tyler",
-    "displayLabel": "Taba–Tyler (Demirel)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "3.1"
-    ],
-    "mentionedUnitIds": [
-      "3.1"
-    ],
-    "contextNotes": [
-      "Demirel"
-    ],
-    "unitCount": 1
-  },
-  {
-    "id": "th-tam-ogrenme",
-    "name": "Tam Öğrenme",
-    "displayLabel": "Tam Öğrenme (Bloom, Guskey)",
-    "category": "model",
-    "primaryUnitIds": [
-      "4.2"
-    ],
-    "mentionedUnitIds": [
-      "2.3",
-      "4.1",
-      "4.2",
-      "5.1",
-      "5.2"
-    ],
-    "contextNotes": [
-      "Bloom, Guskey"
+      "Genel amaçlar, 14 temel ilke ve Türk millî eğitim sistemi kademeleri (1973)."
     ],
     "unitCount": 5
   },
   {
-    "id": "th-tanner-tanner",
-    "name": "Tanner & Tanner",
-    "displayLabel": "Tanner & Tanner",
-    "category": "kuramci",
+    "id": "tymm",
+    "name": "Türkiye Yüzyılı Maarif Modeli (TYMM)",
+    "displayLabel": "Türkiye Yüzyılı Maarif Modeli (TYMM)",
+    "category": "model",
     "primaryUnitIds": [
-      "3.1"
+      "3.1",
+      "3.2",
+      "3.3"
     ],
     "mentionedUnitIds": [
-      "3.1"
+      "3.1",
+      "3.2",
+      "3.3",
+      "4.3",
+      "11.1"
     ],
-    "contextNotes": [],
-    "unitCount": 1
+    "contextNotes": [
+      "2024 beceri, değer, eğilim ve okuryazarlık temelli bütüncül program çerçevesi."
+    ],
+    "unitCount": 5
   },
   {
-    "id": "th-tanzimat-1869-maarif-i-umumiye-nizamnamesi",
-    "name": "Tanzimat & 1869 Maarif-i Umumiye Nizamnamesi",
-    "displayLabel": "Tanzimat & 1869 Maarif-i Umumiye Nizamnamesi",
-    "category": "yasa",
-    "primaryUnitIds": [
-      "1.3"
-    ],
-    "mentionedUnitIds": [
-      "1.3"
-    ],
-    "contextNotes": [],
-    "unitCount": 1
-  },
-  {
-    "id": "th-taylor",
-    "name": "Taylor",
-    "displayLabel": "Taylor",
+    "id": "rogers",
+    "name": "Carl R. Rogers",
+    "displayLabel": "Carl R. Rogers",
     "category": "kuramci",
     "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "6.1",
+      "7.2",
+      "9.2",
+      "11.2"
+    ],
+    "contextNotes": [
+      "Birey merkezli (hümanistik) danışma ve koşulsuz olumlu kabul."
+    ],
+    "unitCount": 4
+  },
+  {
+    "id": "bruner",
+    "name": "Jerome Bruner",
+    "displayLabel": "Jerome Bruner",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.2",
       "7.1"
     ],
     "mentionedUnitIds": [
-      "7.1"
+      "5.1",
+      "5.2",
+      "7.1",
+      "11.2"
     ],
-    "contextNotes": [],
-    "unitCount": 1
+    "contextNotes": [
+      "Buluş yoluyla öğretim, sarmal program ve üç temsil biçimi."
+    ],
+    "unitCount": 4
   },
   {
-    "id": "th-ters-yuz-sinif",
-    "name": "Ters Yüz Sınıf",
-    "displayLabel": "Ters Yüz Sınıf",
+    "id": "dewey",
+    "name": "John Dewey",
+    "displayLabel": "John Dewey",
     "category": "kuramci",
     "primaryUnitIds": [
-      "4.2"
+      "2.1",
+      "5.2"
     ],
     "mentionedUnitIds": [
-      "4.1",
-      "4.2",
-      "8.2"
+      "2.1",
+      "5.1",
+      "5.2",
+      "7.2"
     ],
-    "contextNotes": [],
+    "contextNotes": [
+      "Pragmatizm, ilerlemecilik, yaşayarak öğrenme ve araştırma–inceleme."
+    ],
+    "unitCount": 4
+  },
+  {
+    "id": "eisner",
+    "name": "Elliot W. Eisner",
+    "displayLabel": "Elliot W. Eisner",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "1.2",
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "1.2",
+      "11.1",
+      "11.2"
+    ],
+    "contextNotes": [
+      "İhmal edilen program ve eğitsel eleştiri/uzmanlık değerlendirme modeli."
+    ],
     "unitCount": 3
   },
   {
-    "id": "th-test-ve-test-disi-teknikler",
-    "name": "Test ve Test Dışı teknikler",
-    "displayLabel": "Test ve Test Dışı teknikler",
+    "id": "erdem-deger-eylem",
+    "name": "Erdem–Değer–Eylem Çerçevesi",
+    "displayLabel": "Erdem–Değer–Eylem Çerçevesi",
+    "category": "model",
+    "primaryUnitIds": [
+      "3.2"
+    ],
+    "mentionedUnitIds": [
+      "3.1",
+      "3.2",
+      "3.3"
+    ],
+    "contextNotes": [
+      "TYMM’nin 3 çatı değer, 20 değer ve 3 nihai hedef mimarisi."
+    ],
+    "unitCount": 3
+  },
+  {
+    "id": "piaget",
+    "name": "Jean Piaget",
+    "displayLabel": "Jean Piaget",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.1",
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "5.1",
+      "7.1",
+      "7.2"
+    ],
+    "contextNotes": [
+      "Bilişsel gelişim evreleri, şema/dengeleme ve özerk–dışa bağlı ahlak."
+    ],
+    "unitCount": 3
+  },
+  {
+    "id": "demirel",
+    "name": "Özcan Demirel",
+    "displayLabel": "Özcan Demirel",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "1.1",
+      "1.2",
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "1.1",
+      "1.2",
+      "11.2"
+    ],
+    "contextNotes": [
+      "Türkiye’de sistemli program geliştirme modeli ve terminolojisi."
+    ],
+    "unitCount": 3
+  },
+  {
+    "id": "gagne",
+    "name": "Robert M. Gagné",
+    "displayLabel": "Robert M. Gagné",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.2",
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2",
+      "5.2",
+      "8.2"
+    ],
+    "contextNotes": [
+      "9 öğretim durumu ve 5 öğrenme ürünü sınıflaması."
+    ],
+    "unitCount": 3
+  },
+  {
+    "id": "gordon",
+    "name": "Thomas Gordon",
+    "displayLabel": "Thomas Gordon",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2",
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "6.1",
+      "6.2",
+      "9.2"
+    ],
+    "contextNotes": [
+      "Etkili Öğretmenlik Eğitimi (EÖE), ben dili ve 12 iletişim engeli."
+    ],
+    "unitCount": 3
+  },
+  {
+    "id": "glasser",
+    "name": "William Glasser",
+    "displayLabel": "William Glasser",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2",
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "6.1",
+      "6.2",
+      "9.2"
+    ],
+    "contextNotes": [
+      "Seçim kuramı, Gerçeklik Terapisi (WDEP) ve nitelikli okul."
+    ],
+    "unitCount": 3
+  },
+  {
+    "id": "anayasa-1982",
+    "name": "1982 Türkiye Cumhuriyeti Anayasası",
+    "displayLabel": "1982 Türkiye Cumhuriyeti Anayasası",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "2.2",
+      "4.1"
+    ],
+    "contextNotes": [
+      "md. 42 eğitim-öğrenim hakkı/ödevi ve md. 24 din eğitimi çerçevesi."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "yon-rpd-2020",
+    "name": "2020 MEB RPD Hizmetleri Yönetmeliği",
+    "displayLabel": "2020 MEB RPD Hizmetleri Yönetmeliği",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "9.1",
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.1",
+      "9.2"
+    ],
+    "contextNotes": [
+      "Okul rehberlik örgütü ve müdür/danışman/sınıf öğretmeni görevleri (m. 18, 21, 23)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "kanun-222",
+    "name": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+    "displayLabel": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2",
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "2.2",
+      "4.1"
+    ],
+    "contextNotes": [
+      "Zorunlu ilköğretim çağı, okul türleri, devam takibi ve gelir kaynakları (1961)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "kanun-6287",
+    "name": "6287 Sayılı Kanun",
+    "displayLabel": "6287 Sayılı Kanun",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "1.2",
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "1.2",
+      "2.2"
+    ],
+    "contextNotes": [
+      "4+4+4 kademeli 12 yıllık zorunlu eğitime geçiş (2012)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "kanun-7528",
+    "name": "7528 Sayılı Öğretmenlik Mesleği Kanunu",
+    "displayLabel": "7528 Sayılı Öğretmenlik Mesleği Kanunu",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2",
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "2.2",
+      "4.1"
+    ],
+    "contextNotes": [
+      "Millî Eğitim Akademisi, sözleşmeli/kadrolu geçiş, kariyer basamakları ve md. 5 (2024)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "bandura",
+    "name": "Albert Bandura",
+    "displayLabel": "Albert Bandura",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2",
+      "9.2"
+    ],
+    "contextNotes": [
+      "Sosyal bilişsel kuram, model alma, öz-yeterlik ve karşılıklı belirleyicilik."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "paivio",
+    "name": "Allan Paivio",
+    "displayLabel": "Allan Paivio",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.3",
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "4.3",
+      "8.2"
+    ],
+    "contextNotes": [
+      "İkili kodlama kuramı (sözel ve görsel kanallar)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "assure",
+    "name": "ASSURE Modeli",
+    "displayLabel": "ASSURE Modeli",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.2",
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2",
+      "5.2"
+    ],
+    "contextNotes": [
+      "6 adımlı öğretim medyası ve teknoloji tasarım döngüsü."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "bloom",
+    "name": "Benjamin S. Bloom",
+    "displayLabel": "Benjamin S. Bloom",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.1",
+      "11.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1",
+      "11.1"
+    ],
+    "contextNotes": [
+      "Bilişsel alan taksonomisi (1956) ve Tam Öğrenme modeli."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "blake-mouton",
+    "name": "Blake–Mouton Yönetim Izgarası",
+    "displayLabel": "Blake–Mouton Yönetim Izgarası",
     "category": "model",
     "primaryUnitIds": [
       "6.1"
     ],
     "mentionedUnitIds": [
+      "4.1",
       "6.1"
     ],
-    "contextNotes": [],
+    "contextNotes": [
+      "Üretime ve insana ilgi ekseninde 5 liderlik stili."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "tomlinson",
+    "name": "Carol Ann Tomlinson",
+    "displayLabel": "Carol Ann Tomlinson",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "3.3",
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "3.3",
+      "5.1"
+    ],
+    "contextNotes": [
+      "Farklılaştırılmış öğretim (içerik, süreç, ürün, ortam)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "dale-konisi",
+    "name": "Dale Yaşantı Konisi",
+    "displayLabel": "Dale Yaşantı Konisi",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.3"
+    ],
+    "mentionedUnitIds": [
+      "4.3",
+      "5.1"
+    ],
+    "contextNotes": [
+      "Doğrudan yaşantıdan sözel sembole somutluk sırası."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "dale",
+    "name": "Edgar Dale",
+    "displayLabel": "Edgar Dale",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.3",
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "4.3",
+      "5.1"
+    ],
+    "contextNotes": [
+      "Yaşantı Konisi (somuttan soyuta öğrenme yaşantıları)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "schein",
+    "name": "Edgar H. Schein",
+    "displayLabel": "Edgar H. Schein",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1",
+      "6.1"
+    ],
+    "contextNotes": [
+      "3 katmanlı örgütsel kültür buzdağı modeli."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "hersey-blanchard",
+    "name": "Hersey–Blanchard Durumsal Liderlik",
+    "displayLabel": "Hersey–Blanchard Durumsal Liderlik",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.1",
+      "6.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1",
+      "6.1"
+    ],
+    "contextNotes": [
+      "Çalışan hazırbulunuşluğuna göre yönlendirme–yetki devri."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "basar",
+    "name": "Hüseyin Başar",
+    "displayLabel": "Hüseyin Başar",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.1",
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.1",
+      "6.2"
+    ],
+    "contextNotes": [
+      "Sınıf yönetimi modelleri (tepkisel, önlemsel, gelişimsel, bütünsel)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "watson",
+    "name": "John B. Watson",
+    "displayLabel": "John B. Watson",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.1"
+    ],
+    "mentionedUnitIds": [
+      "7.2",
+      "8.1"
+    ],
+    "contextNotes": [
+      "Klasik davranışçılık ve Küçük Albert deneyi."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "sweller",
+    "name": "John Sweller",
+    "displayLabel": "John Sweller",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.3",
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "4.3",
+      "8.2"
+    ],
+    "contextNotes": [
+      "Bilişsel Yük Kuramı (asıl, dışsal ve etkili yük)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "wolpe",
+    "name": "Joseph Wolpe",
+    "displayLabel": "Joseph Wolpe",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "8.1",
+      "9.2"
+    ],
+    "contextNotes": [
+      "Sistematik duyarsızlaştırma ve karşıt koşullanma."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "kohlberg",
+    "name": "Lawrence Kohlberg",
+    "displayLabel": "Lawrence Kohlberg",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "3.3",
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "3.3",
+      "7.2"
+    ],
+    "contextNotes": [
+      "3 düzey / 6 evreli ahlak gelişimi ve ahlaki ikilem yaklaşımı."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "canter",
+    "name": "Lee Canter",
+    "displayLabel": "Lee Canter",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.1",
+      "6.2"
+    ],
+    "contextNotes": [
+      "Güvengen (assertive) disiplin modeli."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "vygotsky",
+    "name": "Lev Vygotsky",
+    "displayLabel": "Lev Vygotsky",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1",
+      "7.1"
+    ],
+    "contextNotes": [
+      "Sosyokültürel gelişim, ZPD, yapı iskelesi ve içsel konuşma."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "weber",
+    "name": "Max Weber",
+    "displayLabel": "Max Weber",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1",
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1",
+      "4.1"
+    ],
+    "contextNotes": [
+      "Bürokrasi kuramı ve statü/tabakalaşma çözümlemesi."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "wertheimer",
+    "name": "Max Wertheimer",
+    "displayLabel": "Max Wertheimer",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2",
+      "8.2"
+    ],
+    "contextNotes": [
+      "Gestalt psikolojisinin kurucusu ve phi fenomeni."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "ohio-michigan",
+    "name": "Ohio State & Michigan Liderlik Çalışmaları",
+    "displayLabel": "Ohio State & Michigan Liderlik Çalışmaları",
+    "category": "model",
+    "primaryUnitIds": [
+      "6.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1",
+      "6.1"
+    ],
+    "contextNotes": [
+      "Görev/yapı ve insan/ilişki odaklı davranışsal liderlik boyutları."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "picrat",
+    "name": "PICRAT Matrisi",
+    "displayLabel": "PICRAT Matrisi",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2",
+      "4.2"
+    ],
+    "contextNotes": [
+      "Öğrenci rolü (P/I/C) × öğretmen teknoloji kullanımı (R/A/T) 3×3 matrisi."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "dreikurs",
+    "name": "Rudolf Dreikurs",
+    "displayLabel": "Rudolf Dreikurs",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.1",
+      "6.2"
+    ],
+    "contextNotes": [
+      "Mantıksal sonuçlar ve öğrencinin 4 hatalı hedefi."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "samr",
+    "name": "SAMR Modeli",
+    "displayLabel": "SAMR Modeli",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2",
+      "4.2"
+    ],
+    "contextNotes": [
+      "Yerine Koyma, Artırma, Değiştirme, Yeniden Tanımlama basamakları."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "freud",
+    "name": "Sigmund Freud",
+    "displayLabel": "Sigmund Freud",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2",
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2",
+      "9.2"
+    ],
+    "contextNotes": [
+      "Psikanalitik kuram, 5 psikoseksüel evre ve savunma mekanizmaları."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "kalyuga",
+    "name": "Slava Kalyuga",
+    "displayLabel": "Slava Kalyuga",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.3",
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "4.3",
+      "8.2"
+    ],
+    "contextNotes": [
+      "Uzmanlık tersine dönme etkisi (expertise reversal effect)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "bush",
+    "name": "Tony Bush",
+    "displayLabel": "Tony Bush",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.1",
+      "6.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1",
+      "6.1"
+    ],
+    "contextNotes": [
+      "Eğitim yönetimi kuramları ve liderlik modelleri sınıflaması."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "tpack",
+    "name": "TPACK Çerçevesi",
+    "displayLabel": "TPACK Çerçevesi",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2",
+      "4.2"
+    ],
+    "contextNotes": [
+      "Teknolojik Pedagojik Alan Bilgisi (7 kesişim bölgesi)."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "wdep",
+    "name": "WDEP Gerçeklik Terapisi Modeli",
+    "displayLabel": "WDEP Gerçeklik Terapisi Modeli",
+    "category": "model",
+    "primaryUnitIds": [
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.2",
+      "9.2"
+    ],
+    "contextNotes": [
+      "İstekler, eylemler, değerlendirme ve planlama adımları."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "kohler",
+    "name": "Wolfgang Köhler",
+    "displayLabel": "Wolfgang Köhler",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2",
+      "8.2"
+    ],
+    "contextNotes": [
+      "Sultan deneyi ve içgörüsel (kavrayarak) öğrenme."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "tda-grid",
+    "name": "Yapılandırılmış Grid & Tanılayıcı Dallanmış Ağaç",
+    "displayLabel": "Yapılandırılmış Grid & Tanılayıcı Dallanmış Ağaç",
+    "category": "model",
+    "primaryUnitIds": [
+      "10.2"
+    ],
+    "mentionedUnitIds": [
+      "3.3",
+      "10.2"
+    ],
+    "contextNotes": [
+      "Kavram yanılgılarını teşhis eden tamamlayıcı ölçme araçları."
+    ],
+    "unitCount": 2
+  },
+  {
+    "id": "cbk-1",
+    "name": "1 Sayılı Cumhurbaşkanlığı Kararnamesi",
+    "displayLabel": "1 Sayılı Cumhurbaşkanlığı Kararnamesi",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1"
+    ],
+    "contextNotes": [
+      "MEB merkez, taşra ve yurt dışı teşkilat yapısı (md. 301–333)."
+    ],
     "unitCount": 1
   },
   {
-    "id": "th-test-tekrar-test",
-    "name": "Test-tekrar test",
-    "displayLabel": "Test-tekrar test",
+    "id": "cbk-176",
+    "name": "176 Sayılı Cumhurbaşkanlığı Kararnamesi",
+    "displayLabel": "176 Sayılı Cumhurbaşkanlığı Kararnamesi",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1"
+    ],
+    "contextNotes": [
+      "Öğretmen Yetiştirme GM’nin kaldırılıp görevlerin Akademiye devri (2024)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "maarif-1869",
+    "name": "1869 Maarif-i Umumiye Nizamnamesi",
+    "displayLabel": "1869 Maarif-i Umumiye Nizamnamesi",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2"
+    ],
+    "contextNotes": [
+      "Kademeli modern Osmanlı okul sisteminin ilk hukuki düzenlemesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "yon-ozel-2018",
+    "name": "2018 Özel Eğitim Hizmetleri Yönetmeliği",
+    "displayLabel": "2018 Özel Eğitim Hizmetleri Yönetmeliği",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "RAM, BEP geliştirme birimi, aile eğitimi (m. 18) ve destek eğitim odası (m. 25)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kanun-3803",
+    "name": "3803 Sayılı Köy Enstitüleri Kanunu",
+    "displayLabel": "3803 Sayılı Köy Enstitüleri Kanunu",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2"
+    ],
+    "contextNotes": [
+      "Köy Enstitülerinin kuruluş yasası (17 Nisan 1940)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kanun-430",
+    "name": "430 Sayılı Tevhid-i Tedrisat Kanunu",
+    "displayLabel": "430 Sayılı Tevhid-i Tedrisat Kanunu",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2"
+    ],
+    "contextNotes": [
+      "Tüm öğretim kurumlarının MEB çatısı altında birleştirilmesi (1924)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kanun-4306",
+    "name": "4306 Sayılı Kanun",
+    "displayLabel": "4306 Sayılı Kanun",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2"
+    ],
+    "contextNotes": [
+      "Sekiz yıllık kesintisiz zorunlu ilköğretime geçiş (1997)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "khk-573",
+    "name": "573 Sayılı Özel Eğitim KHK’si",
+    "displayLabel": "573 Sayılı Özel Eğitim KHK’si",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "Özel eğitim ve kaynaştırmanın temel kanun hükmünde kararnamesi (1997)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "5e-7e",
+    "name": "5E / 7E Öğrenme Döngüsü",
+    "displayLabel": "5E / 7E Öğrenme Döngüsü",
     "category": "model",
     "primaryUnitIds": [
       "5.1"
     ],
     "mentionedUnitIds": [
-      "5.1",
-      "8.3"
+      "5.1"
     ],
-    "contextNotes": [],
-    "unitCount": 2
+    "contextNotes": [
+      "Yapılandırmacı sorgulama ve fen öğretimi aşamaları."
+    ],
+    "unitCount": 1
   },
   {
-    "id": "th-thorndike",
-    "name": "Thorndike",
-    "displayLabel": "Thorndike (Etki Yasası)",
+    "id": "kanun-6234",
+    "name": "6234 Sayılı Kanun",
+    "displayLabel": "6234 Sayılı Kanun",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2"
+    ],
+    "contextNotes": [
+      "Köy Enstitülerinin İlköğretmen Okullarına dönüştürülmesi (1954)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kanun-637",
+    "name": "637 Sayılı Kanun",
+    "displayLabel": "637 Sayılı Kanun",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2"
+    ],
+    "contextNotes": [
+      "Askerî okulların Tevhid-i Tedrisat kapsamındaki statü düzenlemesi (1925)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kanun-7180",
+    "name": "7180 Sayılı Kanun",
+    "displayLabel": "7180 Sayılı Kanun",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "1.2"
+    ],
+    "mentionedUnitIds": [
+      "1.2"
+    ],
+    "contextNotes": [
+      "İlkokula başlama yaşının 31 Aralık 72 ay olarak düzenlenmesi (2019)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "beck",
+    "name": "Aaron T. Beck",
+    "displayLabel": "Aaron T. Beck",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "Bilişsel Terapi (BDT), otomatik düşünceler ve bilişsel üçlü."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "addie",
+    "name": "ADDIE Modeli",
+    "displayLabel": "ADDIE Modeli",
+    "category": "model",
+    "primaryUnitIds": [
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "5.2"
+    ],
+    "contextNotes": [
+      "Analiz, Tasarım, Geliştirme, Uygulama ve Değerlendirme şemsiyesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ahi-evran",
+    "name": "Ahi Evran",
+    "displayLabel": "Ahi Evran",
     "category": "kuramci",
     "primaryUnitIds": [
       "2.2"
@@ -1986,15 +1109,207 @@
       "2.2"
     ],
     "contextNotes": [
-      "Etki Yasası"
+      "Ahilik mesleki ve ahlaki eğitim teşkilatı."
     ],
     "unitCount": 1
   },
   {
-    "id": "th-tpack",
-    "name": "TPACK",
-    "displayLabel": "TPACK (Mishra & Koehler)",
+    "id": "baddeley",
+    "name": "Alan D. Baddeley",
+    "displayLabel": "Alan D. Baddeley",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Çalışma belleği modeli (1974 üç bileşen; 2000 olaysal tampon)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ellis",
+    "name": "Albert Ellis",
+    "displayLabel": "Albert Ellis",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "Akılcı Duygusal Davranışçı Terapi (ADDT / ABCDE)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "osborn",
+    "name": "Alex F. Osborn",
+    "displayLabel": "Alex F. Osborn",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "5.2"
+    ],
+    "contextNotes": [
+      "Beyin fırtınası tekniği ve yargıyı erteleme kuralı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "harrow",
+    "name": "Anita J. Harrow",
+    "displayLabel": "Anita J. Harrow",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.1"
+    ],
+    "mentionedUnitIds": [
+      "11.1"
+    ],
+    "contextNotes": [
+      "Psikomotor alan taksonomisi (1972) alternatifi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "roe",
+    "name": "Anne Roe",
+    "displayLabel": "Anne Roe",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "Erken çocukluk ve temel gereksinimlere dayalı meslek seçimi kuramı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "weiner",
+    "name": "Bernard Weiner",
+    "displayLabel": "Bernard Weiner",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Yükleme kuramı (denetim odağı, değişmezlik, kontrol edilebilirlik)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "bilsem",
+    "name": "Bilim ve Sanat Merkezleri (BİLSEM)",
+    "displayLabel": "Bilim ve Sanat Merkezleri (BİLSEM)",
     "category": "model",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "Özel yetenekli öğrenciler için 5 aşamalı destek eğitim programı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "clt",
+    "name": "Bilişsel Yük Kuramı (CLT)",
+    "displayLabel": "Bilişsel Yük Kuramı (CLT)",
+    "category": "model",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Asıl, dışsal ve etkili bilişsel yük yönetimi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "bep",
+    "name": "Bireyselleştirilmiş Eğitim Programı (BEP)",
+    "displayLabel": "Bireyselleştirilmiş Eğitim Programı (BEP)",
+    "category": "model",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "Özel gereksinimli öğrenciler için yıllık uyarlama ve izleme planı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "deporter",
+    "name": "Bobbi DePorter",
+    "displayLabel": "Bobbi DePorter",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1"
+    ],
+    "contextNotes": [
+      "Kuantum öğrenme yaklaşımı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "gilligan",
+    "name": "Carol Gilligan",
+    "displayLabel": "Carol Gilligan",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2"
+    ],
+    "contextNotes": [
+      "Bakım etiği perspektifiyle Kohlberg’in ahlak kuramına eleştiri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "semerci",
+    "name": "Çetin Semerci",
+    "displayLabel": "Çetin Semerci",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.1"
+    ],
+    "mentionedUnitIds": [
+      "11.1"
+    ],
+    "contextNotes": [
+      "Eleştirel Düşünme Taksonomisi (EDTAKS)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ferster",
+    "name": "Charles B. Ferster",
+    "displayLabel": "Charles B. Ferster",
+    "category": "kuramci",
     "primaryUnitIds": [
       "8.1"
     ],
@@ -2002,156 +1317,654 @@
       "8.1"
     ],
     "contextNotes": [
-      "Mishra & Koehler"
+      "Skinner ile pekiştirme tarifelerinin deneysel sınıflaması (1957)."
     ],
     "unitCount": 1
   },
   {
-    "id": "th-transaksiyonel-uzaklik",
-    "name": "Transaksiyonel Uzaklık",
-    "displayLabel": "Transaksiyonel Uzaklık (Moore)",
+    "id": "cipp",
+    "name": "CIPP Değerlendirme Modeli",
+    "displayLabel": "CIPP Değerlendirme Modeli",
     "category": "model",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "Bağlam, Girdi, Süreç ve Ürün temelli program değerlendirme."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ctml",
+    "name": "Çoklu Ortam Öğrenme Kuramı (CTML)",
+    "displayLabel": "Çoklu Ortam Öğrenme Kuramı (CTML)",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.3"
+    ],
+    "mentionedUnitIds": [
+      "4.3"
+    ],
+    "contextNotes": [
+      "Çift kanal, sınırlı kapasite ve Mayer’in 12 tasarım ilkesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "wheeler",
+    "name": "D. K. Wheeler",
+    "displayLabel": "D. K. Wheeler",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "Dairesel ve geri bildirimli program geliştirme modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "stufflebeam",
+    "name": "Daniel L. Stufflebeam",
+    "displayLabel": "Daniel L. Stufflebeam",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "CIPP (Bağlam–Girdi–Süreç–Ürün) değerlendirme modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "gallahue",
+    "name": "David L. Gallahue",
+    "displayLabel": "David L. Gallahue",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.1"
+    ],
+    "mentionedUnitIds": [
+      "7.1"
+    ],
+    "contextNotes": [
+      "Kum saati motor gelişim modeli ve 4 motor dönem."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ausubel",
+    "name": "David P. Ausubel",
+    "displayLabel": "David P. Ausubel",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "5.2"
+    ],
+    "contextNotes": [
+      "Anlamlı öğrenme, sunuş yoluyla öğretim ve ön düzenleyiciler."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "krathwohl",
+    "name": "David R. Krathwohl",
+    "displayLabel": "David R. Krathwohl",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.1"
+    ],
+    "mentionedUnitIds": [
+      "11.1"
+    ],
+    "contextNotes": [
+      "Duyuşsal alan taksonomisi (1964) ve Yenilenmiş Bloom (2001)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "dick-carey",
+    "name": "Dick & Carey Öğretim Tasarımı Modeli",
+    "displayLabel": "Dick & Carey Öğretim Tasarımı Modeli",
+    "category": "model",
+    "primaryUnitIds": [
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "5.2"
+    ],
+    "contextNotes": [
+      "10 bağlantılı bileşenli sistem yaklaşımı modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "super",
+    "name": "Donald E. Super",
+    "displayLabel": "Donald E. Super",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "Yaşam boyu–yaşam alanı kariyer gelişim kuramı ve benlik kavramı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "edtaks",
+    "name": "EDTAKS (Eleştirel Düşünme Taksonomisi)",
+    "displayLabel": "EDTAKS (Eleştirel Düşünme Taksonomisi)",
+    "category": "model",
+    "primaryUnitIds": [
+      "11.1"
+    ],
+    "mentionedUnitIds": [
+      "11.1"
+    ],
+    "contextNotes": [
+      "Bilişsel ve duyuşsal boyutlu eleştirel düşünme sınıflaması."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "tolman",
+    "name": "Edward C. Tolman",
+    "displayLabel": "Edward C. Tolman",
+    "category": "kuramci",
     "primaryUnitIds": [
       "8.2"
     ],
     "mentionedUnitIds": [
-      "8.1",
       "8.2"
     ],
     "contextNotes": [
-      "Moore"
+      "Amaçlı davranışçılık, gizil öğrenme ve bilişsel harita."
     ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-tulving",
-    "name": "Tulving",
-    "displayLabel": "Tulving",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.3"
-    ],
-    "mentionedUnitIds": [
-      "2.3"
-    ],
-    "contextNotes": [],
     "unitCount": 1
   },
   {
-    "id": "th-tyler",
-    "name": "Tyler",
-    "displayLabel": "Tyler",
+    "id": "de-bono",
+    "name": "Edward de Bono",
+    "displayLabel": "Edward de Bono",
     "category": "kuramci",
     "primaryUnitIds": [
-      "3.1"
+      "5.2"
     ],
     "mentionedUnitIds": [
-      "3.1"
+      "5.2"
     ],
-    "contextNotes": [],
+    "contextNotes": [
+      "Altı Şapkalı Düşünme ve yanal düşünme tekniği."
+    ],
     "unitCount": 1
   },
   {
-    "id": "th-vygotsky",
-    "name": "Vygotsky",
-    "displayLabel": "Vygotsky (ZPD, MKO)",
+    "id": "thorndike",
+    "name": "Edward L. Thorndike",
+    "displayLabel": "Edward L. Thorndike",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Bağlaşımcılık kuramı; 3 birincil ve 6 ikincil öğrenme yasası."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "guthrie",
+    "name": "Edwin R. Guthrie",
+    "displayLabel": "Edwin R. Guthrie",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Bitişiklik kuramı ve alışkanlık kırma yöntemleri (eşik, bıktırma, zıt tepki)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ginzberg",
+    "name": "Eli Ginzberg",
+    "displayLabel": "Eli Ginzberg",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "Gelişimsel meslek seçimi dönemleri (fantezi, deneme, gerçekçi)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "simpson",
+    "name": "Elizabeth J. Simpson",
+    "displayLabel": "Elizabeth J. Simpson",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.1"
+    ],
+    "mentionedUnitIds": [
+      "11.1"
+    ],
+    "contextNotes": [
+      "7 basamaklı psikomotor alan taksonomisi (1972)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "vallance",
+    "name": "Elizabeth Vallance",
+    "displayLabel": "Elizabeth Vallance",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "1.2"
+    ],
+    "mentionedUnitIds": [
+      "1.2"
+    ],
+    "contextNotes": [
+      "Örtük programın toplumsallaştırıcı işlev analizi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "aronson",
+    "name": "Elliot Aronson",
+    "displayLabel": "Elliot Aronson",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "5.2"
+    ],
+    "contextNotes": [
+      "Jigsaw (Ayrılıp Birleşme) işbirlikli öğrenme tekniği."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "mayo",
+    "name": "Elton Mayo",
+    "displayLabel": "Elton Mayo",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1"
+    ],
+    "contextNotes": [
+      "Hawthorne araştırmaları ve insan ilişkileri yaklaşımı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "tulving",
+    "name": "Endel Tulving",
+    "displayLabel": "Endel Tulving",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Anlamsal, anısal ve işlemsel uzun süreli bellek ayrımı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "erikson",
+    "name": "Erik Erikson",
+    "displayLabel": "Erik Erikson",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2"
+    ],
+    "contextNotes": [
+      "Yaşam boyu 8 evreli psikososyal gelişim kuramı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "td",
+    "name": "Etkileşimsel Uzaklık Kuramı (TD)",
+    "displayLabel": "Etkileşimsel Uzaklık Kuramı (TD)",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "Diyalog, yapı ve öğrenen özerkliği dengesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "hunkins",
+    "name": "Francis P. Hunkins",
+    "displayLabel": "Francis P. Hunkins",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "Karar verme odaklı program geliştirme modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "parsons",
+    "name": "Frank Parsons",
+    "displayLabel": "Frank Parsons",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "Özellik–Faktör mesleki rehberlik kuramının kurucusu."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "jones",
+    "name": "Fred Jones",
+    "displayLabel": "Fred Jones",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.2"
+    ],
+    "contextNotes": [
+      "Pozitif sınıf disiplini, beden dili ve tercihli etkinlik zamanı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "keller",
+    "name": "Fred S. Keller",
+    "displayLabel": "Fred S. Keller",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1"
+    ],
+    "contextNotes": [
+      "Keller Planı (bireyselleştirilmiş öğretim sistemi — PSI)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "taylor",
+    "name": "Frederick W. Taylor",
+    "displayLabel": "Frederick W. Taylor",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1"
+    ],
+    "contextNotes": [
+      "Bilimsel yönetim yaklaşımı ve iş bölümü/verimlilik ilkeleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "perls",
+    "name": "Fritz Perls",
+    "displayLabel": "Fritz Perls",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "Gestalt psikolojik danışma, şimdi ve burada ve tamamlanmamış işler."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "redl-wattenberg",
+    "name": "Fritz Redl & William Wattenberg",
+    "displayLabel": "Fritz Redl & William Wattenberg",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.2"
+    ],
+    "contextNotes": [
+      "Grup dinamikleri ve sınıf içi destekleyici disiplin teknikleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "becker",
+    "name": "Gary S. Becker",
+    "displayLabel": "Gary S. Becker",
     "category": "kuramci",
     "primaryUnitIds": [
       "2.1"
     ],
     "mentionedUnitIds": [
-      "2.1",
-      "3.1",
-      "4.2",
-      "4.3",
-      "6.1",
-      "8.2"
+      "2.1"
     ],
     "contextNotes": [
-      "ZPD, MKO"
+      "İnsan (beşeri) sermayesi kuramı ve eğitimin getiri oranı."
     ],
-    "unitCount": 6
+    "unitCount": 1
   },
   {
-    "id": "th-watson",
-    "name": "Watson",
-    "displayLabel": "Watson",
+    "id": "posner",
+    "name": "George J. Posner",
+    "displayLabel": "George J. Posner",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "1.2"
+    ],
+    "mentionedUnitIds": [
+      "1.2"
+    ],
+    "contextNotes": [
+      "5 eşzamanlı program türü sınıflaması (1992)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ginott",
+    "name": "Haim G. Ginott",
+    "displayLabel": "Haim G. Ginott",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.2"
+    ],
+    "contextNotes": [
+      "Uyumlu iletişim ve davranışı yargılamadan yönlendirme."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "yucel-tonguc",
+    "name": "Hasan Âli Yücel & İsmail Hakkı Tonguç",
+    "displayLabel": "Hasan Âli Yücel & İsmail Hakkı Tonguç",
     "category": "kuramci",
     "primaryUnitIds": [
       "2.2"
     ],
     "mentionedUnitIds": [
-      "2.2",
-      "6.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-weber",
-    "name": "Weber",
-    "displayLabel": "Weber (bürokrasi)",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "7.1"
-    ],
-    "mentionedUnitIds": [
-      "7.1"
+      "2.2"
     ],
     "contextNotes": [
-      "bürokrasi"
+      "Köy Enstitülerinin kurumsal ve pedagojik öncüleri."
     ],
     "unitCount": 1
   },
   {
-    "id": "th-weiner",
-    "name": "Weiner",
-    "displayLabel": "Weiner (Yükleme)",
+    "id": "fayol",
+    "name": "Henri Fayol",
+    "displayLabel": "Henri Fayol",
     "category": "kuramci",
     "primaryUnitIds": [
-      "2.3"
+      "4.1"
     ],
     "mentionedUnitIds": [
-      "2.3",
       "4.1"
     ],
     "contextNotes": [
-      "Yükleme"
+      "Yönetim süreci yaklaşımı ve 14 yönetim ilkesi."
     ],
-    "unitCount": 2
-  },
-  {
-    "id": "th-wertheimer",
-    "name": "Wertheimer",
-    "displayLabel": "Wertheimer",
-    "category": "kuramci",
-    "primaryUnitIds": [
-      "2.2"
-    ],
-    "mentionedUnitIds": [
-      "2.2"
-    ],
-    "contextNotes": [],
     "unitCount": 1
   },
   {
-    "id": "th-wheeler",
-    "name": "Wheeler",
-    "displayLabel": "Wheeler",
+    "id": "taba",
+    "name": "Hilda Taba",
+    "displayLabel": "Hilda Taba",
     "category": "kuramci",
     "primaryUnitIds": [
-      "3.1"
+      "11.2"
     ],
     "mentionedUnitIds": [
-      "3.1"
+      "11.2"
     ],
-    "contextNotes": [],
+    "contextNotes": [
+      "Tümevarımcı, öğretmenden yukarıya program geliştirme modeli."
+    ],
     "unitCount": 1
   },
   {
-    "id": "th-yalom-may-frankl",
-    "name": "Yalom/May/Frankl",
-    "displayLabel": "Yalom/May/Frankl (Varoluşçu)",
+    "id": "riasec",
+    "name": "Holland RIASEC Tipolojisi",
+    "displayLabel": "Holland RIASEC Tipolojisi",
+    "category": "model",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "6 kişilik ve mesleki çevre tipi altıgeni."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "gardner",
+    "name": "Howard Gardner",
+    "displayLabel": "Howard Gardner",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1"
+    ],
+    "contextNotes": [
+      "Çoklu zekâ kuramı (8 zekâ alanı)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "berkson",
+    "name": "Isaac Berkson",
+    "displayLabel": "Isaac Berkson",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Toplumsal reform ve kültürel devamlılık vurgulu yeniden kurmacılık."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "baltacioglu",
+    "name": "İsmail Hakkı Baltacıoğlu",
+    "displayLabel": "İsmail Hakkı Baltacıoğlu",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "İçtimai mektep ve üretim temelli eğitim anlayışı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "pavlov",
+    "name": "Ivan P. Pavlov",
+    "displayLabel": "Ivan P. Pavlov",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.1"
+    ],
+    "mentionedUnitIds": [
+      "8.1"
+    ],
+    "contextNotes": [
+      "Klasik koşullanma, sönme, genelleme ve ayırt etme."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kounin",
+    "name": "Jacob S. Kounin",
+    "displayLabel": "Jacob S. Kounin",
     "category": "kuramci",
     "primaryUnitIds": [
       "6.2"
@@ -2160,14 +1973,46 @@
       "6.2"
     ],
     "contextNotes": [
-      "Varoluşçu"
+      "Dalga etkisi, gözü açık olma (withitness) ve sınıf akışı."
     ],
     "unitCount": 1
   },
   {
-    "id": "th-yapi",
-    "name": "Yapı",
-    "displayLabel": "Yapı",
+    "id": "marcia",
+    "name": "James Marcia",
+    "displayLabel": "James Marcia",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2"
+    ],
+    "contextNotes": [
+      "Ergenlikte 4 kimlik statüsü (başarılı, moratoryum, ipotekli, dağınık)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "hughes",
+    "name": "Joan E. Hughes",
+    "displayLabel": "Joan E. Hughes",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "RAT (Yerine Koyma–Artırma–Dönüştürme) çerçevesi (2006)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "carroll",
+    "name": "John B. Carroll",
+    "displayLabel": "John B. Carroll",
     "category": "kuramci",
     "primaryUnitIds": [
       "5.1"
@@ -2175,69 +2020,937 @@
     "mentionedUnitIds": [
       "5.1"
     ],
-    "contextNotes": [],
+    "contextNotes": [
+      "Okulda öğrenme modeli (zaman ve yetenek dengesi)."
+    ],
     "unitCount": 1
   },
   {
-    "id": "th-yapisal-islevselcilik",
-    "name": "Yapısal İşlevselcilik",
-    "displayLabel": "Yapısal İşlevselcilik",
+    "id": "bowlby",
+    "name": "John Bowlby",
+    "displayLabel": "John Bowlby",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2"
+    ],
+    "contextNotes": [
+      "Bağlanma kuramı ve içsel çalışma modelleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "garcia",
+    "name": "John Garcia",
+    "displayLabel": "John Garcia",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.1"
+    ],
+    "mentionedUnitIds": [
+      "8.1"
+    ],
+    "contextNotes": [
+      "Olumsuz tat kaçınması ve biyolojik hazırlıklılık (Garcia etkisi)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "holland",
+    "name": "John L. Holland",
+    "displayLabel": "John L. Holland",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "RIASEC 6 kişilik ve çalışma ortamı tipolojisi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "creswell",
+    "name": "John W. Creswell",
+    "displayLabel": "John W. Creswell",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2"
+    ],
+    "contextNotes": [
+      "Nicel, nitel ve karma yöntem araştırma desenleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kapsamli-pdr",
+    "name": "Kapsamlı PDR Programı Modeli",
+    "displayLabel": "Kapsamlı PDR Programı Modeli",
     "category": "model",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "Gelişimsel, önleyici ve tüm öğrencilere açık okul PDR çatısı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "marx",
+    "name": "Karl Marx",
+    "displayLabel": "Karl Marx",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Tarihsel materyalizm, çatışmacı bakış ve politeknik eğitim temeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "nunley",
+    "name": "Kathie F. Nunley",
+    "displayLabel": "Kathie F. Nunley",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1"
+    ],
+    "contextNotes": [
+      "Basamaklı öğretim programı (C–B–A basamakları)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "keller-plani",
+    "name": "Keller Planı (PSI)",
+    "displayLabel": "Keller Planı (PSI)",
+    "category": "model",
+    "primaryUnitIds": [
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1"
+    ],
+    "contextNotes": [
+      "Kendi hızında ilerleme ve tam öğrenmeye dayalı bireysel sistem."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kirkpatrick",
+    "name": "Kirkpatrick Dört Düzey Değerlendirme",
+    "displayLabel": "Kirkpatrick Dört Düzey Değerlendirme",
+    "category": "model",
+    "primaryUnitIds": [
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "5.2"
+    ],
+    "contextNotes": [
+      "Tepki, Öğrenme, Davranış ve Sonuç düzeyleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ktk",
+    "name": "Klasik Test Kuramı",
+    "displayLabel": "Klasik Test Kuramı",
+    "category": "model",
+    "primaryUnitIds": [
+      "10.1"
+    ],
+    "mentionedUnitIds": [
+      "10.1"
+    ],
+    "contextNotes": [
+      "Gözlenen puan = gerçek puan + hata puanı (X = T + E)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kr-20-21",
+    "name": "KR-20 / KR-21 Güvenirlik Formülleri",
+    "displayLabel": "KR-20 / KR-21 Güvenirlik Formülleri",
+    "category": "model",
+    "primaryUnitIds": [
+      "10.1"
+    ],
+    "mentionedUnitIds": [
+      "10.1"
+    ],
+    "contextNotes": [
+      "İkili puanlanan testlerde iç tutarlılık kestirimi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "koffka",
+    "name": "Kurt Koffka",
+    "displayLabel": "Kurt Koffka",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Gestalt kuramı ve algısal örgütleme ilkelerinin sistematikleştirilmesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "lewin",
+    "name": "Kurt Lewin",
+    "displayLabel": "Kurt Lewin",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.1"
+    ],
+    "mentionedUnitIds": [
+      "6.1"
+    ],
+    "contextNotes": [
+      "Otokratik, demokratik ve serbest liderlik stilleri ile alan kuramı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "cuban",
+    "name": "Larry Cuban",
+    "displayLabel": "Larry Cuban",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "Okullarda teknoloji entegrasyonu ve değişim direnci analizi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "cronbach",
+    "name": "Lee J. Cronbach",
+    "displayLabel": "Lee J. Cronbach",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "10.1"
+    ],
+    "mentionedUnitIds": [
+      "10.1"
+    ],
+    "contextNotes": [
+      "Cronbach alfa iç tutarlılık katsayısı ve yapı geçerliği."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "anderson",
+    "name": "Lorin W. Anderson",
+    "displayLabel": "Lorin W. Anderson",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.1"
+    ],
+    "mentionedUnitIds": [
+      "11.1"
+    ],
+    "contextNotes": [
+      "Yenilenmiş Bloom Taksonomisi (2001) eş editörü."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "althusser",
+    "name": "Louis Althusser",
+    "displayLabel": "Louis Althusser",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Devletin ideolojik aygıtları (DİA) ve okulun yeniden üretim rolü."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "raths",
+    "name": "Louis E. Raths",
+    "displayLabel": "Louis E. Raths",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "3.3"
+    ],
+    "mentionedUnitIds": [
+      "3.3"
+    ],
+    "contextNotes": [
+      "Değer açıklama (values clarification) yaklaşımı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "provus",
+    "name": "Malcolm Provus",
+    "displayLabel": "Malcolm Provus",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "Farklar (Discrepancy) program değerlendirme yaklaşımı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "ainsworth",
+    "name": "Mary Ainsworth",
+    "displayLabel": "Mary Ainsworth",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2"
+    ],
+    "contextNotes": [
+      "Yabancı Durum deneyi ve bağlanma örüntüleri sınıflaması."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "tymm-ortak-metin",
+    "name": "MEB TYMM Ortak Metni (2024)",
+    "displayLabel": "MEB TYMM Ortak Metni (2024)",
+    "category": "yasa",
+    "primaryUnitIds": [
+      "3.1"
+    ],
+    "mentionedUnitIds": [
+      "3.1"
+    ],
+    "contextNotes": [
+      "Türkiye Yüzyılı Maarif Modeli’nin resmî birincil çerçeve belgesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "moore",
+    "name": "Michael G. Moore",
+    "displayLabel": "Michael G. Moore",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "Etkileşimsel Uzaklık Kuramı (diyalog, yapı, özerklik)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "spence",
+    "name": "Michael Spence",
+    "displayLabel": "Michael Spence",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "İşgücü piyasasında sinyal/eleme kuramı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "metfessel-michael",
+    "name": "Newton Metfessel & William Michael",
+    "displayLabel": "Newton Metfessel & William Michael",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "Paydaş katılımlı 8 adımlı program değerlendirme modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "nizamulmulk",
+    "name": "Nizamülmülk",
+    "displayLabel": "Nizamülmülk",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.2"
+    ],
+    "mentionedUnitIds": [
+      "2.2"
+    ],
+    "contextNotes": [
+      "Büyük Selçuklu Nizamiye Medreselerinin kurucusu."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "chomsky",
+    "name": "Noam Chomsky",
+    "displayLabel": "Noam Chomsky",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.1"
+    ],
+    "mentionedUnitIds": [
+      "7.1"
+    ],
+    "contextNotes": [
+      "Doğuştancı dil edinim aygıtı (LAD) ve evrensel dilbilgisi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "oliva",
+    "name": "Peter F. Oliva",
+    "displayLabel": "Peter F. Oliva",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "12 bileşenli bütünleşik program geliştirme modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "jackson",
+    "name": "Philip W. Jackson",
+    "displayLabel": "Philip W. Jackson",
+    "category": "kuramci",
     "primaryUnitIds": [
       "1.2"
     ],
     "mentionedUnitIds": [
       "1.2"
     ],
-    "contextNotes": [],
+    "contextNotes": [
+      "Örtük program (hidden curriculum) kavramını literatüre kazandıran eğitimci."
+    ],
     "unitCount": 1
   },
   {
-    "id": "th-yeniden-kurmacilik",
-    "name": "Yeniden Kurmacılık",
-    "displayLabel": "Yeniden Kurmacılık (Brameld)",
+    "id": "bourdieu",
+    "name": "Pierre Bourdieu",
+    "displayLabel": "Pierre Bourdieu",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Kültürel sermaye, habitus ve toplumsal yeniden üretim."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "prens-sabahattin",
+    "name": "Prens Sabahattin",
+    "displayLabel": "Prens Sabahattin",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Bireyci eğitim, teşebbüs-i şahsi ve ademi merkeziyet."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "tyler",
+    "name": "Ralph W. Tyler",
+    "displayLabel": "Ralph W. Tyler",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "Hedefe dayalı rasyonel program geliştirme ve değerlendirme modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "garrison-anderson-archer",
+    "name": "Randy Garrison, Terry Anderson & Walter Archer",
+    "displayLabel": "Randy Garrison, Terry Anderson & Walter Archer",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "Sorgulama Topluluğu (CoI) 3 buradalık çerçevesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "rat",
+    "name": "RAT Çerçevesi",
+    "displayLabel": "RAT Çerçevesi",
     "category": "model",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "Teknolojinin görevdeki rolü: Replacement, Amplification, Transformation."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "caine",
+    "name": "Renate & Geoffrey Caine",
+    "displayLabel": "Renate & Geoffrey Caine",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.1"
+    ],
+    "mentionedUnitIds": [
+      "5.1"
+    ],
+    "contextNotes": [
+      "Beyin temelli öğrenme ilkeleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "atkinson-shiffrin",
+    "name": "Richard Atkinson & Richard Shiffrin",
+    "displayLabel": "Richard Atkinson & Richard Shiffrin",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "8.2"
+    ],
+    "mentionedUnitIds": [
+      "8.2"
+    ],
+    "contextNotes": [
+      "Üç depolu bilgiyi işleme modeli (duyusal, kısa süreli, uzun süreli)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "curwin-mendler",
+    "name": "Richard Curwin & Allen Mendler",
+    "displayLabel": "Richard Curwin & Allen Mendler",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.2"
+    ],
+    "mentionedUnitIds": [
+      "6.2"
+    ],
+    "contextNotes": [
+      "Onuru koruyarak disiplin (Discipline with Dignity)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "mayer",
+    "name": "Richard E. Mayer",
+    "displayLabel": "Richard E. Mayer",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.3"
+    ],
+    "mentionedUnitIds": [
+      "4.3"
+    ],
+    "contextNotes": [
+      "Bilişsel Çoklu Ortam Öğrenme Kuramı ve 12 tasarım ilkesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "slavin",
+    "name": "Robert E. Slavin",
+    "displayLabel": "Robert E. Slavin",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "5.2"
+    ],
+    "mentionedUnitIds": [
+      "5.2"
+    ],
+    "contextNotes": [
+      "ÖTBB (STAD) ve TOT işbirlikli öğrenme teknikleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "stake",
+    "name": "Robert E. Stake",
+    "displayLabel": "Robert E. Stake",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "11.2"
+    ],
+    "mentionedUnitIds": [
+      "11.2"
+    ],
+    "contextNotes": [
+      "Uygunluk–Olasılık ve İhtiyaca Cevap Verici değerlendirme modelleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "kimmons",
+    "name": "Royce Kimmons",
+    "displayLabel": "Royce Kimmons",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "PICRAT öğrenci–teknoloji etkileşim matrisi (2020)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "puentedura",
+    "name": "Ruben R. Puentedura",
+    "displayLabel": "Ruben R. Puentedura",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "SAMR teknoloji entegrasyonu modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "stevens",
+    "name": "S. S. Stevens",
+    "displayLabel": "S. S. Stevens",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "10.1"
+    ],
+    "mentionedUnitIds": [
+      "10.1"
+    ],
+    "contextNotes": [
+      "Dört ölçme ölçeği düzeyi (sınıflama, sıralama, eşit aralıklı, oranlı)."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "erturk",
+    "name": "Selahattin Ertürk",
+    "displayLabel": "Selahattin Ertürk",
+    "category": "kuramci",
     "primaryUnitIds": [
       "1.1"
     ],
     "mentionedUnitIds": [
-      "1.1",
-      "1.2",
-      "4.1",
-      "8.3"
+      "1.1"
     ],
     "contextNotes": [
-      "Brameld"
+      "Eğitimde istendik davranış değişikliği tanımı ve program geliştirme."
     ],
-    "unitCount": 4
+    "unitCount": 1
   },
   {
-    "id": "th-z-ve-t",
-    "name": "z ve T",
-    "displayLabel": "z ve T",
-    "category": "model",
-    "primaryUnitIds": [
-      "5.2"
-    ],
-    "mentionedUnitIds": [
-      "5.1",
-      "5.2"
-    ],
-    "contextNotes": [],
-    "unitCount": 2
-  },
-  {
-    "id": "th-zihin-yetersizligi",
-    "name": "Zihin Yetersizliği",
-    "displayLabel": "Zihin Yetersizliği",
+    "id": "papert",
+    "name": "Seymour Papert",
+    "displayLabel": "Seymour Papert",
     "category": "kuramci",
     "primaryUnitIds": [
-      "6.3"
+      "4.2"
     ],
     "mentionedUnitIds": [
-      "6.3"
+      "4.2"
     ],
-    "contextNotes": [],
+    "contextNotes": [
+      "Teknosentrizm eleştirisi ve yapısalcı (constructionist) öğrenme."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "coi",
+    "name": "Sorgulama Topluluğu (CoI)",
+    "displayLabel": "Sorgulama Topluluğu (CoI)",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.2"
+    ],
+    "mentionedUnitIds": [
+      "4.2"
+    ],
+    "contextNotes": [
+      "Öğretimsel, sosyal ve bilişsel buradalık kesişimi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "sosyometri",
+    "name": "Sosyometri & Kimdir Bu?",
+    "displayLabel": "Sosyometri & Kimdir Bu?",
+    "category": "model",
+    "primaryUnitIds": [
+      "9.1"
+    ],
+    "mentionedUnitIds": [
+      "9.1"
+    ],
+    "contextNotes": [
+      "Sınıf içi akran kabulü, liderlik ve sosyal dışlanma teknikleri."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "spearman-brown",
+    "name": "Spearman–Brown Formülü",
+    "displayLabel": "Spearman–Brown Formülü",
+    "category": "model",
+    "primaryUnitIds": [
+      "10.1"
+    ],
+    "mentionedUnitIds": [
+      "10.1"
+    ],
+    "contextNotes": [
+      "Test uzunluğu değiştiğinde güvenirlik kestirimi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "brameld",
+    "name": "Theodore Brameld",
+    "displayLabel": "Theodore Brameld",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Yeniden kurmacılık (reconstructionism) eğitim felsefesi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "schultz",
+    "name": "Theodore W. Schultz",
+    "displayLabel": "Theodore W. Schultz",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Ekonomik büyümede beşeri sermaye yatırımı yaklaşımı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "lickona",
+    "name": "Thomas Lickona",
+    "displayLabel": "Thomas Lickona",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "3.3"
+    ],
+    "mentionedUnitIds": [
+      "3.3"
+    ],
+    "contextNotes": [
+      "Karakter eğitimi ve bütüncül değer geliştirme."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "tki",
+    "name": "Thomas–Kilmann Çatışma Modeli (TKI)",
+    "displayLabel": "Thomas–Kilmann Çatışma Modeli (TKI)",
+    "category": "model",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1"
+    ],
+    "contextNotes": [
+      "Atılganlık × işbirliği ekseninde 5 çatışma yönetimi stratejisi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "bronfenbrenner",
+    "name": "Urie Bronfenbrenner",
+    "displayLabel": "Urie Bronfenbrenner",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "7.2"
+    ],
+    "mentionedUnitIds": [
+      "7.2"
+    ],
+    "contextNotes": [
+      "5 katmanlı ekolojik sistemler kuramı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "dokmen",
+    "name": "Üstün Dökmen",
+    "displayLabel": "Üstün Dökmen",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "İletişim çatışmaları ve 3 basamaklı empati modeli."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "frankl",
+    "name": "Viktor E. Frankl",
+    "displayLabel": "Viktor E. Frankl",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "9.2"
+    ],
+    "mentionedUnitIds": [
+      "9.2"
+    ],
+    "contextNotes": [
+      "Logoterapi ve varoluşçu anlam arayışı."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "doyle",
+    "name": "Walter Doyle",
+    "displayLabel": "Walter Doyle",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "6.1"
+    ],
+    "mentionedUnitIds": [
+      "6.1"
+    ],
+    "contextNotes": [
+      "Sınıf ekolojisinin 6 yapısal özelliği."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "hoy-miskel",
+    "name": "Wayne K. Hoy & Cecil G. Miskel",
+    "displayLabel": "Wayne K. Hoy & Cecil G. Miskel",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "4.1"
+    ],
+    "mentionedUnitIds": [
+      "4.1"
+    ],
+    "contextNotes": [
+      "Açık sosyal sistem olarak okul ve örgüt iklimi."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "bagley",
+    "name": "William C. Bagley",
+    "displayLabel": "William C. Bagley",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Esasicilik (essentialism) akımının başlıca savunucusu."
+    ],
+    "unitCount": 1
+  },
+  {
+    "id": "gokalp",
+    "name": "Ziya Gökalp",
+    "displayLabel": "Ziya Gökalp",
+    "category": "kuramci",
+    "primaryUnitIds": [
+      "2.1"
+    ],
+    "mentionedUnitIds": [
+      "2.1"
+    ],
+    "contextNotes": [
+      "Milli kültür (hars) ve uygarlık (medeniyet) ayrımıyla eğitim sosyolojisi."
+    ],
     "unitCount": 1
   }
 ]

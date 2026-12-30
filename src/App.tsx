@@ -191,7 +191,7 @@ export default function App() {
             </p>
           </div>
           <p className="text-xs max-w-xl leading-relaxed md:text-right" style={{ color: 'var(--muted)' }}>
-            Hacettepe Üniversitesi Beytepe’deki İnsanın Yükselişi heykelinin kaidesinde bir zamanlar yer alan sözün anısına. 8 alan, 22 ünite ve {manifest.totals.tables} tablo bir arada —
+            Hacettepe Üniversitesi Beytepe’deki İnsanın Yükselişi heykelinin kaidesinde bir zamanlar yer alan sözün anısına. {manifest.totals.domains} alan, {manifest.totals.units} ünite ve {manifest.totals.tables} tablo bir arada —
             bir son durak değil, birincil kaynaklara açılan bir başlangıç noktası.
           </p>
         </div>

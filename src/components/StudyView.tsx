@@ -131,7 +131,7 @@ export const StudyView: React.FC<StudyViewProps> = ({
             Bilgi Kartları & Kendini Sına
           </h1>
           <p className="mt-2 text-sm max-w-2xl" style={{ color: 'var(--muted)' }}>
-            22 üniteye yayılmış, ÖSYM / MEB-AGS formatında 5 şıklı ve çözümlü özgün vaka soruları.
+            {manifest.totals.units} üniteye yayılmış, ÖSYM / MEB-AGS formatında 5 şıklı ve çözümlü özgün vaka soruları.
           </p>
         </div>
 
@@ -180,7 +180,7 @@ export const StudyView: React.FC<StudyViewProps> = ({
           className="h-10 px-3 rounded-xl border text-sm outline-none cursor-pointer"
           style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', color: 'var(--ink)' }}
         >
-          <option value="all">Tüm Alanlar (8)</option>
+          <option value="all">Tüm Alanlar ({manifest.totals.domains})</option>
           {manifest.domains.map((d) => (
             <option key={d.id} value={d.id}>
               {d.code}. {d.shortTitle}
@@ -199,7 +199,7 @@ export const StudyView: React.FC<StudyViewProps> = ({
           className="h-10 px-3 rounded-xl border text-sm outline-none cursor-pointer"
           style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', color: 'var(--ink)' }}
         >
-          <option value="all">Tüm Üniteler (22)</option>
+          <option value="all">Tüm Üniteler ({manifest.totals.units})</option>
           {manifest.units
             .filter((u) => domainFilter === 'all' || u.domainId === domainFilter)
             .map((u) => (

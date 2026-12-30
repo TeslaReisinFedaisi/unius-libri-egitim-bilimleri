@@ -1,39 +1,41 @@
 import React from 'react';
 import type { LessonBlock } from '../types/content';
 import { trFold } from '../utils/turkish';
-import { renderGroup12Visual } from './visuals/VisualsGroup12';
-import { renderGroup34Visual } from './visuals/VisualsGroup34';
-import { renderGroup56Visual } from './visuals/VisualsGroup56';
-import { renderGroup78Visual } from './visuals/VisualsGroup78';
+import { renderGroupAVisual } from './visuals/VisualsGroupA';
+import { renderGroupBVisual } from './visuals/VisualsGroupB';
+import { renderGroupCVisual } from './visuals/VisualsGroupC';
+import { renderGroupDVisual } from './visuals/VisualsGroupD';
 
 /**
- * Each entry maps a unitId to Turkish-folded substring matchers targeting the
- * heading whose section completes teaching the framework shown in that unit's visual.
- * All matchers in a candidate list must match the heading text (case/diacritic insensitive).
+ * Each entry maps a v2.0 unitId (1.1–11.2) to Turkish-folded substring matchers
+ * targeting the exact H2/H3 heading whose section completes teaching the model
+ * synthesized by that unit's visual.
  */
 const VISUAL_ANCHOR_RULES: Record<string, string[][]> = {
-  '1.1': [['bes akimin butuncul karsilastirmasi'], ['bes egitim felsefesi akimi']],
-  '1.2': [['catismaci cephe'], ['uclu munazara']],
-  '1.3': [['1997 kesintisiz', '2012 kademeli'], ['kirsal aydinlanmadan kademeli sisteme']],
-  '2.1': [['yabanci dil ogrenimi', 'evrensel ilkeler'], ['on bes yasindaki deniz']],
-  '2.2': [['gestalt kurami'], ['bandura ve gestalt']],
-  '2.3': [['bilissel yuk analizi'], ['calisma bellegini yeniden tasarlamak']],
-  '3.1': [['wheeler ve hunkins'], ['uc farkli mantikla tasarlamak']],
-  '3.2': [['icerik duzenleme yaklasimlari', 'orgutmeli'], ['hedef yazim atolyesi']],
-  '4.1': [['arastirma', 'dewey'], ['uc farkli yolculugu']],
-  '4.2': [['akvaryum', 'konusma halkasi'], ['ters yuz sinif']],
-  '4.3': [['faz 3', 'kalicilik'], ['gagne']],
-  '5.1': [['gecerlik', 'kanit turleri'], ['bilimsel kilan nitelikler']],
-  '5.2': [['zayif maddeyi yakalamak'], ['standart puanlar ve madde teshisi']],
-  '6.1': [['butunsel (sistem) model'], ['sinif yonetimi modelleri']],
-  '6.2': [['gerceklik terapisi'], ['glasser'], ['gestalt danisman']],
-  '6.3': [['6. adim', 'donem sonu izleme'], ['alti adimli']],
-  '7.1': [['ogretimsel mudur'], ['dort liderlik modelinin']],
-  '7.2': [['ortak laboratuvar', 'krizi'], ['ikili ilgi kurami']],
-  '7.3': [['meb teskilatinin', 'uclu yapisi'], ['meb teskilat yapisi']],
-  '8.1': [['picrat ve samr yolculugu'], ['tpack ve assure']],
-  '8.2': [['buradalik dengesi'], ['uc buradaligin kesisimi']],
-  '8.3': [['karma tasarim'], ['tek problem, uc tasarim']],
+  '1.1': [['egitim ve sistem yaklasimi']],
+  '1.2': [['posner', 'bes program turu']],
+  '2.1': [['bes egitim felsefesi akiminin karsilastirmasi']],
+  '2.2': [['tarihsel temel iii', 'cumhuriyet kirilmalari']],
+  '3.1': [['kavramsal beceriler cercevesi']],
+  '3.2': [['erdem', 'deger', 'eylem cercevesi']],
+  '3.3': [['farklilastirma', 'zenginlestirme ve destekleme']],
+  '4.1': [['orgut ve yonetim kuramlari', 'liderlik modelleri']],
+  '4.2': [['teknoloji entegrasyonu modelleri', 'tpack']],
+  '4.3': [['mayer', '12 coklu ortam tasarim ilkesi']],
+  '5.1': [['ogrenme-ogretme kuramlari karsilastirma tablosu']],
+  '5.2': [['9 ogretim durumu', 'icsel zihinsel']],
+  '6.1': [['doyle', 'alti yapisal ozelligi']],
+  '6.2': [['sinifta zaman yonetimi ve sure turleri']],
+  '7.1': [['bilissel gelisim', 'piaget', 'vygotsky', 'bruner']],
+  '7.2': [['kisilik gelisimi', 'freud', 'erikson']],
+  '8.1': [['pekistirme tarifeleri', 'ferster']],
+  '8.2': [['bilgiyi isleme', 'bilissel yuk', 'gudulenme']],
+  '9.1': [['dogrudan ve dolayli pdr hizmetleri']],
+  '9.2': [['kapsayici egitim', 'bep', 'bilsem']],
+  '10.1': [['dort olcek duzeyi', 'stevens']],
+  '10.2': [['normal dagilim ve standart puanlar']],
+  '11.1': [['bilissel alan', 'yenilenmis bloom']],
+  '11.2': [['program tasarim boyutlari', 'alt modelleri']],
 };
 
 function endOfSection(blocks: LessonBlock[], headingIdx: number): number {
@@ -52,7 +54,7 @@ function endOfSection(blocks: LessonBlock[], headingIdx: number): number {
 /**
  * Returns the block index inside `lesson.blocks` after which `<UnitVisualCompanion />`
  * should be rendered so every visual appears right after the section explaining its model
- * (never above the opening hook/case study or directly under a bare heading).
+ * (never above the opening overview or directly under a bare heading).
  */
 export function getVisualAnchorBlockIndex(unitId: string, blocks: LessonBlock[]): number {
   if (blocks.length === 0) return -1;
@@ -72,7 +74,7 @@ export function getVisualAnchorBlockIndex(unitId: string, blocks: LessonBlock[])
     }
   }
 
-  // Safe fallback: end of the 2nd H2 section (or last block if fewer than 2 H2s)
+  // Safe fallback: end of the 2nd H2 section
   const h2Indices = blocks
     .map((b, i) => (b.type === 'heading' && b.level === 2 ? i : -1))
     .filter((i) => i >= 0);
@@ -88,10 +90,10 @@ export function getVisualAnchorBlockIndex(unitId: string, blocks: LessonBlock[])
 
 export const UnitVisualCompanion: React.FC<{ unitId: string }> = ({ unitId }) => {
   const visual =
-    renderGroup12Visual(unitId) ??
-    renderGroup34Visual(unitId) ??
-    renderGroup56Visual(unitId) ??
-    renderGroup78Visual(unitId);
+    renderGroupAVisual(unitId) ??
+    renderGroupBVisual(unitId) ??
+    renderGroupCVisual(unitId) ??
+    renderGroupDVisual(unitId);
 
   if (!visual) return null;
   return <>{visual}</>;

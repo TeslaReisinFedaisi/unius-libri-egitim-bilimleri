@@ -29,7 +29,7 @@ const KIND_META: Record<SearchRecord['kind'], { label: string; icon: React.Compo
   glossary: { label: 'Kavram', icon: BookMarked },
   distinction: { label: 'Ayrım', icon: AlertTriangle },
   table: { label: 'Tablo', icon: Table2 },
-  thinker: { label: 'Kuramcı/Model', icon: User2 },
+  thinker: { label: 'Kuramcı / Model / Yasa', icon: User2 },
   bridge: { label: 'Çapraz Köprü', icon: GitBranch },
 };
 

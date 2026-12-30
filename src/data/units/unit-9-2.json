@@ -1,0 +1,2999 @@
+{
+  "id": "9.2",
+  "slug": "9-2",
+  "domainId": "9",
+  "sourceFile": "Unius Libri v2.0",
+  "fullTitle": "Ünite 9.2: Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 9.2: Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim"
+    }
+  ],
+  "title": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+  "shortTitle": "İletişim, RPD Örgütü, Danışma ve Özel Eğitim",
+  "coreQuestion": "\"Okulda etkili iletişim, PDR örgütlenmesi, psikolojik danışma ekolleri ve kapsayıcı özel eğitim/BEP süreçleri nasıl işler?\"",
+  "matrixTheorists": "Thomas Gordon; Üstün Dökmen; Sigmund Freud; Joseph Wolpe; Carl R. Rogers; Aaron T. Beck; Albert Ellis; William Glasser; Viktor Frankl; Irvin Yalom; Fritz Perls; 2020 MEB RPD Hizmetleri Yönetmeliği; 2018 Özel Eğitim Hizmetleri Yönetmeliği; 573 Sayılı KHK; BİLSEM",
+  "matrixCriticalConcepts": "Ben vs. sen dili; 12 engel; Dökmen 3 basamak; m. 18/21/23; Beck vs. Ellis; Rogers koşulsuz kabul; kaynaştırma vs. kapsayıcı; m. 7/18/22-5/25 (≤%40, ≤3 öğrenci); BİLSEM 5 program.",
+  "summaryExcerpt": "Bu ünite dört kritik alanı bir arada sunar: etkili iletişim (öğeler, ben/sen dili, Gordon'un 12 engeli, etkin dinleme, sözsüz iletişim ve Dökmen'in empati basamakları), 2020 MEB RPD örgüt ve personel yapısı, başlıca psikolojik danışma kuramları ve…",
+  "wordCount": 873,
+  "readingMinutes": 5,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 5,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "4.1",
+    "6.2",
+    "9.1",
+    "10.1"
+  ],
+  "sections": [
+    {
+      "id": "9-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite dört kritik alanı bir arada sunar: "
+            },
+            {
+              "type": "text",
+              "text": "etkili iletişim",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (öğeler, ben/sen dili, Gordon'un 12 engeli, etkin dinleme, sözsüz iletişim ve Dökmen'in empati basamakları), "
+            },
+            {
+              "type": "text",
+              "text": "2020 MEB RPD örgüt ve personel yapısı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "başlıca psikolojik danışma kuramları",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "kapsayıcı eğitim, özel eğitim (2018 Yönetmeliği), BEP ile BİLSEM",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " süreçleri."
+            }
+          ],
+          "text": "Bu ünite dört kritik alanı bir arada sunar: etkili iletişim (öğeler, ben/sen dili, Gordon'un 12 engeli, etkin dinleme, sözsüz iletişim ve Dökmen'in empati basamakları), 2020 MEB RPD örgüt ve personel yapısı, başlıca psikolojik danışma kuramları ve kapsayıcı eğitim, özel eğitim (2018 Yönetmeliği), BEP ile BİLSEM süreçleri."
+        }
+      ]
+    },
+    {
+      "id": "9-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ben Dili (I-Message – Gordon): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Yargılama ve suçlama içermeden davranışın somut tanımını, uyandırdığı duyguyu ve somut etkisini ifade eden iletişim biçimidir."
+            }
+          ],
+          "text": "Ben Dili (I-Message – Gordon): Yargılama ve suçlama içermeden davranışın somut tanımını, uyandırdığı duyguyu ve somut etkisini ifade eden iletişim biçimidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sen Dili (You-Message): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Karşı tarafı suçlayan, etiketleyen veya savunmaya iten yargılayıcı iletişim dilidir."
+            }
+          ],
+          "text": "Sen Dili (You-Message): Karşı tarafı suçlayan, etiketleyen veya savunmaya iten yargılayıcı iletişim dilidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İletişim Engelleri (Roadblocks – Gordon): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Dinlemeyi ve ilişkiyi bozan 12 yaygın tepkidir (emir verme, uyarma, öğüt, yargılama, lakap takma, alay, konu değiştirme vb.)."
+            }
+          ],
+          "text": "İletişim Engelleri (Roadblocks – Gordon): Dinlemeyi ve ilişkiyi bozan 12 yaygın tepkidir (emir verme, uyarma, öğüt, yargılama, lakap takma, alay, konu değiştirme vb.)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Empati Basamakları (Empathy Stages – Dökmen): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Empatik tepkiyi üç düzeyde sıralar: Onlar basamağı (toplumsal kalıp), Ben basamağı (kendi yaşantısına çekme) ve Sen basamağı (karşısındakinin dünyasını anlama)."
+            }
+          ],
+          "text": "Empati Basamakları (Empathy Stages – Dökmen): Empatik tepkiyi üç düzeyde sıralar: Onlar basamağı (toplumsal kalıp), Ben basamağı (kendi yaşantısına çekme) ve Sen basamağı (karşısındakinin dünyasını anlama)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Etkin Dinleme (Active Listening): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Göndericinin hem sözlü hem duygusal mesajını anlayıp kendi ifadeleriyle yansıtarak geri bildirim verme becerisidir."
+            }
+          ],
+          "text": "Etkin Dinleme (Active Listening): Göndericinin hem sözlü hem duygusal mesajını anlayıp kendi ifadeleriyle yansıtarak geri bildirim verme becerisidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Müşavirlik ve Risk Haritası (Consultation & Risk Map): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "2020 RPD Yönetmeliği uyarınca okul rehber öğretmeninin okul genelindeki risk verilerini birleştirip oluşturduğu izleme ve önleme aracıdır."
+            }
+          ],
+          "text": "Müşavirlik ve Risk Haritası (Consultation & Risk Map): 2020 RPD Yönetmeliği uyarınca okul rehber öğretmeninin okul genelindeki risk verilerini birleştirip oluşturduğu izleme ve önleme aracıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Aktarım (Transference): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir."
+            }
+          ],
+          "text": "Aktarım (Transference): Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sistematik Duyarsızlaştırma (Systematic Desensitization): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Wolpe temelli; gevşeme eğitimi, kademeli kaygı hiyerarşisi ve karşılıklı engelleme ilkesiyle kaygıyı söndüren davranışçı tekniktir."
+            }
+          ],
+          "text": "Sistematik Duyarsızlaştırma (Systematic Desensitization): Wolpe temelli; gevşeme eğitimi, kademeli kaygı hiyerarşisi ve karşılıklı engelleme ilkesiyle kaygıyı söndüren davranışçı tekniktir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Koşulsuz Olumlu Kabul (Unconditional Positive Regard): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Rogers'ta bireyi ve duygusunu yargılamadan değer vererek kabul etmektir; zararlı her davranışı onaylamak anlamına gelmez."
+            }
+          ],
+          "text": "Koşulsuz Olumlu Kabul (Unconditional Positive Regard): Rogers'ta bireyi ve duygusunu yargılamadan değer vererek kabul etmektir; zararlı her davranışı onaylamak anlamına gelmez."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsayıcı Eğitim (Inclusive Education): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Tüm çocukların çeşitliliğini doğal kabul ederek ortamı yapısal ve işlevsel biçimde öğrenciye uyarlayan yaklaşımdır (Erişim, Katılım, Destek)."
+            }
+          ],
+          "text": "Kapsayıcı Eğitim (Inclusive Education): Tüm çocukların çeşitliliğini doğal kabul ederek ortamı yapısal ve işlevsel biçimde öğrenciye uyarlayan yaklaşımdır (Erişim, Katılım, Destek)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "BEP (Individualized Education Program): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Özel eğitim ihtiyacı olan birey için yıllık ve kısa dönemli amaçları, uyarlamaları ve destek eğitim planını içeren yazılı ekiptir (2018 Yön., m. 20)."
+            }
+          ],
+          "text": "BEP (Individualized Education Program): Özel eğitim ihtiyacı olan birey için yıllık ve kısa dönemli amaçları, uyarlamaları ve destek eğitim planını içeren yazılı ekiptir (2018 Yön., m. 20)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Destek Eğitim Odası (Resource Room): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Tam zamanlı kaynaştırma öğrencisinin haftalık ders saatinin %40'ını aşmamak üzere bire bir veya en fazla 3 öğrenciyle eğitim aldığı ortamdır (m. 25)."
+            }
+          ],
+          "text": "Destek Eğitim Odası (Resource Room): Tam zamanlı kaynaştırma öğrencisinin haftalık ders saatinin %40'ını aşmamak üzere bire bir veya en fazla 3 öğrenciyle eğitim aldığı ortamdır (m. 25)."
+        }
+      ]
+    },
+    {
+      "id": "9-2-tables-3",
+      "kind": "tables",
+      "title": "3. Karşılaştırma Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Karşılaştırma Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Psikolojik Danışma Kuramlarının Karşılaştırması",
+              "bold": true
+            }
+          ],
+          "text": "A. Psikolojik Danışma Kuramlarının Karşılaştırması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kuram & Temsilci",
+                  "bold": true
+                }
+              ],
+              "text": "Kuram & Temsilci"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Odak",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Odak"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değişim Mekanizması / Teknikler",
+                  "bold": true
+                }
+              ],
+              "text": "Değişim Mekanizması / Teknikler"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Psikanalitik (Freud)",
+                    "bold": true
+                  }
+                ],
+                "text": "Psikanalitik (Freud)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilinçdışı, id-ego-süperego, ilk 6 yıl"
+                  }
+                ],
+                "text": "Bilinçdışı, id-ego-süperego, ilk 6 yıl"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Serbest çağrışım, rüya analizi, aktarım, katarsis"
+                  }
+                ],
+                "text": "Serbest çağrışım, rüya analizi, aktarım, katarsis"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Davranışçı (Skinner, Wolpe)",
+                    "bold": true
+                  }
+                ],
+                "text": "Davranışçı (Skinner, Wolpe)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenilmiş koşullanma ve pekiştirme"
+                  }
+                ],
+                "text": "Öğrenilmiş koşullanma ve pekiştirme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sistematik duyarsızlaştırma, sözleşme, atılganlık, taşırma"
+                  }
+                ],
+                "text": "Sistematik duyarsızlaştırma, sözleşme, atılganlık, taşırma"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Birey Merkezli (Rogers)",
+                    "bold": true
+                  }
+                ],
+                "text": "Birey Merkezli (Rogers)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gerçek–ideal benlik, kendini gerçekleştirme"
+                  }
+                ],
+                "text": "Gerçek–ideal benlik, kendini gerçekleştirme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Koşulsuz kabul, doğru empati, saydamlık"
+                  }
+                ],
+                "text": "Koşulsuz kabul, doğru empati, saydamlık"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilişsel — BDT (Beck)",
+                    "bold": true
+                  }
+                ],
+                "text": "Bilişsel — BDT (Beck)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Otomatik düşünce ve bilişsel çarpıtma"
+                  }
+                ],
+                "text": "Otomatik düşünce ve bilişsel çarpıtma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İşbirlikli deneycilik, Sokratik sorgulama, düşünce kaydı"
+                  }
+                ],
+                "text": "İşbirlikli deneycilik, Sokratik sorgulama, düşünce kaydı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "ADDT / REBT (Ellis)",
+                    "bold": true
+                  }
+                ],
+                "text": "ADDT / REBT (Ellis)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "ABCDEF modeli, mutlakçı -meli/-malı"
+                  }
+                ],
+                "text": "ABCDEF modeli, mutlakçı -meli/-malı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Akılcı tartışma (D), etkili felsefe (E), koşulsuz öz-kabul"
+                  }
+                ],
+                "text": "Akılcı tartışma (D), etkili felsefe (E), koşulsuz öz-kabul"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gerçeklik (Glasser)",
+                    "bold": true
+                  }
+                ],
+                "text": "Gerçeklik (Glasser)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "5 temel ihtiyaç, şimdiki seçim ve sorumluluk"
+                  }
+                ],
+                "text": "5 temel ihtiyaç, şimdiki seçim ve sorumluluk"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "WDEP döngüsü (İstekler–Yapılanlar–Değerlendirme–Plan)"
+                  }
+                ],
+                "text": "WDEP döngüsü (İstekler–Yapılanlar–Değerlendirme–Plan)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Varoluşçu (Frankl, Yalom)",
+                    "bold": true
+                  }
+                ],
+                "text": "Varoluşçu (Frankl, Yalom)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ölüm, özgürlük, yalnızlık ve anlam"
+                  }
+                ],
+                "text": "Ölüm, özgürlük, yalnızlık ve anlam"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Logoterapi, paradoksal niyet, fenomenolojik sorgulama"
+                  }
+                ],
+                "text": "Logoterapi, paradoksal niyet, fenomenolojik sorgulama"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gestalt (Perls)",
+                    "bold": true
+                  }
+                ],
+                "text": "Gestalt (Perls)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Şimdi-ve-burada, bitirilmemiş işler"
+                  }
+                ],
+                "text": "Şimdi-ve-burada, bitirilmemiş işler"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Boş sandalye, abartma, sorumluluk dili, kutup çalışması"
+                  }
+                ],
+                "text": "Boş sandalye, abartma, sorumluluk dili, kutup çalışması"
+              }
+            ]
+          ],
+          "rowCount": 8,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. 2018 Özel Eğitim Hizmetleri Yönetmeliği Kritik Maddeler (R.G. 07.07.2018 – 30471)",
+              "bold": true
+            }
+          ],
+          "text": "B. 2018 Özel Eğitim Hizmetleri Yönetmeliği Kritik Maddeler (R.G. 07.07.2018 – 30471)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Madde",
+                  "bold": true
+                }
+              ],
+              "text": "Madde"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Konu",
+                  "bold": true
+                }
+              ],
+              "text": "Konu"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Kural / Sınır",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Kural / Sınır"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 7",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 7"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eğitsel Değerlendirme ve Tanılama"
+                  }
+                ],
+                "text": "Eğitsel Değerlendirme ve Tanılama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yalnızca RAM özel eğitim değerlendirme kurulu yapar; öğretmen tanı koymaz"
+                  }
+                ],
+                "text": "Yalnızca RAM özel eğitim değerlendirme kurulu yapar; öğretmen tanı koymaz"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 18",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 18"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aile Eğitimi"
+                  }
+                ],
+                "text": "Aile Eğitimi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ailelere evde/sosyal yaşamda rehberlik ve danışmanlık hizmeti"
+                  }
+                ],
+                "text": "Ailelere evde/sosyal yaşamda rehberlik ve danışmanlık hizmeti"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 20",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 20"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "BEP İçeriği"
+                  }
+                ],
+                "text": "BEP İçeriği"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yıllık/kısa amaç, destek eğitim, yöntem/ölçme uyarlaması, davranış tedbiri"
+                  }
+                ],
+                "text": "Yıllık/kısa amaç, destek eğitim, yöntem/ölçme uyarlaması, davranış tedbiri"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 22/4 & m. 47",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 22/4 & m. 47"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "BEP Geliştirme Birimi"
+                  }
+                ],
+                "text": "BEP Geliştirme Birimi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Müdür/yrd. başkanlığında ekip çalışması (rehber, sınıf/alan, veli, öğrenci)"
+                  }
+                ],
+                "text": "Müdür/yrd. başkanlığında ekip çalışması (rehber, sınıf/alan, veli, öğrenci)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 22/5",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 22/5"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Disiplin İş Birliği"
+                  }
+                ],
+                "text": "Disiplin İş Birliği"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Disiplin kurulu tek başına karar alamaz; BEP birimiyle iş birliği şarttır"
+                  }
+                ],
+                "text": "Disiplin kurulu tek başına karar alamaz; BEP birimiyle iş birliği şarttır"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 23–24",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 23–24"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kaynaştırma & Değerlendirme"
+                  }
+                ],
+                "text": "Kaynaştırma & Değerlendirme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başarı BEP amaçlarına göre ölçülür; süre, ortam, yöntem uyarlanır"
+                  }
+                ],
+                "text": "Başarı BEP amaçlarına göre ölçülür; süre, ortam, yöntem uyarlanır"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 25",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 25"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Destek Eğitim Odası"
+                  }
+                ],
+                "text": "Destek Eğitim Odası"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "≤%40 haftalık saat (1-a); ≤3 öğrenci grup (1-ç); müdür/yrd. görev almaz (1-ğ)"
+                  }
+                ],
+                "text": "≤%40 haftalık saat (1-a); ≤3 öğrenci grup (1-ç); müdür/yrd. görev almaz (1-ğ)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "m. 48",
+                    "bold": true
+                  }
+                ],
+                "text": "m. 48"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İzleme ve Güncelleme"
+                  }
+                ],
+                "text": "İzleme ve Güncelleme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "BEP birimi koordinasyon, izleme ve dönem sonu güncellemeden sorumludur"
+                  }
+                ],
+                "text": "BEP birimi koordinasyon, izleme ve dönem sonu güncellemeden sorumludur"
+              }
+            ]
+          ],
+          "rowCount": 8,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "9-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ben Dili vs. Sen Dili: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ben dili davranışı, duyguyu ve somut etkiyi bildirir; sen dili kişiliği suçlayıp savunma ve çatışma doğurur."
+            }
+          ],
+          "text": "Ben Dili vs. Sen Dili: Ben dili davranışı, duyguyu ve somut etkiyi bildirir; sen dili kişiliği suçlayıp savunma ve çatışma doğurur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Beck (BDT) vs. Ellis (ADDT): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Beck düşünceleri kanıt ve davranışsal deneyle test eder (işbirlikli deneycilik); Ellis mutlakçı -meli/-malı inançlarını doğrudan akılcı tartışmayla çürütür."
+            }
+          ],
+          "text": "Beck (BDT) vs. Ellis (ADDT): Beck düşünceleri kanıt ve davranışsal deneyle test eder (işbirlikli deneycilik); Ellis mutlakçı -meli/-malı inançlarını doğrudan akılcı tartışmayla çürütür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kaynaştırma vs. Kapsayıcı Eğitim: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Kaynaştırmada öğrenci mevcut ortama uyar; kapsayıcı eğitimde ortam tüm çocukların çeşitliliğine göre yapısal olarak uyarlanır."
+            }
+          ],
+          "text": "Kaynaştırma vs. Kapsayıcı Eğitim: Kaynaştırmada öğrenci mevcut ortama uyar; kapsayıcı eğitimde ortam tüm çocukların çeşitliliğine göre yapısal olarak uyarlanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "m. 18 vs. m. 57 (2018 Özel Eğitim Yön.): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Aile eğitimi m. 18'de düzenlenir; m. 57 ise 2006 tarihli eski yönetmeliğin yürürlükten kaldırılmasını ve atıfları düzenler."
+            }
+          ],
+          "text": "m. 18 vs. m. 57 (2018 Özel Eğitim Yön.): Aile eğitimi m. 18'de düzenlenir; m. 57 ise 2006 tarihli eski yönetmeliğin yürürlükten kaldırılmasını ve atıfları düzenler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sistematik Duyarsızlaştırma vs. Taşarma: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Duyarsızlaştırma gevşeme ve kademeli hiyerarşiyle ilerler; taşarma (flooding) doğrudan yoğun kaygı uyaranıyla yüzleştirir."
+            }
+          ],
+          "text": "Sistematik Duyarsızlaştırma vs. Taşarma: Duyarsızlaştırma gevşeme ve kademeli hiyerarşiyle ilerler; taşarma (flooding) doğrudan yoğun kaygı uyaranıyla yüzleştirir."
+        }
+      ]
+    },
+    {
+      "id": "9-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Uygulamalı Kısa Örnekler",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Uygulamalı Kısa Örnekler"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 1 (Ben Dili & Gordon): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "\"Hep dersi bölüyorsun, sorumsuzsun\" yerine \"Anlatım sırasında konuşulduğunda dikkatim dağılıyor ve konuyu tamamlayamıyorum\" demek ben dilidir."
+            }
+          ],
+          "text": "Uygulama 1 (Ben Dili & Gordon): \"Hep dersi bölüyorsun, sorumsuzsun\" yerine \"Anlatım sırasında konuşulduğunda dikkatim dağılıyor ve konuyu tamamlayamıyorum\" demek ben dilidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 2 (Destek Eğitim Odası Hesabı): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Haftalık 30 saat dersi olan tam zamanlı kaynaştırma öğrencisi için destek eğitim odası en fazla 12 saat (30 × 0,40) planlanabilir; 10 saat uygundur."
+            }
+          ],
+          "text": "Uygulama 2 (Destek Eğitim Odası Hesabı): Haftalık 30 saat dersi olan tam zamanlı kaynaştırma öğrencisi için destek eğitim odası en fazla 12 saat (30 × 0,40) planlanabilir; 10 saat uygundur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 3 (BİLSEM Akışı): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Genel zihinsel alanda BİLSEM'e alınan öğrenci Uyum ve Destek Eğitimi sonrası atölye keşfi için BYF'ye, lise sonuna dek ürün için Proje programına geçer."
+            }
+          ],
+          "text": "Uygulama 3 (BİLSEM Akışı): Genel zihinsel alanda BİLSEM'e alınan öğrenci Uyum ve Destek Eğitimi sonrası atölye keşfi için BYF'ye, lise sonuna dek ürün için Proje programına geçer."
+        }
+      ]
+    },
+    {
+      "id": "9-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Rehberlik İlkeleri ve Bireyi Tanıma (9.1): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "İletişim ve 2020 RPD örgüt yapısı, 9.1'deki doğrudan ve dolaylı rehberlik hizmetlerinin yürütülme zeminidir."
+            }
+          ],
+          "text": "Rehberlik İlkeleri ve Bireyi Tanıma (9.1): İletişim ve 2020 RPD örgüt yapısı, 9.1'deki doğrudan ve dolaylı rehberlik hizmetlerinin yürütülme zeminidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sınıf İçi Disiplin Modelleri (6.2): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Gordon'un ben dili/etkin dinlemesi ve Glasser'ın WDEP döngüsü sınıf içi disiplinle doğrudan bütünleşir."
+            }
+          ],
+          "text": "Sınıf İçi Disiplin Modelleri (6.2): Gordon'un ben dili/etkin dinlemesi ve Glasser'ın WDEP döngüsü sınıf içi disiplinle doğrudan bütünleşir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitim Yönetimi ve Mevzuat (4.1): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "RAM, İl Danışma Komisyonu, 2020 RPD ve 2018 Özel Eğitim Yönetmeliği eğitim yönetimi mevzuatının parçasıdır."
+            }
+          ],
+          "text": "Eğitim Yönetimi ve Mevzuat (4.1): RAM, İl Danışma Komisyonu, 2020 RPD ve 2018 Özel Eğitim Yönetmeliği eğitim yönetimi mevzuatının parçasıdır."
+        }
+      ]
+    },
+    {
+      "id": "9-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynakça",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynakça"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gordon, T. (2003). Teacher Effectiveness Training (T.E.T.). Three Rivers Press."
+            }
+          ],
+          "text": "Gordon, T. (2003). Teacher Effectiveness Training (T.E.T.). Three Rivers Press."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dökmen, Ü. (2015). İletişim Çatışmaları ve Empati. İstanbul: Remzi Kitabevi."
+            }
+          ],
+          "text": "Dökmen, Ü. (2015). İletişim Çatışmaları ve Empati. İstanbul: Remzi Kitabevi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Corey, G. (2013). Theory and Practice of Counseling and Psychotherapy (9th ed.). Brooks/Cole."
+            }
+          ],
+          "text": "Corey, G. (2013). Theory and Practice of Counseling and Psychotherapy (9th ed.). Brooks/Cole."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+            }
+          ],
+          "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "MEB (2018). Özel Eğitim Hizmetleri Yönetmeliği (R.G. 07.07.2018 – 30471)."
+            }
+          ],
+          "text": "MEB (2018). Özel Eğitim Hizmetleri Yönetmeliği (R.G. 07.07.2018 – 30471)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "573 Sayılı Özel Eğitim Hakkında Kanun Hükmünde Kararname (R.G. 06.06.1997 – 23011 Mükerrer)."
+            }
+          ],
+          "text": "573 Sayılı Özel Eğitim Hakkında Kanun Hükmünde Kararname (R.G. 06.06.1997 – 23011 Mükerrer)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "MEB. Bilim ve Sanat Merkezleri (BİLSEM) Yönergesi."
+            }
+          ],
+          "text": "MEB. Bilim ve Sanat Merkezleri (BİLSEM) Yönergesi."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "gl-9-2-1",
+      "tr": "Ben Dili",
+      "en": "I-Message – Gordon",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yargılama ve suçlama içermeden davranışın somut tanımını, uyandırdığı duyguyu ve somut etkisini ifade eden iletişim biçimidir."
+        }
+      ],
+      "definitionText": "Yargılama ve suçlama içermeden davranışın somut tanımını, uyandırdığı duyguyu ve somut etkisini ifade eden iletişim biçimidir.",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "B"
+    },
+    {
+      "id": "gl-9-2-2",
+      "tr": "Sen Dili",
+      "en": "You-Message",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Karşı tarafı suçlayan, etiketleyen veya savunmaya iten yargılayıcı iletişim dilidir."
+        }
+      ],
+      "definitionText": "Karşı tarafı suçlayan, etiketleyen veya savunmaya iten yargılayıcı iletişim dilidir.",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "S"
+    },
+    {
+      "id": "gl-9-2-3",
+      "tr": "İletişim Engelleri",
+      "en": "Roadblocks – Gordon",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Dinlemeyi ve ilişkiyi bozan 12 yaygın tepkidir (emir verme, uyarma, öğüt, yargılama, lakap takma, alay, konu değiştirme vb.)."
+        }
+      ],
+      "definitionText": "Dinlemeyi ve ilişkiyi bozan 12 yaygın tepkidir (emir verme, uyarma, öğüt, yargılama, lakap takma, alay, konu değiştirme vb.).",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "İ"
+    },
+    {
+      "id": "gl-9-2-4",
+      "tr": "Empati Basamakları",
+      "en": "Empathy Stages – Dökmen",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Empatik tepkiyi üç düzeyde sıralar: Onlar basamağı (toplumsal kalıp), Ben basamağı (kendi yaşantısına çekme) ve Sen basamağı (karşısındakinin dünyasını anlama)."
+        }
+      ],
+      "definitionText": "Empatik tepkiyi üç düzeyde sıralar: Onlar basamağı (toplumsal kalıp), Ben basamağı (kendi yaşantısına çekme) ve Sen basamağı (karşısındakinin dünyasını anlama).",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "E"
+    },
+    {
+      "id": "gl-9-2-5",
+      "tr": "Etkin Dinleme",
+      "en": "Active Listening",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Göndericinin hem sözlü hem duygusal mesajını anlayıp kendi ifadeleriyle yansıtarak geri bildirim verme becerisidir."
+        }
+      ],
+      "definitionText": "Göndericinin hem sözlü hem duygusal mesajını anlayıp kendi ifadeleriyle yansıtarak geri bildirim verme becerisidir.",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "E"
+    },
+    {
+      "id": "gl-9-2-6",
+      "tr": "Müşavirlik ve Risk Haritası",
+      "en": "Consultation & Risk Map",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "2020 RPD Yönetmeliği uyarınca okul rehber öğretmeninin okul genelindeki risk verilerini birleştirip oluşturduğu izleme ve önleme aracıdır."
+        }
+      ],
+      "definitionText": "2020 RPD Yönetmeliği uyarınca okul rehber öğretmeninin okul genelindeki risk verilerini birleştirip oluşturduğu izleme ve önleme aracıdır.",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "M"
+    },
+    {
+      "id": "gl-9-2-7",
+      "tr": "Aktarım",
+      "en": "Transference",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir."
+        }
+      ],
+      "definitionText": "Danışanın erken dönem önemli kişilere yönelik bilinçdışı duygu ve çatışmalarını psikolojik danışmana yöneltmesidir.",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "A"
+    },
+    {
+      "id": "gl-9-2-8",
+      "tr": "Sistematik Duyarsızlaştırma",
+      "en": "Systematic Desensitization",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Wolpe temelli; gevşeme eğitimi, kademeli kaygı hiyerarşisi ve karşılıklı engelleme ilkesiyle kaygıyı söndüren davranışçı tekniktir."
+        }
+      ],
+      "definitionText": "Wolpe temelli; gevşeme eğitimi, kademeli kaygı hiyerarşisi ve karşılıklı engelleme ilkesiyle kaygıyı söndüren davranışçı tekniktir.",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "S"
+    },
+    {
+      "id": "gl-9-2-9",
+      "tr": "Koşulsuz Olumlu Kabul",
+      "en": "Unconditional Positive Regard",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Rogers'ta bireyi ve duygusunu yargılamadan değer vererek kabul etmektir; zararlı her davranışı onaylamak anlamına gelmez."
+        }
+      ],
+      "definitionText": "Rogers'ta bireyi ve duygusunu yargılamadan değer vererek kabul etmektir; zararlı her davranışı onaylamak anlamına gelmez.",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "K"
+    },
+    {
+      "id": "gl-9-2-10",
+      "tr": "Kapsayıcı Eğitim",
+      "en": "Inclusive Education",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tüm çocukların çeşitliliğini doğal kabul ederek ortamı yapısal ve işlevsel biçimde öğrenciye uyarlayan yaklaşımdır (Erişim, Katılım, Destek)."
+        }
+      ],
+      "definitionText": "Tüm çocukların çeşitliliğini doğal kabul ederek ortamı yapısal ve işlevsel biçimde öğrenciye uyarlayan yaklaşımdır (Erişim, Katılım, Destek).",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "K"
+    },
+    {
+      "id": "gl-9-2-11",
+      "tr": "BEP",
+      "en": "Individualized Education Program",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Özel eğitim ihtiyacı olan birey için yıllık ve kısa dönemli amaçları, uyarlamaları ve destek eğitim planını içeren yazılı ekiptir (2018 Yön., m. 20)."
+        }
+      ],
+      "definitionText": "Özel eğitim ihtiyacı olan birey için yıllık ve kısa dönemli amaçları, uyarlamaları ve destek eğitim planını içeren yazılı ekiptir (2018 Yön., m. 20).",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "B"
+    },
+    {
+      "id": "gl-9-2-12",
+      "tr": "Destek Eğitim Odası",
+      "en": "Resource Room",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tam zamanlı kaynaştırma öğrencisinin haftalık ders saatinin %40'ını aşmamak üzere bire bir veya en fazla 3 öğrenciyle eğitim aldığı ortamdır (m. 25)."
+        }
+      ],
+      "definitionText": "Tam zamanlı kaynaştırma öğrencisinin haftalık ders saatinin %40'ını aşmamak üzere bire bir veya en fazla 3 öğrenciyle eğitim aldığı ortamdır (m. 25).",
+      "unitId": "9.2",
+      "unitTitle": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+      "domainId": "9",
+      "letter": "D"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Ben Dili vs. Sen Dili",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ben dili davranışı, duyguyu ve somut etkiyi bildirir; sen dili kişiliği suçlayıp savunma ve çatışma doğurur."
+        }
+      ],
+      "text": "Ben dili davranışı, duyguyu ve somut etkiyi bildirir; sen dili kişiliği suçlayıp savunma ve çatışma doğurur."
+    },
+    {
+      "label": "Beck (BDT) vs. Ellis (ADDT)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Beck düşünceleri kanıt ve davranışsal deneyle test eder (işbirlikli deneycilik); Ellis mutlakçı -meli/-malı inançlarını doğrudan akılcı tartışmayla çürütür."
+        }
+      ],
+      "text": "Beck düşünceleri kanıt ve davranışsal deneyle test eder (işbirlikli deneycilik); Ellis mutlakçı -meli/-malı inançlarını doğrudan akılcı tartışmayla çürütür."
+    },
+    {
+      "label": "Kaynaştırma vs. Kapsayıcı Eğitim",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kaynaştırmada öğrenci mevcut ortama uyar; kapsayıcı eğitimde ortam tüm çocukların çeşitliliğine göre yapısal olarak uyarlanır."
+        }
+      ],
+      "text": "Kaynaştırmada öğrenci mevcut ortama uyar; kapsayıcı eğitimde ortam tüm çocukların çeşitliliğine göre yapısal olarak uyarlanır."
+    },
+    {
+      "label": "m. 18 vs. m. 57 (2018 Özel Eğitim Yön.)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Aile eğitimi m. 18'de düzenlenir; m. 57 ise 2006 tarihli eski yönetmeliğin yürürlükten kaldırılmasını ve atıfları düzenler."
+        }
+      ],
+      "text": "Aile eğitimi m. 18'de düzenlenir; m. 57 ise 2006 tarihli eski yönetmeliğin yürürlükten kaldırılmasını ve atıfları düzenler."
+    },
+    {
+      "label": "Sistematik Duyarsızlaştırma vs. Taşarma",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Duyarsızlaştırma gevşeme ve kademeli hiyerarşiyle ilerler; taşarma (flooding) doğrudan yoğun kaygı uyaranıyla yüzleştirir."
+        }
+      ],
+      "text": "Duyarsızlaştırma gevşeme ve kademeli hiyerarşiyle ilerler; taşarma (flooding) doğrudan yoğun kaygı uyaranıyla yüzleştirir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Uygulama 1 (Ben Dili & Gordon)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "\"Hep dersi bölüyorsun, sorumsuzsun\" yerine \"Anlatım sırasında konuşulduğunda dikkatim dağılıyor ve konuyu tamamlayamıyorum\" demek ben dilidir."
+        }
+      ],
+      "text": "\"Hep dersi bölüyorsun, sorumsuzsun\" yerine \"Anlatım sırasında konuşulduğunda dikkatim dağılıyor ve konuyu tamamlayamıyorum\" demek ben dilidir."
+    },
+    {
+      "label": "Uygulama 2 (Destek Eğitim Odası Hesabı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Haftalık 30 saat dersi olan tam zamanlı kaynaştırma öğrencisi için destek eğitim odası en fazla 12 saat (30 × 0,40) planlanabilir; 10 saat uygundur."
+        }
+      ],
+      "text": "Haftalık 30 saat dersi olan tam zamanlı kaynaştırma öğrencisi için destek eğitim odası en fazla 12 saat (30 × 0,40) planlanabilir; 10 saat uygundur."
+    },
+    {
+      "label": "Uygulama 3 (BİLSEM Akışı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Genel zihinsel alanda BİLSEM'e alınan öğrenci Uyum ve Destek Eğitimi sonrası atölye keşfi için BYF'ye, lise sonuna dek ürün için Proje programına geçer."
+        }
+      ],
+      "text": "Genel zihinsel alanda BİLSEM'e alınan öğrenci Uyum ve Destek Eğitimi sonrası atölye keşfi için BYF'ye, lise sonuna dek ürün için Proje programına geçer."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Rehberlik İlkeleri ve Bireyi Tanıma (9.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İletişim ve 2020 RPD örgüt yapısı, 9.1'deki doğrudan ve dolaylı rehberlik hizmetlerinin yürütülme zeminidir."
+        }
+      ],
+      "text": "İletişim ve 2020 RPD örgüt yapısı, 9.1'deki doğrudan ve dolaylı rehberlik hizmetlerinin yürütülme zeminidir.",
+      "linkedUnitIds": [
+        "9.1"
+      ]
+    },
+    {
+      "label": "Sınıf İçi Disiplin Modelleri (6.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Gordon'un ben dili/etkin dinlemesi ve Glasser'ın WDEP döngüsü sınıf içi disiplinle doğrudan bütünleşir."
+        }
+      ],
+      "text": "Gordon'un ben dili/etkin dinlemesi ve Glasser'ın WDEP döngüsü sınıf içi disiplinle doğrudan bütünleşir.",
+      "linkedUnitIds": [
+        "6.2"
+      ]
+    },
+    {
+      "label": "Eğitim Yönetimi ve Mevzuat (4.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "RAM, İl Danışma Komisyonu, 2020 RPD ve 2018 Özel Eğitim Yönetmeliği eğitim yönetimi mevzuatının parçasıdır."
+        }
+      ],
+      "text": "RAM, İl Danışma Komisyonu, 2020 RPD ve 2018 Özel Eğitim Yönetmeliği eğitim yönetimi mevzuatının parçasıdır.",
+      "linkedUnitIds": [
+        "4.1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Gordon, T. (2003). Teacher Effectiveness Training (T.E.T.). Three Rivers Press."
+        }
+      ],
+      "text": "Gordon, T. (2003). Teacher Effectiveness Training (T.E.T.). Three Rivers Press."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dökmen, Ü. (2015). İletişim Çatışmaları ve Empati. İstanbul: Remzi Kitabevi."
+        }
+      ],
+      "text": "Dökmen, Ü. (2015). İletişim Çatışmaları ve Empati. İstanbul: Remzi Kitabevi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Corey, G. (2013). Theory and Practice of Counseling and Psychotherapy (9th ed.). Brooks/Cole."
+        }
+      ],
+      "text": "Corey, G. (2013). Theory and Practice of Counseling and Psychotherapy (9th ed.). Brooks/Cole."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+        }
+      ],
+      "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "MEB (2018). Özel Eğitim Hizmetleri Yönetmeliği (R.G. 07.07.2018 – 30471)."
+        }
+      ],
+      "text": "MEB (2018). Özel Eğitim Hizmetleri Yönetmeliği (R.G. 07.07.2018 – 30471)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "573 Sayılı Özel Eğitim Hakkında Kanun Hükmünde Kararname (R.G. 06.06.1997 – 23011 Mükerrer)."
+        }
+      ],
+      "text": "573 Sayılı Özel Eğitim Hakkında Kanun Hükmünde Kararname (R.G. 06.06.1997 – 23011 Mükerrer)."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "MEB. Bilim ve Sanat Merkezleri (BİLSEM) Yönergesi."
+        }
+      ],
+      "text": "MEB. Bilim ve Sanat Merkezleri (BİLSEM) Yönergesi."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "Unius Libri v2.0",
+    "title": "Etkili İletişim, Rehberlik Örgütü–Personeli, Danışma Kuramları ve Özel Eğitim",
+    "wordCount": 1266,
+    "readingMinutes": 7,
+    "headingCount": 8,
+    "tableCount": 3,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "u9-2-oz",
+        "level": 2,
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "id": "u9-2-iletisim",
+        "level": 2,
+        "text": "Etkili İletişim: Öğeler, Ben/Sen Dili, Engeller ve Empati"
+      },
+      {
+        "id": "u9-2-gordon-engeller",
+        "level": 3,
+        "text": "Thomas Gordon'un 12 İletişim Engeli"
+      },
+      {
+        "id": "u9-2-dokmen",
+        "level": 3,
+        "text": "Üstün Dökmen'in Empati Basamakları"
+      },
+      {
+        "id": "u9-2-orgut",
+        "level": 2,
+        "text": "MEB RPD Örgütlenmesi ve Personel Görevleri (2020 Yönetmeliği)"
+      },
+      {
+        "id": "u9-2-danisma",
+        "level": 2,
+        "text": "Psikolojik Danışma Kuramları (6 Temel Ekol)"
+      },
+      {
+        "id": "u9-2-ozel-egitim",
+        "level": 2,
+        "text": "Kapsayıcı Eğitim, Özel Eğitim, BEP ve BİLSEM"
+      },
+      {
+        "id": "u9-2-quick",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-2-oz",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitenin Özü ve Kapsamı"
+          }
+        ],
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etkili rehberlik ve özel eğitim uygulamaları sağlam iletişim becerilerine, açık yasal örgütlenmeye ve kuramsal danışma bilgisine dayanır. Bu ünite etkili iletişim öğeleri ve engellerini, 2020 MEB RPD örgüt ve personel görevlerini, psikolojik danışma ekollerini ve 2018 Özel Eğitim Hizmetleri Yönetmeliği ile BİLSEM çerçevesini bütünlüklü biçimde kapsar."
+          }
+        ],
+        "text": "Etkili rehberlik ve özel eğitim uygulamaları sağlam iletişim becerilerine, açık yasal örgütlenmeye ve kuramsal danışma bilgisine dayanır. Bu ünite etkili iletişim öğeleri ve engellerini, 2020 MEB RPD örgüt ve personel görevlerini, psikolojik danışma ekollerini ve 2018 Özel Eğitim Hizmetleri Yönetmeliği ile BİLSEM çerçevesini bütünlüklü biçimde kapsar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-2-iletisim",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Etkili İletişim: Öğeler, Ben/Sen Dili, Engeller ve Empati"
+          }
+        ],
+        "text": "Etkili İletişim: Öğeler, Ben/Sen Dili, Engeller ve Empati"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İletişim, gönderici ve alıcı arasında duygu, düşünce ve bilgi paylaşımının geri bildirimle tamamlandığı çift yönlü süreçtir. Temel öğeleri: gönderici (kaynak), mesaj (ileti), kanal (araç), alıcı, gürültü ve dönüttür (geri bildirim)."
+          }
+        ],
+        "text": "İletişim, gönderici ve alıcı arasında duygu, düşünce ve bilgi paylaşımının geri bildirimle tamamlandığı çift yönlü süreçtir. Temel öğeleri: gönderici (kaynak), mesaj (ileti), kanal (araç), alıcı, gürültü ve dönüttür (geri bildirim)."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ben Dili vs. Sen Dili (Gordon): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sen dili yargılayıcı ve suçlayıcıdır (\"Çok dikkatsizsin\"). Ben dili davranışı, uyandırdığı duyguyu ve somut etkiyi tarafsız aktarır (\"Yönerge okunurken konuşulduğunda dikkati toparlayamıyorum\")."
+              }
+            ],
+            "text": "Ben Dili vs. Sen Dili (Gordon): Sen dili yargılayıcı ve suçlayıcıdır (\"Çok dikkatsizsin\"). Ben dili davranışı, uyandırdığı duyguyu ve somut etkiyi tarafsız aktarır (\"Yönerge okunurken konuşulduğunda dikkati toparlayamıyorum\").",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Etkin (Aktif) Dinleme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Konuşanı bölmeden dinleme, duygusunu ve içeriğini kendi sözcükleriyle yansıtarak anladığını doğrulama tekniğidir."
+              }
+            ],
+            "text": "Etkin (Aktif) Dinleme: Konuşanı bölmeden dinleme, duygusunu ve içeriğini kendi sözcükleriyle yansıtarak anladığını doğrulama tekniğidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sözsüz İletişim: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Göz teması, beden duruşu, jest-mimik, ses tonu ve kişisel mesafe (yakınsaklık) sözlü mesajı destekler ya da çelişkiye düşürür; mesajların büyük bölümü sözsüz kanalla algılanır."
+              }
+            ],
+            "text": "Sözsüz İletişim: Göz teması, beden duruşu, jest-mimik, ses tonu ve kişisel mesafe (yakınsaklık) sözlü mesajı destekler ya da çelişkiye düşürür; mesajların büyük bölümü sözsüz kanalla algılanır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u9-2-gordon-engeller",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Thomas Gordon'un 12 İletişim Engeli"
+          }
+        ],
+        "text": "Thomas Gordon'un 12 İletişim Engeli"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yönlendirici ve Baskıcı Engeller (1–4): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "(1) Emir verme/yönetme, (2) Uyarma/tehdit etme, (3) Ahlak dersi verme/vaaz, (4) Öğüt verme ve hazır çözüm sunma."
+              }
+            ],
+            "text": "Yönlendirici ve Baskıcı Engeller (1–4): (1) Emir verme/yönetme, (2) Uyarma/tehdit etme, (3) Ahlak dersi verme/vaaz, (4) Öğüt verme ve hazır çözüm sunma.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Mantık ve Yargı Engelleri (5–8): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "(5) Öğretme/mantık yürütme, (6) Yargılama/eleştirme/suçlama, (7) Övme/katılma (gereksiz değerlendirme), (8) Lakap takma/alay etme."
+              }
+            ],
+            "text": "Mantık ve Yargı Engelleri (5–8): (5) Öğretme/mantık yürütme, (6) Yargılama/eleştirme/suçlama, (7) Övme/katılma (gereksiz değerlendirme), (8) Lakap takma/alay etme.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Analiz ve Kaçınma Engelleri (9–12): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "(9) Yorumlama/teşhis koyma, (10) Güven verme/avutma (duyguyu geçiştirme), (11) Soru sorma/sorgulama, (12) Konuyu değiştirme/oyalamadır."
+              }
+            ],
+            "text": "Analiz ve Kaçınma Engelleri (9–12): (9) Yorumlama/teşhis koyma, (10) Güven verme/avutma (duyguyu geçiştirme), (11) Soru sorma/sorgulama, (12) Konuyu değiştirme/oyalamadır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u9-2-dokmen",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Üstün Dökmen'in Empati Basamakları"
+          }
+        ],
+        "text": "Üstün Dökmen'in Empati Basamakları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Onlar Basamağı (En Düşük): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kişinin kendi duygusu yerine toplumsal atasözü, kalıp yargı veya başkalarının düşüncesiyle yanıt vermesidir (\"Herkes böyle dönemlerden geçer\")."
+              }
+            ],
+            "text": "Onlar Basamağı (En Düşük): Kişinin kendi duygusu yerine toplumsal atasözü, kalıp yargı veya başkalarının düşüncesiyle yanıt vermesidir (\"Herkes böyle dönemlerden geçer\").",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ben Basamağı (Orta): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Karşısındakini dinlemek yerine sorunu kendi yaşantısına çekmesi veya hemen öğüt vermesidir (\"Benim de başıma geldi, şunu yap\")."
+              }
+            ],
+            "text": "Ben Basamağı (Orta): Karşısındakini dinlemek yerine sorunu kendi yaşantısına çekmesi veya hemen öğüt vermesidir (\"Benim de başıma geldi, şunu yap\").",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sen Basamağı (En Yüksek / Gerçek Empati): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kişinin kendi rolünü koruyarak karşısındakinin öznel dünyasına girmesi, duygu ve düşüncesini doğru anlayıp ona geri yansıtmasıdır."
+              }
+            ],
+            "text": "Sen Basamağı (En Yüksek / Gerçek Empati): Kişinin kendi rolünü koruyarak karşısındakinin öznel dünyasına girmesi, duygu ve düşüncesini doğru anlayıp ona geri yansıtmasıdır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-2-orgut",
+        "runs": [
+          {
+            "type": "text",
+            "text": "MEB RPD Örgütlenmesi ve Personel Görevleri (2020 Yönetmeliği)"
+          }
+        ],
+        "text": "MEB RPD Örgütlenmesi ve Personel Görevleri (2020 Yönetmeliği)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Türkiye'de rehberlik hizmetleri merkezden okula dört kademeli örgütlenir: Bakanlık (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü) → İl (İl Millî Eğitim Müdürlüğü ve İl RPD Hizmetleri Danışma Komisyonu) → İlçe (İlçe MEM ve Rehberlik ve Araştırma Merkezi [RAM]) → Okul (Okul RPD Servisi ve Okul Rehberlik Hizmetleri Yürütme Komisyonu)."
+          }
+        ],
+        "text": "Türkiye'de rehberlik hizmetleri merkezden okula dört kademeli örgütlenir: Bakanlık (Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü) → İl (İl Millî Eğitim Müdürlüğü ve İl RPD Hizmetleri Danışma Komisyonu) → İlçe (İlçe MEM ve Rehberlik ve Araştırma Merkezi [RAM]) → Okul (Okul RPD Servisi ve Okul Rehberlik Hizmetleri Yürütme Komisyonu)."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Birim / Personel",
+                "bold": true
+              }
+            ],
+            "text": "Birim / Personel"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Görev ve Yetkiler (2020 RPD Yön.)",
+                "bold": true
+              }
+            ],
+            "text": "Temel Görev ve Yetkiler (2020 RPD Yön.)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kritik Sınır / Takvim",
+                "bold": true
+              }
+            ],
+            "text": "Kritik Sınır / Takvim"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "RAM (2 Bölüm)",
+                  "bold": true
+                }
+              ],
+              "text": "RAM (2 Bölüm)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "PDR Hizmetleri ve Özel Eğitim Hizmetleri bölümleri; ilçe planlama, müşavirlik ve eğitsel tanılama"
+                }
+              ],
+              "text": "PDR Hizmetleri ve Özel Eğitim Hizmetleri bölümleri; ilçe planlama, müşavirlik ve eğitsel tanılama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitsel tanılama yetkisi RAM kurulundadır"
+                }
+              ],
+              "text": "Eğitsel tanılama yetkisi RAM kurulundadır"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul Müdürü (m. 18)",
+                  "bold": true
+                }
+              ],
+              "text": "Okul Müdürü (m. 18)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hizmetin yürütülmesinden birinci derece sorumlu; oda/donanım sağlar, programı onaylar, e-Rehberlik izler"
+                }
+              ],
+              "text": "Hizmetin yürütülmesinden birinci derece sorumlu; oda/donanım sağlar, programı onaylar, e-Rehberlik izler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Danışma yapmaz; gizliliğe müdahale edemez"
+                }
+              ],
+              "text": "Danışma yapmaz; gizliliğe müdahale edemez"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Müdür Yardımcısı",
+                  "bold": true
+                }
+              ],
+              "text": "Müdür Yardımcısı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Müdürün görevlendirmesiyle koordinasyon, komisyon sekreteryası, BEP/sevk evrak takibi"
+                }
+              ],
+              "text": "Müdürün görevlendirmesiyle koordinasyon, komisyon sekreteryası, BEP/sevk evrak takibi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Destek eğitim odasında görevlendirilemez"
+                }
+              ],
+              "text": "Destek eğitim odasında görevlendirilemez"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Koordinatör / Psikolojik Danışman (m. 21)",
+                  "bold": true
+                }
+              ],
+              "text": "Koordinatör / Psikolojik Danışman (m. 21)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Birden fazla danışman varsa biri koordinatördür; danışma, uzmanlık testleri, risk haritası, okul programı, müşavirlik"
+                }
+              ],
+              "text": "Birden fazla danışman varsa biri koordinatördür; danışma, uzmanlık testleri, risk haritası, okul programı, müşavirlik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Nöbet görevi verilmez; disiplin cezası vermez"
+                }
+              ],
+              "text": "Nöbet görevi verilmez; disiplin cezası vermez"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıf Rehber Öğretmeni (m. 23)",
+                  "bold": true
+                }
+              ],
+              "text": "Sınıf Rehber Öğretmeni (m. 23)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıf rehberlik etkinlikleri uygulama, ihtiyaç belirleme, risk verisi bildirimi, veli iletişimi"
+                }
+              ],
+              "text": "Sınıf rehberlik etkinlikleri uygulama, ihtiyaç belirleme, risk verisi bildirimi, veli iletişimi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yıllık plan: Ekim 2. hafta; risk verisi: Kasım"
+                }
+              ],
+              "text": "Yıllık plan: Ekim 2. hafta; risk verisi: Kasım"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Diğer Branş Öğretmenleri",
+                  "bold": true
+                }
+              ],
+              "text": "Diğer Branş Öğretmenleri"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Derslerde rehberlik anlayışı gözetme, gözlem paylaşımı, öğrenci yönlendirme ve komisyon iş birliği"
+                }
+              ],
+              "text": "Derslerde rehberlik anlayışı gözetme, gözlem paylaşımı, öğrenci yönlendirme ve komisyon iş birliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uzmanlık gerektiren test/danışma yapmaz"
+                }
+              ],
+              "text": "Uzmanlık gerektiren test/danışma yapmaz"
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-2-danisma",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Psikolojik Danışma Kuramları (6 Temel Ekol)"
+          }
+        ],
+        "text": "Psikolojik Danışma Kuramları (6 Temel Ekol)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Psikolojik danışma kuramları insan doğası, sorun kaynağı ve değişim mekanizmasına göre dört ana ailede altı temel ekol oluşturur:"
+          }
+        ],
+        "text": "Psikolojik danışma kuramları insan doğası, sorun kaynağı ve değişim mekanizmasına göre dört ana ailede altı temel ekol oluşturur:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Psikanalitik (Freud): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İd (haz), ego (gerçeklik) ve süperego (vicdan) çatışmaları ile ilk altı yıl belirleyicidir. Bastırma, yansıtma, mantığa bürüme, gerileme, inkâr, yüceltme savunmaları; serbest çağrışım, rüya analizi, aktarım ve katarsis kullanılır."
+              }
+            ],
+            "text": "Psikanalitik (Freud): İd (haz), ego (gerçeklik) ve süperego (vicdan) çatışmaları ile ilk altı yıl belirleyicidir. Bastırma, yansıtma, mantığa bürüme, gerileme, inkâr, yüceltme savunmaları; serbest çağrışım, rüya analizi, aktarım ve katarsis kullanılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Davranışçı (Skinner, Wolpe, Bandura): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kaygı ve uyumsuz davranış öğrenilmiştir; pekiştirme, sönme, atılganlık eğitimi, davranış sözleşmesi ve Wolpe'un karşılıklı engelleme ilkesine dayalı sistematik duyarsızlaştırmasıyla (gevşeme + kademeli hiyerarşi) değiştirilir. Taşarma (flooding) ani yüzleştirmedir."
+              }
+            ],
+            "text": "Davranışçı (Skinner, Wolpe, Bandura): Kaygı ve uyumsuz davranış öğrenilmiştir; pekiştirme, sönme, atılganlık eğitimi, davranış sözleşmesi ve Wolpe'un karşılıklı engelleme ilkesine dayalı sistematik duyarsızlaştırmasıyla (gevşeme + kademeli hiyerarşi) değiştirilir. Taşarma (flooding) ani yüzleştirmedir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Birey Merkezli / Hümanist (Rogers): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İnsan doğuştan olumludur ve kendini gerçekleştirme eğilimi taşır. Üç çekirdek koşul: saydamlık, doğru empati ve koşulsuz olumlu kabul (duyguyu kabul, zararlı her davranışı onaylamak değildir)."
+              }
+            ],
+            "text": "Birey Merkezli / Hümanist (Rogers): İnsan doğuştan olumludur ve kendini gerçekleştirme eğilimi taşır. Üç çekirdek koşul: saydamlık, doğru empati ve koşulsuz olumlu kabul (duyguyu kabul, zararlı her davranışı onaylamak değildir).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bilişsel: Beck (BDT) vs. Ellis (ADDT/REBT): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İkisi de aktif, şimdi odaklı ve yapılandırılmıştır. Beck otomatik düşünceleri ve bilişsel üçlüyü işbirlikli deneycilik ve kanıt testiyle ele alır. Ellis ABCDEF modeliyle mutlakçı -meli/-malı inançlarını doğrudan akılcı tartışmayla (D) çürütür."
+              }
+            ],
+            "text": "Bilişsel: Beck (BDT) vs. Ellis (ADDT/REBT): İkisi de aktif, şimdi odaklı ve yapılandırılmıştır. Beck otomatik düşünceleri ve bilişsel üçlüyü işbirlikli deneycilik ve kanıt testiyle ele alır. Ellis ABCDEF modeliyle mutlakçı -meli/-malı inançlarını doğrudan akılcı tartışmayla (D) çürütür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Gerçeklik Terapisi (Glasser): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Beş temel ihtiyaç (hayatta kalma, sevgi-ait olma, güç, özgürlük, eğlence) ve şimdiki seçimler merkezdendir. Mazeret kabul edilmez; WDEP döngüsü (İstekler, Yapılanlar, Değerlendirme, Planlama) uygulanır."
+              }
+            ],
+            "text": "Gerçeklik Terapisi (Glasser): Beş temel ihtiyaç (hayatta kalma, sevgi-ait olma, güç, özgürlük, eğlence) ve şimdiki seçimler merkezdendir. Mazeret kabul edilmez; WDEP döngüsü (İstekler, Yapılanlar, Değerlendirme, Planlama) uygulanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Varoluşçu (Frankl, May, Yalom) ve Gestalt (Perls): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Varoluşçu yaklaşım ölüm, özgürlük-sorumluluk, yalnızlık ve anlam arayışına (logoterapi, paradoksal niyet); Gestalt ise şimdi-ve-burada farkındalığı, bitirilmemiş işler ve boş sandalye tekniğine odaklanır."
+              }
+            ],
+            "text": "Varoluşçu (Frankl, May, Yalom) ve Gestalt (Perls): Varoluşçu yaklaşım ölüm, özgürlük-sorumluluk, yalnızlık ve anlam arayışına (logoterapi, paradoksal niyet); Gestalt ise şimdi-ve-burada farkındalığı, bitirilmemiş işler ve boş sandalye tekniğine odaklanır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kuram & Temsilci",
+                "bold": true
+              }
+            ],
+            "text": "Kuram & Temsilci"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İnsan Doğası",
+                "bold": true
+              }
+            ],
+            "text": "İnsan Doğası"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Amaç",
+                "bold": true
+              }
+            ],
+            "text": "Temel Amaç"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öne Çıkan Teknikler",
+                "bold": true
+              }
+            ],
+            "text": "Öne Çıkan Teknikler"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Psikanalitik (Freud)",
+                  "bold": true
+                }
+              ],
+              "text": "Psikanalitik (Freud)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Determinist (bilinçdışı)"
+                }
+              ],
+              "text": "Determinist (bilinçdışı)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilinçdışını bilince çıkarma"
+                }
+              ],
+              "text": "Bilinçdışını bilince çıkarma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Serbest çağrışım, rüya, aktarım"
+                }
+              ],
+              "text": "Serbest çağrışım, rüya, aktarım"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Davranışçı (Skinner, Wolpe)",
+                  "bold": true
+                }
+              ],
+              "text": "Davranışçı (Skinner, Wolpe)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Determinist (çevre)"
+                }
+              ],
+              "text": "Determinist (çevre)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uyumsuz davranışı söndürme"
+                }
+              ],
+              "text": "Uyumsuz davranışı söndürme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sistematik duyarsızlaştırma, sözleşme"
+                }
+              ],
+              "text": "Sistematik duyarsızlaştırma, sözleşme"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Birey Merkezli (Rogers)",
+                  "bold": true
+                }
+              ],
+              "text": "Birey Merkezli (Rogers)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Olumlu ve güvenilir"
+                }
+              ],
+              "text": "Olumlu ve güvenilir"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerçek–ideal benlik uyumu"
+                }
+              ],
+              "text": "Gerçek–ideal benlik uyumu"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Koşulsuz kabul, empati, saydamlık"
+                }
+              ],
+              "text": "Koşulsuz kabul, empati, saydamlık"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "BDT (Beck) / ADDT (Ellis)",
+                  "bold": true
+                }
+              ],
+              "text": "BDT (Beck) / ADDT (Ellis)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilişsel ve aktif"
+                }
+              ],
+              "text": "Bilişsel ve aktif"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çarpıtma/inanç dönüştürme"
+                }
+              ],
+              "text": "Çarpıtma/inanç dönüştürme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sokratik sorgulama / akılcı tartışma"
+                }
+              ],
+              "text": "Sokratik sorgulama / akılcı tartışma"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerçeklik (Glasser)",
+                  "bold": true
+                }
+              ],
+              "text": "Gerçeklik (Glasser)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Seçim yapan, sorumlu"
+                }
+              ],
+              "text": "Seçim yapan, sorumlu"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İhtiyaçları sağlıklı karşılama"
+                }
+              ],
+              "text": "İhtiyaçları sağlıklı karşılama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "WDEP döngüsü, sınıf toplantısı"
+                }
+              ],
+              "text": "WDEP döngüsü, sınıf toplantısı"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Varoluşçu / Gestalt",
+                  "bold": true
+                }
+              ],
+              "text": "Varoluşçu / Gestalt"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Özgür, bütüncül"
+                }
+              ],
+              "text": "Özgür, bütüncül"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Anlam ve şimdi-burada farkındalık"
+                }
+              ],
+              "text": "Anlam ve şimdi-burada farkındalık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Logoterapi / boş sandalye"
+                }
+              ],
+              "text": "Logoterapi / boş sandalye"
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 4
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-2-ozel-egitim",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsayıcı Eğitim, Özel Eğitim, BEP ve BİLSEM"
+          }
+        ],
+        "text": "Kapsayıcı Eğitim, Özel Eğitim, BEP ve BİLSEM"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tarihsel dört aşama: dışlama (sistem dışı bırakma), ayrıştırma (ayrı okul/sınıf), kaynaştırma/bütünleştirme (öğrencinin genel ortama uyum beklemesi) ve kapsayıcı eğitim (ortamın tüm çocukların çeşitliliğine göre yapısal uyarlanması; üç ayak: erişim, katılım, destek). Yasal zemin 573 sayılı KHK (1997) ve 07.07.2018 tarihli (30471 R.G.) Özel Eğitim Hizmetleri Yönetmeliği'dir."
+          }
+        ],
+        "text": "Tarihsel dört aşama: dışlama (sistem dışı bırakma), ayrıştırma (ayrı okul/sınıf), kaynaştırma/bütünleştirme (öğrencinin genel ortama uyum beklemesi) ve kapsayıcı eğitim (ortamın tüm çocukların çeşitliliğine göre yapısal uyarlanması; üç ayak: erişim, katılım, destek). Yasal zemin 573 sayılı KHK (1997) ve 07.07.2018 tarihli (30471 R.G.) Özel Eğitim Hizmetleri Yönetmeliği'dir."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Başlıca Yetersizlik Alanları: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Özel Öğrenme Güçlüğü (ÖÖG: disleksi/okuma, disgrafi/yazma, diskalkuli/matematik), DEHB (dikkat, dürtüsellik, yönetici işlev ve sık eş tanılar), Otizm Spektrum Bozukluğu (OSB: sosyal iletişim ve rutin ihtiyacı) ve Zihin Yetersizliği (bilişsel ve uyumsal işlevlerde yaşıtlardan anlamlı farklılık)."
+              }
+            ],
+            "text": "Başlıca Yetersizlik Alanları: Özel Öğrenme Güçlüğü (ÖÖG: disleksi/okuma, disgrafi/yazma, diskalkuli/matematik), DEHB (dikkat, dürtüsellik, yönetici işlev ve sık eş tanılar), Otizm Spektrum Bozukluğu (OSB: sosyal iletişim ve rutin ihtiyacı) ve Zihin Yetersizliği (bilişsel ve uyumsal işlevlerde yaşıtlardan anlamlı farklılık).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "En Az Kısıtlayıcı Ortam ve 6 Adımlı BEP Süreci: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenci mümkün olduğunca akranlarıyla genel eğitimde yer alır. Adımlar: (1) İlk gözlem ve gönderme öncesi uyarlama, (2) RAM yönlendirme ve tanılama (m. 7 — öğretmen tanı koymaz), (3) BEP Geliştirme Birimi (m. 22/4, 47), (4) Performans düzeyi ile yıllık/kısa dönemli amaçlar (m. 20), (5) Öğretim/ölçme uyarlamaları (m. 23–24), destek eğitim odası (m. 25: ≤%40 saat, ≤3 öğrenci, müdür/yrd. yok) ve aile eğitimi (m. 18), (6) Disiplin iş birliği (m. 22/5) ve dönem sonu izleme (m. 48)."
+              }
+            ],
+            "text": "En Az Kısıtlayıcı Ortam ve 6 Adımlı BEP Süreci: Öğrenci mümkün olduğunca akranlarıyla genel eğitimde yer alır. Adımlar: (1) İlk gözlem ve gönderme öncesi uyarlama, (2) RAM yönlendirme ve tanılama (m. 7 — öğretmen tanı koymaz), (3) BEP Geliştirme Birimi (m. 22/4, 47), (4) Performans düzeyi ile yıllık/kısa dönemli amaçlar (m. 20), (5) Öğretim/ölçme uyarlamaları (m. 23–24), destek eğitim odası (m. 25: ≤%40 saat, ≤3 öğrenci, müdür/yrd. yok) ve aile eğitimi (m. 18), (6) Disiplin iş birliği (m. 22/5) ve dönem sonu izleme (m. 48).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçme Adaleti: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tam zamanlı kaynaştırma öğrencisi sınıf programını izlese de başarısı kendi BEP amaçlarına göre değerlendirilir; süre, ortam, yöntem ve materyal uyarlaması yapılır."
+              }
+            ],
+            "text": "Ölçme Adaleti: Tam zamanlı kaynaştırma öğrencisi sınıf programını izlese de başarısı kendi BEP amaçlarına göre değerlendirilir; süre, ortam, yöntem ve materyal uyarlaması yapılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Özel Yetenekliler ve BİLSEM (MEB Yönergesi): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tanılama 3 aşamadır: ilkokul 1–3. sınıflarda öğretmen aday gösterimi (e-Okul gözlem formu; veli başvuramaz) → tablet/grup ön değerlendirme → bireysel değerlendirme (RAM zekâ testi veya resim/müzik uygulama). Beş kademeli program: (1) Uyum, (2) Destek Eğitimi, (3) Bireysel Yetenekleri Fark Ettirme (BYF), (4) Özel Yetenekleri Geliştirme (ÖYG), (5) Proje Üretimi ve Yönetimi."
+              }
+            ],
+            "text": "Özel Yetenekliler ve BİLSEM (MEB Yönergesi): Tanılama 3 aşamadır: ilkokul 1–3. sınıflarda öğretmen aday gösterimi (e-Okul gözlem formu; veli başvuramaz) → tablet/grup ön değerlendirme → bireysel değerlendirme (RAM zekâ testi veya resim/müzik uygulama). Beş kademeli program: (1) Uyum, (2) Destek Eğitimi, (3) Bireysel Yetenekleri Fark Ettirme (BYF), (4) Özel Yetenekleri Geliştirme (ÖYG), (5) Proje Üretimi ve Yönetimi.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "2018 Özel Eğitim Yön. Maddesi",
+                "bold": true
+              }
+            ],
+            "text": "2018 Özel Eğitim Yön. Maddesi"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Düzenlediği Konu",
+                "bold": true
+              }
+            ],
+            "text": "Düzenlediği Konu"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Yasal Kural",
+                "bold": true
+              }
+            ],
+            "text": "Temel Yasal Kural"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "m. 7",
+                  "bold": true
+                }
+              ],
+              "text": "m. 7"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitsel tanılama"
+                }
+              ],
+              "text": "Eğitsel tanılama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "RAM özel eğitim değerlendirme kurulu yetkilidir"
+                }
+              ],
+              "text": "RAM özel eğitim değerlendirme kurulu yetkilidir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "m. 18",
+                  "bold": true
+                }
+              ],
+              "text": "m. 18"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Aile eğitimi"
+                }
+              ],
+              "text": "Aile eğitimi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ailelere rehberlik ve danışmanlık planlanır"
+                }
+              ],
+              "text": "Ailelere rehberlik ve danışmanlık planlanır"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "m. 20 / m. 22-4 / m. 47",
+                  "bold": true
+                }
+              ],
+              "text": "m. 20 / m. 22-4 / m. 47"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "BEP ve Birim"
+                }
+              ],
+              "text": "BEP ve Birim"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ekipçe hazırlanır; tek öğretmen yazmaz"
+                }
+              ],
+              "text": "Ekipçe hazırlanır; tek öğretmen yazmaz"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "m. 22/5",
+                  "bold": true
+                }
+              ],
+              "text": "m. 22/5"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Disiplin iş birliği"
+                }
+              ],
+              "text": "Disiplin iş birliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kurul, BEP geliştirme birimiyle iş birliği yapar"
+                }
+              ],
+              "text": "Kurul, BEP geliştirme birimiyle iş birliği yapar"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "m. 23–24",
+                  "bold": true
+                }
+              ],
+              "text": "m. 23–24"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ölçme adaleti"
+                }
+              ],
+              "text": "Ölçme adaleti"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Başarı BEP amaçlarına göre ölçülür ve uyarlanır"
+                }
+              ],
+              "text": "Başarı BEP amaçlarına göre ölçülür ve uyarlanır"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "m. 25 (1-a, ç, ğ)",
+                  "bold": true
+                }
+              ],
+              "text": "m. 25 (1-a, ç, ğ)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Destek eğitim odası"
+                }
+              ],
+              "text": "Destek eğitim odası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "≤%40 saat; ≤3 öğrenci grup; müdür/yrd. yok"
+                }
+              ],
+              "text": "≤%40 saat; ≤3 öğrenci grup; müdür/yrd. yok"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "m. 48",
+                  "bold": true
+                }
+              ],
+              "text": "m. 48"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İzleme ve güncelleme"
+                }
+              ],
+              "text": "İzleme ve güncelleme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dönem sonlarında ilerleme değerlendirilir"
+                }
+              ],
+              "text": "Dönem sonlarında ilerleme değerlendirilir"
+            }
+          ]
+        ],
+        "rowCount": 7,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-2-quick",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dökmen Empati Basamakları: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kalıp/atasözü = Onlar; kendi örneğine çekme/öğüt = Ben; duygu ve düşünceyi doğru yansıtma = Sen basamağı."
+              }
+            ],
+            "text": "Dökmen Empati Basamakları: Kalıp/atasözü = Onlar; kendi örneğine çekme/öğüt = Ben; duygu ve düşünceyi doğru yansıtma = Sen basamağı.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "2020 RPD Görevleri: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Müdür oda/onay (m. 18); rehber öğretmen risk haritası ve nöbet muafiyeti (m. 21); sınıf rehber öğretmeni Ekim plan ve Kasım risk verisi (m. 23)."
+              }
+            ],
+            "text": "2020 RPD Görevleri: Müdür oda/onay (m. 18); rehber öğretmen risk haritası ve nöbet muafiyeti (m. 21); sınıf rehber öğretmeni Ekim plan ve Kasım risk verisi (m. 23).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Beck vs. Ellis: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kanıt toplama ve davranışsal deney = Beck (BDT); mutlakçı '-meli/-malı' inançlara doğrudan akılcı tartışma = Ellis (ADDT/REBT)."
+              }
+            ],
+            "text": "Beck vs. Ellis: Kanıt toplama ve davranışsal deney = Beck (BDT); mutlakçı '-meli/-malı' inançlara doğrudan akılcı tartışma = Ellis (ADDT/REBT).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "m. 18 vs. m. 57 (2018 Özel Eğitim Yön.): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Aile eğitimi m. 18'dedir; m. 57 eski yönetmeliğin yürürlükten kaldırılması ve atıf maddesidir."
+              }
+            ],
+            "text": "m. 18 vs. m. 57 (2018 Özel Eğitim Yön.): Aile eğitimi m. 18'dedir; m. 57 eski yönetmeliğin yürürlükten kaldırılması ve atıf maddesidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Destek Eğitim Odası (m. 25): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "≤%40 haftalık saat (1-a), bire bir veya en fazla 3 öğrenci (1-ç), okul müdürü ve müdür yardımcısı görevlendirilmez (1-ğ)."
+              }
+            ],
+            "text": "Destek Eğitim Odası (m. 25): ≤%40 haftalık saat (1-a), bire bir veya en fazla 3 öğrenci (1-ç), okul müdürü ve müdür yardımcısı görevlendirilmez (1-ğ).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "BİLSEM Program Sırası (U–D–B–Ö–P): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Uyum → Destek Eğitimi → BYF (keşif) → ÖYG (derinleşme) → Proje Üretimi ve Yönetimi (ürün)."
+              }
+            ],
+            "text": "BİLSEM Program Sırası (U–D–B–Ö–P): Uyum → Destek Eğitimi → BYF (keşif) → ÖYG (derinleşme) → Proje Üretimi ve Yönetimi (ürün).",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

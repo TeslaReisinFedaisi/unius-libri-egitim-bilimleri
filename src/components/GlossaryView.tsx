@@ -46,7 +46,7 @@ export const GlossaryView: React.FC<GlossaryViewProps> = ({ onOpenUnit }) => {
           Kavramlar Sözlüğü ({glossary.length} Kavram)
         </h1>
         <p className="mt-2 text-sm max-w-2xl" style={{ color: 'var(--muted)' }}>
-          22 ünitenin tamamındaki Türkçe ve İngilizce temel kavramların tek çatı altında aranabilir, alfabetik ve ünite filtreli dizini.
+          {manifest.totals.units} ünitenin tamamındaki Türkçe ve İngilizce temel kavramların tek çatı altında aranabilir, alfabetik ve ünite filtreli dizini.
         </p>
       </div>
 

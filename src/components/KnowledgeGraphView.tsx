@@ -30,10 +30,10 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
   const completedSet = useMemo(() => new Set(completedUnits), [completedUnits]);
 
   const { nodes, edges, posMap } = useMemo(() => {
-    const cx = 460;
-    const cy = 340;
-    const rx = 340;
-    const ry = 250;
+    const cx = 480;
+    const cy = 350;
+    const rx = 360;
+    const ry = 262;
     const nList: NodePos[] = [];
     const total = manifest.units.length;
 
@@ -101,10 +101,10 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
           Etkileşimli İlişki Haritası · {edges.length} Bağlantı
         </p>
         <h1 className="font-editorial text-3xl sm:text-4xl font-bold" style={{ color: 'var(--ink)' }}>
-          Bilgi Ağı: 22 Ünite Birbirine Nasıl Bağlanır?
+          Bilgi Ağı: {manifest.totals.units} Ünite Birbirine Nasıl Bağlanır?
         </h1>
         <p className="mt-2 text-sm max-w-3xl" style={{ color: 'var(--muted)' }}>
-          Bir üniteye tıklayarak Ana Matris ve ünite içi “Alanlar Arası Bağlantılar” bölümünden çıkarılan tüm gerçek ilişkileri vurgulayın ya da 5 Çapraz Köprü’den birini ağ üzerinde aydınlatın.
+          Bir üniteye tıklayarak Ana Matris ve ünite içi “Alanlar Arası Bağlantılar” bölümünden çıkarılan tüm gerçek ilişkileri vurgulayın ya da {matrixData.bridges.length} Çapraz Köprü’den birini ağ üzerinde aydınlatın.
         </p>
       </div>
 
@@ -149,10 +149,10 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
           className="rounded-2xl border overflow-hidden p-3 sm:p-4"
           style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', boxShadow: 'var(--shadow-sm)' }}
         >
-          <svg viewBox="0 0 920 680" className="w-full h-auto block" role="img" aria-label="Eğitim Bilimleri 22 ünite ilişki ağı">
+          <svg viewBox="0 0 960 700" className="w-full h-auto block" role="img" aria-label={`Eğitim Bilimleri ${manifest.totals.units} ünite ilişki ağı`}>
             {/* Subtle concentric rings */}
-            <ellipse cx="460" cy="340" rx="340" ry="250" fill="none" stroke="var(--border)" strokeWidth="1" strokeDasharray="4 6" />
-            <ellipse cx="460" cy="340" rx="190" ry="140" fill="none" stroke="var(--border)" strokeWidth="0.7" opacity="0.55" />
+            <ellipse cx="480" cy="350" rx="360" ry="262" fill="none" stroke="var(--border)" strokeWidth="1" strokeDasharray="4 6" />
+            <ellipse cx="480" cy="350" rx="200" ry="145" fill="none" stroke="var(--border)" strokeWidth="0.7" opacity="0.55" />
 
             {/* Edges */}
             {edges.map((e) => {
@@ -166,7 +166,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
               return (
                 <path
                   key={edgeKey}
-                  d={`M ${a.x} ${a.y} Q ${(a.x + b.x) / 2 * 0.72 + 460 * 0.28} ${(a.y + b.y) / 2 * 0.72 + 340 * 0.28} ${b.x} ${b.y}`}
+                  d={`M ${a.x} ${a.y} Q ${(a.x + b.x) / 2 * 0.72 + 480 * 0.28} ${(a.y + b.y) / 2 * 0.72 + 350 * 0.28} ${b.x} ${b.y}`}
                   fill="none"
                   stroke={isHighlighted ? (activeBridge ? 'var(--gold)' : 'var(--accent)') : 'var(--border-strong)'}
                   strokeWidth={isHighlighted ? 2.6 : 0.9}
@@ -236,7 +236,7 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
                   </text>
                   <text
                     x={n.x}
-                    y={n.y + (n.y < 340 ? -28 : 34)}
+                    y={n.y + (n.y < 350 ? -28 : 34)}
                     textAnchor="middle"
                     fontFamily="'Plus Jakarta Sans', sans-serif"
                     fontSize="9.5"
@@ -252,8 +252,8 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
 
             {/* Center emblem */}
             <text
-              x="460"
-              y="334"
+              x="480"
+              y="344"
               textAnchor="middle"
               fontFamily="'Cinzel', Georgia, serif"
               fontSize="14"
@@ -265,15 +265,15 @@ export const KnowledgeGraphView: React.FC<KnowledgeGraphViewProps> = ({
               UNIUS LIBRI
             </text>
             <text
-              x="460"
-              y="354"
+              x="480"
+              y="364"
               textAnchor="middle"
               fontFamily="'Newsreader', Georgia, serif"
               fontSize="11.5"
               fontStyle="italic"
               fill="var(--muted)"
             >
-              8 Alan · 22 Ünite · {edges.length} Köprü
+              {manifest.totals.domains} Alan · {manifest.totals.units} Ünite · {edges.length} Köprü
             </text>
           </svg>
         </div>

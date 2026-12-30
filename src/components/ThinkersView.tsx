@@ -2,11 +2,55 @@ import React, { useState, useMemo } from 'react';
 import { BookOpenCheck, Scale, Search, User2 } from 'lucide-react';
 import thinkersRaw from '../data/thinkers.json';
 import manifestRaw from '../data/manifest.json';
+import portraitsRaw from '../data/thinker-portraits.json';
 import type { ManifestData, ThinkerEntry } from '../types/content';
 import { trFold } from '../utils/turkish';
 
 const thinkers = thinkersRaw as ThinkerEntry[];
 const manifest = manifestRaw as ManifestData;
+const portraits = portraitsRaw as Record<string, string>;
+
+const SKIP_TOKENS = new Set(['&', 've', 'vd.', 'vd', 'et', 'al.']);
+
+function getInitials(name: string): string {
+  const parts = name
+    .split(/\s+/)
+    .map((p) => p.replace(/[.,()]/g, '').trim())
+    .filter((p) => p.length > 0 && !SKIP_TOKENS.has(p.toLowerCase()));
+  if (parts.length === 0) return '?';
+  const meaningful = parts.filter((p) => p.length > 1);
+  const pool = meaningful.length >= 2 ? meaningful : parts;
+  const first = pool[0][0];
+  const last = pool.length > 1 ? pool[pool.length - 1][0] : '';
+  return `${first}${last}`.toLocaleUpperCase('tr-TR');
+}
+
+const TheoristAvatar: React.FC<{ name: string; src?: string }> = ({ name, src }) => {
+  const [failed, setFailed] = useState(false);
+
+  if (src && !failed) {
+    return (
+      <img
+        src={src}
+        alt={name}
+        loading="lazy"
+        decoding="async"
+        onError={() => setFailed(true)}
+        className="w-10 h-10 rounded-full object-cover object-top shrink-0 grayscale-[30%] opacity-90"
+      />
+    );
+  }
+
+  return (
+    <span
+      aria-hidden="true"
+      className="w-10 h-10 rounded-full shrink-0 flex items-center justify-center text-[11px] font-semibold tracking-wider select-none"
+      style={{ backgroundColor: 'var(--bg-soft)', color: 'var(--muted)' }}
+    >
+      {getInitials(name)}
+    </span>
+  );
+};
 
 type ThinkersViewProps = {
   onOpenUnit: (unitId: string) => void;
@@ -55,7 +99,7 @@ export const ThinkersView: React.FC<ThinkersViewProps> = ({ onOpenUnit }) => {
           Kuramcılar, Modeller ve Yasalar ({thinkers.length})
         </h1>
         <p className="mt-2 text-sm max-w-2xl" style={{ color: 'var(--muted)' }}>
-          Ana Matris’ten derlenen ve 22 ünite boyunca çapraz taranan tüm kuramcı, yaklaşım, model ve yasal metinlerin hangi ünitelerde işlendiğini görün.
+          Ana Matris’ten derlenen ve {manifest.totals.units} ünite boyunca çapraz taranan tüm kuramcı, yaklaşım, model ve yasal metinlerin hangi ünitelerde işlendiğini görün.
         </p>
       </div>
 
@@ -155,9 +199,18 @@ export const ThinkersView: React.FC<ThinkersViewProps> = ({ onOpenUnit }) => {
                   </span>
                 </div>
 
-                <h2 className="font-editorial text-[19px] font-semibold leading-snug" style={{ color: 'var(--ink)' }}>
-                  {item.name}
-                </h2>
+                {item.category === 'kuramci' ? (
+                  <div className="flex items-center gap-3">
+                    <TheoristAvatar name={item.name} src={portraits[item.id]} />
+                    <h2 className="font-editorial text-[19px] font-semibold leading-snug" style={{ color: 'var(--ink)' }}>
+                      {item.name}
+                    </h2>
+                  </div>
+                ) : (
+                  <h2 className="font-editorial text-[19px] font-semibold leading-snug" style={{ color: 'var(--ink)' }}>
+                    {item.name}
+                  </h2>
+                )}
 
                 {item.contextNotes.length > 0 && (
                   <p className="text-xs mt-1.5 leading-relaxed" style={{ color: 'var(--muted)' }}>
@@ -192,6 +245,10 @@ export const ThinkersView: React.FC<ThinkersViewProps> = ({ onOpenUnit }) => {
           );
         })}
       </div>
+
+      <p className="mt-8 text-[11.5px] leading-relaxed" style={{ color: 'var(--muted)' }}>
+        Portre görselleri Wikimedia Commons açık kaynak arşivlerinden derlenmiştir; özgür lisanslı görseli bulunmayan kuramcılar için sade baş harf simgesi gösterilir.
+      </p>
     </div>
   );
 };

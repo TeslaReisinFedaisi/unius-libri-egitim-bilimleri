@@ -33,7 +33,7 @@ const NAV_ITEMS: { id: ViewName; label: string; icon: React.ComponentType<{ clas
   { id: 'matrix', label: 'Ana Matris', icon: LayoutGrid },
   { id: 'graph', label: 'Bilgi Ağı', icon: Network },
   { id: 'glossary', label: 'Sözlük', icon: BookMarked },
-  { id: 'thinkers', label: 'Kuramcılar', icon: Users },
+  { id: 'thinkers', label: 'Çapraz Başvuru Dizini', icon: Users },
   { id: 'study', label: 'Çalışma', icon: GraduationCap },
   { id: 'references', label: 'Kaynakça', icon: Library },
 ];
@@ -90,7 +90,7 @@ export const TopNav: React.FC<TopNavProps> = ({
         </button>
 
         {/* Desktop navigation */}
-        <nav className="hidden xl:flex items-center gap-1" aria-label="Ana menü">
+        <nav className="hidden xl:flex items-center gap-0.5" aria-label="Ana menü">
           {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
             const active = activeView === id;
             return (
@@ -98,7 +98,7 @@ export const TopNav: React.FC<TopNavProps> = ({
                 key={id}
                 type="button"
                 onClick={() => handleNav(id)}
-                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium transition-colors cursor-pointer"
+                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[12.5px] font-medium whitespace-nowrap transition-colors cursor-pointer"
                 style={{
                   backgroundColor: active ? 'var(--accent-soft)' : 'transparent',
                   color: active ? 'var(--accent)' : 'var(--ink-secondary)',

@@ -1,0 +1,2658 @@
+{
+  "id": "9.1",
+  "slug": "9-1",
+  "domainId": "9",
+  "sourceFile": "Unius Libri v2.0",
+  "fullTitle": "Ünite 9.1: Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 9.1: Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri"
+    }
+  ],
+  "title": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+  "shortTitle": "Rehberlik İlkeleri, Türleri ve Bireyi Tanıma",
+  "coreQuestion": "\"Rehberlik hangi temel ilkeler üzerine kurulur, kaç farklı biçimde sınıflanır ve birey bilimsel olarak nasıl tanınır?\"",
+  "matrixTheorists": "Kapsamlı PDR Programı Modeli; Frank Parsons; John L. Holland; Donald E. Super; Eli Ginzberg; Anne Roe; Norman Gysbers; Sosyometri; Kimdir Bu?; 2020 MEB RPD Hizmetleri Yönetmeliği",
+  "matrixCriticalConcepts": "12 rehberlik ilkesi; yöneltme vs. yönlendirme; 7 doğrudan / 5 dolaylı hizmet; 8 işlev, 3 problem alanı, kademe/birey sayısı/kurum; sosyometri neden vermez; hale/mantık/merkezi eğilim.",
+  "summaryExcerpt": "Bu ünite Psikolojik Danışma ve Rehberlik (PDR) alanının kuramsal omurgasını sunar: rehberliğin 12 temel ilkesi, doğrudan ve dolaylı rehberlik hizmetleri, rehberlik türleri (işlevlerine, problem alanlarına, kademelere, birey sayısına ve kurumlara göre +…",
+  "wordCount": 808,
+  "readingMinutes": 5,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 5,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "6.2",
+    "9.2",
+    "10.1",
+    "10.2"
+  ],
+  "sections": [
+    {
+      "id": "9-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite Psikolojik Danışma ve Rehberlik (PDR) alanının kuramsal omurgasını sunar: "
+            },
+            {
+              "type": "text",
+              "text": "rehberliğin 12 temel ilkesi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "doğrudan ve dolaylı rehberlik hizmetleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "rehberlik türleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (işlevlerine, problem alanlarına, kademelere, birey sayısına ve kurumlara göre + beş temel kariyer kuramı), "
+            },
+            {
+              "type": "text",
+              "text": "rehberlik–psikolojik danışma ayrımı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve "
+            },
+            {
+              "type": "text",
+              "text": "bireyi tanıma teknikleri (test ve test dışı, gözlem hataları dâhil)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Bu ünite Psikolojik Danışma ve Rehberlik (PDR) alanının kuramsal omurgasını sunar: rehberliğin 12 temel ilkesi, doğrudan ve dolaylı rehberlik hizmetleri, rehberlik türleri (işlevlerine, problem alanlarına, kademelere, birey sayısına ve kurumlara göre + beş temel kariyer kuramı), rehberlik–psikolojik danışma ayrımı ve bireyi tanıma teknikleri (test ve test dışı, gözlem hataları dâhil)."
+        }
+      ]
+    },
+    {
+      "id": "9-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Rehberlik (Guidance): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bireyin kendini tanıması, çevresindeki olanakları görmesi, gerçekçi kararlar alması ve kendini gerçekleştirmesi için uzmanlarca sunulan sistematik, gizli ve gönüllü psikolojik yardım sürecidir."
+            }
+          ],
+          "text": "Rehberlik (Guidance): Bireyin kendini tanıması, çevresindeki olanakları görmesi, gerçekçi kararlar alması ve kendini gerçekleştirmesi için uzmanlarca sunulan sistematik, gizli ve gönüllü psikolojik yardım sürecidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yöneltme vs. Yönlendirme (Guidance vs. Directing): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Yöneltme, alternatifleri sunup kararı bireye bırakmaktır (özerklik ilkesine uygun); yönlendirme ise birey adına karar vermektir (rehberliğe aykırı)."
+            }
+          ],
+          "text": "Yöneltme vs. Yönlendirme (Guidance vs. Directing): Yöneltme, alternatifleri sunup kararı bireye bırakmaktır (özerklik ilkesine uygun); yönlendirme ise birey adına karar vermektir (rehberliğe aykırı)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Müşavirlik / Konsültasyon (Consultation): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Psikolojik danışmanın PDR uzmanlığını öğretmen, yönetici ve velilere sistematik biçimde sunarak ortak anlayış oluşturduğu dolaylı hizmettir."
+            }
+          ],
+          "text": "Müşavirlik / Konsültasyon (Consultation): Psikolojik danışmanın PDR uzmanlığını öğretmen, yönetici ve velilere sistematik biçimde sunarak ortak anlayış oluşturduğu dolaylı hizmettir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sevk / Refere (Referral): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Okul PDR servisinin uzmanlık sınırını aşan durumlarda öğrencinin RAM, ruh sağlığı uzmanı veya dış destek kurumlarına yönlendirilmesidir."
+            }
+          ],
+          "text": "Sevk / Refere (Referral): Okul PDR servisinin uzmanlık sınırını aşan durumlarda öğrencinin RAM, ruh sağlığı uzmanı veya dış destek kurumlarına yönlendirilmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Oryantasyon (Orientation): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Yeni gelen öğrencinin okula, kurallara, fiziksel çevreye ve sosyal olanaklara uyumunu kolaylaştıran doğrudan hizmettir."
+            }
+          ],
+          "text": "Oryantasyon (Orientation): Yeni gelen öğrencinin okula, kurallara, fiziksel çevreye ve sosyal olanaklara uyumunu kolaylaştıran doğrudan hizmettir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sosyometri (Sociometry): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Grup içi çekim, dışlanma ve sosyal statü örüntüsünü sosyogramla haritalayan; ancak ilişkilerin nedenlerini açıklamayan tekniktir."
+            }
+          ],
+          "text": "Sosyometri (Sociometry): Grup içi çekim, dışlanma ve sosyal statü örüntüsünü sosyogramla haritalayan; ancak ilişkilerin nedenlerini açıklamayan tekniktir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kimdir Bu? / Bil Kim? (Guess Who?): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Verilen olumlu ve olumsuz özelliklerin sınıfta kimlere yakıştırıldığını saptayarak öz-algı ile akran algısı bağdaşımını ölçen tekniktir."
+            }
+          ],
+          "text": "Kimdir Bu? / Bil Kim? (Guess Who?): Verilen olumlu ve olumsuz özelliklerin sınıfta kimlere yakıştırıldığını saptayarak öz-algı ile akran algısı bağdaşımını ölçen tekniktir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Anekdot (Olay Kaydı) (Anecdotal Record): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğrencinin gözlenen somut davranışının yorum katılmadan tarih, yer ve bağlamıyla kaydedildiği gözlem aracıdır."
+            }
+          ],
+          "text": "Anekdot (Olay Kaydı) (Anecdotal Record): Öğrencinin gözlenen somut davranışının yorum katılmadan tarih, yer ve bağlamıyla kaydedildiği gözlem aracıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hale Etkisi (Halo Effect): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Gözlemcinin öğrencinin tek bir olumlu/olumsuz özelliğinden veya genel izleniminden hareketle tüm özelliklerini aynı yönde puanlamasıdır."
+            }
+          ],
+          "text": "Hale Etkisi (Halo Effect): Gözlemcinin öğrencinin tek bir olumlu/olumsuz özelliğinden veya genel izleniminden hareketle tüm özelliklerini aynı yönde puanlamasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Mantık Hatası (Logical Error): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Gözlemcinin ilişkili olduğunu varsaydığı iki özelliği (ör. çalışkanlık ile dürüstlük) birbirine paralel puanlama eğilimidir."
+            }
+          ],
+          "text": "Mantık Hatası (Logical Error): Gözlemcinin ilişkili olduğunu varsaydığı iki özelliği (ör. çalışkanlık ile dürüstlük) birbirine paralel puanlama eğilimidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "RIASEC (Holland) (Vocational Typology): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bireyleri ve meslek çevrelerini Gerçekçi, Araştırmacı, Sanatçı, Sosyal, Girişimci ve Geleneksel olmak üzere altı tipte eşleştiren kariyer kuramıdır."
+            }
+          ],
+          "text": "RIASEC (Holland) (Vocational Typology): Bireyleri ve meslek çevrelerini Gerçekçi, Araştırmacı, Sanatçı, Sosyal, Girişimci ve Geleneksel olmak üzere altı tipte eşleştiren kariyer kuramıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kime Göre Ben Neyim? (Perceived Self): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğrencinin kendisini anne, baba, öğretmen ve akran gözünden nasıl algıladığını ortaya koyan kendini anlatma tekniğidir."
+            }
+          ],
+          "text": "Kime Göre Ben Neyim? (Perceived Self): Öğrencinin kendisini anne, baba, öğretmen ve akran gözünden nasıl algıladığını ortaya koyan kendini anlatma tekniğidir."
+        }
+      ]
+    },
+    {
+      "id": "9-1-tables-3",
+      "kind": "tables",
+      "title": "3. Karşılaştırma Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Karşılaştırma Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Rehberlik vs. Psikolojik Danışma",
+              "bold": true
+            }
+          ],
+          "text": "A. Rehberlik vs. Psikolojik Danışma"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Boyut",
+                  "bold": true
+                }
+              ],
+              "text": "Boyut"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Rehberlik",
+                  "bold": true
+                }
+              ],
+              "text": "Rehberlik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Psikolojik Danışma",
+                  "bold": true
+                }
+              ],
+              "text": "Psikolojik Danışma"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kapsam",
+                    "bold": true
+                  }
+                ],
+                "text": "Kapsam"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Geniş kapsamlıdır; tüm öğrencilere yöneliktir"
+                  }
+                ],
+                "text": "Geniş kapsamlıdır; tüm öğrencilere yöneliktir"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Rehberliğin en özel ve uzmanlık gerektiren merkezidir"
+                  }
+                ],
+                "text": "Rehberliğin en özel ve uzmanlık gerektiren merkezidir"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Odak",
+                    "bold": true
+                  }
+                ],
+                "text": "Odak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilgi verme, uyum, yöneltme ve planlama"
+                  }
+                ],
+                "text": "Bilgi verme, uyum, yöneltme ve planlama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Duygusal güçlük, içgörü kazanma ve karar çözümü"
+                  }
+                ],
+                "text": "Duygusal güçlük, içgörü kazanma ve karar çözümü"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gizlilik Düzeyi",
+                    "bold": true
+                  }
+                ],
+                "text": "Gizlilik Düzeyi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gizlilik esastır (risk varsa paylaşılır)"
+                  }
+                ],
+                "text": "Gizlilik esastır (risk varsa paylaşılır)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gizlilik en üst düzeydedir"
+                  }
+                ],
+                "text": "Gizlilik en üst düzeydedir"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uygulayıcı",
+                    "bold": true
+                  }
+                ],
+                "text": "Uygulayıcı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uzman eşgüdümünde öğretmen de katılır"
+                  }
+                ],
+                "text": "Uzman eşgüdümünde öğretmen de katılır"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yalnızca eğitimli psikolojik danışman yürütür"
+                  }
+                ],
+                "text": "Yalnızca eğitimli psikolojik danışman yürütür"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Birey Sayısı",
+                    "bold": true
+                  }
+                ],
+                "text": "Birey Sayısı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireysel veya kalabalık sınıflarla grupla"
+                  }
+                ],
+                "text": "Bireysel veya kalabalık sınıflarla grupla"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bireysel veya küçük grup (genelde 6–12 kişi)"
+                  }
+                ],
+                "text": "Bireysel veya küçük grup (genelde 6–12 kişi)"
+              }
+            ]
+          ],
+          "rowCount": 5,
+          "colCount": 3
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Bireyi Tanıma Teknikleri Sınıflaması",
+              "bold": true
+            }
+          ],
+          "text": "B. Bireyi Tanıma Teknikleri Sınıflaması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ana Grup",
+                  "bold": true
+                }
+              ],
+              "text": "Ana Grup"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Alt Grup",
+                  "bold": true
+                }
+              ],
+              "text": "Alt Grup"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Başlıca Teknikler ve Kritik Özelliği",
+                  "bold": true
+                }
+              ],
+              "text": "Başlıca Teknikler ve Kritik Özelliği"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test Teknikleri",
+                    "bold": true
+                  }
+                ],
+                "text": "Test Teknikleri"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Maksimum Performans"
+                  }
+                ],
+                "text": "Maksimum Performans"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yetenek ve başarı testleri (yapabileceğinin en iyisini ölçer)"
+                  }
+                ],
+                "text": "Yetenek ve başarı testleri (yapabileceğinin en iyisini ölçer)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test Teknikleri",
+                    "bold": true
+                  }
+                ],
+                "text": "Test Teknikleri"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tipik Performans"
+                  }
+                ],
+                "text": "Tipik Performans"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İlgi, tutum ve kişilik envanterleri (olağan eğilimleri ölçer)"
+                  }
+                ],
+                "text": "İlgi, tutum ve kişilik envanterleri (olağan eğilimleri ölçer)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test Dışı",
+                    "bold": true
+                  }
+                ],
+                "text": "Test Dışı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gözleme Dayalı"
+                  }
+                ],
+                "text": "Gözleme Dayalı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gözlem, gözlem listesi, derecelendirme ölçeği, anekdot/olay kaydı"
+                  }
+                ],
+                "text": "Gözlem, gözlem listesi, derecelendirme ölçeği, anekdot/olay kaydı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test Dışı",
+                    "bold": true
+                  }
+                ],
+                "text": "Test Dışı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kendini Anlatma"
+                  }
+                ],
+                "text": "Kendini Anlatma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Görüşme, anket, otobiyografi, arzu listesi, zaman cetveli, problem tarama, kime göre ben neyim?, cümle tamamlama, öğrenci tanıma fişi"
+                  }
+                ],
+                "text": "Görüşme, anket, otobiyografi, arzu listesi, zaman cetveli, problem tarama, kime göre ben neyim?, cümle tamamlama, öğrenci tanıma fişi"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test Dışı",
+                    "bold": true
+                  }
+                ],
+                "text": "Test Dışı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başkalarının Kanıları"
+                  }
+                ],
+                "text": "Başkalarının Kanıları"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sosyometri (sosyogram; nedeni vermez), Kimdir Bu? (bağdaşım), sosyal uzaklık, rol dağıtım"
+                  }
+                ],
+                "text": "Sosyometri (sosyogram; nedeni vermez), Kimdir Bu? (bağdaşım), sosyal uzaklık, rol dağıtım"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Test Dışı",
+                    "bold": true
+                  }
+                ],
+                "text": "Test Dışı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Etkileşime Dayalı & Diğer"
+                  }
+                ],
+                "text": "Etkileşime Dayalı & Diğer"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sosyodrama, psikodrama, bibliyoterapi, sineterapi, toplu dosya, ev ziyareti, vaka incelemesi"
+                  }
+                ],
+                "text": "Sosyodrama, psikodrama, bibliyoterapi, sineterapi, toplu dosya, ev ziyareti, vaka incelemesi"
+              }
+            ]
+          ],
+          "rowCount": 6,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "9-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yöneltme vs. Yönlendirme: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Alternatifleri sunup son kararı bireye bırakmak yöneltmedir; birey adına tek bir yol seçmek yönlendirmedir ve PDR'ye aykırıdır."
+            }
+          ],
+          "text": "Yöneltme vs. Yönlendirme: Alternatifleri sunup son kararı bireye bırakmak yöneltmedir; birey adına tek bir yol seçmek yönlendirmedir ve PDR'ye aykırıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sosyometri vs. Kimdir Bu?: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sosyometri çekim/dışlanma ağını ve statüyü gösterir ama nedenini vermez; Kimdir Bu? akran algısı ile öz-algı arasındaki bağdaşımı ölçer."
+            }
+          ],
+          "text": "Sosyometri vs. Kimdir Bu?: Sosyometri çekim/dışlanma ağını ve statüyü gösterir ama nedenini vermez; Kimdir Bu? akran algısı ile öz-algı arasındaki bağdaşımı ölçer."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Grupla Rehberlik vs. Grupla Psikolojik Danışma: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Grupla rehberlik bilgi/beceri aktarımına dönüktür ve sınıfça yürütülebilir; grupla psikolojik danışma terapötik, duygusal ve küçük gruplu uzman sürecidir."
+            }
+          ],
+          "text": "Grupla Rehberlik vs. Grupla Psikolojik Danışma: Grupla rehberlik bilgi/beceri aktarımına dönüktür ve sınıfça yürütülebilir; grupla psikolojik danışma terapötik, duygusal ve küçük gruplu uzman sürecidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Holland vs. Super: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Holland altı kişilik tipinin meslek çevresiyle eşleşmesine (RIASEC); Super benlik kavramı ve yaşam boyu 5 kariyer evresine odaklanır."
+            }
+          ],
+          "text": "Holland vs. Super: Holland altı kişilik tipinin meslek çevresiyle eşleşmesine (RIASEC); Super benlik kavramı ve yaşam boyu 5 kariyer evresine odaklanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hale Etkisi vs. Mantık Hatası vs. Merkezi Eğilim: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Hale tek baskın özellikten genele yayma, mantık ilişkili sanılan iki özelliği paralel puanlama, merkezi eğilim ise uç notlardan kaçınıp hep orta puan vermedir."
+            }
+          ],
+          "text": "Hale Etkisi vs. Mantık Hatası vs. Merkezi Eğilim: Hale tek baskın özellikten genele yayma, mantık ilişkili sanılan iki özelliği paralel puanlama, merkezi eğilim ise uç notlardan kaçınıp hep orta puan vermedir."
+        }
+      ]
+    },
+    {
+      "id": "9-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Uygulamalı Kısa Örnekler",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Uygulamalı Kısa Örnekler"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 1 (Doğrudan–Dolaylı Zincir): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Nakil gelen öğrenciye oryantasyon ve bireyi tanıma (doğrudan) uygulanır; uyum güçlüğü sürerse öğretmen ve aileyle müşavirlik (dolaylı), gerekirse psikolojik danışma ve izleme yürütülür."
+            }
+          ],
+          "text": "Uygulama 1 (Doğrudan–Dolaylı Zincir): Nakil gelen öğrenciye oryantasyon ve bireyi tanıma (doğrudan) uygulanır; uyum güçlüğü sürerse öğretmen ve aileyle müşavirlik (dolaylı), gerekirse psikolojik danışma ve izleme yürütülür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 2 (Anekdot Yazım Kuralı): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Olay kaydında \"Ali agresif ve saygısız davrandı\" yerine \"Ali, grup çalışması sırasında arkadaşının kalemini alıp sıraya vurdu\" yazılır; yorum ayrı bölümde tutulur."
+            }
+          ],
+          "text": "Uygulama 2 (Anekdot Yazım Kuralı): Olay kaydında \"Ali agresif ve saygısız davrandı\" yerine \"Ali, grup çalışması sırasında arkadaşının kalemini alıp sıraya vurdu\" yazılır; yorum ayrı bölümde tutulur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 3 (Kariyer Danışmanlığı): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Biyolojiye meraklı, veri çözümlemeyi seven ve laboratuvarda çalışmak isteyen öğrenciye Holland'ın Araştırmacı (I) tipine uygun meslek çevreleri tanıtılır."
+            }
+          ],
+          "text": "Uygulama 3 (Kariyer Danışmanlığı): Biyolojiye meraklı, veri çözümlemeyi seven ve laboratuvarda çalışmak isteyen öğrenciye Holland'ın Araştırmacı (I) tipine uygun meslek çevreleri tanıtılır."
+        }
+      ]
+    },
+    {
+      "id": "9-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İletişim, Örgüt ve Özel Eğitim (9.2): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bireyi tanımada yürütülen gözlem ve sevk süreçleri RAM'a yönlendirmeyi ve 2020 MEB RPD Yönetmeliği görev paylaşımını doğrudan besler."
+            }
+          ],
+          "text": "İletişim, Örgüt ve Özel Eğitim (9.2): Bireyi tanımada yürütülen gözlem ve sevk süreçleri RAM'a yönlendirmeyi ve 2020 MEB RPD Yönetmeliği görev paylaşımını doğrudan besler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (10.1): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bireyi tanımadaki maksimum ve tipik performans testlerinin geçerlik ve güvenirlik standartları Ölçme ilkelerine bağlıdır."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (10.1): Bireyi tanımadaki maksimum ve tipik performans testlerinin geçerlik ve güvenirlik standartları Ölçme ilkelerine bağlıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sınıf Yönetimi (6.2): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Gelişimsel ve önlemsel sınıf yönetimi modelleri doğrudan rehberliğin önleyici ve geliştirici işlevleriyle örtüşür."
+            }
+          ],
+          "text": "Sınıf Yönetimi (6.2): Gelişimsel ve önlemsel sınıf yönetimi modelleri doğrudan rehberliğin önleyici ve geliştirici işlevleriyle örtüşür."
+        }
+      ]
+    },
+    {
+      "id": "9-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynakça",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynakça"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kepçeoğlu, M. (2004). Psikolojik Danışma ve Rehberlik. İstanbul: Alkım Yayınevi."
+            }
+          ],
+          "text": "Kepçeoğlu, M. (2004). Psikolojik Danışma ve Rehberlik. İstanbul: Alkım Yayınevi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yeşilyaprak, B. (Ed.). (2020). Eğitimde Rehberlik Hizmetleri (30. baskı). Ankara: Nobel Akademik."
+            }
+          ],
+          "text": "Yeşilyaprak, B. (Ed.). (2020). Eğitimde Rehberlik Hizmetleri (30. baskı). Ankara: Nobel Akademik."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Gysbers, N. C., & Henderson, P. (2012). Developing and Managing Your School Guidance and Counseling Program (5th ed.). American Counseling Association."
+            }
+          ],
+          "text": "Gysbers, N. C., & Henderson, P. (2012). Developing and Managing Your School Guidance and Counseling Program (5th ed.). American Counseling Association."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.). Psychological Assessment Resources."
+            }
+          ],
+          "text": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.). Psychological Assessment Resources."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Super, D. E. (1990). A life-span, life-space approach to career development. In D. Brown & L. Brooks (Eds.), Career Choice and Development. Jossey-Bass."
+            }
+          ],
+          "text": "Super, D. E. (1990). A life-span, life-space approach to career development. In D. Brown & L. Brooks (Eds.), Career Choice and Development. Jossey-Bass."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+            }
+          ],
+          "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "gl-9-1-1",
+      "tr": "Rehberlik",
+      "en": "Guidance",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyin kendini tanıması, çevresindeki olanakları görmesi, gerçekçi kararlar alması ve kendini gerçekleştirmesi için uzmanlarca sunulan sistematik, gizli ve gönüllü psikolojik yardım sürecidir."
+        }
+      ],
+      "definitionText": "Bireyin kendini tanıması, çevresindeki olanakları görmesi, gerçekçi kararlar alması ve kendini gerçekleştirmesi için uzmanlarca sunulan sistematik, gizli ve gönüllü psikolojik yardım sürecidir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "R"
+    },
+    {
+      "id": "gl-9-1-2",
+      "tr": "Yöneltme vs. Yönlendirme",
+      "en": "Guidance vs. Directing",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yöneltme, alternatifleri sunup kararı bireye bırakmaktır (özerklik ilkesine uygun); yönlendirme ise birey adına karar vermektir (rehberliğe aykırı)."
+        }
+      ],
+      "definitionText": "Yöneltme, alternatifleri sunup kararı bireye bırakmaktır (özerklik ilkesine uygun); yönlendirme ise birey adına karar vermektir (rehberliğe aykırı).",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "Y"
+    },
+    {
+      "id": "gl-9-1-3",
+      "tr": "Müşavirlik / Konsültasyon",
+      "en": "Consultation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Psikolojik danışmanın PDR uzmanlığını öğretmen, yönetici ve velilere sistematik biçimde sunarak ortak anlayış oluşturduğu dolaylı hizmettir."
+        }
+      ],
+      "definitionText": "Psikolojik danışmanın PDR uzmanlığını öğretmen, yönetici ve velilere sistematik biçimde sunarak ortak anlayış oluşturduğu dolaylı hizmettir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "M"
+    },
+    {
+      "id": "gl-9-1-4",
+      "tr": "Sevk / Refere",
+      "en": "Referral",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Okul PDR servisinin uzmanlık sınırını aşan durumlarda öğrencinin RAM, ruh sağlığı uzmanı veya dış destek kurumlarına yönlendirilmesidir."
+        }
+      ],
+      "definitionText": "Okul PDR servisinin uzmanlık sınırını aşan durumlarda öğrencinin RAM, ruh sağlığı uzmanı veya dış destek kurumlarına yönlendirilmesidir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "S"
+    },
+    {
+      "id": "gl-9-1-5",
+      "tr": "Oryantasyon",
+      "en": "Orientation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yeni gelen öğrencinin okula, kurallara, fiziksel çevreye ve sosyal olanaklara uyumunu kolaylaştıran doğrudan hizmettir."
+        }
+      ],
+      "definitionText": "Yeni gelen öğrencinin okula, kurallara, fiziksel çevreye ve sosyal olanaklara uyumunu kolaylaştıran doğrudan hizmettir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "O"
+    },
+    {
+      "id": "gl-9-1-6",
+      "tr": "Sosyometri",
+      "en": "Sociometry",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Grup içi çekim, dışlanma ve sosyal statü örüntüsünü sosyogramla haritalayan; ancak ilişkilerin nedenlerini açıklamayan tekniktir."
+        }
+      ],
+      "definitionText": "Grup içi çekim, dışlanma ve sosyal statü örüntüsünü sosyogramla haritalayan; ancak ilişkilerin nedenlerini açıklamayan tekniktir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "S"
+    },
+    {
+      "id": "gl-9-1-7",
+      "tr": "Kimdir Bu? / Bil Kim?",
+      "en": "Guess Who?",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Verilen olumlu ve olumsuz özelliklerin sınıfta kimlere yakıştırıldığını saptayarak öz-algı ile akran algısı bağdaşımını ölçen tekniktir."
+        }
+      ],
+      "definitionText": "Verilen olumlu ve olumsuz özelliklerin sınıfta kimlere yakıştırıldığını saptayarak öz-algı ile akran algısı bağdaşımını ölçen tekniktir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "K"
+    },
+    {
+      "id": "gl-9-1-8",
+      "tr": "Anekdot (Olay Kaydı)",
+      "en": "Anecdotal Record",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrencinin gözlenen somut davranışının yorum katılmadan tarih, yer ve bağlamıyla kaydedildiği gözlem aracıdır."
+        }
+      ],
+      "definitionText": "Öğrencinin gözlenen somut davranışının yorum katılmadan tarih, yer ve bağlamıyla kaydedildiği gözlem aracıdır.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "A"
+    },
+    {
+      "id": "gl-9-1-9",
+      "tr": "Hale Etkisi",
+      "en": "Halo Effect",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Gözlemcinin öğrencinin tek bir olumlu/olumsuz özelliğinden veya genel izleniminden hareketle tüm özelliklerini aynı yönde puanlamasıdır."
+        }
+      ],
+      "definitionText": "Gözlemcinin öğrencinin tek bir olumlu/olumsuz özelliğinden veya genel izleniminden hareketle tüm özelliklerini aynı yönde puanlamasıdır.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "H"
+    },
+    {
+      "id": "gl-9-1-10",
+      "tr": "Mantık Hatası",
+      "en": "Logical Error",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Gözlemcinin ilişkili olduğunu varsaydığı iki özelliği (ör. çalışkanlık ile dürüstlük) birbirine paralel puanlama eğilimidir."
+        }
+      ],
+      "definitionText": "Gözlemcinin ilişkili olduğunu varsaydığı iki özelliği (ör. çalışkanlık ile dürüstlük) birbirine paralel puanlama eğilimidir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "M"
+    },
+    {
+      "id": "gl-9-1-11",
+      "tr": "RIASEC (Holland)",
+      "en": "Vocational Typology",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireyleri ve meslek çevrelerini Gerçekçi, Araştırmacı, Sanatçı, Sosyal, Girişimci ve Geleneksel olmak üzere altı tipte eşleştiren kariyer kuramıdır."
+        }
+      ],
+      "definitionText": "Bireyleri ve meslek çevrelerini Gerçekçi, Araştırmacı, Sanatçı, Sosyal, Girişimci ve Geleneksel olmak üzere altı tipte eşleştiren kariyer kuramıdır.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "R"
+    },
+    {
+      "id": "gl-9-1-12",
+      "tr": "Kime Göre Ben Neyim?",
+      "en": "Perceived Self",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrencinin kendisini anne, baba, öğretmen ve akran gözünden nasıl algıladığını ortaya koyan kendini anlatma tekniğidir."
+        }
+      ],
+      "definitionText": "Öğrencinin kendisini anne, baba, öğretmen ve akran gözünden nasıl algıladığını ortaya koyan kendini anlatma tekniğidir.",
+      "unitId": "9.1",
+      "unitTitle": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+      "domainId": "9",
+      "letter": "K"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Yöneltme vs. Yönlendirme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Alternatifleri sunup son kararı bireye bırakmak yöneltmedir; birey adına tek bir yol seçmek yönlendirmedir ve PDR'ye aykırıdır."
+        }
+      ],
+      "text": "Alternatifleri sunup son kararı bireye bırakmak yöneltmedir; birey adına tek bir yol seçmek yönlendirmedir ve PDR'ye aykırıdır."
+    },
+    {
+      "label": "Sosyometri vs. Kimdir Bu?",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sosyometri çekim/dışlanma ağını ve statüyü gösterir ama nedenini vermez; Kimdir Bu? akran algısı ile öz-algı arasındaki bağdaşımı ölçer."
+        }
+      ],
+      "text": "Sosyometri çekim/dışlanma ağını ve statüyü gösterir ama nedenini vermez; Kimdir Bu? akran algısı ile öz-algı arasındaki bağdaşımı ölçer."
+    },
+    {
+      "label": "Grupla Rehberlik vs. Grupla Psikolojik Danışma",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Grupla rehberlik bilgi/beceri aktarımına dönüktür ve sınıfça yürütülebilir; grupla psikolojik danışma terapötik, duygusal ve küçük gruplu uzman sürecidir."
+        }
+      ],
+      "text": "Grupla rehberlik bilgi/beceri aktarımına dönüktür ve sınıfça yürütülebilir; grupla psikolojik danışma terapötik, duygusal ve küçük gruplu uzman sürecidir."
+    },
+    {
+      "label": "Holland vs. Super",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Holland altı kişilik tipinin meslek çevresiyle eşleşmesine (RIASEC); Super benlik kavramı ve yaşam boyu 5 kariyer evresine odaklanır."
+        }
+      ],
+      "text": "Holland altı kişilik tipinin meslek çevresiyle eşleşmesine (RIASEC); Super benlik kavramı ve yaşam boyu 5 kariyer evresine odaklanır."
+    },
+    {
+      "label": "Hale Etkisi vs. Mantık Hatası vs. Merkezi Eğilim",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Hale tek baskın özellikten genele yayma, mantık ilişkili sanılan iki özelliği paralel puanlama, merkezi eğilim ise uç notlardan kaçınıp hep orta puan vermedir."
+        }
+      ],
+      "text": "Hale tek baskın özellikten genele yayma, mantık ilişkili sanılan iki özelliği paralel puanlama, merkezi eğilim ise uç notlardan kaçınıp hep orta puan vermedir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Uygulama 1 (Doğrudan–Dolaylı Zincir)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Nakil gelen öğrenciye oryantasyon ve bireyi tanıma (doğrudan) uygulanır; uyum güçlüğü sürerse öğretmen ve aileyle müşavirlik (dolaylı), gerekirse psikolojik danışma ve izleme yürütülür."
+        }
+      ],
+      "text": "Nakil gelen öğrenciye oryantasyon ve bireyi tanıma (doğrudan) uygulanır; uyum güçlüğü sürerse öğretmen ve aileyle müşavirlik (dolaylı), gerekirse psikolojik danışma ve izleme yürütülür."
+    },
+    {
+      "label": "Uygulama 2 (Anekdot Yazım Kuralı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Olay kaydında \"Ali agresif ve saygısız davrandı\" yerine \"Ali, grup çalışması sırasında arkadaşının kalemini alıp sıraya vurdu\" yazılır; yorum ayrı bölümde tutulur."
+        }
+      ],
+      "text": "Olay kaydında \"Ali agresif ve saygısız davrandı\" yerine \"Ali, grup çalışması sırasında arkadaşının kalemini alıp sıraya vurdu\" yazılır; yorum ayrı bölümde tutulur."
+    },
+    {
+      "label": "Uygulama 3 (Kariyer Danışmanlığı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Biyolojiye meraklı, veri çözümlemeyi seven ve laboratuvarda çalışmak isteyen öğrenciye Holland'ın Araştırmacı (I) tipine uygun meslek çevreleri tanıtılır."
+        }
+      ],
+      "text": "Biyolojiye meraklı, veri çözümlemeyi seven ve laboratuvarda çalışmak isteyen öğrenciye Holland'ın Araştırmacı (I) tipine uygun meslek çevreleri tanıtılır."
+    }
+  ],
+  "connections": [
+    {
+      "label": "İletişim, Örgüt ve Özel Eğitim (9.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bireyi tanımada yürütülen gözlem ve sevk süreçleri RAM'a yönlendirmeyi ve 2020 MEB RPD Yönetmeliği görev paylaşımını doğrudan besler."
+        }
+      ],
+      "text": "Bireyi tanımada yürütülen gözlem ve sevk süreçleri RAM'a yönlendirmeyi ve 2020 MEB RPD Yönetmeliği görev paylaşımını doğrudan besler.",
+      "linkedUnitIds": [
+        "9.2"
+      ]
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (10.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bireyi tanımadaki maksimum ve tipik performans testlerinin geçerlik ve güvenirlik standartları Ölçme ilkelerine bağlıdır."
+        }
+      ],
+      "text": "Bireyi tanımadaki maksimum ve tipik performans testlerinin geçerlik ve güvenirlik standartları Ölçme ilkelerine bağlıdır.",
+      "linkedUnitIds": [
+        "10.1"
+      ]
+    },
+    {
+      "label": "Sınıf Yönetimi (6.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Gelişimsel ve önlemsel sınıf yönetimi modelleri doğrudan rehberliğin önleyici ve geliştirici işlevleriyle örtüşür."
+        }
+      ],
+      "text": "Gelişimsel ve önlemsel sınıf yönetimi modelleri doğrudan rehberliğin önleyici ve geliştirici işlevleriyle örtüşür.",
+      "linkedUnitIds": [
+        "6.2"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kepçeoğlu, M. (2004). Psikolojik Danışma ve Rehberlik. İstanbul: Alkım Yayınevi."
+        }
+      ],
+      "text": "Kepçeoğlu, M. (2004). Psikolojik Danışma ve Rehberlik. İstanbul: Alkım Yayınevi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yeşilyaprak, B. (Ed.). (2020). Eğitimde Rehberlik Hizmetleri (30. baskı). Ankara: Nobel Akademik."
+        }
+      ],
+      "text": "Yeşilyaprak, B. (Ed.). (2020). Eğitimde Rehberlik Hizmetleri (30. baskı). Ankara: Nobel Akademik."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Gysbers, N. C., & Henderson, P. (2012). Developing and Managing Your School Guidance and Counseling Program (5th ed.). American Counseling Association."
+        }
+      ],
+      "text": "Gysbers, N. C., & Henderson, P. (2012). Developing and Managing Your School Guidance and Counseling Program (5th ed.). American Counseling Association."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.). Psychological Assessment Resources."
+        }
+      ],
+      "text": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.). Psychological Assessment Resources."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Super, D. E. (1990). A life-span, life-space approach to career development. In D. Brown & L. Brooks (Eds.), Career Choice and Development. Jossey-Bass."
+        }
+      ],
+      "text": "Super, D. E. (1990). A life-span, life-space approach to career development. In D. Brown & L. Brooks (Eds.), Career Choice and Development. Jossey-Bass."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+        }
+      ],
+      "text": "MEB (2020). Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği (R.G. 14.08.2020 – 31213)."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "Unius Libri v2.0",
+    "title": "Rehberlik İlkeleri, Hizmetleri, Türleri ve Bireyi Tanıma Teknikleri",
+    "wordCount": 1074,
+    "readingMinutes": 6,
+    "headingCount": 9,
+    "tableCount": 2,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "u9-1-oz",
+        "level": 2,
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "id": "u9-1-ilkeler",
+        "level": 2,
+        "text": "Rehberliğin 12 Temel İlkesi"
+      },
+      {
+        "id": "u9-1-hizmetler",
+        "level": 2,
+        "text": "Doğrudan ve Dolaylı PDR Hizmetleri"
+      },
+      {
+        "id": "u9-1-turler",
+        "level": 2,
+        "text": "Rehberlik Türleri ve Problem Alanlarına Göre Sınıflama"
+      },
+      {
+        "id": "u9-1-kariyer",
+        "level": 3,
+        "text": "Mesleki Gelişim ve Kariyer Kuramları (5 Temel Kuram)"
+      },
+      {
+        "id": "u9-1-tanima",
+        "level": 2,
+        "text": "Bireyi Tanıma Teknikleri (Test ve Test Dışı)"
+      },
+      {
+        "id": "u9-1-test",
+        "level": 3,
+        "text": "Test Teknikleri ve Gözlem / Derecelendirme Hataları"
+      },
+      {
+        "id": "u9-1-test-disi",
+        "level": 3,
+        "text": "Başlıca Test Dışı Teknikler"
+      },
+      {
+        "id": "u9-1-quick",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-1-oz",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitenin Özü ve Kapsamı"
+          }
+        ],
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Rehberlik, eğitim sürecinde öğrencinin kendini anlamasını, çevresindeki olanakları tanımasını ve kendi adına gerçekçi kararlar alabilmesini sağlayan sistematik yardım alanıdır. Bu ünite rehberliğin 12 temel ilkesini, doğrudan ve dolaylı hizmetlerini, tüm sınıflama boyutlarına göre rehberlik türlerini, beş kariyer gelişim kuramını ve test/test dışı bireyi tanıma tekniklerini sistematik olarak açıklar."
+          }
+        ],
+        "text": "Rehberlik, eğitim sürecinde öğrencinin kendini anlamasını, çevresindeki olanakları tanımasını ve kendi adına gerçekçi kararlar alabilmesini sağlayan sistematik yardım alanıdır. Bu ünite rehberliğin 12 temel ilkesini, doğrudan ve dolaylı hizmetlerini, tüm sınıflama boyutlarına göre rehberlik türlerini, beş kariyer gelişim kuramını ve test/test dışı bireyi tanıma tekniklerini sistematik olarak açıklar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-1-ilkeler",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Rehberliğin 12 Temel İlkesi"
+          }
+        ],
+        "text": "Rehberliğin 12 Temel İlkesi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Rehberliğin mesleki ve etik bütünlüğünü koruyan temel ilkeler tüm okul kademelerinde bağlayıcıdır:"
+          }
+        ],
+        "text": "Rehberliğin mesleki ve etik bütünlüğünü koruyan temel ilkeler tüm okul kademelerinde bağlayıcıdır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "1. İnsan Hakları ve Saygı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Her birey değerli, özgün ve onurlu bir varlıktır; ayrım yapılmaksızın saygı görür."
+              }
+            ],
+            "text": "1. İnsan Hakları ve Saygı: Her birey değerli, özgün ve onurlu bir varlıktır; ayrım yapılmaksızın saygı görür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "2. Demokratik ve İnsancıl Anlayış: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Zorlama veya baskı yoktur; bireyin seçme özgürlüğü ve özerkliği temeldir."
+              }
+            ],
+            "text": "2. Demokratik ve İnsancıl Anlayış: Zorlama veya baskı yoktur; bireyin seçme özgürlüğü ve özerkliği temeldir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "3. Gönüllülük Esası: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Özellikle psikolojik danışmaya katılım bireyin kendi isteğine bağlıdır."
+              }
+            ],
+            "text": "3. Gönüllülük Esası: Özellikle psikolojik danışmaya katılım bireyin kendi isteğine bağlıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "4. Gizlilik İlkesi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kişisel veriler ve görüşme içerikleri bireyin izni olmadan paylaşılmaz (yaşamsal risk ve istismar istisnadır)."
+              }
+            ],
+            "text": "4. Gizlilik İlkesi: Kişisel veriler ve görüşme içerikleri bireyin izni olmadan paylaşılmaz (yaşamsal risk ve istismar istisnadır).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "5. Özerklik (Yöneltme): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Rehberlik birey adına karar vermek (yönlendirme) değil, seçenek sunup kararı bireye bırakmaktır (yöneltme)."
+              }
+            ],
+            "text": "5. Özerklik (Yöneltme): Rehberlik birey adına karar vermek (yönlendirme) değil, seçenek sunup kararı bireye bırakmaktır (yöneltme).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "6. Bireysel Farklılıklara Saygı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hizmetler her öğrencinin gelişim düzeyine, ilgisine ve ihtiyacına göre esnetilir."
+              }
+            ],
+            "text": "6. Bireysel Farklılıklara Saygı: Hizmetler her öğrencinin gelişim düzeyine, ilgisine ve ihtiyacına göre esnetilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "7. Süreklilik (Yaşam Boyu): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Rehberlik yalnızca kriz anında veya sınav döneminde değil tüm öğrenim yaşamı boyunca sürer."
+              }
+            ],
+            "text": "7. Süreklilik (Yaşam Boyu): Rehberlik yalnızca kriz anında veya sınav döneminde değil tüm öğrenim yaşamı boyunca sürer.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "8. Bütüncül Yaklaşım: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrenci yalnızca akademik değil; fiziksel, bilişsel, duygusal ve sosyal bir bütün olarak ele alınır."
+              }
+            ],
+            "text": "8. Bütüncül Yaklaşım: Öğrenci yalnızca akademik değil; fiziksel, bilişsel, duygusal ve sosyal bir bütün olarak ele alınır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "9. Tüm Öğrencilere Açıklık: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yalnızca \"sorunlu\" öğrencilere değil, sağlıklı gelişim gösteren tüm öğrencilere yöneliktir."
+              }
+            ],
+            "text": "9. Tüm Öğrencilere Açıklık: Yalnızca \"sorunlu\" öğrencilere değil, sağlıklı gelişim gösteren tüm öğrencilere yöneliktir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "10. İş Birliği (Ekip İşi): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretmen, yönetici, veli, psikolojik danışman ve RAM ortak sorumlulukla çalışır."
+              }
+            ],
+            "text": "10. İş Birliği (Ekip İşi): Öğretmen, yönetici, veli, psikolojik danışman ve RAM ortak sorumlulukla çalışır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "11. Bilimsellik ve Profesyonellik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Geçerli-güvenilir araçlar ve uzmanlık sınırları içinde planlı yürütülür."
+              }
+            ],
+            "text": "11. Bilimsellik ve Profesyonellik: Geçerli-güvenilir araçlar ve uzmanlık sınırları içinde planlı yürütülür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "12. Okul Amaçlarıyla Bütünlük: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Rehberlik öğretim programlarından kopuk değil, okulun genel ve özel amaçlarının tamamlayıcı parçasıdır."
+              }
+            ],
+            "text": "12. Okul Amaçlarıyla Bütünlük: Rehberlik öğretim programlarından kopuk değil, okulun genel ve özel amaçlarının tamamlayıcı parçasıdır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-1-hizmetler",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Doğrudan ve Dolaylı PDR Hizmetleri"
+          }
+        ],
+        "text": "Doğrudan ve Dolaylı PDR Hizmetleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenciyle kurulan temasın biçimine göre okul PDR hizmetleri iki ana grupta toplanır. Doğrudan hizmetler öğrenciye yüz yüze sunulurken, dolaylı hizmetler okul sistemi, öğretmen, yönetici ve veli üzerinden iklimi güçlendirir."
+          }
+        ],
+        "text": "Öğrenciyle kurulan temasın biçimine göre okul PDR hizmetleri iki ana grupta toplanır. Doğrudan hizmetler öğrenciye yüz yüze sunulurken, dolaylı hizmetler okul sistemi, öğretmen, yönetici ve veli üzerinden iklimi güçlendirir."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Doğrudan Hizmetler (7 Hizmet — Öğrenciye Yüz Yüze): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Oryantasyon (duruma alıştırma), bireyi tanıma (diğer tüm hizmetlerin ön koşulu), bilgi toplama ve yayma, yöneltme ve yerleştirme, izleme ve değerlendirme (etkililik takibi), sevk/refere (RAM veya dış uzman) ve psikolojik danışma."
+              }
+            ],
+            "text": "Doğrudan Hizmetler (7 Hizmet — Öğrenciye Yüz Yüze): Oryantasyon (duruma alıştırma), bireyi tanıma (diğer tüm hizmetlerin ön koşulu), bilgi toplama ve yayma, yöneltme ve yerleştirme, izleme ve değerlendirme (etkililik takibi), sevk/refere (RAM veya dış uzman) ve psikolojik danışma.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dolaylı Hizmetler (5 Hizmet — Sistem ve Paydaş Aracılığıyla): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Program hazırlama ve geliştirme, müşavirlik/konsültasyon (öğretmen, yönetici ve veliye uzmanlık desteği; her iş birliği müşavirlik değildir), çevre ve veli ilişkileri, araştırma ve geliştirme (Ar-Ge) ve akran temelli uygulamalar."
+              }
+            ],
+            "text": "Dolaylı Hizmetler (5 Hizmet — Sistem ve Paydaş Aracılığıyla): Program hazırlama ve geliştirme, müşavirlik/konsültasyon (öğretmen, yönetici ve veliye uzmanlık desteği; her iş birliği müşavirlik değildir), çevre ve veli ilişkileri, araştırma ve geliştirme (Ar-Ge) ve akran temelli uygulamalar.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Boyut",
+                "bold": true
+              }
+            ],
+            "text": "Boyut"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Rehberlik",
+                "bold": true
+              }
+            ],
+            "text": "Rehberlik"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Psikolojik Danışma",
+                "bold": true
+              }
+            ],
+            "text": "Psikolojik Danışma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kapsam",
+                  "bold": true
+                }
+              ],
+              "text": "Kapsam"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Geniş kapsamlıdır; tüm öğrencilere yöneliktir"
+                }
+              ],
+              "text": "Geniş kapsamlıdır; tüm öğrencilere yöneliktir"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Rehberliğin en özel ve uzmanlık gerektiren merkezidir"
+                }
+              ],
+              "text": "Rehberliğin en özel ve uzmanlık gerektiren merkezidir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Odak",
+                  "bold": true
+                }
+              ],
+              "text": "Odak"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilgi verme, uyum, yöneltme ve planlama"
+                }
+              ],
+              "text": "Bilgi verme, uyum, yöneltme ve planlama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Duygusal güçlük, içgörü kazanma ve karar çözümü"
+                }
+              ],
+              "text": "Duygusal güçlük, içgörü kazanma ve karar çözümü"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gizlilik Düzeyi",
+                  "bold": true
+                }
+              ],
+              "text": "Gizlilik Düzeyi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gizlilik esastır (risk varsa paylaşılır)"
+                }
+              ],
+              "text": "Gizlilik esastır (risk varsa paylaşılır)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gizlilik en üst düzeydedir"
+                }
+              ],
+              "text": "Gizlilik en üst düzeydedir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulayıcı",
+                  "bold": true
+                }
+              ],
+              "text": "Uygulayıcı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uzman eşgüdümünde öğretmen de katılır"
+                }
+              ],
+              "text": "Uzman eşgüdümünde öğretmen de katılır"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yalnızca eğitimli psikolojik danışman yürütür"
+                }
+              ],
+              "text": "Yalnızca eğitimli psikolojik danışman yürütür"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Birey Sayısı",
+                  "bold": true
+                }
+              ],
+              "text": "Birey Sayısı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bireysel veya kalabalık sınıflarla grupla"
+                }
+              ],
+              "text": "Bireysel veya kalabalık sınıflarla grupla"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bireysel veya küçük grup (genelde 6–12 kişi)"
+                }
+              ],
+              "text": "Bireysel veya küçük grup (genelde 6–12 kişi)"
+            }
+          ]
+        ],
+        "rowCount": 5,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-1-turler",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Rehberlik Türleri ve Problem Alanlarına Göre Sınıflama"
+          }
+        ],
+        "text": "Rehberlik Türleri ve Problem Alanlarına Göre Sınıflama"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Rehberlik uygulamaları beş farklı ölçüte göre sınıflandırılır; bu boyutlar sınavda sıkça eşleştirilir."
+          }
+        ],
+        "text": "Rehberlik uygulamaları beş farklı ölçüte göre sınıflandırılır; bu boyutlar sınavda sıkça eşleştirilir."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınıflama Ölçütü",
+                "bold": true
+              }
+            ],
+            "text": "Sınıflama Ölçütü"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Alt Türler",
+                "bold": true
+              }
+            ],
+            "text": "Alt Türler"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Ayırt Edici Özellik",
+                "bold": true
+              }
+            ],
+            "text": "Temel Ayırt Edici Özellik"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İşlevlerine Göre (8 Tür)",
+                  "bold": true
+                }
+              ],
+              "text": "İşlevlerine Göre (8 Tür)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uyum sağlayıcı, yöneltici, ayarlayıcı, önleyici, geliştirici, iyileştirici (çare bulucu), tamamlayıcı, kriz odaklı"
+                }
+              ],
+              "text": "Uyum sağlayıcı, yöneltici, ayarlayıcı, önleyici, geliştirici, iyileştirici (çare bulucu), tamamlayıcı, kriz odaklı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ayarlayıcı: programı öğrenciye göre düzenler. Tamamlayıcı: öğretimin destek ihtiyacını tamamlar. Kriz: acil kayıp/travma müdahalesidir."
+                }
+              ],
+              "text": "Ayarlayıcı: programı öğrenciye göre düzenler. Tamamlayıcı: öğretimin destek ihtiyacını tamamlar. Kriz: acil kayıp/travma müdahalesidir."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Problem Alanına Göre (3 Alan)",
+                  "bold": true
+                }
+              ],
+              "text": "Problem Alanına Göre (3 Alan)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitsel, Mesleki, Kişisel-Sosyal"
+                }
+              ],
+              "text": "Eğitsel, Mesleki, Kişisel-Sosyal"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitsel: verimli çalışma/sınav kaygısı. Mesleki: kariyer seçimi. Kişisel-Sosyal: iletişim, öfke, kimlik, özgüven."
+                }
+              ],
+              "text": "Eğitsel: verimli çalışma/sınav kaygısı. Mesleki: kariyer seçimi. Kişisel-Sosyal: iletişim, öfke, kimlik, özgüven."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kademelere Göre",
+                  "bold": true
+                }
+              ],
+              "text": "Kademelere Göre"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul öncesi, İlkokul, Ortaokul, Lise, Yükseköğretim"
+                }
+              ],
+              "text": "Okul öncesi, İlkokul, Ortaokul, Lise, Yükseköğretim"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul öncesinde veli ve uyum; lisede alan/meslek seçimi ve kimlik gelişimi öne çıkar."
+                }
+              ],
+              "text": "Okul öncesinde veli ve uyum; lisede alan/meslek seçimi ve kimlik gelişimi öne çıkar."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Birey Sayısına Göre",
+                  "bold": true
+                }
+              ],
+              "text": "Birey Sayısına Göre"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bireysel rehberlik · Grupla rehberlik"
+                }
+              ],
+              "text": "Bireysel rehberlik · Grupla rehberlik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bireyselde gizlilik ve derinlik yüksektir; grupla rehberlikte zaman tasarrufu ve akran etkileşimi öne çıkar."
+                }
+              ],
+              "text": "Bireyselde gizlilik ve derinlik yüksektir; grupla rehberlikte zaman tasarrufu ve akran etkileşimi öne çıkar."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kurumlara Göre",
+                  "bold": true
+                }
+              ],
+              "text": "Kurumlara Göre"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitim, Sağlık, Endüstri, Sosyal Yardım"
+                }
+              ],
+              "text": "Eğitim, Sağlık, Endüstri, Sosyal Yardım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitim dışında hastaneler, işletmeler ve sosyal hizmet kurumlarında da yürütülür."
+                }
+              ],
+              "text": "Eğitim dışında hastaneler, işletmeler ve sosyal hizmet kurumlarında da yürütülür."
+            }
+          ]
+        ],
+        "rowCount": 5,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u9-1-kariyer",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Mesleki Gelişim ve Kariyer Kuramları (5 Temel Kuram)"
+          }
+        ],
+        "text": "Mesleki Gelişim ve Kariyer Kuramları (5 Temel Kuram)"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Frank Parsons — Özellik–Faktör Kuramı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bireyin yetenek, ilgi ve değerlerini mesleğin gerekleriyle nesnel analiz edip rasyonel biçimde eşleştirir (kariyer rehberliğinin tarihsel öncüsü)."
+              }
+            ],
+            "text": "Frank Parsons — Özellik–Faktör Kuramı: Bireyin yetenek, ilgi ve değerlerini mesleğin gerekleriyle nesnel analiz edip rasyonel biçimde eşleştirir (kariyer rehberliğinin tarihsel öncüsü).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "John Holland — Kişilik Tipolojisi (RIASEC): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Altı kişilik ve çevre tipi tanımlar: Gerçekçi (R), Araştırmacı (I), Sanatçı (A), Sosyal (S), Girişimci (E) ve Geleneksel (C). Birey–çevre uyumu mesleki doyumu artırır."
+              }
+            ],
+            "text": "John Holland — Kişilik Tipolojisi (RIASEC): Altı kişilik ve çevre tipi tanımlar: Gerçekçi (R), Araştırmacı (I), Sanatçı (A), Sosyal (S), Girişimci (E) ve Geleneksel (C). Birey–çevre uyumu mesleki doyumu artırır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Donald Super — Yaşam Boyu, Yaşam Alanı Kuramı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Meslek seçimi tek anlık karar değil, benlik kavramına dayalı yaşam boyu süreçtir: Büyüme, Araştırma, Yerleşme, Koruma ve Çöküş evreleri."
+              }
+            ],
+            "text": "Donald Super — Yaşam Boyu, Yaşam Alanı Kuramı: Meslek seçimi tek anlık karar değil, benlik kavramına dayalı yaşam boyu süreçtir: Büyüme, Araştırma, Yerleşme, Koruma ve Çöküş evreleri.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ginzberg ve Arkadaşları — Gelişimsel Kuram: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kararın uzlaşma temelinde üç dönemden geçtiğini savunur: Fantezi (0–11), Deneme (11–17: ilgi–yetenek–değer–geçiş) ve Gerçekçi (17+)."
+              }
+            ],
+            "text": "Ginzberg ve Arkadaşları — Gelişimsel Kuram: Kararın uzlaşma temelinde üç dönemden geçtiğini savunur: Fantezi (0–11), Deneme (11–17: ilgi–yetenek–değer–geçiş) ve Gerçekçi (17+).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Anne Roe — İhtiyaç Kuramı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Erken çocukluktaki anne-baba tutumlarının (aşırı koruyucu, reddedici, kabul edici) \"insanlara yönelme\" veya \"insanlardan uzak durma\" eğilimiyle meslek seçimini etkilediğini öne sürer."
+              }
+            ],
+            "text": "Anne Roe — İhtiyaç Kuramı: Erken çocukluktaki anne-baba tutumlarının (aşırı koruyucu, reddedici, kabul edici) \"insanlara yönelme\" veya \"insanlardan uzak durma\" eğilimiyle meslek seçimini etkilediğini öne sürer.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-1-tanima",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bireyi Tanıma Teknikleri (Test ve Test Dışı)"
+          }
+        ],
+        "text": "Bireyi Tanıma Teknikleri (Test ve Test Dışı)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bireyi tanıma amaç değil araçtır; sonuçları kullanılmayacak bir araç uygulanmaz, tek veriye göre hüküm verilmez ve çoklu kaynak kullanılır."
+          }
+        ],
+        "text": "Bireyi tanıma amaç değil araçtır; sonuçları kullanılmayacak bir araç uygulanmaz, tek veriye göre hüküm verilmez ve çoklu kaynak kullanılır."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u9-1-test",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Test Teknikleri ve Gözlem / Derecelendirme Hataları"
+          }
+        ],
+        "text": "Test Teknikleri ve Gözlem / Derecelendirme Hataları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Maksimum Performans Testleri: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bireyin yapabileceğinin en iyisini ölçer (yetenek testleri ve başarı testleri); doğru-yanlış yanıtlıdır."
+              }
+            ],
+            "text": "Maksimum Performans Testleri: Bireyin yapabileceğinin en iyisini ölçer (yetenek testleri ve başarı testleri); doğru-yanlış yanıtlıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tipik Performans Testleri: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bireyin genel ve olağan eğilimlerini ölçer (ilgi envanteri, tutum ölçeği, kişilik envanteri); tek \"doğru\" yanıt yoktur."
+              }
+            ],
+            "text": "Tipik Performans Testleri: Bireyin genel ve olağan eğilimlerini ölçer (ilgi envanteri, tutum ölçeği, kişilik envanteri); tek \"doğru\" yanıt yoktur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hale Etkisi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin tek bir baskın olumlu veya olumsuz özelliğine bakarak diğer tüm özelliklerini de aynı yönde puanlamaktır."
+              }
+            ],
+            "text": "Hale Etkisi: Öğrencinin tek bir baskın olumlu veya olumsuz özelliğine bakarak diğer tüm özelliklerini de aynı yönde puanlamaktır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Mantık Hatası: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Birbiriyle ilişkili varsayılan iki özelliği (ör. temiz giyim ile sorumluluk) birbirine paralel puanlamaktır."
+              }
+            ],
+            "text": "Mantık Hatası: Birbiriyle ilişkili varsayılan iki özelliği (ör. temiz giyim ile sorumluluk) birbirine paralel puanlamaktır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Genelleme ve Anlam Hatası: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Gözlenen davranışı yeterince kanıt yokken kalıcı kişilik özelliği saymak veya ölçek ifadelerini yanlış yorumlamaktır."
+              }
+            ],
+            "text": "Genelleme ve Anlam Hatası: Gözlenen davranışı yeterince kanıt yokken kalıcı kişilik özelliği saymak veya ölçek ifadelerini yanlış yorumlamaktır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Merkezi Eğilim / Yumuşak-Sert Puanlama: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Uç derecelerden kaçınıp herkese orta puan vermek (merkezi eğilim) ya da sistematik olarak aşırı yüksek/düşük puan vermektir."
+              }
+            ],
+            "text": "Merkezi Eğilim / Yumuşak-Sert Puanlama: Uç derecelerden kaçınıp herkese orta puan vermek (merkezi eğilim) ya da sistematik olarak aşırı yüksek/düşük puan vermektir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u9-1-test-disi",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Başlıca Test Dışı Teknikler"
+          }
+        ],
+        "text": "Başlıca Test Dışı Teknikler"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sosyometri ve Sosyogram: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Grup içi çekim ve dışlanma ağını gösterir: liderler, terk edilmişler (yalnızlar), çekimserler, karşılıklı seçenler, dengesizler ve klikler. İlişkilerin nedenlerini vermez."
+              }
+            ],
+            "text": "Sosyometri ve Sosyogram: Grup içi çekim ve dışlanma ağını gösterir: liderler, terk edilmişler (yalnızlar), çekimserler, karşılıklı seçenler, dengesizler ve klikler. İlişkilerin nedenlerini vermez.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kimdir Bu? (Bil Kim?): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Olumlu/olumsuz özelliklerin kimlere yakıştırıldığını belirleyerek öğrencinin öz-algısı ile akran algısı arasındaki bağdaşımı ölçer."
+              }
+            ],
+            "text": "Kimdir Bu? (Bil Kim?): Olumlu/olumsuz özelliklerin kimlere yakıştırıldığını belirleyerek öğrencinin öz-algısı ile akran algısı arasındaki bağdaşımı ölçer.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kime Göre Ben Neyim?: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin kendisini anne, baba, öğretmen ve arkadaşlarının gözünden nasıl algıladığını gösteren kendini anlatma aracıdır."
+              }
+            ],
+            "text": "Kime Göre Ben Neyim?: Öğrencinin kendisini anne, baba, öğretmen ve arkadaşlarının gözünden nasıl algıladığını gösteren kendini anlatma aracıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Anekdot (Olay/Vaka Kaydı): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Gözlenen somut davranış yorum katılmadan tarih, yer ve bağlamla yazılır; değerlendirme yorum sütununa ayrılır."
+              }
+            ],
+            "text": "Anekdot (Olay/Vaka Kaydı): Gözlenen somut davranış yorum katılmadan tarih, yer ve bağlamla yazılır; değerlendirme yorum sütununa ayrılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Otobiyografi, Arzu Listesi ve Zaman Cetveli: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Otobiyografi yaşam öyküsündeki duygusal tonu ve boşlukları; arzu listesi baskın ihtiyaç/beklentileri; zaman cetveli günlük/haftalık zaman kullanımını ortaya çıkarır."
+              }
+            ],
+            "text": "Otobiyografi, Arzu Listesi ve Zaman Cetveli: Otobiyografi yaşam öyküsündeki duygusal tonu ve boşlukları; arzu listesi baskın ihtiyaç/beklentileri; zaman cetveli günlük/haftalık zaman kullanımını ortaya çıkarır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Etkileşime Dayalı Teknikler: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sosyodrama toplumsal rollerin ve grup sorunlarının, psikodrama bireyin içsel çatışmalarının doğaçlama canlandırılmasıdır; bibliyoterapi kitap, sineterapi film aracılığıyla duygusal farkındalık sağlamaktır."
+              }
+            ],
+            "text": "Etkileşime Dayalı Teknikler: Sosyodrama toplumsal rollerin ve grup sorunlarının, psikodrama bireyin içsel çatışmalarının doğaçlama canlandırılmasıdır; bibliyoterapi kitap, sineterapi film aracılığıyla duygusal farkındalık sağlamaktır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u9-1-quick",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yöneltme vs. Yönlendirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Seçenek sunup kararı öğrenciye bırakmak yöneltmedir; öğrenci adına tek yol seçmek yönlendirmedir (PDR'ye aykırı)."
+              }
+            ],
+            "text": "Yöneltme vs. Yönlendirme: Seçenek sunup kararı öğrenciye bırakmak yöneltmedir; öğrenci adına tek yol seçmek yönlendirmedir (PDR'ye aykırı).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ayarlayıcı vs. Tamamlayıcı İşlev: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Programın öğrenci ihtiyaçlarına göre düzenlenmesi ayarlayıcı; öğretimin destekleyici unsurlarla tamamlanması tamamlayıcı işlevdir."
+              }
+            ],
+            "text": "Ayarlayıcı vs. Tamamlayıcı İşlev: Programın öğrenci ihtiyaçlarına göre düzenlenmesi ayarlayıcı; öğretimin destekleyici unsurlarla tamamlanması tamamlayıcı işlevdir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sosyometri vs. Kimdir Bu?: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sosyometri statüyü ve ağı verir (nedenini vermez); Kimdir Bu? öz-algı ile akran algısının bağdaşımını ölçer."
+              }
+            ],
+            "text": "Sosyometri vs. Kimdir Bu?: Sosyometri statüyü ve ağı verir (nedenini vermez); Kimdir Bu? öz-algı ile akran algısının bağdaşımını ölçer.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Maksimum vs. Tipik Performans: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yetenek/başarı testleri maksimum (en iyi performans); ilgi/tutum/kişilik envanterleri tipik (olağan eğilim) ölçümüdür."
+              }
+            ],
+            "text": "Maksimum vs. Tipik Performans: Yetenek/başarı testleri maksimum (en iyi performans); ilgi/tutum/kişilik envanterleri tipik (olağan eğilim) ölçümüdür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hale Etkisi vs. Mantık Hatası: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tek özellikten tüm maddeleri olumlu/olumsuz puanlamak hale; ilişkili sanılan iki özelliği paralel puanlamak mantık hatasıdır."
+              }
+            ],
+            "text": "Hale Etkisi vs. Mantık Hatası: Tek özellikten tüm maddeleri olumlu/olumsuz puanlamak hale; ilişkili sanılan iki özelliği paralel puanlamak mantık hatasıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sosyodrama vs. Psikodrama: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Toplumsal roller ve ortak grup sorunu sosyodramada; bireyin kişisel ve duygusal çatışması psikodramada canlandırılır."
+              }
+            ],
+            "text": "Sosyodrama vs. Psikodrama: Toplumsal roller ve ortak grup sorunu sosyodramada; bireyin kişisel ve duygusal çatışması psikodramada canlandırılır.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

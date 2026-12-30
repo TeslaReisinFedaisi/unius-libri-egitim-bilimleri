@@ -190,7 +190,7 @@ function renderTextWithLinksAndGlossary(
   }
 
   const parts: React.ReactNode[] = [];
-  const regex = /\b([1-8]\.[1-3])\b/g;
+  const regex = /\b((?:1[0-1]|[1-9])\.[1-3])\b/g;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
   let idx = 0;

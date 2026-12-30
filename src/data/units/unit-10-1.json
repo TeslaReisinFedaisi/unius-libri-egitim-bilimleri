@@ -1,0 +1,3148 @@
+{
+  "id": "10.1",
+  "slug": "10-1",
+  "domainId": "10",
+  "sourceFile": "Unius Libri v2.0",
+  "fullTitle": "Ünite 10.1: Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 10.1: Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri"
+    }
+  ],
+  "title": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+  "shortTitle": "Temel Kavramlar, Ölçek, Hata, Geçerlik ve Güvenirlik",
+  "coreQuestion": "\"Ölçme ve değerlendirme bilimsel olarak nasıl kurulur; geçerlik, güvenirlik ve kullanışlılık nasıl kanıtlanır?\"",
+  "matrixTheorists": "Klasik Test Kuramı; S. S. Stevens; KR-20 ve KR-21 Güvenirlik Formülleri; Lee J. Cronbach; Spearman–Brown Formülü; Victor H. Noll",
+  "matrixCriticalConcepts": "Doğrudan/dolaylı/türetilmiş; diagnostik/formatif/summatif; sabit & sistematik (geçerlik) vs. tesadüfi (güvenirlik); KR-21 ≤ KR-20; güvenirlik gerekli ama yetersiz.",
+  "summaryExcerpt": "Bu ünite eğitimde ölçme ve değerlendirmenin psikometrik temellerini kurar: ölçme, ölçüm, ölçme kuralı, ölçüt ve değerlendirme kavramları, amacına göre değerlendirme türleri (diagnostik, formatif, summatif), dört ölçek düzeyi, hata türleri ve bir ölçme…",
+  "wordCount": 733,
+  "readingMinutes": 4,
+  "tableCount": 2,
+  "mathCount": 1,
+  "glossaryCount": 12,
+  "distinctionCount": 5,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "9.1",
+    "10.2",
+    "11.1",
+    "11.2"
+  ],
+  "sections": [
+    {
+      "id": "10-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite eğitimde ölçme ve değerlendirmenin psikometrik temellerini kurar: "
+            },
+            {
+              "type": "text",
+              "text": "ölçme, ölçüm, ölçme kuralı, ölçüt ve değerlendirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " kavramları, "
+            },
+            {
+              "type": "text",
+              "text": "amacına göre değerlendirme türleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (diagnostik, formatif, summatif), "
+            },
+            {
+              "type": "text",
+              "text": "dört ölçek düzeyi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "hata türleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ve bir ölçme aracının temel nitelikleri olan "
+            },
+            {
+              "type": "text",
+              "text": "güvenirlik (KR-20/21, Cronbach alfa, Spearman–Brown, ",
+              "bold": true
+            },
+            {
+              "type": "math",
+              "latex": "S_e"
+            },
+            {
+              "type": "text",
+              "text": "), geçerlik ve kullanışlılık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Bu ünite eğitimde ölçme ve değerlendirmenin psikometrik temellerini kurar: ölçme, ölçüm, ölçme kuralı, ölçüt ve değerlendirme kavramları, amacına göre değerlendirme türleri (diagnostik, formatif, summatif), dört ölçek düzeyi, hata türleri ve bir ölçme aracının temel nitelikleri olan güvenirlik (KR-20/21, Cronbach alfa, Spearman–Brown, S_e), geçerlik ve kullanışlılık."
+        }
+      ]
+    },
+    {
+      "id": "10-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme (Measurement): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bir özelliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesi işlemidir."
+            }
+          ],
+          "text": "Ölçme (Measurement): Bir özelliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesi işlemidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçüm (Measure / Score): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ölçme işlemi sonucunda elde edilen somut sayısal veya sembolik değerdir (ör. 75 puan, 170 cm)."
+            }
+          ],
+          "text": "Ölçüm (Measure / Score): Ölçme işlemi sonucunda elde edilen somut sayısal veya sembolik değerdir (ör. 75 puan, 170 cm)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme Kuralı (Measurement Rule): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Gözlemlenen özelliğe hangi sayı veya sembolün atanacağını belirleyen ilkedir (ör. her doğru soru 5 puan)."
+            }
+          ],
+          "text": "Ölçme Kuralı (Measurement Rule): Gözlemlenen özelliğe hangi sayı veya sembolün atanacağını belirleyen ilkedir (ör. her doğru soru 5 puan)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçüt (Criterion): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Değerlendirme kararı verirken ölçüm sonucunun karşılaştırıldığı referans sınırıdır (mutlak veya bağıl)."
+            }
+          ],
+          "text": "Ölçüt (Criterion): Değerlendirme kararı verirken ölçüm sonucunun karşılaştırıldığı referans sınırıdır (mutlak veya bağıl)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Değerlendirme (Evaluation): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ölçüm sonucunu bir ölçütle karşılaştırarak nitelik veya yeterlik hakkında değer yargısına ulaşma sürecidir."
+            }
+          ],
+          "text": "Değerlendirme (Evaluation): Ölçüm sonucunu bir ölçütle karşılaştırarak nitelik veya yeterlik hakkında değer yargısına ulaşma sürecidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tanıma ve Yerleştirme (Diagnostic Assessment): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğretim başlamadan önce ön bilgi, hazırbulunuşluk ve eksikleri belirlemek için yapılan değerlendirmedir."
+            }
+          ],
+          "text": "Tanıma ve Yerleştirme (Diagnostic Assessment): Öğretim başlamadan önce ön bilgi, hazırbulunuşluk ve eksikleri belirlemek için yapılan değerlendirmedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Biçimlendirme ve Yetiştirme (Formative Assessment): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğretim sürerken öğrenme eksiklerini ve yanılgıları saptayıp dönüt vermek için not kaygısı gütmeden yapılan izleme değerlendirmesidir."
+            }
+          ],
+          "text": "Biçimlendirme ve Yetiştirme (Formative Assessment): Öğretim sürerken öğrenme eksiklerini ve yanılgıları saptayıp dönüt vermek için not kaygısı gütmeden yapılan izleme değerlendirmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Düzey Belirleme / Değer Biçme (Summative Assessment): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Dönem veya program sonunda başarı düzeyini notla belgelendirmek amacıyla yapılan değerlendirmedir."
+            }
+          ],
+          "text": "Düzey Belirleme / Değer Biçme (Summative Assessment): Dönem veya program sonunda başarı düzeyini notla belgelendirmek amacıyla yapılan değerlendirmedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sabit Hata (Constant Error): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (ör. herkese +5 puan); doğrudan geçerliği bozar."
+            }
+          ],
+          "text": "Sabit Hata (Constant Error): Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (ör. herkese +5 puan); doğrudan geçerliği bozar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sistematik Hata (Systematic Error): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ölçülen büyüklüğe veya ölçmeci yanlılığına göre değişen miktarda ve kurala bağlı karışan hatadır; geçerliği bozar."
+            }
+          ],
+          "text": "Sistematik Hata (Systematic Error): Ölçülen büyüklüğe veya ölçmeci yanlılığına göre değişen miktarda ve kurala bağlı karışan hatadır; geçerliği bozar."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tesadüfi (Rastgele) Hata (Random Error): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Kaynağı, yönü ve miktarı kestirilemeyen şans eseri hatadır; öncelikle güvenirliği, dolaylı olarak geçerliği düşürür."
+            }
+          ],
+          "text": "Tesadüfi (Rastgele) Hata (Random Error): Kaynağı, yönü ve miktarı kestirilemeyen şans eseri hatadır; öncelikle güvenirliği, dolaylı olarak geçerliği düşürür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Güvenirlik ve Geçerlik (Reliability & Validity): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Güvenirlik tesadüfi hatadan arınık tutarlı ölçme derecesi; geçerlik ise amaçlanan özelliği başka özellikle karıştırmadan doğru ölçme derecesidir."
+            }
+          ],
+          "text": "Güvenirlik ve Geçerlik (Reliability & Validity): Güvenirlik tesadüfi hatadan arınık tutarlı ölçme derecesi; geçerlik ise amaçlanan özelliği başka özellikle karıştırmadan doğru ölçme derecesidir."
+        }
+      ]
+    },
+    {
+      "id": "10-1-tables-3",
+      "kind": "tables",
+      "title": "3. Karşılaştırma Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Karşılaştırma Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Dört Ölçek Düzeyi ve İzin Verilen İşlemler",
+              "bold": true
+            }
+          ],
+          "text": "A. Dört Ölçek Düzeyi ve İzin Verilen İşlemler"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ölçek Türü",
+                  "bold": true
+                }
+              ],
+              "text": "Ölçek Türü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sıfır Noktası / Özellik",
+                  "bold": true
+                }
+              ],
+              "text": "Sıfır Noktası / Özellik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Örnekler",
+                  "bold": true
+                }
+              ],
+              "text": "Örnekler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İzin Verilen İstatistikler",
+                  "bold": true
+                }
+              ],
+              "text": "İzin Verilen İstatistikler"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sınıflama (Nominal)",
+                    "bold": true
+                  }
+                ],
+                "text": "Sınıflama (Nominal)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yok; yalnızca kategori/denklik"
+                  }
+                ],
+                "text": "Yok; yalnızca kategori/denklik"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Cinsiyet, il kodu, forma no"
+                  }
+                ],
+                "text": "Cinsiyet, il kodu, forma no"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Frekans, mod (tepe değer)"
+                  }
+                ],
+                "text": "Frekans, mod (tepe değer)"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıralama (Ordinal)",
+                    "bold": true
+                  }
+                ],
+                "text": "Sıralama (Ordinal)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yok; sıra var ama fark belirsiz"
+                  }
+                ],
+                "text": "Yok; sıra var ama fark belirsiz"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Başarı sırası, yarış derecesi"
+                  }
+                ],
+                "text": "Başarı sırası, yarış derecesi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Medyan, yüzdelik, Spearman sıra r"
+                  }
+                ],
+                "text": "Medyan, yüzdelik, Spearman sıra r"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eşit Aralıklı (Interval)",
+                    "bold": true
+                  }
+                ],
+                "text": "Eşit Aralıklı (Interval)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Göreceli (yapay) sıfır; fark eşit"
+                  }
+                ],
+                "text": "Göreceli (yapay) sıfır; fark eşit"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "°C, takvim, z ve T puanı"
+                  }
+                ],
+                "text": "°C, takvim, z ve T puanı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplama/çıkarma, ort., SS, Pearson r"
+                  }
+                ],
+                "text": "Toplama/çıkarma, ort., SS, Pearson r"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Oranlı (Ratio)",
+                    "bold": true
+                  }
+                ],
+                "text": "Oranlı (Ratio)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Gerçek (mutlak) sıfır; oranlama var"
+                  }
+                ],
+                "text": "Gerçek (mutlak) sıfır; oranlama var"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Metre, kg, zaman, öğrenci sayısı"
+                  }
+                ],
+                "text": "Metre, kg, zaman, öğrenci sayısı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tüm aritmetik ve oranlama işlemleri"
+                  }
+                ],
+                "text": "Tüm aritmetik ve oranlama işlemleri"
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Amacına Göre Değerlendirme Türleri",
+              "bold": true
+            }
+          ],
+          "text": "B. Amacına Göre Değerlendirme Türleri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tür",
+                  "bold": true
+                }
+              ],
+              "text": "Tür"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zamanlama",
+                  "bold": true
+                }
+              ],
+              "text": "Zamanlama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Amaç",
+                  "bold": true
+                }
+              ],
+              "text": "Temel Amaç"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Örnek Uygulama",
+                  "bold": true
+                }
+              ],
+              "text": "Örnek Uygulama"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tanıma–Yerleştirme (Diagnostik)",
+                    "bold": true
+                  }
+                ],
+                "text": "Tanıma–Yerleştirme (Diagnostik)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretim öncesi"
+                  }
+                ],
+                "text": "Öğretim öncesi"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hazırbulunuşluk ve muafiyet belirleme"
+                  }
+                ],
+                "text": "Hazırbulunuşluk ve muafiyet belirleme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düzey belirleme/yerleştirme sınavı"
+                  }
+                ],
+                "text": "Düzey belirleme/yerleştirme sınavı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Biçimlendirme–Yetiştirme (Formatif)",
+                    "bold": true
+                  }
+                ],
+                "text": "Biçimlendirme–Yetiştirme (Formatif)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretim süresince"
+                  }
+                ],
+                "text": "Öğretim süresince"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eksik giderme, dönüt, düzeltme"
+                  }
+                ],
+                "text": "Eksik giderme, dönüt, düzeltme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İzleme testi, çıkış kartı, quiz"
+                  }
+                ],
+                "text": "İzleme testi, çıkış kartı, quiz"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düzey Belirleme (Summatif)",
+                    "bold": true
+                  }
+                ],
+                "text": "Düzey Belirleme (Summatif)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğretim sonunda"
+                  }
+                ],
+                "text": "Öğretim sonunda"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Not verme, sertifika, geçme/kalma"
+                  }
+                ],
+                "text": "Not verme, sertifika, geçme/kalma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Final, dönem sonu yazılısı, KPSS"
+                  }
+                ],
+                "text": "Final, dönem sonu yazılısı, KPSS"
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "id": "10-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme vs. Ölçüm vs. Değerlendirme: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sayı atama işlemi ölçme, elde edilen sayı ölçüm (72 puan), o sayıyı ölçütle kıyaslayıp yargı üretme (\"geçti\") değerlendirmedir."
+            }
+          ],
+          "text": "Ölçme vs. Ölçüm vs. Değerlendirme: Sayı atama işlemi ölçme, elde edilen sayı ölçüm (72 puan), o sayıyı ölçütle kıyaslayıp yargı üretme (\"geçti\") değerlendirmedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sabit/Sistematik vs. Tesadüfi Hata: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sabit (herkese +5) ve sistematik (güzel yazana +6) hata doğrudan geçerliği bozar; tesadüfi hata önce güvenirliği, dolaylı olarak geçerliği düşürür."
+            }
+          ],
+          "text": "Sabit/Sistematik vs. Tesadüfi Hata: Sabit (herkese +5) ve sistematik (güzel yazana +6) hata doğrudan geçerliği bozar; tesadüfi hata önce güvenirliği, dolaylı olarak geçerliği düşürür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "KR-20 vs. KR-21 vs. Cronbach Alfa: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "İkili (1/0) puanlamada KR-20/21 kullanılır ve daima KR-21 ≤ KR-20'dir; çok dereceli/Likert ölçeklerde Cronbach alfa tercih edilir."
+            }
+          ],
+          "text": "KR-20 vs. KR-21 vs. Cronbach Alfa: İkili (1/0) puanlamada KR-20/21 kullanılır ve daima KR-21 ≤ KR-20'dir; çok dereceli/Likert ölçeklerde Cronbach alfa tercih edilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eş Zamanlı vs. Yordayıcı Geçerlik: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Dış ölçüt puanı testle aynı anda toplanıyorsa eş zamanlı (uyum); gelecekteki başarı tahmin ediliyorsa yordayıcı (yordama) geçerliktir."
+            }
+          ],
+          "text": "Eş Zamanlı vs. Yordayıcı Geçerlik: Dış ölçüt puanı testle aynı anda toplanıyorsa eş zamanlı (uyum); gelecekteki başarı tahmin ediliyorsa yordayıcı (yordama) geçerliktir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Güvenirlik vs. Geçerlik (Hedef Tahtası): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Güvenirlik geçerlik için gerekli ama yetersiz koşuldur; düşük güvenirlikli araç geçerli olamaz, fakat tutarlı araç yanlış özelliği ölçebilir."
+            }
+          ],
+          "text": "Güvenirlik vs. Geçerlik (Hedef Tahtası): Güvenirlik geçerlik için gerekli ama yetersiz koşuldur; düşük güvenirlikli araç geçerli olamaz, fakat tutarlı araç yanlış özelliği ölçebilir."
+        }
+      ]
+    },
+    {
+      "id": "10-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Uygulamalı Kısa Örnekler",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Uygulamalı Kısa Örnekler"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 1 (Spearman–Brown): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Güvenirliği 0,60 olan 20 maddelik test 40 maddeye (k = 2) çıkarıldığında yeni güvenirlik 0,75 olur."
+            }
+          ],
+          "text": "Uygulama 1 (Spearman–Brown): Güvenirliği 0,60 olan 20 maddelik test 40 maddeye (k = 2) çıkarıldığında yeni güvenirlik 0,75 olur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 2 (Standart Hata & Güven Aralığı): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "S_x = 10 ve r_xx' = 0,84 ise S_e = 4 bulunur; 72 alan öğrencinin %68 güven aralığı [68, 76], %95 aralığı [64,16, 79,84] olur."
+            }
+          ],
+          "text": "Uygulama 2 (Standart Hata & Güven Aralığı): S_x = 10 ve r_xx' = 0,84 ise S_e = 4 bulunur; 72 alan öğrencinin %68 güven aralığı [68, 76], %95 aralığı [64,16, 79,84] olur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 3 (Hata Etkisi): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Geçme barajı 60 (mutlak ölçüt) iken herkese +5 puan eklemek (sabit hata), gerçekte 55 alan öğrencinin yanlışlıkla geçmesine yol açarak geçerliği düşürür."
+            }
+          ],
+          "text": "Uygulama 3 (Hata Etkisi): Geçme barajı 60 (mutlak ölçüt) iken herkese +5 puan eklemek (sabit hata), gerçekte 55 alan öğrencinin yanlışlıkla geçmesine yol açarak geçerliği düşürür."
+        }
+      ]
+    },
+    {
+      "id": "10-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İstatistik ve Ölçme Araçları (10.2): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ölçek düzeyi hangi merkezi eğilim/yayılım ölçüsünün ve korelasyon katsayısının seçileceğini doğrudan belirler."
+            }
+          ],
+          "text": "İstatistik ve Ölçme Araçları (10.2): Ölçek düzeyi hangi merkezi eğilim/yayılım ölçüsünün ve korelasyon katsayısının seçileceğini doğrudan belirler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Değerlendirme (11.2): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Kapsam geçerliği belirtke tablosu ve hedef-davranış uyumuyla güvence altına alınır."
+            }
+          ],
+          "text": "Program Değerlendirme (11.2): Kapsam geçerliği belirtke tablosu ve hedef-davranış uyumuyla güvence altına alınır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bireyi Tanıma Teknikleri (9.1): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Psikolojik testlerin psikometrik yeterliği bu ünitedeki geçerlik ve güvenirlik ilkelerine dayanır."
+            }
+          ],
+          "text": "Bireyi Tanıma Teknikleri (9.1): Psikolojik testlerin psikometrik yeterliği bu ünitedeki geçerlik ve güvenirlik ilkelerine dayanır."
+        }
+      ]
+    },
+    {
+      "id": "10-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynakça",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynakça"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+            }
+          ],
+          "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+            }
+          ],
+          "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tekin, H. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Yargı Yayınevi."
+            }
+          ],
+          "text": "Tekin, H. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Yargı Yayınevi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Crocker, L., & Algina, J. (1986/2008). Introduction to Classical and Modern Test Theory. Cengage Learning."
+            }
+          ],
+          "text": "Crocker, L., & Algina, J. (1986/2008). Introduction to Classical and Modern Test Theory. Cengage Learning."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Stevens, S. S. (1946). On the theory of scales of measurement. Science, 103(2684), 677–680."
+            }
+          ],
+          "text": "Stevens, S. S. (1946). On the theory of scales of measurement. Science, 103(2684), 677–680."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334."
+            }
+          ],
+          "text": "Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kuder, G. F., & Richardson, M. W. (1937). The theory of the estimation of test reliability. Psychometrika, 2(3), 151–160."
+            }
+          ],
+          "text": "Kuder, G. F., & Richardson, M. W. (1937). The theory of the estimation of test reliability. Psychometrika, 2(3), 151–160."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "gl-10-1-1",
+      "tr": "Ölçme",
+      "en": "Measurement",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir özelliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesi işlemidir."
+        }
+      ],
+      "definitionText": "Bir özelliğin gözlemlenerek gözlem sonuçlarının sayılarla ya da sembollerle ifade edilmesi işlemidir.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "Ö"
+    },
+    {
+      "id": "gl-10-1-2",
+      "tr": "Ölçüm",
+      "en": "Measure / Score",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ölçme işlemi sonucunda elde edilen somut sayısal veya sembolik değerdir (ör. 75 puan, 170 cm)."
+        }
+      ],
+      "definitionText": "Ölçme işlemi sonucunda elde edilen somut sayısal veya sembolik değerdir (ör. 75 puan, 170 cm).",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "Ö"
+    },
+    {
+      "id": "gl-10-1-3",
+      "tr": "Ölçme Kuralı",
+      "en": "Measurement Rule",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Gözlemlenen özelliğe hangi sayı veya sembolün atanacağını belirleyen ilkedir (ör. her doğru soru 5 puan)."
+        }
+      ],
+      "definitionText": "Gözlemlenen özelliğe hangi sayı veya sembolün atanacağını belirleyen ilkedir (ör. her doğru soru 5 puan).",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "Ö"
+    },
+    {
+      "id": "gl-10-1-4",
+      "tr": "Ölçüt",
+      "en": "Criterion",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Değerlendirme kararı verirken ölçüm sonucunun karşılaştırıldığı referans sınırıdır (mutlak veya bağıl)."
+        }
+      ],
+      "definitionText": "Değerlendirme kararı verirken ölçüm sonucunun karşılaştırıldığı referans sınırıdır (mutlak veya bağıl).",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "Ö"
+    },
+    {
+      "id": "gl-10-1-5",
+      "tr": "Değerlendirme",
+      "en": "Evaluation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ölçüm sonucunu bir ölçütle karşılaştırarak nitelik veya yeterlik hakkında değer yargısına ulaşma sürecidir."
+        }
+      ],
+      "definitionText": "Ölçüm sonucunu bir ölçütle karşılaştırarak nitelik veya yeterlik hakkında değer yargısına ulaşma sürecidir.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "D"
+    },
+    {
+      "id": "gl-10-1-6",
+      "tr": "Tanıma ve Yerleştirme",
+      "en": "Diagnostic Assessment",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğretim başlamadan önce ön bilgi, hazırbulunuşluk ve eksikleri belirlemek için yapılan değerlendirmedir."
+        }
+      ],
+      "definitionText": "Öğretim başlamadan önce ön bilgi, hazırbulunuşluk ve eksikleri belirlemek için yapılan değerlendirmedir.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "T"
+    },
+    {
+      "id": "gl-10-1-7",
+      "tr": "Biçimlendirme ve Yetiştirme",
+      "en": "Formative Assessment",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğretim sürerken öğrenme eksiklerini ve yanılgıları saptayıp dönüt vermek için not kaygısı gütmeden yapılan izleme değerlendirmesidir."
+        }
+      ],
+      "definitionText": "Öğretim sürerken öğrenme eksiklerini ve yanılgıları saptayıp dönüt vermek için not kaygısı gütmeden yapılan izleme değerlendirmesidir.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "B"
+    },
+    {
+      "id": "gl-10-1-8",
+      "tr": "Düzey Belirleme / Değer Biçme",
+      "en": "Summative Assessment",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Dönem veya program sonunda başarı düzeyini notla belgelendirmek amacıyla yapılan değerlendirmedir."
+        }
+      ],
+      "definitionText": "Dönem veya program sonunda başarı düzeyini notla belgelendirmek amacıyla yapılan değerlendirmedir.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "D"
+    },
+    {
+      "id": "gl-10-1-9",
+      "tr": "Sabit Hata",
+      "en": "Constant Error",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (ör. herkese +5 puan); doğrudan geçerliği bozar."
+        }
+      ],
+      "definitionText": "Tüm ölçümlere aynı miktarda ve aynı yönde karışan hatadır (ör. herkese +5 puan); doğrudan geçerliği bozar.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "S"
+    },
+    {
+      "id": "gl-10-1-10",
+      "tr": "Sistematik Hata",
+      "en": "Systematic Error",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ölçülen büyüklüğe veya ölçmeci yanlılığına göre değişen miktarda ve kurala bağlı karışan hatadır; geçerliği bozar."
+        }
+      ],
+      "definitionText": "Ölçülen büyüklüğe veya ölçmeci yanlılığına göre değişen miktarda ve kurala bağlı karışan hatadır; geçerliği bozar.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "S"
+    },
+    {
+      "id": "gl-10-1-11",
+      "tr": "Tesadüfi (Rastgele) Hata",
+      "en": "Random Error",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Kaynağı, yönü ve miktarı kestirilemeyen şans eseri hatadır; öncelikle güvenirliği, dolaylı olarak geçerliği düşürür."
+        }
+      ],
+      "definitionText": "Kaynağı, yönü ve miktarı kestirilemeyen şans eseri hatadır; öncelikle güvenirliği, dolaylı olarak geçerliği düşürür.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "T"
+    },
+    {
+      "id": "gl-10-1-12",
+      "tr": "Güvenirlik ve Geçerlik",
+      "en": "Reliability & Validity",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Güvenirlik tesadüfi hatadan arınık tutarlı ölçme derecesi; geçerlik ise amaçlanan özelliği başka özellikle karıştırmadan doğru ölçme derecesidir."
+        }
+      ],
+      "definitionText": "Güvenirlik tesadüfi hatadan arınık tutarlı ölçme derecesi; geçerlik ise amaçlanan özelliği başka özellikle karıştırmadan doğru ölçme derecesidir.",
+      "unitId": "10.1",
+      "unitTitle": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+      "domainId": "10",
+      "letter": "G"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Ölçme vs. Ölçüm vs. Değerlendirme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sayı atama işlemi ölçme, elde edilen sayı ölçüm (72 puan), o sayıyı ölçütle kıyaslayıp yargı üretme (\"geçti\") değerlendirmedir."
+        }
+      ],
+      "text": "Sayı atama işlemi ölçme, elde edilen sayı ölçüm (72 puan), o sayıyı ölçütle kıyaslayıp yargı üretme (\"geçti\") değerlendirmedir."
+    },
+    {
+      "label": "Sabit/Sistematik vs. Tesadüfi Hata",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sabit (herkese +5) ve sistematik (güzel yazana +6) hata doğrudan geçerliği bozar; tesadüfi hata önce güvenirliği, dolaylı olarak geçerliği düşürür."
+        }
+      ],
+      "text": "Sabit (herkese +5) ve sistematik (güzel yazana +6) hata doğrudan geçerliği bozar; tesadüfi hata önce güvenirliği, dolaylı olarak geçerliği düşürür."
+    },
+    {
+      "label": "KR-20 vs. KR-21 vs. Cronbach Alfa",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İkili (1/0) puanlamada KR-20/21 kullanılır ve daima KR-21 ≤ KR-20'dir; çok dereceli/Likert ölçeklerde Cronbach alfa tercih edilir."
+        }
+      ],
+      "text": "İkili (1/0) puanlamada KR-20/21 kullanılır ve daima KR-21 ≤ KR-20'dir; çok dereceli/Likert ölçeklerde Cronbach alfa tercih edilir."
+    },
+    {
+      "label": "Eş Zamanlı vs. Yordayıcı Geçerlik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dış ölçüt puanı testle aynı anda toplanıyorsa eş zamanlı (uyum); gelecekteki başarı tahmin ediliyorsa yordayıcı (yordama) geçerliktir."
+        }
+      ],
+      "text": "Dış ölçüt puanı testle aynı anda toplanıyorsa eş zamanlı (uyum); gelecekteki başarı tahmin ediliyorsa yordayıcı (yordama) geçerliktir."
+    },
+    {
+      "label": "Güvenirlik vs. Geçerlik (Hedef Tahtası)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Güvenirlik geçerlik için gerekli ama yetersiz koşuldur; düşük güvenirlikli araç geçerli olamaz, fakat tutarlı araç yanlış özelliği ölçebilir."
+        }
+      ],
+      "text": "Güvenirlik geçerlik için gerekli ama yetersiz koşuldur; düşük güvenirlikli araç geçerli olamaz, fakat tutarlı araç yanlış özelliği ölçebilir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Uygulama 1 (Spearman–Brown)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Güvenirliği 0,60 olan 20 maddelik test 40 maddeye (k = 2) çıkarıldığında yeni güvenirlik 0,75 olur."
+        }
+      ],
+      "text": "Güvenirliği 0,60 olan 20 maddelik test 40 maddeye (k = 2) çıkarıldığında yeni güvenirlik 0,75 olur."
+    },
+    {
+      "label": "Uygulama 2 (Standart Hata & Güven Aralığı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "S_x = 10 ve r_xx' = 0,84 ise S_e = 4 bulunur; 72 alan öğrencinin %68 güven aralığı [68, 76], %95 aralığı [64,16, 79,84] olur."
+        }
+      ],
+      "text": "S_x = 10 ve r_xx' = 0,84 ise S_e = 4 bulunur; 72 alan öğrencinin %68 güven aralığı [68, 76], %95 aralığı [64,16, 79,84] olur."
+    },
+    {
+      "label": "Uygulama 3 (Hata Etkisi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Geçme barajı 60 (mutlak ölçüt) iken herkese +5 puan eklemek (sabit hata), gerçekte 55 alan öğrencinin yanlışlıkla geçmesine yol açarak geçerliği düşürür."
+        }
+      ],
+      "text": "Geçme barajı 60 (mutlak ölçüt) iken herkese +5 puan eklemek (sabit hata), gerçekte 55 alan öğrencinin yanlışlıkla geçmesine yol açarak geçerliği düşürür."
+    }
+  ],
+  "connections": [
+    {
+      "label": "İstatistik ve Ölçme Araçları (10.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ölçek düzeyi hangi merkezi eğilim/yayılım ölçüsünün ve korelasyon katsayısının seçileceğini doğrudan belirler."
+        }
+      ],
+      "text": "Ölçek düzeyi hangi merkezi eğilim/yayılım ölçüsünün ve korelasyon katsayısının seçileceğini doğrudan belirler.",
+      "linkedUnitIds": [
+        "10.2"
+      ]
+    },
+    {
+      "label": "Program Değerlendirme (11.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kapsam geçerliği belirtke tablosu ve hedef-davranış uyumuyla güvence altına alınır."
+        }
+      ],
+      "text": "Kapsam geçerliği belirtke tablosu ve hedef-davranış uyumuyla güvence altına alınır.",
+      "linkedUnitIds": [
+        "11.1",
+        "11.2"
+      ]
+    },
+    {
+      "label": "Bireyi Tanıma Teknikleri (9.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Psikolojik testlerin psikometrik yeterliği bu ünitedeki geçerlik ve güvenirlik ilkelerine dayanır."
+        }
+      ],
+      "text": "Psikolojik testlerin psikometrik yeterliği bu ünitedeki geçerlik ve güvenirlik ilkelerine dayanır.",
+      "linkedUnitIds": [
+        "9.1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+        }
+      ],
+      "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+        }
+      ],
+      "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tekin, H. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Yargı Yayınevi."
+        }
+      ],
+      "text": "Tekin, H. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Yargı Yayınevi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Crocker, L., & Algina, J. (1986/2008). Introduction to Classical and Modern Test Theory. Cengage Learning."
+        }
+      ],
+      "text": "Crocker, L., & Algina, J. (1986/2008). Introduction to Classical and Modern Test Theory. Cengage Learning."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Stevens, S. S. (1946). On the theory of scales of measurement. Science, 103(2684), 677–680."
+        }
+      ],
+      "text": "Stevens, S. S. (1946). On the theory of scales of measurement. Science, 103(2684), 677–680."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334."
+        }
+      ],
+      "text": "Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kuder, G. F., & Richardson, M. W. (1937). The theory of the estimation of test reliability. Psychometrika, 2(3), 151–160."
+        }
+      ],
+      "text": "Kuder, G. F., & Richardson, M. W. (1937). The theory of the estimation of test reliability. Psychometrika, 2(3), 151–160."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "Unius Libri v2.0",
+    "title": "Ölçmede Temel Kavramlar, Ölçekler, Hata ve Ölçme Aracının Nitelikleri",
+    "wordCount": 1232,
+    "readingMinutes": 7,
+    "headingCount": 11,
+    "tableCount": 3,
+    "mathCount": 32,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "u10-1-oz",
+        "level": 2,
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "id": "u10-1-kavramlar",
+        "level": 2,
+        "text": "Temel Kavramlar, Ölçme ve Değerlendirme Türleri"
+      },
+      {
+        "id": "u10-1-olcme-turleri",
+        "level": 3,
+        "text": "Ölçme Türleri: Doğrudan, Dolaylı ve Türetilmiş"
+      },
+      {
+        "id": "u10-1-deg-turleri",
+        "level": 3,
+        "text": "Amacına Göre Değerlendirme Türleri"
+      },
+      {
+        "id": "u10-1-olcek",
+        "level": 2,
+        "text": "Dört Ölçek Düzeyi (Stevens Sınıflaması)"
+      },
+      {
+        "id": "u10-1-hata",
+        "level": 2,
+        "text": "Gerçek Puan Kuramı ve Hata Türleri"
+      },
+      {
+        "id": "u10-1-nitelikler",
+        "level": 2,
+        "text": "Bir Ölçme Aracının Nitelikleri: Güvenirlik, Geçerlik ve Kullanışlılık"
+      },
+      {
+        "id": "u10-1-guvenirlik",
+        "level": 3,
+        "text": "Güvenirlik, Kestirim Yöntemleri ve Kullanışlılık"
+      },
+      {
+        "id": "u10-1-sb-sem",
+        "level": 3,
+        "text": "Spearman–Brown ve Ölçmenin Standart Hatası: Çözümlü Örnekler"
+      },
+      {
+        "id": "u10-1-gecerlik",
+        "level": 3,
+        "text": "Geçerlik Türleri ve Güvenirlik–Geçerlik İlişkisi"
+      },
+      {
+        "id": "u10-1-quick",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-1-oz",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitenin Özü ve Kapsamı"
+          }
+        ],
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitimde alınan kararların bilimsel doğruluğu, verilerin nasıl toplandığına ve hata kaynaklarının ne ölçüde kontrol edildiğine bağlıdır. Bu ünitede ölçmenin temel kavramları, ölçme ve değerlendirme türleri, dört ölçek düzeyi, hata türleri ve bir ölçme aracının üç temel niteliği (güvenirlik, geçerlik, kullanışlılık) formül ve çözümlü sayısal örneklerle incelenmektedir."
+          }
+        ],
+        "text": "Eğitimde alınan kararların bilimsel doğruluğu, verilerin nasıl toplandığına ve hata kaynaklarının ne ölçüde kontrol edildiğine bağlıdır. Bu ünitede ölçmenin temel kavramları, ölçme ve değerlendirme türleri, dört ölçek düzeyi, hata türleri ve bir ölçme aracının üç temel niteliği (güvenirlik, geçerlik, kullanışlılık) formül ve çözümlü sayısal örneklerle incelenmektedir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-1-kavramlar",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Temel Kavramlar, Ölçme ve Değerlendirme Türleri"
+          }
+        ],
+        "text": "Temel Kavramlar, Ölçme ve Değerlendirme Türleri"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bir niteliğin gözlenip sayı veya sembollerle ifade edilmesidir (nesnel betimleme)."
+              }
+            ],
+            "text": "Ölçme: Bir niteliğin gözlenip sayı veya sembollerle ifade edilmesidir (nesnel betimleme).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçüm: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ölçme işlemi sonunda elde edilen somut değerdir (ör. 78 puan, 62 kg)."
+              }
+            ],
+            "text": "Ölçüm: Ölçme işlemi sonunda elde edilen somut değerdir (ör. 78 puan, 62 kg).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçme Kuralı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Gözleme hangi sayının atanacağını belirleyen yönergedir (ör. her doğru soru 4 puan)."
+              }
+            ],
+            "text": "Ölçme Kuralı: Gözleme hangi sayının atanacağını belirleyen yönergedir (ör. her doğru soru 4 puan).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçüt: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Karar için başvurulan referans sınırıdır. Gruptan bağımsız kesim noktası ise mutlak ölçüt (ör. 60 ve üzeri geçer); grubun dağılımına bağlıysa bağıl ölçüt (ör. sınıf ortalamasının üstü) söz konusudur."
+              }
+            ],
+            "text": "Ölçüt: Karar için başvurulan referans sınırıdır. Gruptan bağımsız kesim noktası ise mutlak ölçüt (ör. 60 ve üzeri geçer); grubun dağılımına bağlıysa bağıl ölçüt (ör. sınıf ortalamasının üstü) söz konusudur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değerlendirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ölçüm sonucunu bir ölçütle karşılaştırarak karar/yargı üretme sürecidir."
+              }
+            ],
+            "text": "Değerlendirme: Ölçüm sonucunu bir ölçütle karşılaştırarak karar/yargı üretme sürecidir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-1-olcme-turleri",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçme Türleri: Doğrudan, Dolaylı ve Türetilmiş"
+          }
+        ],
+        "text": "Ölçme Türleri: Doğrudan, Dolaylı ve Türetilmiş"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Doğrudan (Temel) Ölçme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ölçülen nitelik ile ölçme aracının niteliği aynıdır; doğrudan gözlenir (ör. cetvelle boy ölçme, öğrenci sayısı sayma)."
+              }
+            ],
+            "text": "Doğrudan (Temel) Ölçme: Ölçülen nitelik ile ölçme aracının niteliği aynıdır; doğrudan gözlenir (ör. cetvelle boy ölçme, öğrenci sayısı sayma).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dolaylı (Göstergeyle) Ölçme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Soyut özellikler (başarı, zekâ, tutum, kaygı) doğrudan gözlenemediği için göstergeler/test maddeleriyle ölçülür; termometre ve yaylı kantar da dolaylıdır."
+              }
+            ],
+            "text": "Dolaylı (Göstergeyle) Ölçme: Soyut özellikler (başarı, zekâ, tutum, kaygı) doğrudan gözlenemediği için göstergeler/test maddeleriyle ölçülür; termometre ve yaylı kantar da dolaylıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Türetilmiş Ölçme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İki veya daha fazla ölçme sonucunun matematiksel formülle birleştirilmesiyle elde edilir (ör. hız = yol/zaman, yoğunluk, başarı yüzdesi)."
+              }
+            ],
+            "text": "Türetilmiş Ölçme: İki veya daha fazla ölçme sonucunun matematiksel formülle birleştirilmesiyle elde edilir (ör. hız = yol/zaman, yoğunluk, başarı yüzdesi).",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-1-deg-turleri",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Amacına Göre Değerlendirme Türleri"
+          }
+        ],
+        "text": "Amacına Göre Değerlendirme Türleri"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tanıma ve Yerleştirme (Diagnostik): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretim başında öğrencinin ön bilgilerini, hazırbulunuşluğunu ve eksiklerini belirlemek için yapılır (ör. seviye tespit sınavı)."
+              }
+            ],
+            "text": "Tanıma ve Yerleştirme (Diagnostik): Öğretim başında öğrencinin ön bilgilerini, hazırbulunuşluğunu ve eksiklerini belirlemek için yapılır (ör. seviye tespit sınavı).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Biçimlendirme ve Yetiştirme (Formatif): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretim sürerken öğrenme eksiklerini ve kavram yanılgılarını saptayıp anında dönüt vermek için not kaygısı olmadan uygulanır (ör. izleme testi)."
+              }
+            ],
+            "text": "Biçimlendirme ve Yetiştirme (Formatif): Öğretim sürerken öğrenme eksiklerini ve kavram yanılgılarını saptayıp anında dönüt vermek için not kaygısı olmadan uygulanır (ör. izleme testi).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Düzey Belirleme / Değer Biçme (Summatif): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Dönem veya program sonunda hedeflere ulaşma düzeyini belgelendirmek ve not vermek için yapılır (ör. final sınavı, yeterlik belgesi)."
+              }
+            ],
+            "text": "Düzey Belirleme / Değer Biçme (Summatif): Dönem veya program sonunda hedeflere ulaşma düzeyini belgelendirmek ve not vermek için yapılır (ör. final sınavı, yeterlik belgesi).",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-1-olcek",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dört Ölçek Düzeyi (Stevens Sınıflaması)"
+          }
+        ],
+        "text": "Dört Ölçek Düzeyi (Stevens Sınıflaması)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sayıların hangi matematiksel ve istatistiksel işlemlere izin verdiğini ölçek düzeyi belirler. Her üst ölçek, bir alt düzeyin tüm özelliklerini taşır:"
+          }
+        ],
+        "text": "Sayıların hangi matematiksel ve istatistiksel işlemlere izin verdiğini ölçek düzeyi belirler. Her üst ölçek, bir alt düzeyin tüm özelliklerini taşır:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçek Türü",
+                "bold": true
+              }
+            ],
+            "text": "Ölçek Türü"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Özellik / Sıfır Noktası",
+                "bold": true
+              }
+            ],
+            "text": "Temel Özellik / Sıfır Noktası"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tipik Örnekler",
+                "bold": true
+              }
+            ],
+            "text": "Tipik Örnekler"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İzin Verilen İşlemler",
+                "bold": true
+              }
+            ],
+            "text": "İzin Verilen İşlemler"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1. Sınıflama (Nominal)",
+                  "bold": true
+                }
+              ],
+              "text": "1. Sınıflama (Nominal)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kategori ve denklik; sıfır yok"
+                }
+              ],
+              "text": "Kategori ve denklik; sıfır yok"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Cinsiyet, il kodu, forma numarası"
+                }
+              ],
+              "text": "Cinsiyet, il kodu, forma numarası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Frekans sayısı, mod"
+                }
+              ],
+              "text": "Frekans sayısı, mod"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2. Sıralama (Ordinal)",
+                  "bold": true
+                }
+              ],
+              "text": "2. Sıralama (Ordinal)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Azdan çoğa sıra; fark miktarı belirsiz"
+                }
+              ],
+              "text": "Azdan çoğa sıra; fark miktarı belirsiz"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yarış sırası, iyi-orta-zayıf kodu"
+                }
+              ],
+              "text": "Yarış sırası, iyi-orta-zayıf kodu"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Medyan, yüzdelik, sıra farkları r"
+                }
+              ],
+              "text": "Medyan, yüzdelik, sıra farkları r"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "3. Eşit Aralıklı (Interval)",
+                  "bold": true
+                }
+              ],
+              "text": "3. Eşit Aralıklı (Interval)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eşit birim mesafesi; yapay/göreceli sıfır"
+                }
+              ],
+              "text": "Eşit birim mesafesi; yapay/göreceli sıfır"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "°C sıcaklık, takvim, z ve T puanı"
+                }
+              ],
+              "text": "°C sıcaklık, takvim, z ve T puanı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Toplama, çıkarma, ort., SS, Pearson r"
+                }
+              ],
+              "text": "Toplama, çıkarma, ort., SS, Pearson r"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4. Oranlı (Ratio)",
+                  "bold": true
+                }
+              ],
+              "text": "4. Oranlı (Ratio)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerçek (mutlak) sıfır; oranlama mümkün"
+                }
+              ],
+              "text": "Gerçek (mutlak) sıfır; oranlama mümkün"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Metre, kg, süre, kişi sayısı"
+                }
+              ],
+              "text": "Metre, kg, süre, kişi sayısı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tüm aritmetik ve istatistik işlemler"
+                }
+              ],
+              "text": "Tüm aritmetik ve istatistik işlemler"
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 4
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Uygulama uyarısı: \"Zayıf=1, Orta=2, İyi=3\" biçiminde sıralama verilerinin aritmetik ortalamasını almak veya 20 °C'nin 10 °C'nin iki katı sıcak olduğunu söylemek ölçek düzeyi ihlalidir."
+          }
+        ],
+        "text": "Uygulama uyarısı: \"Zayıf=1, Orta=2, İyi=3\" biçiminde sıralama verilerinin aritmetik ortalamasını almak veya 20 °C'nin 10 °C'nin iki katı sıcak olduğunu söylemek ölçek düzeyi ihlalidir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-1-hata",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Gerçek Puan Kuramı ve Hata Türleri"
+          }
+        ],
+        "text": "Gerçek Puan Kuramı ve Hata Türleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Klasik Test Kuramı'na göre gözlenen puan ("
+          },
+          {
+            "type": "math",
+            "latex": "X"
+          },
+          {
+            "type": "text",
+            "text": "), gerçek puan ("
+          },
+          {
+            "type": "math",
+            "latex": "T"
+          },
+          {
+            "type": "text",
+            "text": ") ile ölçme hatasının ("
+          },
+          {
+            "type": "math",
+            "latex": "E"
+          },
+          {
+            "type": "text",
+            "text": ") toplamıdır: "
+          },
+          {
+            "type": "math",
+            "latex": "X = T + E"
+          },
+          {
+            "type": "text",
+            "text": ". Üç öğrencinin gerçek puanları "
+          },
+          {
+            "type": "math",
+            "latex": "70, 55, 40"
+          },
+          {
+            "type": "text",
+            "text": " iken hata türlerinin etkisi şu biçimde ayrışır:"
+          }
+        ],
+        "text": "Klasik Test Kuramı'na göre gözlenen puan (X), gerçek puan (T) ile ölçme hatasının (E) toplamıdır: X = T + E. Üç öğrencinin gerçek puanları 70, 55, 40 iken hata türlerinin etkisi şu biçimde ayrışır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sabit Hata: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tüm ölçümlere aynı miktarda ve aynı yönde karışır (ör. herkese "
+              },
+              {
+                "type": "math",
+                "latex": "+5"
+              },
+              {
+                "type": "text",
+                "text": " → "
+              },
+              {
+                "type": "math",
+                "latex": "75, 60, 45"
+              },
+              {
+                "type": "text",
+                "text": "). Sıralama ve farklar değişmez; ancak mutlak ölçüt (ör. geçme barajı 60) kararını bozarak doğrudan "
+              },
+              {
+                "type": "text",
+                "text": "geçerliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " düşürür."
+              }
+            ],
+            "text": "Sabit Hata: Tüm ölçümlere aynı miktarda ve aynı yönde karışır (ör. herkese +5 → 75, 60, 45). Sıralama ve farklar değişmez; ancak mutlak ölçüt (ör. geçme barajı 60) kararını bozarak doğrudan geçerliği düşürür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sistematik Hata: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ölçülen büyüklüğe veya ölçmeci yanlılığına bağlı olarak kurala göre değişen miktarda karışır (ör. yazısı güzele "
+              },
+              {
+                "type": "math",
+                "latex": "+10"
+              },
+              {
+                "type": "text",
+                "text": "). Hem mutlak hem bağıl kararları saptırıp doğrudan "
+              },
+              {
+                "type": "text",
+                "text": "geçerliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " bozar."
+              }
+            ],
+            "text": "Sistematik Hata: Ölçülen büyüklüğe veya ölçmeci yanlılığına bağlı olarak kurala göre değişen miktarda karışır (ör. yazısı güzele +10). Hem mutlak hem bağıl kararları saptırıp doğrudan geçerliği bozar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tesadüfi (Rastgele) Hata: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yönü, kaynağı ve miktarı önceden kestirilemeyen şans eseri hatadır (ör. yorgunluktan "
+              },
+              {
+                "type": "math",
+                "latex": "-7, +6, -2"
+              },
+              {
+                "type": "text",
+                "text": "). Puan tutarlılığını yok ederek öncelikle "
+              },
+              {
+                "type": "text",
+                "text": "güvenirliği",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", dolaylı olarak da geçerliği düşürür."
+              }
+            ],
+            "text": "Tesadüfi (Rastgele) Hata: Yönü, kaynağı ve miktarı önceden kestirilemeyen şans eseri hatadır (ör. yorgunluktan -7, +6, -2). Puan tutarlılığını yok ederek öncelikle güvenirliği, dolaylı olarak da geçerliği düşürür.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-1-nitelikler",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir Ölçme Aracının Nitelikleri: Güvenirlik, Geçerlik ve Kullanışlılık"
+          }
+        ],
+        "text": "Bir Ölçme Aracının Nitelikleri: Güvenirlik, Geçerlik ve Kullanışlılık"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-1-guvenirlik",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Güvenirlik, Kestirim Yöntemleri ve Kullanışlılık"
+          }
+        ],
+        "text": "Güvenirlik, Kestirim Yöntemleri ve Kullanışlılık"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Güvenirlik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", aracın tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı ölçüm yapma derecesidir. "
+          },
+          {
+            "type": "text",
+            "text": "Duyarlılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (ölçme biriminin küçüklüğüyle hassas ölçüm), "
+          },
+          {
+            "type": "text",
+            "text": "tutarlılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (tekrarlı ölçümlerin uyumu) ve "
+          },
+          {
+            "type": "text",
+            "text": "puanlama nesnelliği (objektiflik)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " güvenirliği destekler. Klasik Test Kuramı'nda güvenirlik katsayısı "
+          },
+          {
+            "type": "math",
+            "latex": "\\rho_{xx'} = \\sigma_T^2 / \\sigma_X^2"
+          },
+          {
+            "type": "text",
+            "text": " ve güvenirlik indeksi "
+          },
+          {
+            "type": "math",
+            "latex": "\\rho_{XT} = \\sqrt{\\rho_{xx'}} = \\sigma_T / \\sigma_X"
+          },
+          {
+            "type": "text",
+            "text": " olarak tanımlanır. Eğitimde genellikle "
+          },
+          {
+            "type": "math",
+            "latex": "0{,}70"
+          },
+          {
+            "type": "text",
+            "text": " ve üzeri beklenir."
+          }
+        ],
+        "text": "Güvenirlik, aracın tesadüfi hatalardan arınık, kararlı, tutarlı ve duyarlı ölçüm yapma derecesidir. Duyarlılık (ölçme biriminin küçüklüğüyle hassas ölçüm), tutarlılık (tekrarlı ölçümlerin uyumu) ve puanlama nesnelliği (objektiflik) güvenirliği destekler. Klasik Test Kuramı'nda güvenirlik katsayısı \\rho_{xx'} = \\sigma_T^2 / \\sigma_X^2 ve güvenirlik indeksi \\rho_{XT} = \\sqrt{\\rho_{xx'}} = \\sigma_T / \\sigma_X olarak tanımlanır. Eğitimde genellikle 0{,}70 ve üzeri beklenir."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kestirim Yöntemi",
+                "bold": true
+              }
+            ],
+            "text": "Kestirim Yöntemi"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uygulama Biçimi",
+                "bold": true
+              }
+            ],
+            "text": "Uygulama Biçimi"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ürettiği Katsayı / Kullanım Alanı",
+                "bold": true
+              }
+            ],
+            "text": "Ürettiği Katsayı / Kullanım Alanı"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Test–Tekrar Test",
+                  "bold": true
+                }
+              ],
+              "text": "Test–Tekrar Test"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Aynı test, aynı grup, aralıklı 2 uygulama"
+                }
+              ],
+              "text": "Aynı test, aynı grup, aralıklı 2 uygulama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kararlılık (istikrarlılık) katsayısı"
+                }
+              ],
+              "text": "Kararlılık (istikrarlılık) katsayısı"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Paralel (Eşdeğer) Formlar",
+                  "bold": true
+                }
+              ],
+              "text": "Paralel (Eşdeğer) Formlar"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2 eşdeğer form, aynı grup"
+                }
+              ],
+              "text": "2 eşdeğer form, aynı grup"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eşdeğerlik katsayısı"
+                }
+              ],
+              "text": "Eşdeğerlik katsayısı"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İki Yarıya Bölme (Split-Half)",
+                  "bold": true
+                }
+              ],
+              "text": "İki Yarıya Bölme (Split-Half)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek uygulama, 2 yarı + Spearman–Brown"
+                }
+              ],
+              "text": "Tek uygulama, 2 yarı + Spearman–Brown"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İç tutarlılık katsayısı"
+                }
+              ],
+              "text": "İç tutarlılık katsayısı"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "KR-20 ve KR-21",
+                  "bold": true
+                }
+              ],
+              "text": "KR-20 ve KR-21"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek uygulama, 1/0 puanlanan maddeler"
+                }
+              ],
+              "text": "Tek uygulama, 1/0 puanlanan maddeler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İç tutarlılık (her zaman KR-21 ≤ KR-20)"
+                }
+              ],
+              "text": "İç tutarlılık (her zaman KR-21 ≤ KR-20)"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Cronbach Alfa (α)",
+                  "bold": true
+                }
+              ],
+              "text": "Cronbach Alfa (α)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek uygulama, çok dereceli / Likert ölçek"
+                }
+              ],
+              "text": "Tek uygulama, çok dereceli / Likert ölçek"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İç tutarlılık (genelleştirilmiş KR-20)"
+                }
+              ],
+              "text": "İç tutarlılık (genelleştirilmiş KR-20)"
+            }
+          ]
+        ],
+        "rowCount": 5,
+        "colCount": 3
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "math",
+            "latex": "r_{\\text{KR-20}} = \\frac{k}{k-1}\\left(1 - \\frac{\\sum p_j q_j}{S_x^2}\\right) \\qquad r_{\\text{KR-21}} = \\frac{k}{k-1}\\left(1 - \\frac{\\bar{X}(k-\\bar{X})}{k S_x^2}\\right) \\qquad \\alpha = \\frac{k}{k-1}\\left(1 - \\frac{\\sum s_j^2}{S_x^2}\\right)",
+            "display": true
+          }
+        ],
+        "text": "r_{\\text{KR-20}} = \\frac{k}{k-1}\\left(1 - \\frac{\\sum p_j q_j}{S_x^2}\\right) \\qquad r_{\\text{KR-21}} = \\frac{k}{k-1}\\left(1 - \\frac{\\bar{X}(k-\\bar{X})}{k S_x^2}\\right) \\qquad \\alpha = \\frac{k}{k-1}\\left(1 - \\frac{\\sum s_j^2}{S_x^2}\\right)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "KR-20 her maddenin gerçek güçlük varyansını ("
+          },
+          {
+            "type": "math",
+            "latex": "p_j q_j"
+          },
+          {
+            "type": "text",
+            "text": ") toplarken, KR-21 tüm maddeleri eşit güçlükte varsayar; bu yüzden gerçek sınavlarda "
+          },
+          {
+            "type": "math",
+            "latex": "\\sum p_j q_j \\le k\\bar{p}\\bar{q}"
+          },
+          {
+            "type": "text",
+            "text": " oluşur ve "
+          },
+          {
+            "type": "math",
+            "latex": "r_{\\text{KR-21}} \\le r_{\\text{KR-20}}"
+          },
+          {
+            "type": "text",
+            "text": " çıkar. "
+          },
+          {
+            "type": "text",
+            "text": "Kullanışlılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ise aracın hazırlanma, uygulanma ve puanlanma açısından ekonomik ve pratik olmasıdır; ancak kullanışlılık uğruna geçerlikten ödün verilmez."
+          }
+        ],
+        "text": "KR-20 her maddenin gerçek güçlük varyansını (p_j q_j) toplarken, KR-21 tüm maddeleri eşit güçlükte varsayar; bu yüzden gerçek sınavlarda \\sum p_j q_j \\le k\\bar{p}\\bar{q} oluşur ve r_{\\text{KR-21}} \\le r_{\\text{KR-20}} çıkar. Kullanışlılık ise aracın hazırlanma, uygulanma ve puanlanma açısından ekonomik ve pratik olmasıdır; ancak kullanışlılık uğruna geçerlikten ödün verilmez."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-1-sb-sem",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Spearman–Brown ve Ölçmenin Standart Hatası: Çözümlü Örnekler"
+          }
+        ],
+        "text": "Spearman–Brown ve Ölçmenin Standart Hatası: Çözümlü Örnekler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Test uzunluğu "
+          },
+          {
+            "type": "math",
+            "latex": "k"
+          },
+          {
+            "type": "text",
+            "text": " katına çıkarıldığında (veya iki yarı korelasyonundan tüm teste geçildiğinde) "
+          },
+          {
+            "type": "text",
+            "text": "Spearman–Brown formülü",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " uygulanır. Güvenirliği "
+          },
+          {
+            "type": "math",
+            "latex": "r_1 = 0{,}60"
+          },
+          {
+            "type": "text",
+            "text": " olan 20 soruluk test 40 soruya ("
+          },
+          {
+            "type": "math",
+            "latex": "k = 2"
+          },
+          {
+            "type": "text",
+            "text": ") çıkarılırsa:"
+          }
+        ],
+        "text": "Test uzunluğu k katına çıkarıldığında (veya iki yarı korelasyonundan tüm teste geçildiğinde) Spearman–Brown formülü uygulanır. Güvenirliği r_1 = 0{,}60 olan 20 soruluk test 40 soruya (k = 2) çıkarılırsa:"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "math",
+            "latex": "r_k = \\frac{k \\cdot r_1}{1 + (k - 1)r_1} = \\frac{2 \\times 0{,}60}{1 + 1 \\times 0{,}60} = \\frac{1{,}20}{1{,}60} = 0{,}75",
+            "display": true
+          }
+        ],
+        "text": "r_k = \\frac{k \\cdot r_1}{1 + (k - 1)r_1} = \\frac{2 \\times 0{,}60}{1 + 1 \\times 0{,}60} = \\frac{1{,}20}{1{,}60} = 0{,}75"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Standart sapması "
+          },
+          {
+            "type": "math",
+            "latex": "S_x = 10"
+          },
+          {
+            "type": "text",
+            "text": " ve güvenirliği "
+          },
+          {
+            "type": "math",
+            "latex": "r_{xx'} = 0{,}84"
+          },
+          {
+            "type": "text",
+            "text": " olan bir sınavda "
+          },
+          {
+            "type": "text",
+            "text": "ölçmenin standart hatası",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "S_e"
+          },
+          {
+            "type": "text",
+            "text": ") ve "
+          },
+          {
+            "type": "math",
+            "latex": "X = 72"
+          },
+          {
+            "type": "text",
+            "text": " alan öğrencinin güven aralıkları:"
+          }
+        ],
+        "text": "Standart sapması S_x = 10 ve güvenirliği r_{xx'} = 0{,}84 olan bir sınavda ölçmenin standart hatası (S_e) ve X = 72 alan öğrencinin güven aralıkları:"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "math",
+            "latex": "S_e = S_x\\sqrt{1 - r_{xx'}} = 10\\sqrt{1 - 0{,}84} = 10 \\times 0{,}40 = 4",
+            "display": true
+          }
+        ],
+        "text": "S_e = S_x\\sqrt{1 - r_{xx'}} = 10\\sqrt{1 - 0{,}84} = 10 \\times 0{,}40 = 4"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "%68 Güven Aralığı ("
+              },
+              {
+                "type": "math",
+                "latex": "X \\pm 1S_e"
+              },
+              {
+                "type": "text",
+                "text": "): "
+              },
+              {
+                "type": "math",
+                "latex": "72 \\pm 4 \\Rightarrow [68,\\; 76]"
+              }
+            ],
+            "text": "%68 Güven Aralığı (X \\pm 1S_e): 72 \\pm 4 \\Rightarrow [68,\\; 76]",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "%95 Güven Aralığı ("
+              },
+              {
+                "type": "math",
+                "latex": "X \\pm 1{,}96S_e"
+              },
+              {
+                "type": "text",
+                "text": "): "
+              },
+              {
+                "type": "math",
+                "latex": "72 \\pm 7{,}84 \\Rightarrow [64{,}16,\\; 79{,}84]"
+              },
+              {
+                "type": "text",
+                "text": " (pratikte "
+              },
+              {
+                "type": "math",
+                "latex": "\\pm 2S_e \\Rightarrow [64,\\; 80]"
+              },
+              {
+                "type": "text",
+                "text": ")"
+              }
+            ],
+            "text": "%95 Güven Aralığı (X \\pm 1{,}96S_e): 72 \\pm 7{,}84 \\Rightarrow [64{,}16,\\; 79{,}84] (pratikte \\pm 2S_e \\Rightarrow [64,\\; 80])",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "%99 Güven Aralığı ("
+              },
+              {
+                "type": "math",
+                "latex": "X \\pm 2{,}58S_e"
+              },
+              {
+                "type": "text",
+                "text": "): "
+              },
+              {
+                "type": "math",
+                "latex": "72 \\pm 10{,}32 \\Rightarrow [61{,}68,\\; 82{,}32]"
+              }
+            ],
+            "text": "%99 Güven Aralığı (X \\pm 2{,}58S_e): 72 \\pm 10{,}32 \\Rightarrow [61{,}68,\\; 82{,}32]",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-1-gecerlik",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geçerlik Türleri ve Güvenirlik–Geçerlik İlişkisi"
+          }
+        ],
+        "text": "Geçerlik Türleri ve Güvenirlik–Geçerlik İlişkisi"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kapsam Geçerliği: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Test maddelerinin konu ve hedefleri temsil etme derecesidir; belirtke tablosu ve uzman görüşüyle doğrulanır."
+              }
+            ],
+            "text": "Kapsam Geçerliği: Test maddelerinin konu ve hedefleri temsil etme derecesidir; belirtke tablosu ve uzman görüşüyle doğrulanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçüt Geçerliği: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Test puanının dış bir standartla korelasyonudur. Dış ölçüt aynı anda toplanırsa eş zamanlı (uyum), gelecekteki başarı tahmin ediliyorsa yordayıcı (yordama) geçerliktir."
+              }
+            ],
+            "text": "Ölçüt Geçerliği: Test puanının dış bir standartla korelasyonudur. Dış ölçüt aynı anda toplanırsa eş zamanlı (uyum), gelecekteki başarı tahmin ediliyorsa yordayıcı (yordama) geçerliktir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yapı Geçerliği: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Puanların kuramsal yapıyla tutarlılığını sınar (faktör analizi, uzman–acemi karşılaştırması, paralel ölçek korelasyonu)."
+              }
+            ],
+            "text": "Yapı Geçerliği: Puanların kuramsal yapıyla tutarlılığını sınar (faktör analizi, uzman–acemi karşılaştırması, paralel ölçek korelasyonu).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Görünüş Geçerliği: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Aracın dışarıdan bakana ne ölçüyor göründüğüyle ilgilidir; tek başına bilimsel kanıt değildir."
+              }
+            ],
+            "text": "Görünüş Geçerliği: Aracın dışarıdan bakana ne ölçüyor göründüğüyle ilgilidir; tek başına bilimsel kanıt değildir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel İlke (Hedef Tahtası): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Güvenirlik geçerlik için gerekli ama yetersiz koşuldur. Düşük güvenirlikli araç geçerli olamaz; yüksek güvenirlikli bir araç ise sabit/sistematik hata nedeniyle yanlış özelliği ölçüp geçersiz kalabilir."
+              }
+            ],
+            "text": "Temel İlke (Hedef Tahtası): Güvenirlik geçerlik için gerekli ama yetersiz koşuldur. Düşük güvenirlikli araç geçerli olamaz; yüksek güvenirlikli bir araç ise sabit/sistematik hata nedeniyle yanlış özelliği ölçüp geçersiz kalabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Artırma Yolları: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Madde sayısını yorgunluk eşiğine dek artırmak, açık madde yazmak, puanlayıcı nesnelliği sağlamak, belirtke tablosu kullanmak ve şans başarısını azaltmak niteliği yükseltir."
+              }
+            ],
+            "text": "Artırma Yolları: Madde sayısını yorgunluk eşiğine dek artırmak, açık madde yazmak, puanlayıcı nesnelliği sağlamak, belirtke tablosu kullanmak ve şans başarısını azaltmak niteliği yükseltir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Geçerlik Türü",
+                "bold": true
+              }
+            ],
+            "text": "Geçerlik Türü"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Soru",
+                "bold": true
+              }
+            ],
+            "text": "Temel Soru"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Başlıca Doğrulama Yöntemi",
+                "bold": true
+              }
+            ],
+            "text": "Başlıca Doğrulama Yöntemi"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kapsam Geçerliği",
+                  "bold": true
+                }
+              ],
+              "text": "Kapsam Geçerliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Test tüm hedef ve konuları temsil ediyor mu?"
+                }
+              ],
+              "text": "Test tüm hedef ve konuları temsil ediyor mu?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Belirtke tablosu ve uzman görüşü"
+                }
+              ],
+              "text": "Belirtke tablosu ve uzman görüşü"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eş Zamanlı (Uyum)",
+                  "bold": true
+                }
+              ],
+              "text": "Eş Zamanlı (Uyum)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Aynı andaki dış ölçüt puanıyla tutarlı mı?"
+                }
+              ],
+              "text": "Aynı andaki dış ölçüt puanıyla tutarlı mı?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Paralel geçerli testle korelasyon"
+                }
+              ],
+              "text": "Paralel geçerli testle korelasyon"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yordayıcı (Yordama)",
+                  "bold": true
+                }
+              ],
+              "text": "Yordayıcı (Yordama)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gelecekteki performansı tahmin ediyor mu?"
+                }
+              ],
+              "text": "Gelecekteki performansı tahmin ediyor mu?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sonraki dönem başarısıyla korelasyon"
+                }
+              ],
+              "text": "Sonraki dönem başarısıyla korelasyon"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yapı Geçerliği",
+                  "bold": true
+                }
+              ],
+              "text": "Yapı Geçerliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kuramsal psikolojik yapıyı gerçekten ölçüyor mu?"
+                }
+              ],
+              "text": "Kuramsal psikolojik yapıyı gerçekten ölçüyor mu?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Faktör analizi, uzman–acemi farkı"
+                }
+              ],
+              "text": "Faktör analizi, uzman–acemi farkı"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Görünüş Geçerliği",
+                  "bold": true
+                }
+              ],
+              "text": "Görünüş Geçerliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dışarıdan hedeflenen şeyi ölçüyor görünüyor mu?"
+                }
+              ],
+              "text": "Dışarıdan hedeflenen şeyi ölçüyor görünüyor mu?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Katılımcı/uzman biçimsel değerlendirmesi"
+                }
+              ],
+              "text": "Katılımcı/uzman biçimsel değerlendirmesi"
+            }
+          ]
+        ],
+        "rowCount": 5,
+        "colCount": 3
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Güvenirlik kestiriminde iki yarı yönteminde kullanılan Rulon ve varyans çözümlemesine dayalı Hoyt yaklaşımları da özel iç tutarlılık kestirimleridir. Bununla birlikte yüksek bir iç tutarlılık katsayısı (KR-20 veya Cronbach alfa), faktör analiziyle desteklenmeden tek başına testin tek boyutlu ya da yapı geçerliği yüksek olduğunu kesin olarak kanıtlamaz."
+          }
+        ],
+        "text": "Güvenirlik kestiriminde iki yarı yönteminde kullanılan Rulon ve varyans çözümlemesine dayalı Hoyt yaklaşımları da özel iç tutarlılık kestirimleridir. Bununla birlikte yüksek bir iç tutarlılık katsayısı (KR-20 veya Cronbach alfa), faktör analiziyle desteklenmeden tek başına testin tek boyutlu ya da yapı geçerliği yüksek olduğunu kesin olarak kanıtlamaz."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-1-quick",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ölçme vs. Ölçüm vs. Değerlendirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sayı atama = ölçme; sayı = ölçüm (70 puan); ölçütle kıyaslayıp karar = değerlendirme."
+              }
+            ],
+            "text": "Ölçme vs. Ölçüm vs. Değerlendirme: Sayı atama = ölçme; sayı = ölçüm (70 puan); ölçütle kıyaslayıp karar = değerlendirme.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Diagnostik vs. Formatif vs. Summatif: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretim öncesi = diagnostik; süreç içi notsuz dönüt = formatif; dönem sonu not/belge = summatif."
+              }
+            ],
+            "text": "Diagnostik vs. Formatif vs. Summatif: Öğretim öncesi = diagnostik; süreç içi notsuz dönüt = formatif; dönem sonu not/belge = summatif.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sabit/Sistematik vs. Tesadüfi Hata: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sabit ve sistematik öncelikle geçerliği bozar; tesadüfi öncelikle güvenirliği, dolaylı olarak geçerliği düşürür."
+              }
+            ],
+            "text": "Sabit/Sistematik vs. Tesadüfi Hata: Sabit ve sistematik öncelikle geçerliği bozar; tesadüfi öncelikle güvenirliği, dolaylı olarak geçerliği düşürür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sıralama vs. Eşit Aralıklı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sıralamada fark bilinmez (ortalama alınmaz); eşit aralıklıda sıfır yapaydır (oranlama yapılamaz)."
+              }
+            ],
+            "text": "Sıralama vs. Eşit Aralıklı: Sıralamada fark bilinmez (ortalama alınmaz); eşit aralıklıda sıfır yapaydır (oranlama yapılamaz).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "KR-20 vs. KR-21 vs. Alfa: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "1/0 puanlamada KR-20/21 (daima KR-21 ≤ KR-20); Likert/dereceli ölçekte Cronbach alfa kullanılır."
+              }
+            ],
+            "text": "KR-20 vs. KR-21 vs. Alfa: 1/0 puanlamada KR-20/21 (daima KR-21 ≤ KR-20); Likert/dereceli ölçekte Cronbach alfa kullanılır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Güvenirlik–Geçerlik Kuralı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Güvenilir olmayan test geçerli olamaz; ama tutarlı bir test yanlış özelliği ölçtüğünde geçersiz olabilir."
+              }
+            ],
+            "text": "Güvenirlik–Geçerlik Kuralı: Güvenilir olmayan test geçerli olamaz; ama tutarlı bir test yanlış özelliği ölçtüğünde geçersiz olabilir.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

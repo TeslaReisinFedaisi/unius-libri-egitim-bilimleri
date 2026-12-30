@@ -1,0 +1,3271 @@
+{
+  "id": "3.3",
+  "slug": "3-3",
+  "domainId": "3",
+  "sourceFile": "Unius Libri v2.0",
+  "fullTitle": "Ünite 3.3: Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi"
+    }
+  ],
+  "title": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+  "shortTitle": "Kanıtlar, Farklılaştırma ve Değer Öğretimi",
+  "coreQuestion": "TYMM sınıf içinde nasıl planlanır, farklılaştırılır, ölçülür ve değerler nasıl öğretilir?",
+  "matrixTheorists": "Türkiye Yüzyılı Maarif Modeli (TYMM); Carol Ann Tomlinson; Louis E. Raths; Lawrence Kohlberg; Thomas Lickona",
+  "matrixCriticalConcepts": "Temel kabuller/ön değerlendirme/köprü kurma; zenginleştirme vs. destekleme; okul temelli planlama; 6 değer öğretimi yaklaşımı.",
+  "summaryExcerpt": "TYMM’nin uygulama ve değerlendirme ayağını oluşturan öğrenme kanıtları (performans görevi, rubrik, öz/akran), öğrenme-öğretme yaşantıları (temel kabuller, ön değerlendirme, köprü kurma), zenginleştirme ve destekleme farklılaştırması, okul temelli planlama, öğretmen yansıtmaları ve 6 değer öğretimi yaklaşımını inceler.",
+  "wordCount": 587,
+  "readingMinutes": 3,
+  "tableCount": 1,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 4,
+  "scenarioCount": 2,
+  "relatedUnitIds": [
+    "3.1",
+    "3.2",
+    "5.1",
+    "10.2"
+  ],
+  "sections": [
+    {
+      "id": "s-3.3-summary",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "TYMM’nin uygulama ve değerlendirme ayağını oluşturan öğrenme kanıtları (performans görevi, rubrik, öz/akran), öğrenme-öğretme yaşantıları (temel kabuller, ön değerlendirme, köprü kurma), zenginleştirme ve destekleme farklılaştırması, okul temelli planlama, öğretmen yansıtmaları ve 6 değer öğretimi yaklaşımını inceler."
+            }
+          ],
+          "text": "TYMM’nin uygulama ve değerlendirme ayağını oluşturan öğrenme kanıtları (performans görevi, rubrik, öz/akran), öğrenme-öğretme yaşantıları (temel kabuller, ön değerlendirme, köprü kurma), zenginleştirme ve destekleme farklılaştırması, okul temelli planlama, öğretmen yansıtmaları ve 6 değer öğretimi yaklaşımını inceler."
+        }
+      ]
+    },
+    {
+      "id": "s-3.3-glossary",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenme Kanıtları (Learning Evidence): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğrencinin öğrenme çıktısı ve süreç bileşenlerine ulaştığını gösteren çoklu ürün ve gözlem verileridir."
+            }
+          ],
+          "text": "Öğrenme Kanıtları (Learning Evidence): Öğrencinin öğrenme çıktısı ve süreç bileşenlerine ulaştığını gösteren çoklu ürün ve gözlem verileridir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Performans Görevi (Performance Task): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bilgi, beceri ve değerin gerçek yaşam bağlamında ürüne veya eyleme dönüştürüldüğü değerlendirme etkinliğidir."
+            }
+          ],
+          "text": "Performans Görevi (Performance Task): Bilgi, beceri ve değerin gerçek yaşam bağlamında ürüne veya eyleme dönüştürüldüğü değerlendirme etkinliğidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Analitik Rubrik (Analytic Rubric): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Performansı ayrı ölçütler ve düzey tanımlarıyla puanlayıp ayrıntılı geri bildirim sağlayan araçtır."
+            }
+          ],
+          "text": "Analitik Rubrik (Analytic Rubric): Performansı ayrı ölçütler ve düzey tanımlarıyla puanlayıp ayrıntılı geri bildirim sağlayan araçtır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Temel Kabuller (Prior Assumptions): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Yeni öğrenmeye başlamak için öğrencide bulunması beklenen ön bilgi ve ön becerilerdir."
+            }
+          ],
+          "text": "Temel Kabuller (Prior Assumptions): Yeni öğrenmeye başlamak için öğrencide bulunması beklenen ön bilgi ve ön becerilerdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ön Değerlendirme (Pre-Assessment): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Temel kabullerin sınıfta ne düzeyde mevcut olduğunu notsuz belirleyen tanılayıcı süreçtir."
+            }
+          ],
+          "text": "Ön Değerlendirme (Pre-Assessment): Temel kabullerin sınıfta ne düzeyde mevcut olduğunu notsuz belirleyen tanılayıcı süreçtir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Köprü Kurma (Bridging): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ön bilgi ile yeni içerik ve gerçek yaşam arasında anlamlı ilişki kurma adımıdır."
+            }
+          ],
+          "text": "Köprü Kurma (Bridging): Ön bilgi ile yeni içerik ve gerçek yaşam arasında anlamlı ilişki kurma adımıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Farklılaştırma (Differentiation): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bireysel farklara göre içerik, süreç, ürün ve ortamı aynı hedef doğrultusunda esnetme yaklaşımıdır."
+            }
+          ],
+          "text": "Farklılaştırma (Differentiation): Bireysel farklara göre içerik, süreç, ürün ve ortamı aynı hedef doğrultusunda esnetme yaklaşımıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Destekleme (Scaffolding / Support): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğrenmekte zorlanan öğrenciye ek iskele, somutlaştırma ve adım adım rehberlik sunmadır."
+            }
+          ],
+          "text": "Destekleme (Scaffolding / Support): Öğrenmekte zorlanan öğrenciye ek iskele, somutlaştırma ve adım adım rehberlik sunmadır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Zenginleştirme (Enrichment): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Konuyu erken kavrayan öğrenciye derin bağlam, açık uçlu problem ve uzantı görevi vermedir."
+            }
+          ],
+          "text": "Zenginleştirme (Enrichment): Konuyu erken kavrayan öğrenciye derin bağlam, açık uçlu problem ve uzantı görevi vermedir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Okul Temelli Planlama (School-Based Planning): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Zümrece yerel imkân ve ihtiyaçlara göre esnetilen proje, gezi ve etkinlik planlama alanıdır."
+            }
+          ],
+          "text": "Okul Temelli Planlama (School-Based Planning): Zümrece yerel imkân ve ihtiyaçlara göre esnetilen proje, gezi ve etkinlik planlama alanıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretmen Yansıtmaları (Teacher Reflections): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Uygulama sonrası etkililiği sorgulayarak planı geliştirme öz değerlendirme sürecidir."
+            }
+          ],
+          "text": "Öğretmen Yansıtmaları (Teacher Reflections): Uygulama sonrası etkililiği sorgulayarak planı geliştirme öz değerlendirme sürecidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Değer Açıklama (Values Clarification): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğrencinin kendi değerlerini seçme, benimseme ve eyleme dökme süreciyle fark etmesidir."
+            }
+          ],
+          "text": "Değer Açıklama (Values Clarification): Öğrencinin kendi değerlerini seçme, benimseme ve eyleme dökme süreciyle fark etmesidir."
+        }
+      ]
+    },
+    {
+      "id": "s-3.3-tables",
+      "kind": "tables",
+      "title": "3. Karşılaştırma Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Karşılaştırma Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "TYMM Öğrenme-Öğretme Yaşantısı 4 Adım Özeti",
+              "bold": true
+            }
+          ],
+          "text": "TYMM Öğrenme-Öğretme Yaşantısı 4 Adım Özeti"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Adım"
+                }
+              ],
+              "text": "Adım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Amaç"
+                }
+              ],
+              "text": "Amaç"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Örnek Uygulama"
+                }
+              ],
+              "text": "Örnek Uygulama"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Temel Kabuller"
+                  }
+                ],
+                "text": "Temel Kabuller"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ön koşul bilgi/beceriyi tanımlamak"
+                  }
+                ],
+                "text": "Ön koşul bilgi/beceriyi tanımlamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "“Basit kesirleri karşılaştırabilmesi beklenir.”"
+                  }
+                ],
+                "text": "“Basit kesirleri karşılaştırabilmesi beklenir.”"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ön Değerlendirme"
+                  }
+                ],
+                "text": "Ön Değerlendirme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hazırbulunuşluğu notsuz yoklamak"
+                  }
+                ],
+                "text": "Hazırbulunuşluğu notsuz yoklamak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "3 dakikalık kısa çıkış/giriş kartı veya kavram sorusu"
+                  }
+                ],
+                "text": "3 dakikalık kısa çıkış/giriş kartı veya kavram sorusu"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Köprü Kurma"
+                  }
+                ],
+                "text": "Köprü Kurma"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yaşam ve eski bilgiyle bağ kurmak"
+                  }
+                ],
+                "text": "Yaşam ve eski bilgiyle bağ kurmak"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "“Alışverişte indirim oranları nasıl karşılaştırılır?”"
+                  }
+                ],
+                "text": "“Alışverişte indirim oranları nasıl karşılaştırılır?”"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uygulama"
+                  }
+                ],
+                "text": "Uygulama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Süreç bileşenlerini aktif işletmek"
+                  }
+                ],
+                "text": "Süreç bileşenlerini aktif işletmek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Grup veri analizi, tartışma ve performans ürünü"
+                  }
+                ],
+                "text": "Grup veri analizi, tartışma ve performans ürünü"
+              }
+            ]
+          ],
+          "rowCount": 4,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "s-3.3-dist",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Temel Kabul vs. Ön Değerlendirme: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Temel kabul kâğıt üzerindeki beklenen ön bilgidir; ön değerlendirme bunun sınıfta gerçekten var olup olmadığını ölçen uygulamadır."
+            }
+          ],
+          "text": "Temel Kabul vs. Ön Değerlendirme: Temel kabul kâğıt üzerindeki beklenen ön bilgidir; ön değerlendirme bunun sınıfta gerçekten var olup olmadığını ölçen uygulamadır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Destekleme vs. Hedef Düşürme: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Destekleme daha kolay hedef belirlemek değil, aynı öğrenme çıktısına ulaşmayı sağlayacak yapı iskelesi kurmaktır."
+            }
+          ],
+          "text": "Destekleme vs. Hedef Düşürme: Destekleme daha kolay hedef belirlemek değil, aynı öğrenme çıktısına ulaşmayı sağlayacak yapı iskelesi kurmaktır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Değer Telkini vs. Değer Açıklama: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Telkin yetişkinin doğru değeri doğrudan aktarmasıdır; açıklama öğrencinin seçme ve ödüllendirme yoluyla kendi değerini fark etmesidir."
+            }
+          ],
+          "text": "Değer Telkini vs. Değer Açıklama: Telkin yetişkinin doğru değeri doğrudan aktarmasıdır; açıklama öğrencinin seçme ve ödüllendirme yoluyla kendi değerini fark etmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Değer Analizi vs. Ahlaki Muhakeme: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Analiz mantıksal kanıt–sonuç tablosu çıkarır; ahlaki muhakeme ikilem tartışmasıyla yargı gerekçesini üst evreye taşır."
+            }
+          ],
+          "text": "Değer Analizi vs. Ahlaki Muhakeme: Analiz mantıksal kanıt–sonuç tablosu çıkarır; ahlaki muhakeme ikilem tartışmasıyla yargı gerekçesini üst evreye taşır."
+        }
+      ]
+    },
+    {
+      "id": "s-3.3-scen",
+      "kind": "scenarios",
+      "title": "5. Kısa Uygulama Örnekleri",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Kısa Uygulama Örnekleri"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Köprü Kurma Uygulaması: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğretmenin yeni çevre temasına başlamadan önce “evde günde kaç litre su tüketildiğini tahmin ettirip önceki ölçme konusuyla bağlaması” ön değerlendirme ve köprü kurmayı birlikte işletir."
+            }
+          ],
+          "text": "Köprü Kurma Uygulaması: Öğretmenin yeni çevre temasına başlamadan önce “evde günde kaç litre su tüketildiğini tahmin ettirip önceki ölçme konusuyla bağlaması” ön değerlendirme ve köprü kurmayı birlikte işletir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eylem Öğrenme Projesi: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sorumluluk ve duyarlılık değerlerini yalnızca anlatmak yerine öğrencilerin okul bahçesinde kompost ve geri dönüşüm sistemi kurup işletmesi eylem öğrenmedir."
+            }
+          ],
+          "text": "Eylem Öğrenme Projesi: Sorumluluk ve duyarlılık değerlerini yalnızca anlatmak yerine öğrencilerin okul bahçesinde kompost ve geri dönüşüm sistemi kurup işletmesi eylem öğrenmedir."
+        }
+      ]
+    },
+    {
+      "id": "s-3.3-conn",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Farklılaştırılmış ve Basamaklı Öğretim: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "TYMM farklılaştırma yaklaşımı, Ünite 5.1’deki Tomlinson farklılaştırılmış öğretim ve Nunley basamaklı öğretim ilkeleriyle doğrudan örtüşür."
+            }
+          ],
+          "text": "Farklılaştırılmış ve Basamaklı Öğretim: TYMM farklılaştırma yaklaşımı, Ünite 5.1’deki Tomlinson farklılaştırılmış öğretim ve Nunley basamaklı öğretim ilkeleriyle doğrudan örtüşür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Rubrik ve Tamamlayıcı Ölçme: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Öğrenme kanıtlarında kullanılan rubrik, portfolyo ve TDA/Grid araçları Ünite 10.2’de teknik ayrıntılarıyla incelenir."
+            }
+          ],
+          "text": "Rubrik ve Tamamlayıcı Ölçme: Öğrenme kanıtlarında kullanılan rubrik, portfolyo ve TDA/Grid araçları Ünite 10.2’de teknik ayrıntılarıyla incelenir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ahlak Gelişimi Kuramları: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ahlaki muhakeme yaklaşımı, Ünite 7.2’deki Kohlberg’in ahlak gelişimi düzey ve ikilem tartışmalarına dayanır."
+            }
+          ],
+          "text": "Ahlak Gelişimi Kuramları: Ahlaki muhakeme yaklaşımı, Ünite 7.2’deki Kohlberg’in ahlak gelişimi düzey ve ikilem tartışmalarına dayanır."
+        }
+      ]
+    },
+    {
+      "id": "s-3.3-ref",
+      "kind": "references",
+      "title": "7. Kaynak Dayanağı",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynak Dayanağı"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Millî Eğitim Bakanlığı (2024). Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni (Öğrenme Kanıtları, Öğrenme-Öğretme Yaşantıları, Farklılaştırma ve Okul Temelli Planlama). Ankara: MEB. (tymm.meb.gov.tr)"
+            }
+          ],
+          "text": "Millî Eğitim Bakanlığı (2024). Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni (Öğrenme Kanıtları, Öğrenme-Öğretme Yaşantıları, Farklılaştırma ve Okul Temelli Planlama). Ankara: MEB. (tymm.meb.gov.tr)"
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tomlinson, C. A. (2014). The Differentiated Classroom: Responding to the Needs of All Learners (2nd ed.). ASCD."
+            }
+          ],
+          "text": "Tomlinson, C. A. (2014). The Differentiated Classroom: Responding to the Needs of All Learners (2nd ed.). ASCD."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Raths, L. E., Harmin, M. & Simon, S. B. (1966/1978). Values and Teaching: Working with Values in the Classroom. Merrill."
+            }
+          ],
+          "text": "Raths, L. E., Harmin, M. & Simon, S. B. (1966/1978). Values and Teaching: Working with Values in the Classroom. Merrill."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Superka, D. P., Ahrens, C., Hedstrom, J. E., Ford, L. J. & Johnson, P. L. (1976). Values Education Sourcebook: Conceptual Approaches, Materials Analyses, and an Annotated Bibliography. Social Science Education Consortium."
+            }
+          ],
+          "text": "Superka, D. P., Ahrens, C., Hedstrom, J. E., Ford, L. J. & Johnson, P. L. (1976). Values Education Sourcebook: Conceptual Approaches, Materials Analyses, and an Annotated Bibliography. Social Science Education Consortium."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kohlberg, L. (1981). Essays on Moral Development, Vol. I: The Philosophy of Moral Development. Harper & Row."
+            }
+          ],
+          "text": "Kohlberg, L. (1981). Essays on Moral Development, Vol. I: The Philosophy of Moral Development. Harper & Row."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Lickona, T. (1991). Educating for Character: How Our Schools Can Teach Respect and Responsibility. Bantam Books."
+            }
+          ],
+          "text": "Lickona, T. (1991). Educating for Character: How Our Schools Can Teach Respect and Responsibility. Bantam Books."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "g-3-3-1",
+      "tr": "Öğrenme Kanıtları",
+      "en": "Learning Evidence",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrencinin öğrenme çıktısı ve süreç bileşenlerine ulaştığını gösteren çoklu ürün ve gözlem verileridir."
+        }
+      ],
+      "definitionText": "Öğrencinin öğrenme çıktısı ve süreç bileşenlerine ulaştığını gösteren çoklu ürün ve gözlem verileridir.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "Ö"
+    },
+    {
+      "id": "g-3-3-2",
+      "tr": "Performans Görevi",
+      "en": "Performance Task",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bilgi, beceri ve değerin gerçek yaşam bağlamında ürüne veya eyleme dönüştürüldüğü değerlendirme etkinliğidir."
+        }
+      ],
+      "definitionText": "Bilgi, beceri ve değerin gerçek yaşam bağlamında ürüne veya eyleme dönüştürüldüğü değerlendirme etkinliğidir.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "P"
+    },
+    {
+      "id": "g-3-3-3",
+      "tr": "Analitik Rubrik",
+      "en": "Analytic Rubric",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Performansı ayrı ölçütler ve düzey tanımlarıyla puanlayıp ayrıntılı geri bildirim sağlayan araçtır."
+        }
+      ],
+      "definitionText": "Performansı ayrı ölçütler ve düzey tanımlarıyla puanlayıp ayrıntılı geri bildirim sağlayan araçtır.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "A"
+    },
+    {
+      "id": "g-3-3-4",
+      "tr": "Temel Kabuller",
+      "en": "Prior Assumptions",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yeni öğrenmeye başlamak için öğrencide bulunması beklenen ön bilgi ve ön becerilerdir."
+        }
+      ],
+      "definitionText": "Yeni öğrenmeye başlamak için öğrencide bulunması beklenen ön bilgi ve ön becerilerdir.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "T"
+    },
+    {
+      "id": "g-3-3-5",
+      "tr": "Ön Değerlendirme",
+      "en": "Pre-Assessment",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Temel kabullerin sınıfta ne düzeyde mevcut olduğunu notsuz belirleyen tanılayıcı süreçtir."
+        }
+      ],
+      "definitionText": "Temel kabullerin sınıfta ne düzeyde mevcut olduğunu notsuz belirleyen tanılayıcı süreçtir.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "Ö"
+    },
+    {
+      "id": "g-3-3-6",
+      "tr": "Köprü Kurma",
+      "en": "Bridging",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ön bilgi ile yeni içerik ve gerçek yaşam arasında anlamlı ilişki kurma adımıdır."
+        }
+      ],
+      "definitionText": "Ön bilgi ile yeni içerik ve gerçek yaşam arasında anlamlı ilişki kurma adımıdır.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "K"
+    },
+    {
+      "id": "g-3-3-7",
+      "tr": "Farklılaştırma",
+      "en": "Differentiation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bireysel farklara göre içerik, süreç, ürün ve ortamı aynı hedef doğrultusunda esnetme yaklaşımıdır."
+        }
+      ],
+      "definitionText": "Bireysel farklara göre içerik, süreç, ürün ve ortamı aynı hedef doğrultusunda esnetme yaklaşımıdır.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "F"
+    },
+    {
+      "id": "g-3-3-8",
+      "tr": "Destekleme",
+      "en": "Scaffolding / Support",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrenmekte zorlanan öğrenciye ek iskele, somutlaştırma ve adım adım rehberlik sunmadır."
+        }
+      ],
+      "definitionText": "Öğrenmekte zorlanan öğrenciye ek iskele, somutlaştırma ve adım adım rehberlik sunmadır.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "D"
+    },
+    {
+      "id": "g-3-3-9",
+      "tr": "Zenginleştirme",
+      "en": "Enrichment",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Konuyu erken kavrayan öğrenciye derin bağlam, açık uçlu problem ve uzantı görevi vermedir."
+        }
+      ],
+      "definitionText": "Konuyu erken kavrayan öğrenciye derin bağlam, açık uçlu problem ve uzantı görevi vermedir.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "Z"
+    },
+    {
+      "id": "g-3-3-10",
+      "tr": "Okul Temelli Planlama",
+      "en": "School-Based Planning",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Zümrece yerel imkân ve ihtiyaçlara göre esnetilen proje, gezi ve etkinlik planlama alanıdır."
+        }
+      ],
+      "definitionText": "Zümrece yerel imkân ve ihtiyaçlara göre esnetilen proje, gezi ve etkinlik planlama alanıdır.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "O"
+    },
+    {
+      "id": "g-3-3-11",
+      "tr": "Öğretmen Yansıtmaları",
+      "en": "Teacher Reflections",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Uygulama sonrası etkililiği sorgulayarak planı geliştirme öz değerlendirme sürecidir."
+        }
+      ],
+      "definitionText": "Uygulama sonrası etkililiği sorgulayarak planı geliştirme öz değerlendirme sürecidir.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "Ö"
+    },
+    {
+      "id": "g-3-3-12",
+      "tr": "Değer Açıklama",
+      "en": "Values Clarification",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Öğrencinin kendi değerlerini seçme, benimseme ve eyleme dökme süreciyle fark etmesidir."
+        }
+      ],
+      "definitionText": "Öğrencinin kendi değerlerini seçme, benimseme ve eyleme dökme süreciyle fark etmesidir.",
+      "unitId": "3.3",
+      "unitTitle": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+      "domainId": "3",
+      "letter": "D"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Temel Kabul vs. Ön Değerlendirme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Temel Kabul vs. Ön Değerlendirme: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Temel kabul kâğıt üzerindeki beklenen ön bilgidir; ön değerlendirme bunun sınıfta gerçekten var olup olmadığını ölçen uygulamadır."
+        }
+      ],
+      "text": "Temel Kabul vs. Ön Değerlendirme: Temel kabul kâğıt üzerindeki beklenen ön bilgidir; ön değerlendirme bunun sınıfta gerçekten var olup olmadığını ölçen uygulamadır."
+    },
+    {
+      "label": "Destekleme vs. Hedef Düşürme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Destekleme vs. Hedef Düşürme: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Destekleme daha kolay hedef belirlemek değil, aynı öğrenme çıktısına ulaşmayı sağlayacak yapı iskelesi kurmaktır."
+        }
+      ],
+      "text": "Destekleme vs. Hedef Düşürme: Destekleme daha kolay hedef belirlemek değil, aynı öğrenme çıktısına ulaşmayı sağlayacak yapı iskelesi kurmaktır."
+    },
+    {
+      "label": "Değer Telkini vs. Değer Açıklama",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Değer Telkini vs. Değer Açıklama: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Telkin yetişkinin doğru değeri doğrudan aktarmasıdır; açıklama öğrencinin seçme ve ödüllendirme yoluyla kendi değerini fark etmesidir."
+        }
+      ],
+      "text": "Değer Telkini vs. Değer Açıklama: Telkin yetişkinin doğru değeri doğrudan aktarmasıdır; açıklama öğrencinin seçme ve ödüllendirme yoluyla kendi değerini fark etmesidir."
+    },
+    {
+      "label": "Değer Analizi vs. Ahlaki Muhakeme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Değer Analizi vs. Ahlaki Muhakeme: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Analiz mantıksal kanıt–sonuç tablosu çıkarır; ahlaki muhakeme ikilem tartışmasıyla yargı gerekçesini üst evreye taşır."
+        }
+      ],
+      "text": "Değer Analizi vs. Ahlaki Muhakeme: Analiz mantıksal kanıt–sonuç tablosu çıkarır; ahlaki muhakeme ikilem tartışmasıyla yargı gerekçesini üst evreye taşır."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Köprü Kurma Uygulaması",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Köprü Kurma Uygulaması: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Öğretmenin yeni çevre temasına başlamadan önce “evde günde kaç litre su tüketildiğini tahmin ettirip önceki ölçme konusuyla bağlaması” ön değerlendirme ve köprü kurmayı birlikte işletir."
+        }
+      ],
+      "text": "Köprü Kurma Uygulaması: Öğretmenin yeni çevre temasına başlamadan önce “evde günde kaç litre su tüketildiğini tahmin ettirip önceki ölçme konusuyla bağlaması” ön değerlendirme ve köprü kurmayı birlikte işletir."
+    },
+    {
+      "label": "Eylem Öğrenme Projesi",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eylem Öğrenme Projesi: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Sorumluluk ve duyarlılık değerlerini yalnızca anlatmak yerine öğrencilerin okul bahçesinde kompost ve geri dönüşüm sistemi kurup işletmesi eylem öğrenmedir."
+        }
+      ],
+      "text": "Eylem Öğrenme Projesi: Sorumluluk ve duyarlılık değerlerini yalnızca anlatmak yerine öğrencilerin okul bahçesinde kompost ve geri dönüşüm sistemi kurup işletmesi eylem öğrenmedir."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Farklılaştırılmış ve Basamaklı Öğretim",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Farklılaştırılmış ve Basamaklı Öğretim: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "TYMM farklılaştırma yaklaşımı, Ünite 5.1’deki Tomlinson farklılaştırılmış öğretim ve Nunley basamaklı öğretim ilkeleriyle doğrudan örtüşür."
+        }
+      ],
+      "text": "Farklılaştırılmış ve Basamaklı Öğretim: TYMM farklılaştırma yaklaşımı, Ünite 5.1’deki Tomlinson farklılaştırılmış öğretim ve Nunley basamaklı öğretim ilkeleriyle doğrudan örtüşür.",
+      "linkedUnitIds": [
+        "5.1"
+      ]
+    },
+    {
+      "label": "Rubrik ve Tamamlayıcı Ölçme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Rubrik ve Tamamlayıcı Ölçme: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Öğrenme kanıtlarında kullanılan rubrik, portfolyo ve TDA/Grid araçları Ünite 10.2’de teknik ayrıntılarıyla incelenir."
+        }
+      ],
+      "text": "Rubrik ve Tamamlayıcı Ölçme: Öğrenme kanıtlarında kullanılan rubrik, portfolyo ve TDA/Grid araçları Ünite 10.2’de teknik ayrıntılarıyla incelenir.",
+      "linkedUnitIds": [
+        "10.2"
+      ]
+    },
+    {
+      "label": "Ahlak Gelişimi Kuramları",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ahlak Gelişimi Kuramları: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Ahlaki muhakeme yaklaşımı, Ünite 7.2’deki Kohlberg’in ahlak gelişimi düzey ve ikilem tartışmalarına dayanır."
+        }
+      ],
+      "text": "Ahlak Gelişimi Kuramları: Ahlaki muhakeme yaklaşımı, Ünite 7.2’deki Kohlberg’in ahlak gelişimi düzey ve ikilem tartışmalarına dayanır.",
+      "linkedUnitIds": [
+        "7.2"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Millî Eğitim Bakanlığı (2024). Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni (Öğrenme Kanıtları, Öğrenme-Öğretme Yaşantıları, Farklılaştırma ve Okul Temelli Planlama). Ankara: MEB. (tymm.meb.gov.tr)"
+        }
+      ],
+      "text": "Millî Eğitim Bakanlığı (2024). Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni (Öğrenme Kanıtları, Öğrenme-Öğretme Yaşantıları, Farklılaştırma ve Okul Temelli Planlama). Ankara: MEB. (tymm.meb.gov.tr)"
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tomlinson, C. A. (2014). The Differentiated Classroom: Responding to the Needs of All Learners (2nd ed.). ASCD."
+        }
+      ],
+      "text": "Tomlinson, C. A. (2014). The Differentiated Classroom: Responding to the Needs of All Learners (2nd ed.). ASCD."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Raths, L. E., Harmin, M. & Simon, S. B. (1966/1978). Values and Teaching: Working with Values in the Classroom. Merrill."
+        }
+      ],
+      "text": "Raths, L. E., Harmin, M. & Simon, S. B. (1966/1978). Values and Teaching: Working with Values in the Classroom. Merrill."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Superka, D. P., Ahrens, C., Hedstrom, J. E., Ford, L. J. & Johnson, P. L. (1976). Values Education Sourcebook: Conceptual Approaches, Materials Analyses, and an Annotated Bibliography. Social Science Education Consortium."
+        }
+      ],
+      "text": "Superka, D. P., Ahrens, C., Hedstrom, J. E., Ford, L. J. & Johnson, P. L. (1976). Values Education Sourcebook: Conceptual Approaches, Materials Analyses, and an Annotated Bibliography. Social Science Education Consortium."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kohlberg, L. (1981). Essays on Moral Development, Vol. I: The Philosophy of Moral Development. Harper & Row."
+        }
+      ],
+      "text": "Kohlberg, L. (1981). Essays on Moral Development, Vol. I: The Philosophy of Moral Development. Harper & Row."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lickona, T. (1991). Educating for Character: How Our Schools Can Teach Respect and Responsibility. Bantam Books."
+        }
+      ],
+      "text": "Lickona, T. (1991). Educating for Character: How Our Schools Can Teach Respect and Responsibility. Bantam Books."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "Unius Libri v2.0",
+    "title": "Öğrenme Kanıtları, Yaşantılar, Farklılaştırma ve Değer Öğretimi",
+    "wordCount": 1804,
+    "readingMinutes": 10,
+    "headingCount": 15,
+    "tableCount": 6,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-3-3-h-1",
+        "level": 2,
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "id": "lesson-3-3-h-2",
+        "level": 2,
+        "text": "Öğrenme Kanıtları (Ölçme ve Değerlendirme Yaklaşımı)"
+      },
+      {
+        "id": "lesson-3-3-h-3",
+        "level": 2,
+        "text": "Öğrenme-Öğretme Yaşantıları: Hazırlık ve Uygulama Akışı"
+      },
+      {
+        "id": "lesson-3-3-h-4",
+        "level": 2,
+        "text": "Farklılaştırma: Zenginleştirme ve Destekleme"
+      },
+      {
+        "id": "lesson-3-3-h-5",
+        "level": 2,
+        "text": "Okul Temelli Planlama ve Öğretmen Yansıtmaları"
+      },
+      {
+        "id": "lesson-3-3-h-6",
+        "level": 2,
+        "text": "Değer Öğretimi Yaklaşımları"
+      },
+      {
+        "id": "lesson-3-3-h-7",
+        "level": 3,
+        "text": "Derslere Göre Destekleme ve Zenginleştirme Örnekleri"
+      },
+      {
+        "id": "lesson-3-3-h-8",
+        "level": 3,
+        "text": "Öğrenme Kanıtları: Değerlendirme Araçları Seçim Matrisi"
+      },
+      {
+        "id": "lesson-3-3-h-9",
+        "level": 3,
+        "text": "Öğretmen Yansıtması ve Değer Öğretimi Uygulama İlkeleri"
+      },
+      {
+        "id": "lesson-3-3-h-10",
+        "level": 3,
+        "text": "Bir Derslik TYMM Uygulama Planı İskeleti"
+      },
+      {
+        "id": "lesson-3-3-h-11",
+        "level": 3,
+        "text": "Analitik ve Bütüncül Rubrik Karşılaştırması"
+      },
+      {
+        "id": "lesson-3-3-h-12",
+        "level": 3,
+        "text": "Değer Öğretimi Yaklaşımlarına Göre Kısa Örnek İfadeler"
+      },
+      {
+        "id": "lesson-3-3-h-13",
+        "level": 3,
+        "text": "Farklılaştırmada Dört Esneme Alanı (İçerik · Süreç · Ürün · Ortam)"
+      },
+      {
+        "id": "lesson-3-3-h-14",
+        "level": 3,
+        "text": "Öz–Akran Değerlendirme ve Kademelere Göre Değer Öğretimi"
+      },
+      {
+        "id": "lesson-3-3-h-15",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-3-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitenin Özü ve Kapsamı"
+          }
+        ],
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu ünite, Türkiye Yüzyılı Maarif Modeli'nin sınıf içi uygulama boyutunu inceler: "
+          },
+          {
+            "type": "text",
+            "text": "öğrenme kanıtları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "öğrenme-öğretme yaşantıları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (temel kabuller, ön değerlendirme, köprü kurma), "
+          },
+          {
+            "type": "text",
+            "text": "farklılaştırma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (zenginleştirme ve destekleme), "
+          },
+          {
+            "type": "text",
+            "text": "okul temelli planlama ile öğretmen yansıtmaları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve temel "
+          },
+          {
+            "type": "text",
+            "text": "değer öğretimi yaklaşımları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " karşılaştırmalı olarak ele alınır."
+          }
+        ],
+        "text": "Bu ünite, Türkiye Yüzyılı Maarif Modeli'nin sınıf içi uygulama boyutunu inceler: öğrenme kanıtları, öğrenme-öğretme yaşantıları (temel kabuller, ön değerlendirme, köprü kurma), farklılaştırma (zenginleştirme ve destekleme), okul temelli planlama ile öğretmen yansıtmaları ve temel değer öğretimi yaklaşımları karşılaştırmalı olarak ele alınır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-3-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme Kanıtları (Ölçme ve Değerlendirme Yaklaşımı)"
+          }
+        ],
+        "text": "Öğrenme Kanıtları (Ölçme ve Değerlendirme Yaklaşımı)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM, ölçme ve değerlendirmeyi yalnızca dönem sonunda not verme aracı olarak değil, öğrencinin öğrenme çıktısına ve süreç bileşenlerine ne düzeyde ulaştığını gösteren "
+          },
+          {
+            "type": "text",
+            "text": "öğrenme kanıtları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " bütünü olarak kurgular. Süreç odaklı ve çoklu kanıt toplama esastır."
+          }
+        ],
+        "text": "TYMM, ölçme ve değerlendirmeyi yalnızca dönem sonunda not verme aracı olarak değil, öğrencinin öğrenme çıktısına ve süreç bileşenlerine ne düzeyde ulaştığını gösteren öğrenme kanıtları bütünü olarak kurgular. Süreç odaklı ve çoklu kanıt toplama esastır."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Performans Görevleri: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin bilgi, beceri ve değeri gerçek yaşam bağlamında bütünleştirerek somut ürün veya eylem ortaya koymasını sağlayan görevlerdir."
+              }
+            ],
+            "text": "Performans Görevleri: Öğrencinin bilgi, beceri ve değeri gerçek yaşam bağlamında bütünleştirerek somut ürün veya eylem ortaya koymasını sağlayan görevlerdir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dereceli Puanlama Anahtarı (Rubrik): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Analitik rubrik her ölçütü (ör. kanıt kullanımı, sunum açıklığı) ayrı puanlayarak ayrıntılı geri bildirim sağlar; bütüncül rubrik ise performansı tek genel ölçekte değerlendirir."
+              }
+            ],
+            "text": "Dereceli Puanlama Anahtarı (Rubrik): Analitik rubrik her ölçütü (ör. kanıt kullanımı, sunum açıklığı) ayrı puanlayarak ayrıntılı geri bildirim sağlar; bütüncül rubrik ise performansı tek genel ölçekte değerlendirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öz ve Akran Değerlendirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin kendi sürecini izlemesini (öz yansıtma) ve ölçüt temelli yapıcı akran dönütü vermesini destekleyerek üstbiliş ve SDB1–SDB2 becerilerini güçlendirir."
+              }
+            ],
+            "text": "Öz ve Akran Değerlendirme: Öğrencinin kendi sürecini izlemesini (öz yansıtma) ve ölçüt temelli yapıcı akran dönütü vermesini destekleyerek üstbiliş ve SDB1–SDB2 becerilerini güçlendirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Biçimlendirici Geri Bildirim: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Hata veya eksik görüldüğünde öğrenciyi etiketlemek yerine “ne iyi yapıldı, ne geliştirilmeli, sonraki adım ne?” sorularına yanıt veren yönlendirici dönüt sunulur."
+              }
+            ],
+            "text": "Biçimlendirici Geri Bildirim: Hata veya eksik görüldüğünde öğrenciyi etiketlemek yerine “ne iyi yapıldı, ne geliştirilmeli, sonraki adım ne?” sorularına yanıt veren yönlendirici dönüt sunulur.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-3-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme-Öğretme Yaşantıları: Hazırlık ve Uygulama Akışı"
+          }
+        ],
+        "text": "Öğrenme-Öğretme Yaşantıları: Hazırlık ve Uygulama Akışı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM'de her tema veya ünite planında "
+          },
+          {
+            "type": "text",
+            "text": "öğrenme-öğretme yaşantıları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrencinin yeni öğrenmeye geçişini bilimsel olarak yapılandıran üç giriş halkasıyla başlar ve aktif öğrenme uygulamalarıyla sürer:"
+          }
+        ],
+        "text": "TYMM'de her tema veya ünite planında öğrenme-öğretme yaşantıları, öğrencinin yeni öğrenmeye geçişini bilimsel olarak yapılandıran üç giriş halkasıyla başlar ve aktif öğrenme uygulamalarıyla sürer:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Kabuller: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencinin yeni öğrenme çıktısına geçebilmesi için önceki sınıf veya ünitelerden getirmiş olması beklenen ön bilgi ve ön becerilerdir."
+              }
+            ],
+            "text": "Temel Kabuller: Öğrencinin yeni öğrenme çıktısına geçebilmesi için önceki sınıf veya ünitelerden getirmiş olması beklenen ön bilgi ve ön becerilerdir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ön Değerlendirme Süreci: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Temel kabullerin sınıfta gerçekten var olup olmadığını anlamak için not kaygısı taşımayan kısa soru, kavram haritası, tanılayıcı etkinlik veya tartışma uygulamasıdır."
+              }
+            ],
+            "text": "Ön Değerlendirme Süreci: Temel kabullerin sınıfta gerçekten var olup olmadığını anlamak için not kaygısı taşımayan kısa soru, kavram haritası, tanılayıcı etkinlik veya tartışma uygulamasıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Köprü Kurma: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ön bilgiler ile yeni konu ve gerçek yaşam deneyimleri arasında anlamlı bağ kuran, merak ve ilgiyi harekete geçiren geçiş aşamasıdır."
+              }
+            ],
+            "text": "Köprü Kurma: Ön bilgiler ile yeni konu ve gerçek yaşam deneyimleri arasında anlamlı bağ kuran, merak ve ilgiyi harekete geçiren geçiş aşamasıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğrenme-Öğretme Uygulamaları: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Süreç bileşenlerini adım adım çalıştıran sorgulama, iş birliği, deney, tartışma, ürün geliştirme ve yansıtma etkinlikleridir."
+              }
+            ],
+            "text": "Öğrenme-Öğretme Uygulamaları: Süreç bileşenlerini adım adım çalıştıran sorgulama, iş birliği, deney, tartışma, ürün geliştirme ve yansıtma etkinlikleridir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-3-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Farklılaştırma: Zenginleştirme ve Destekleme"
+          }
+        ],
+        "text": "Farklılaştırma: Zenginleştirme ve Destekleme"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM'de "
+          },
+          {
+            "type": "text",
+            "text": "farklılaştırma",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", herkesin aynı öğrenme çıktısına ulaşmasını hedeflerken bireysel hız, ilgi ve hazırbulunuşluk farkları nedeniyle "
+          },
+          {
+            "type": "text",
+            "text": "içerik, süreç, ürün ve öğrenme ortamının",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " esnetilmesini ifade eder. Model iki tamamlayıcı kol tanımlar:"
+          }
+        ],
+        "text": "TYMM'de farklılaştırma, herkesin aynı öğrenme çıktısına ulaşmasını hedeflerken bireysel hız, ilgi ve hazırbulunuşluk farkları nedeniyle içerik, süreç, ürün ve öğrenme ortamının esnetilmesini ifade eder. Model iki tamamlayıcı kol tanımlar:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Boyut"
+              }
+            ],
+            "text": "Boyut"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hedef Öğrenci Profili"
+              }
+            ],
+            "text": "Hedef Öğrenci Profili"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Amaç"
+              }
+            ],
+            "text": "Amaç"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Somut Sınıf İçi Uygulama Örneği"
+              }
+            ],
+            "text": "Somut Sınıf İçi Uygulama Örneği"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Destekleme"
+                }
+              ],
+              "text": "Destekleme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenme çıktısına ulaşmakta zorlanan, ön bilgi açığı veya yavaş ilerleme gösteren öğrenci"
+                }
+              ],
+              "text": "Öğrenme çıktısına ulaşmakta zorlanan, ön bilgi açığı veya yavaş ilerleme gösteren öğrenci"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenme açığını kapatmak ve akranlarıyla aynı hedefe taşıyan iskele kurmak"
+                }
+              ],
+              "text": "Öğrenme açığını kapatmak ve akranlarıyla aynı hedefe taşıyan iskele kurmak"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Görsel adım kartları, basitleştirilmiş yönergeler, ek süre, somut model ve küçük grup tekrarı"
+                }
+              ],
+              "text": "Görsel adım kartları, basitleştirilmiş yönergeler, ek süre, somut model ve küçük grup tekrarı"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zenginleştirme"
+                }
+              ],
+              "text": "Zenginleştirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İlgili çıktıyı erken kavrayan, alana özel yüksek ilgi veya hız gösteren öğrenci"
+                }
+              ],
+              "text": "İlgili çıktıyı erken kavrayan, alana özel yüksek ilgi veya hız gösteren öğrenci"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Rutine sıkışmayı önlemek ve zihinsel potansiyeli derinleştirip genişletmek"
+                }
+              ],
+              "text": "Rutine sıkışmayı önlemek ve zihinsel potansiyeli derinleştirip genişletmek"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Açık uçlu araştırma görevi, ek veri seti analizi, disiplinler arası uzantı problemi, özgün ürün tasarımı"
+                }
+              ],
+              "text": "Açık uçlu araştırma görevi, ek veri seti analizi, disiplinler arası uzantı problemi, özgün ürün tasarımı"
+            }
+          ]
+        ],
+        "rowCount": 2,
+        "colCount": 4
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kritik nokta: Farklılaştırma “zayıf öğrenciye daha düşük hedef, güçlü öğrenciye daha fazla aynı alıştırmayı vermek” değildir. Destekleme hedefli yapı iskelesi sunar; zenginleştirme ise nicelik değil "
+          },
+          {
+            "type": "text",
+            "text": "derinlik ve karmaşıklık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " artırır."
+          }
+        ],
+        "text": "Kritik nokta: Farklılaştırma “zayıf öğrenciye daha düşük hedef, güçlü öğrenciye daha fazla aynı alıştırmayı vermek” değildir. Destekleme hedefli yapı iskelesi sunar; zenginleştirme ise nicelik değil derinlik ve karmaşıklık artırır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-3-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Okul Temelli Planlama ve Öğretmen Yansıtmaları"
+          }
+        ],
+        "text": "Okul Temelli Planlama ve Öğretmen Yansıtmaları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM, merkezi program bütünlüğünü korurken okula ve öğretmene iki önemli esneklik ve profesyonel gelişim alanı tanır:"
+          }
+        ],
+        "text": "TYMM, merkezi program bütünlüğünü korurken okula ve öğretmene iki önemli esneklik ve profesyonel gelişim alanı tanır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Okul Temelli Planlama: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretim programlarında yerel bağlama, okulun imkânlarına, öğrenci ilgilerine ve güncel ihtiyaçlara göre esnetilebilen özel ders saati/etkinlik alanıdır. Zümre öğretmenler kurulunca planlanan proje, gezi, sosyal sorumluluk, araştırma ve okul dışı öğrenme etkinliklerini kapsar."
+              }
+            ],
+            "text": "Okul Temelli Planlama: Öğretim programlarında yerel bağlama, okulun imkânlarına, öğrenci ilgilerine ve güncel ihtiyaçlara göre esnetilebilen özel ders saati/etkinlik alanıdır. Zümre öğretmenler kurulunca planlanan proje, gezi, sosyal sorumluluk, araştırma ve okul dışı öğrenme etkinliklerini kapsar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğretmen Yansıtmaları: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğretmenin uygulama sonrasında “hangi etkinlik çalıştı, hangi süreç bileşeni zorlandı, hangi farklılaştırma aracı işe yaradı, bir sonraki dönem neyi değiştirmeliyim?” sorularıyla öz değerlendirme yapması ve planı sürekli iyileştirmesidir."
+              }
+            ],
+            "text": "Öğretmen Yansıtmaları: Öğretmenin uygulama sonrasında “hangi etkinlik çalıştı, hangi süreç bileşeni zorlandı, hangi farklılaştırma aracı işe yaradı, bir sonraki dönem neyi değiştirmeliyim?” sorularıyla öz değerlendirme yapması ve planı sürekli iyileştirmesidir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-3-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Değer Öğretimi Yaklaşımları"
+          }
+        ],
+        "text": "Değer Öğretimi Yaklaşımları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM'deki Erdem–Değer–Eylem Çerçevesi'nin sınıf içinde nasıl uygulanacağı eğitim bilimlerindeki temel "
+          },
+          {
+            "type": "text",
+            "text": "değer öğretimi yaklaşımlarıyla",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " belirlenir. Her yaklaşımın temel varsayımı ve sınıf içi tekniği farklıdır:"
+          }
+        ],
+        "text": "TYMM'deki Erdem–Değer–Eylem Çerçevesi'nin sınıf içinde nasıl uygulanacağı eğitim bilimlerindeki temel değer öğretimi yaklaşımlarıyla belirlenir. Her yaklaşımın temel varsayımı ve sınıf içi tekniği farklıdır:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yaklaşım"
+              }
+            ],
+            "text": "Yaklaşım"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Mantık"
+              }
+            ],
+            "text": "Temel Mantık"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınıf İçi Uygulama / Teknik"
+              }
+            ],
+            "text": "Sınıf İçi Uygulama / Teknik"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sınırlılık / Eleştiri"
+              }
+            ],
+            "text": "Sınırlılık / Eleştiri"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değer Telkini (Doğrudan Öğretim)"
+                }
+              ],
+              "text": "Değer Telkini (Doğrudan Öğretim)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Toplumca benimsenen temel değerlerin doğrudan aktarılması ve pekiştirilmesi"
+                }
+              ],
+              "text": "Toplumca benimsenen temel değerlerin doğrudan aktarılması ve pekiştirilmesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öykü, model olma, kuralları açıklama, olumlu pekiştirme"
+                }
+              ],
+              "text": "Öykü, model olma, kuralları açıklama, olumlu pekiştirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek başına kullanıldığında pasif kabul veya ezber üretme riski"
+                }
+              ],
+              "text": "Tek başına kullanıldığında pasif kabul veya ezber üretme riski"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değer Açıklama (Raths, Harmin & Simon)"
+                }
+              ],
+              "text": "Değer Açıklama (Raths, Harmin & Simon)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrencinin kendi değerini seçme–ödüllendirme–eyleme geçme süreciyle fark etmesi"
+                }
+              ],
+              "text": "Öğrencinin kendi değerini seçme–ödüllendirme–eyleme geçme süreciyle fark etmesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Açık uçlu değer soruları, değer sıralama, “nerede duruyorum?” etkinliği"
+                }
+              ],
+              "text": "Açık uçlu değer soruları, değer sıralama, “nerede duruyorum?” etkinliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Görecelilik (her değer eşit doğruymuş gibi) riski taşır"
+                }
+              ],
+              "text": "Görecelilik (her değer eşit doğruymuş gibi) riski taşır"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değer Analizi"
+                }
+              ],
+              "text": "Değer Analizi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değer içeren bir konunun mantık, kanıt ve sonuçlar açısından sistematik incelenmesi"
+                }
+              ],
+              "text": "Değer içeren bir konunun mantık, kanıt ve sonuçlar açısından sistematik incelenmesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tartışma, kanıt toplama, alternatiflerin olası sonuç tablosunu çıkarma"
+                }
+              ],
+              "text": "Tartışma, kanıt toplama, alternatiflerin olası sonuç tablosunu çıkarma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Duyuşsal boyuttan çok bilişsel muhakemeye yaslanabilir"
+                }
+              ],
+              "text": "Duyuşsal boyuttan çok bilişsel muhakemeye yaslanabilir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ahlaki Muhakeme (Kohlberg İkilem)"
+                }
+              ],
+              "text": "Ahlaki Muhakeme (Kohlberg İkilem)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerçekçi ahlaki ikilemler üzerinde gerekçe tartışarak üst evre muhakemeyi geliştirme"
+                }
+              ],
+              "text": "Gerçekçi ahlaki ikilemler üzerinde gerekçe tartışarak üst evre muhakemeyi geliştirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Heinz benzeri ikilem tartışmaları, “neden?” odaklı grup değerlendirmesi"
+                }
+              ],
+              "text": "Heinz benzeri ikilem tartışmaları, “neden?” odaklı grup değerlendirmesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yargı gelişimi her zaman davranışa doğrudan dönüşmeyebilir"
+                }
+              ],
+              "text": "Yargı gelişimi her zaman davranışa doğrudan dönüşmeyebilir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eylem Öğrenme (Action Learning)"
+                }
+              ],
+              "text": "Eylem Öğrenme (Action Learning)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değerin sınıf dışındaki gerçek yaşam ve toplumsal sorumluluk projelerinde yaşanması"
+                }
+              ],
+              "text": "Değerin sınıf dışındaki gerçek yaşam ve toplumsal sorumluluk projelerinde yaşanması"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çevre temizliği, yaşlı ziyareti, geri dönüşüm veya akran destek projesi"
+                }
+              ],
+              "text": "Çevre temizliği, yaşlı ziyareti, geri dönüşüm veya akran destek projesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Planlama, güvenlik ve okul–veli iş birliği gerektirir"
+                }
+              ],
+              "text": "Planlama, güvenlik ve okul–veli iş birliği gerektirir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Karakter Eğitimi"
+                }
+              ],
+              "text": "Karakter Eğitimi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilişsel bilme, duyuşsal önemseme ve davranışsal alışkanlığın birlikte geliştirilmesi"
+                }
+              ],
+              "text": "Bilişsel bilme, duyuşsal önemseme ve davranışsal alışkanlığın birlikte geliştirilmesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Okul kültürü, örnek rol modeller, sürekli uygulama ve yansıtma"
+                }
+              ],
+              "text": "Okul kültürü, örnek rol modeller, sürekli uygulama ve yansıtma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tüm okul ikliminin tutarlılığını gerektirir"
+                }
+              ],
+              "text": "Tüm okul ikliminin tutarlılığını gerektirir"
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 4
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM'nin “eylemden değere, değerden erdeme” anlayışı; tek başına telkine dayanmaktan çok "
+          },
+          {
+            "type": "text",
+            "text": "karakter eğitimi, değer analizi, ahlaki muhakeme ve eylem öğrenmeyi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " okul kültürü içinde birleştirerek kullanmayı gerektirir."
+          }
+        ],
+        "text": "TYMM'nin “eylemden değere, değerden erdeme” anlayışı; tek başına telkine dayanmaktan çok karakter eğitimi, değer analizi, ahlaki muhakeme ve eylem öğrenmeyi okul kültürü içinde birleştirerek kullanmayı gerektirir."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Derslere Göre Destekleme ve Zenginleştirme Örnekleri"
+          }
+        ],
+        "text": "Derslere Göre Destekleme ve Zenginleştirme Örnekleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Farklılaştırma uygulamalarının soyut kalmaması için aynı öğrenme çıktısı üzerinde dört temel dersten "
+          },
+          {
+            "type": "text",
+            "text": "destekleme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "zenginleştirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " örnekleri aşağıda karşılaştırılmıştır:"
+          }
+        ],
+        "text": "Farklılaştırma uygulamalarının soyut kalmaması için aynı öğrenme çıktısı üzerinde dört temel dersten destekleme ve zenginleştirme örnekleri aşağıda karşılaştırılmıştır:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ders / Konu"
+              }
+            ],
+            "text": "Ders / Konu"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Destekleme (Zorlanan Öğrenci)"
+              }
+            ],
+            "text": "Destekleme (Zorlanan Öğrenci)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Zenginleştirme (Erken Kavrayan Öğrenci)"
+              }
+            ],
+            "text": "Zenginleştirme (Erken Kavrayan Öğrenci)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Türkçe (Ana Fikir)"
+                }
+              ],
+              "text": "Türkçe (Ana Fikir)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Metni kısa paragraflara bölme, renkli anahtar kelime kartları ve örnek cümle şablonu"
+                }
+              ],
+              "text": "Metni kısa paragraflara bölme, renkli anahtar kelime kartları ve örnek cümle şablonu"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İki farklı gazete metninin ana fikir ve bakış açısını karşılaştırıp eleştirel yazı yazma"
+                }
+              ],
+              "text": "İki farklı gazete metninin ana fikir ve bakış açısını karşılaştırıp eleştirel yazı yazma"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Matematik (Kesirler / Oran)"
+                }
+              ],
+              "text": "Matematik (Kesirler / Oran)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Somut kesir şeritleri, görsel modeller ve adım adım çözümlü örnek eşliğinde pratik"
+                }
+              ],
+              "text": "Somut kesir şeritleri, görsel modeller ve adım adım çözümlü örnek eşliğinde pratik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerçek market verisiyle birim fiyat ve indirim optimizasyonu problemi tasarlama"
+                }
+              ],
+              "text": "Gerçek market verisiyle birim fiyat ve indirim optimizasyonu problemi tasarlama"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Fen Bilimleri (Dolaşım)"
+                }
+              ],
+              "text": "Fen Bilimleri (Dolaşım)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel organ kartları, etiketli sade şema ve sesli/görsel eşleştirme alıştırması"
+                }
+              ],
+              "text": "Temel organ kartları, etiketli sade şema ve sesli/görsel eşleştirme alıştırması"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Egzersiz sırasındaki nabız verilerini toplayıp grafikleştirme ve hipotez test etme"
+                }
+              ],
+              "text": "Egzersiz sırasındaki nabız verilerini toplayıp grafikleştirme ve hipotez test etme"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sosyal Bilgiler (Göç)"
+                }
+              ],
+              "text": "Sosyal Bilgiler (Göç)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zaman çizelgesi şablonu, temel neden–sonuç ok şeması ve rehberli metin okuma"
+                }
+              ],
+              "text": "Zaman çizelgesi şablonu, temel neden–sonuç ok şeması ve rehberli metin okuma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yerel göç istatistiklerini inceleyip uyum politikasına yönelik çözüm önerisi geliştirme"
+                }
+              ],
+              "text": "Yerel göç istatistiklerini inceleyip uyum politikasına yönelik çözüm önerisi geliştirme"
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme Kanıtları: Değerlendirme Araçları Seçim Matrisi"
+          }
+        ],
+        "text": "Öğrenme Kanıtları: Değerlendirme Araçları Seçim Matrisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM’de tek bir test türü her öğrenme çıktısını kanıtlamaya yetmez; becerinin ve değerin niteliğine göre çoklu araç kombinasyonu seçilir:"
+          }
+        ],
+        "text": "TYMM’de tek bir test türü her öğrenme çıktısını kanıtlamaya yetmez; becerinin ve değerin niteliğine göre çoklu araç kombinasyonu seçilir:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değerlendirilen Boyut"
+              }
+            ],
+            "text": "Değerlendirilen Boyut"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uygun Öğrenme Kanıtı Aracı"
+              }
+            ],
+            "text": "Uygun Öğrenme Kanıtı Aracı"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Neden Tercih Edilir?"
+              }
+            ],
+            "text": "Neden Tercih Edilir?"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilgi ve Kavrama (Temel)"
+                }
+              ],
+              "text": "Bilgi ve Kavrama (Temel)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kısa cevaplı soru, yapılandırılmış grid, kavram haritası"
+                }
+              ],
+              "text": "Kısa cevaplı soru, yapılandırılmış grid, kavram haritası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kavram yanılgılarını ve ön bilgi boşluklarını hızlı yakalar"
+                }
+              ],
+              "text": "Kavram yanılgılarını ve ön bilgi boşluklarını hızlı yakalar"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "KB2/KB3 Bütünleşik & Üst Düzey"
+                }
+              ],
+              "text": "KB2/KB3 Bütünleşik & Üst Düzey"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Performans görevi, proje, analitik rubrik, vaka analizi"
+                }
+              ],
+              "text": "Performans görevi, proje, analitik rubrik, vaka analizi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerekçelendirme, kanıt kullanımı ve karar verme sürecini ölçer"
+                }
+              ],
+              "text": "Gerekçelendirme, kanıt kullanımı ve karar verme sürecini ölçer"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "SDÖB ve Öz Yansıtma"
+                }
+              ],
+              "text": "SDÖB ve Öz Yansıtma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öz değerlendirme formu, yansıtma günlüğü, akran dönütü"
+                }
+              ],
+              "text": "Öz değerlendirme formu, yansıtma günlüğü, akran dönütü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kendi sürecini izleme ve empatik geri bildirim becerisini görünür kılar"
+                }
+              ],
+              "text": "Kendi sürecini izleme ve empatik geri bildirim becerisini görünür kılar"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değer ve Eylem"
+                }
+              ],
+              "text": "Değer ve Eylem"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gözlem formu, kontrol listesi, sosyal sorumluluk ürünü"
+                }
+              ],
+              "text": "Gözlem formu, kontrol listesi, sosyal sorumluluk ürünü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sözel bilgiden çok gözlenebilir tutum ve davranışı belgeler"
+                }
+              ],
+              "text": "Sözel bilgiden çok gözlenebilir tutum ve davranışı belgeler"
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğretmen Yansıtması ve Değer Öğretimi Uygulama İlkeleri"
+          }
+        ],
+        "text": "Öğretmen Yansıtması ve Değer Öğretimi Uygulama İlkeleri"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uygulama Sonrası 4 Yansıtma Sorusu: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "(1) Hangi süreç bileşeninde öğrenciler en çok zorlandı? (2) Ön değerlendirme ve köprü kurma yeterli merak uyandırdı mı? (3) Destekleme ve zenginleştirme araçları gerçekten hedefe hizmet etti mi? (4) Bir sonraki temada zaman ve yöntem dağılımını nasıl güncellemeliyim?"
+              }
+            ],
+            "text": "Uygulama Sonrası 4 Yansıtma Sorusu: (1) Hangi süreç bileşeninde öğrenciler en çok zorlandı? (2) Ön değerlendirme ve köprü kurma yeterli merak uyandırdı mı? (3) Destekleme ve zenginleştirme araçları gerçekten hedefe hizmet etti mi? (4) Bir sonraki temada zaman ve yöntem dağılımını nasıl güncellemeliyim?",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değer Öğretiminde Bütünleştirme Kuralı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Küçük yaşlarda somut model olma ve değer telkini açıklayıcı temel oluştururken; ortaokul ve lisede değer analizi, ahlaki muhakeme ikilemleri ve eylem öğrenme projeleri kalıcı içselleştirmeyi sağlar."
+              }
+            ],
+            "text": "Değer Öğretiminde Bütünleştirme Kuralı: Küçük yaşlarda somut model olma ve değer telkini açıklayıcı temel oluştururken; ortaokul ve lisede değer analizi, ahlaki muhakeme ikilemleri ve eylem öğrenme projeleri kalıcı içselleştirmeyi sağlar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Okul Temelli Planlamada Sınır: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Bu esnek zaman keyfi ders boşluğu değil; zümre kurulunca program çıktılarıyla uyumlu biçimde belgelenen yerel proje, gezi, araştırma ve okul dışı öğrenme süresidir."
+              }
+            ],
+            "text": "Okul Temelli Planlamada Sınır: Bu esnek zaman keyfi ders boşluğu değil; zümre kurulunca program çıktılarıyla uyumlu biçimde belgelenen yerel proje, gezi, araştırma ve okul dışı öğrenme süresidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Geri Bildirimin Niteliği: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "“Aferin” veya “eksik olmuş” gibi genel ifadeler yerine ölçüt temelli, gelişim yönü gösteren ve bir sonraki somut adımı belirten dönüt verilir."
+              }
+            ],
+            "text": "Geri Bildirimin Niteliği: “Aferin” veya “eksik olmuş” gibi genel ifadeler yerine ölçüt temelli, gelişim yönü gösteren ve bir sonraki somut adımı belirten dönüt verilir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir Derslik TYMM Uygulama Planı İskeleti"
+          }
+        ],
+        "text": "Bir Derslik TYMM Uygulama Planı İskeleti"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenme kanıtları, öğrenme-öğretme yaşantıları ve farklılaştırmanın tek bir ders saatinde nasıl bütünleştiğini görmek için somut bir iskelet aşağıda verilmiştir:"
+          }
+        ],
+        "text": "Öğrenme kanıtları, öğrenme-öğretme yaşantıları ve farklılaştırmanın tek bir ders saatinde nasıl bütünleştiğini görmek için somut bir iskelet aşağıda verilmiştir:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ders Aşaması"
+              }
+            ],
+            "text": "Ders Aşaması"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Süre (40 dk)"
+              }
+            ],
+            "text": "Süre (40 dk)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğretmen ve Öğrenci Eylemi"
+              }
+            ],
+            "text": "Öğretmen ve Öğrenci Eylemi"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İlgili TYMM Bileşeni"
+              }
+            ],
+            "text": "İlgili TYMM Bileşeni"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1. Giriş ve Yoklama"
+                }
+              ],
+              "text": "1. Giriş ve Yoklama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5 dk"
+                }
+              ],
+              "text": "5 dk"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ön bilgiyi notsuz yoklayan 2 kısa soru veya kavram kartı"
+                }
+              ],
+              "text": "Ön bilgiyi notsuz yoklayan 2 kısa soru veya kavram kartı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel Kabuller & Ön Değerlendirme"
+                }
+              ],
+              "text": "Temel Kabuller & Ön Değerlendirme"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2. Yaşamla Bağ"
+                }
+              ],
+              "text": "2. Yaşamla Bağ"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5 dk"
+                }
+              ],
+              "text": "5 dk"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerçek yaşamdan merak uyandıran bir problem/görsel paylaşımı"
+                }
+              ],
+              "text": "Gerçek yaşamdan merak uyandıran bir problem/görsel paylaşımı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Köprü Kurma & Eğilim (Merak)"
+                }
+              ],
+              "text": "Köprü Kurma & Eğilim (Merak)"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "3. Aktif Uygulama"
+                }
+              ],
+              "text": "3. Aktif Uygulama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "18 dk"
+                }
+              ],
+              "text": "18 dk"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Grup veri incelemesi, gerekçeli tartışma ve küçük ürün taslağı"
+                }
+              ],
+              "text": "Grup veri incelemesi, gerekçeli tartışma ve küçük ürün taslağı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Süreç Bileşenleri (KB2/KB3) & SDB2"
+                }
+              ],
+              "text": "Süreç Bileşenleri (KB2/KB3) & SDB2"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4. Farklılaştırma"
+                }
+              ],
+              "text": "4. Farklılaştırma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "7 dk"
+                }
+              ],
+              "text": "7 dk"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zorlanana şablon/ipucu kartı; erken bitirene açık uçlu uzantı görevi"
+                }
+              ],
+              "text": "Zorlanana şablon/ipucu kartı; erken bitirene açık uçlu uzantı görevi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Destekleme & Zenginleştirme"
+                }
+              ],
+              "text": "Destekleme & Zenginleştirme"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5. Kapanış ve Kanıt"
+                }
+              ],
+              "text": "5. Kapanış ve Kanıt"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5 dk"
+                }
+              ],
+              "text": "5 dk"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çıkış kartı / öz değerlendirme sorusu + kısa öğretmen notu"
+                }
+              ],
+              "text": "Çıkış kartı / öz değerlendirme sorusu + kısa öğretmen notu"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenme Kanıtları & Yansıtma"
+                }
+              ],
+              "text": "Öğrenme Kanıtları & Yansıtma"
+            }
+          ]
+        ],
+        "rowCount": 5,
+        "colCount": 4
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Analitik ve Bütüncül Rubrik Karşılaştırması"
+          }
+        ],
+        "text": "Analitik ve Bütüncül Rubrik Karşılaştırması"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "TYMM’de performans görevlerini nesnel değerlendirmek için iki temel dereceli puanlama anahtarı kullanılır. Seçim, geri bildirim ihtiyacına ve zaman kısıtına göre yapılır:"
+          }
+        ],
+        "text": "TYMM’de performans görevlerini nesnel değerlendirmek için iki temel dereceli puanlama anahtarı kullanılır. Seçim, geri bildirim ihtiyacına ve zaman kısıtına göre yapılır:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Karşılaştırma Ölçütü"
+              }
+            ],
+            "text": "Karşılaştırma Ölçütü"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Analitik Rubrik"
+              }
+            ],
+            "text": "Analitik Rubrik"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bütüncül (Holistik) Rubrik"
+              }
+            ],
+            "text": "Bütüncül (Holistik) Rubrik"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Puanlama Mantığı"
+                }
+              ],
+              "text": "Puanlama Mantığı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Her ölçüt (kanıt, düzen, dil vb.) ayrı ayrı puanlanır"
+                }
+              ],
+              "text": "Her ölçüt (kanıt, düzen, dil vb.) ayrı ayrı puanlanır"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tüm performans tek genel düzey puanıyla değerlendirilir"
+                }
+              ],
+              "text": "Tüm performans tek genel düzey puanıyla değerlendirilir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Geri Bildirim Derinliği"
+                }
+              ],
+              "text": "Geri Bildirim Derinliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çok yüksektir; öğrencinin tam olarak nerede eksik kaldığını gösterir"
+                }
+              ],
+              "text": "Çok yüksektir; öğrencinin tam olarak nerede eksik kaldığını gösterir"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Geneldir; güçlü/zayıf alt boyutları ayrıştırmaz"
+                }
+              ],
+              "text": "Geneldir; güçlü/zayıf alt boyutları ayrıştırmaz"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kullanım Amacı"
+                }
+              ],
+              "text": "Kullanım Amacı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Biçimlendirici öğretim ve süreç geliştirme"
+                }
+              ],
+              "text": "Biçimlendirici öğretim ve süreç geliştirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hızlı genel düzey belirleme ve geniş gruplarda sıralama"
+                }
+              ],
+              "text": "Hızlı genel düzey belirleme ve geniş gruplarda sıralama"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hazırlama / Puanlama Süresi"
+                }
+              ],
+              "text": "Hazırlama / Puanlama Süresi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hazırlaması ve uygulaması daha fazla zaman alır"
+                }
+              ],
+              "text": "Hazırlaması ve uygulaması daha fazla zaman alır"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hazırlaması ve uygulaması daha hızlıdır"
+                }
+              ],
+              "text": "Hazırlaması ve uygulaması daha hızlıdır"
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Değer Öğretimi Yaklaşımlarına Göre Kısa Örnek İfadeler"
+          }
+        ],
+        "text": "Değer Öğretimi Yaklaşımlarına Göre Kısa Örnek İfadeler"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sınav sorularında hangi öğretmen etkinliğinin hangi değer öğretimi yaklaşımına ait olduğu şu tipik ipuçlarıyla net biçimde ayrılır:"
+          }
+        ],
+        "text": "Sınav sorularında hangi öğretmen etkinliğinin hangi değer öğretimi yaklaşımına ait olduğu şu tipik ipuçlarıyla net biçimde ayrılır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değer Telkini: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "“Sıramızı temiz tutmak ve dürüst olmak herkesin uyması gereken temel kuraldır” diyerek doğrudan aktarım ve olumlu pekiştirme yapmak."
+              }
+            ],
+            "text": "Değer Telkini: “Sıramızı temiz tutmak ve dürüst olmak herkesin uyması gereken temel kuraldır” diyerek doğrudan aktarım ve olumlu pekiştirme yapmak.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değer Açıklama: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "“Dürüstlük, başarı ve popülerlik arasından senin için en önemli olanı seç ve neden seçtiğini açıkla” etkinliği."
+              }
+            ],
+            "text": "Değer Açıklama: “Dürüstlük, başarı ve popülerlik arasından senin için en önemli olanı seç ve neden seçtiğini açıkla” etkinliği.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değer Analizi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "“Plastik poşet yasağının ekonomik ve çevresel artı-eksilerini veri toplayıp kanıt tablosuyla karşılaştıralım” görevi."
+              }
+            ],
+            "text": "Değer Analizi: “Plastik poşet yasağının ekonomik ve çevresel artı-eksilerini veri toplayıp kanıt tablosuyla karşılaştıralım” görevi.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ahlaki Muhakeme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "“Kopya çeken yakın arkadaşını bildirmek mi, sessiz kalmak mı daha doğru?” ikilemini gerekçelerle tartıştırmak."
+              }
+            ],
+            "text": "Ahlaki Muhakeme: “Kopya çeken yakın arkadaşını bildirmek mi, sessiz kalmak mı daha doğru?” ikilemini gerekçelerle tartıştırmak.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eylem Öğrenme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "“Mahalledeki yaşlılara haftalık okuma ve dijital destek ziyareti projesi” planlayıp uygulamak."
+              }
+            ],
+            "text": "Eylem Öğrenme: “Mahalledeki yaşlılara haftalık okuma ve dijital destek ziyareti projesi” planlayıp uygulamak.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Karakter Eğitimi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Okul genelinde tüm derslerin, öğretmen tutumlarının ve okul törenlerinin tutarlı biçimde saygı ve adalet kültürünü yaşatması."
+              }
+            ],
+            "text": "Karakter Eğitimi: Okul genelinde tüm derslerin, öğretmen tutumlarının ve okul törenlerinin tutarlı biçimde saygı ve adalet kültürünü yaşatması.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-13",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Farklılaştırmada Dört Esneme Alanı (İçerik · Süreç · Ürün · Ortam)"
+          }
+        ],
+        "text": "Farklılaştırmada Dört Esneme Alanı (İçerik · Süreç · Ürün · Ortam)"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İçerik Esnemesi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Temel öğrenme çıktısı korunurken okuma düzeyleri, görsel kaynaklar, ek veri setleri ve soyutlama derecesi öğrencinin hazırbulunuşluğuna göre çeşitlendirilir."
+              }
+            ],
+            "text": "İçerik Esnemesi: Temel öğrenme çıktısı korunurken okuma düzeyleri, görsel kaynaklar, ek veri setleri ve soyutlama derecesi öğrencinin hazırbulunuşluğuna göre çeşitlendirilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Süreç Esnemesi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Öğrencilerin bilgiyi işleme hızına ve tercihine göre istasyon çalışması, eşli okuma, rehberli şablon, düşün–eşleş–paylaş veya bağımsız araştırma yolları sunulur."
+              }
+            ],
+            "text": "Süreç Esnemesi: Öğrencilerin bilgiyi işleme hızına ve tercihine göre istasyon çalışması, eşli okuma, rehberli şablon, düşün–eşleş–paylaş veya bağımsız araştırma yolları sunulur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ürün Esnemesi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Aynı ölçütleri karşılamak kaydıyla öğrencinin çıktıyı rapor, infografik, kısa ses kaydı, model veya sunum olarak göstermesine olanak tanınır."
+              }
+            ],
+            "text": "Ürün Esnemesi: Aynı ölçütleri karşılamak kaydıyla öğrencinin çıktıyı rapor, infografik, kısa ses kaydı, model veya sunum olarak göstermesine olanak tanınır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ortam Esnemesi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sessiz bireysel köşeler, işbirlikli küçük grup masaları, okul bahçesi veya dijital öğrenme alanları görev türüne göre düzenlenir."
+              }
+            ],
+            "text": "Ortam Esnemesi: Sessiz bireysel köşeler, işbirlikli küçük grup masaları, okul bahçesi veya dijital öğrenme alanları görev türüne göre düzenlenir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-3-3-h-14",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öz–Akran Değerlendirme ve Kademelere Göre Değer Öğretimi"
+          }
+        ],
+        "text": "Öz–Akran Değerlendirme ve Kademelere Göre Değer Öğretimi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öz ve akran değerlendirmenin kişisel sempatiye dönüşmesini önlemek için öğretmen önceden açık ölçütler (kontrol listesi veya analitik rubrik) verir, örnek bir ürün üzerinde birlikte puanlama alıştırması yaptırır ve puandan çok gerekçeli geliştirme önerisi ister. Bu süreç TYMM’nin öz yansıtma (SDB1.3) ve iletişim (SDB2.1) hedeflerini doğrudan güçlendirir."
+          }
+        ],
+        "text": "Öz ve akran değerlendirmenin kişisel sempatiye dönüşmesini önlemek için öğretmen önceden açık ölçütler (kontrol listesi veya analitik rubrik) verir, örnek bir ürün üzerinde birlikte puanlama alıştırması yaptırır ve puandan çok gerekçeli geliştirme önerisi ister. Bu süreç TYMM’nin öz yansıtma (SDB1.3) ve iletişim (SDB2.1) hedeflerini doğrudan güçlendirir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Değer öğretimi yaklaşımları gelişim dönemine göre dengelenmelidir: okul öncesi ve ilkokulda somut model olma, öykü ve temel kuralları açıklama öne çıkarken; ortaokul ve lisede soyut muhakeme arttıkça değer analizi, ahlaki ikilem tartışmaları ve gerçek yaşam sosyal sorumluluk (eylem öğrenme) projeleri belirleyici hâle gelir."
+          }
+        ],
+        "text": "Değer öğretimi yaklaşımları gelişim dönemine göre dengelenmelidir: okul öncesi ve ilkokulda somut model olma, öykü ve temel kuralları açıklama öne çıkarken; ortaokul ve lisede soyut muhakeme arttıkça değer analizi, ahlaki ikilem tartışmaları ve gerçek yaşam sosyal sorumluluk (eylem öğrenme) projeleri belirleyici hâle gelir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-3-3-h-15",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Kabul vs. Ön Değerlendirme vs. Köprü Kurma: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Temel kabul = gereken ön bilgi; Ön değerlendirme = bunun varlığını yoklama; Köprü kurma = eski bilgiyi yeni konu ve yaşamla bağlama."
+              }
+            ],
+            "text": "Temel Kabul vs. Ön Değerlendirme vs. Köprü Kurma: Temel kabul = gereken ön bilgi; Ön değerlendirme = bunun varlığını yoklama; Köprü kurma = eski bilgiyi yeni konu ve yaşamla bağlama.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Destekleme vs. Zenginleştirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Zorlanana ek iskele ve basitleştirme = Destekleme; erken kavrayana daha fazla aynı soru değil derinleştirici/açık uçlu görev = Zenginleştirme."
+              }
+            ],
+            "text": "Destekleme vs. Zenginleştirme: Zorlanana ek iskele ve basitleştirme = Destekleme; erken kavrayana daha fazla aynı soru değil derinleştirici/açık uçlu görev = Zenginleştirme.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Analitik vs. Bütüncül Rubrik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ölçüt ölçüt ayrıntılı dönüt = Analitik; tüm performansa tek genel puan = Bütüncül."
+              }
+            ],
+            "text": "Analitik vs. Bütüncül Rubrik: Ölçüt ölçüt ayrıntılı dönüt = Analitik; tüm performansa tek genel puan = Bütüncül.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Okul Temelli Planlama: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Zümre öğretmenler kurulunca yerel koşul ve öğrenci ihtiyacına göre ayrılan esnek etkinlik/proje zamanıdır."
+              }
+            ],
+            "text": "Okul Temelli Planlama: Zümre öğretmenler kurulunca yerel koşul ve öğrenci ihtiyacına göre ayrılan esnek etkinlik/proje zamanıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değer Açıklama vs. Değer Analizi: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kendi önceliğini keşfetme/seçme = Değer açıklama; kanıt ve sonuçlarla mantıksal irdeleme = Değer analizi."
+              }
+            ],
+            "text": "Değer Açıklama vs. Değer Analizi: Kendi önceliğini keşfetme/seçme = Değer açıklama; kanıt ve sonuçlarla mantıksal irdeleme = Değer analizi.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ahlaki Muhakeme vs. Eylem Öğrenme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İkilem tartışarak gerekçe geliştirme = Ahlaki muhakeme; toplumsal projede doğrudan uygulayarak yaşama = Eylem öğrenme."
+              }
+            ],
+            "text": "Ahlaki Muhakeme vs. Eylem Öğrenme: İkilem tartışarak gerekçe geliştirme = Ahlaki muhakeme; toplumsal projede doğrudan uygulayarak yaşama = Eylem öğrenme.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

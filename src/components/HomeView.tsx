@@ -101,7 +101,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               className="mt-5 max-w-2xl mx-auto text-[15.5px] sm:text-[16.5px] leading-relaxed"
               style={{ color: 'var(--muted)' }}
             >
-              Eğitim bilimlerinin 8 ana alanı ve 22 ünitesi tek bir yerde — bir son durak değil, bir başlangıç noktası olarak.
+              Eğitim bilimlerinin {manifest.totals.domains} ana alanı ve {manifest.totals.units} ünitesi tek bir yerde — bir son durak değil, bir başlangıç noktası olarak.
             </p>
 
             {/* Primary CTAs */}
@@ -132,7 +132,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 }}
               >
                 <LayoutGrid className="w-4 h-4" style={{ color: 'var(--gold)' }} />
-                <span>Ana Matris & 5 Köprü</span>
+                <span>Ana Matris & {manifest.totals.bridges} Köprü</span>
               </button>
 
               <button
@@ -271,7 +271,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 </p>
 
                 <p>
-                  Eğitim bilimlerinin sekiz ana alanını ve yirmi iki ünitesini bir araya getiren bu
+                  Eğitim bilimlerinin on bir ana alanını ve yirmi dört ünitesini bir araya getiren bu
                   sitenin adı da o kaideden geliyor:{' '}
                   <strong style={{ color: 'var(--ink)' }}>Unius Libri</strong>. İlk anlamıyla, bir
                   disiplini yüzeysel geçmeden bütünlüğüyle kavrayacak kadar derinleşmek; ikinci
@@ -345,7 +345,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </section>
 
-      {/* ========== CONTINUE + ATLAS (8 DOMAINS / 22 UNITS) ========== */}
+      {/* ========== CONTINUE + ATLAS (DOMAINS / UNITS) ========== */}
       <section className="max-w-[1260px] mx-auto px-4 sm:px-6 py-16 sm:py-20">
         {/* Progress / Continue card */}
         <div
@@ -401,7 +401,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Eğitim Bilimleri Atlası
             </p>
             <h2 className="font-editorial text-3xl sm:text-4xl font-semibold" style={{ color: 'var(--ink)' }}>
-              8 Ana Alan · 22 Ünite
+              {manifest.totals.domains} Ana Alan · {manifest.totals.units} Ünite
             </h2>
           </div>
 
@@ -442,7 +442,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               color: selectedDomain === 'all' ? 'var(--bg)' : 'var(--ink-secondary)',
             }}
           >
-            Tüm Alanlar (22)
+            Tüm Alanlar ({manifest.totals.units})
           </button>
           {manifest.domains.map((d) => {
             const active = selectedDomain === d.id;

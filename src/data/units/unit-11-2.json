@@ -1,0 +1,4681 @@
+{
+  "id": "11.2",
+  "slug": "11-2",
+  "domainId": "11",
+  "sourceFile": "Unius Libri v2.0",
+  "fullTitle": "Ünite 11.2: İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 11.2: İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları"
+    }
+  ],
+  "title": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+  "shortTitle": "İçerik, Tasarım ve Değerlendirme Modelleri",
+  "coreQuestion": "“İçerik nasıl seçilip örgütlenir, program nasıl tasarlanır ve değerlendirilir?”",
+  "matrixTheorists": "Ralph W. Tyler; Hilda Taba; Özcan Demirel; Peter F. Oliva; D. K. Wheeler; Francis Hunkins; Daniel Stufflebeam; Robert E. Stake; Metfessel & Michael; Malcolm Provus; Elliot Eisner; CIPP",
+  "matrixCriticalConcepts": "12 içerik özelliği; 9 içerik düzenleme yaklaşımı (Tarihsel sıra dahil); eğitim durumları değişkenleri (giriş davr., PİDE), yıllık/günlük plan bölümleri; 6 program değerlendirme modeli; 5 tasarım boyutu; 3 tasarım ailesinin tüm alt türleri (Konu: 5, Öğrenen: 4, Sorun: 3).",
+  "summaryExcerpt": "Bu ünite, programın içerik ve eğitim durumları öğelerini, içerik seçme ölçütlerini, 9 içerik düzenleme yaklaşımını, ünitelendirilmiş yıllık ve günlük ders planı bölümlerini, 6 program değerlendirme modelini, 5 tasarım boyutunu ve üç ana program…",
+  "wordCount": 731,
+  "readingMinutes": 4,
+  "tableCount": 1,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 6,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "1.2",
+    "11.1",
+    "5.1",
+    "5.2",
+    "10.1"
+  ],
+  "sections": [
+    {
+      "id": "11-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, programın içerik ve eğitim durumları öğelerini, içerik seçme ölçütlerini, 9 içerik düzenleme yaklaşımını, ünitelendirilmiş yıllık ve günlük ders planı bölümlerini, 6 program değerlendirme modelini, 5 tasarım boyutunu ve üç ana program tasarım ailesinin (Konu, Öğrenen, Sorun merkezli) tüm alt modellerini bütünleşik biçimde kapsar."
+            }
+          ],
+          "text": "Bu ünite, programın içerik ve eğitim durumları öğelerini, içerik seçme ölçütlerini, 9 içerik düzenleme yaklaşımını, ünitelendirilmiş yıllık ve günlük ders planı bölümlerini, 6 program değerlendirme modelini, 5 tasarım boyutunu ve üç ana program tasarım ailesinin (Konu, Öğrenen, Sorun merkezli) tüm alt modellerini bütünleşik biçimde kapsar."
+        }
+      ]
+    },
+    {
+      "id": "11-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kendi Kendine Yeterlilik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Self-Sufficiency",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): İçeriğin öğrencinin bağımsız biçimde öğrenmeyi sürdürebilmesini destekleyecek ölçüde dengeli ve ekonomik seçilmesidir."
+            }
+          ],
+          "text": "Kendi Kendine Yeterlilik (Self-Sufficiency): İçeriğin öğrencinin bağımsız biçimde öğrenmeyi sürdürebilmesini destekleyecek ölçüde dengeli ve ekonomik seçilmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dayanıklılık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Durability",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Seçilen içeriğin hızlı değişen koşullar karşısında bilimsel geçerliğini uzun süre koruyabilme niteliğidir."
+            }
+          ],
+          "text": "Dayanıklılık (Durability): Seçilen içeriğin hızlı değişen koşullar karşısında bilimsel geçerliğini uzun süre koruyabilme niteliğidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tarihsel Sıra Yaklaşımı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Chronological Sequencing",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): İçeriğin olayların ve fikirlerin oluş sırasına göre geçmişten günümüze (veya güncelden geçmişe) düzenlenmesidir."
+            }
+          ],
+          "text": "Tarihsel Sıra Yaklaşımı (Chronological Sequencing): İçeriğin olayların ve fikirlerin oluş sırasına göre geçmişten günümüze (veya güncelden geçmişe) düzenlenmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "PİDE Değişkenleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Instructional Service Quality",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Eğitim durumlarının niteliğini belirleyen dört temel öğedir: Pekiştireç, İpucu, Dönüt-düzeltme ve Etkin katılım."
+            }
+          ],
+          "text": "PİDE Değişkenleri (Instructional Service Quality): Eğitim durumlarının niteliğini belirleyen dört temel öğedir: Pekiştireç, İpucu, Dönüt-düzeltme ve Etkin katılım."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ünitelendirilmiş Yıllık Plan",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Annual Unit Plan",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Bir öğretim yılı boyunca işlenecek ünitelerin ay, hafta, saat, kazanım, yöntem, araç ve değerlendirmesini gösteren rehber plandır."
+            }
+          ],
+          "text": "Ünitelendirilmiş Yıllık Plan (Annual Unit Plan): Bir öğretim yılı boyunca işlenecek ünitelerin ay, hafta, saat, kazanım, yöntem, araç ve değerlendirmesini gösteren rehber plandır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "CIPP Modeli (Stufflebeam)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "CIPP Evaluation Model",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Yöneticilerin kararlarını beslemek için Bağlam (Context), Girdi (Input), Süreç (Process) ve Ürün (Product) boyutlarını değerlendiren modeldir."
+            }
+          ],
+          "text": "CIPP Modeli (Stufflebeam) (CIPP Evaluation Model): Yöneticilerin kararlarını beslemek için Bağlam (Context), Girdi (Input), Süreç (Process) ve Ürün (Product) boyutlarını değerlendiren modeldir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Farklar Yaklaşımı (Provus)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Discrepancy Model",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Belirlenen program standartları ile gerçekleşen performans arasındaki farkı saptayıp sürdürme/düzeltme/sonlandırma kararı üreten modeldir."
+            }
+          ],
+          "text": "Farklar Yaklaşımı (Provus) (Discrepancy Model): Belirlenen program standartları ile gerçekleşen performans arasındaki farkı saptayıp sürdürme/düzeltme/sonlandırma kararı üreten modeldir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eğitsel Uzmanlık ve Eleştiri (Eisner)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Connoisseurship & Criticism",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Sanat eleştirisi mantığıyla nitel gözlem yapan; ince farkları algılama ("
+            },
+            {
+              "type": "text",
+              "text": "uzmanlık",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") ve bunları anlatma ("
+            },
+            {
+              "type": "text",
+              "text": "eleştiri",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": ") modeli."
+            }
+          ],
+          "text": "Eğitsel Uzmanlık ve Eleştiri (Eisner) (Connoisseurship & Criticism): Sanat eleştirisi mantığıyla nitel gözlem yapan; ince farkları algılama (uzmanlık) ve bunları anlatma (eleştiri) modeli."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kapsam (Scope)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Scope",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Programın hangi bilgi, beceri ve değerleri ne genişlikte ve derinlikte içereceğini belirleyen tasarım boyutudur."
+            }
+          ],
+          "text": "Kapsam (Scope) (Scope): Programın hangi bilgi, beceri ve değerleri ne genişlikte ve derinlikte içereceğini belirleyen tasarım boyutudur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Süreklilik (Continuity)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Continuity",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Kritik kavram ve becerilerin program boyunca düzenli aralıklarla tekrarlanarak dikey pekiştirilmesidir."
+            }
+          ],
+          "text": "Süreklilik (Continuity) (Continuity): Kritik kavram ve becerilerin program boyunca düzenli aralıklarla tekrarlanarak dikey pekiştirilmesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Geniş Alan Tasarımı",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Broad-Fields Design",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Ayrı derslerin yapay sınırlarını kaldırıp ilişkili disiplinleri tek başlıkta (örn. Fen Bilimleri, Sosyal Bilgiler) birleştiren konu merkezli tasarımdır."
+            }
+          ],
+          "text": "Geniş Alan Tasarımı (Broad-Fields Design): Ayrı derslerin yapay sınırlarını kaldırıp ilişkili disiplinleri tek başlıkta (örn. Fen Bilimleri, Sosyal Bilgiler) birleştiren konu merkezli tasarımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Korelasyon (İlişkili) Tasarım",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Correlation Design",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Derslerin bağımsızlığını koruyarak eşzamanlı konular arasında bilinçli yatay bağlantılar kuran konu merkezli tasarımdır."
+            }
+          ],
+          "text": "Korelasyon (İlişkili) Tasarım (Correlation Design): Derslerin bağımsızlığını koruyarak eşzamanlı konular arasında bilinçli yatay bağlantılar kuran konu merkezli tasarımdır."
+        }
+      ]
+    },
+    {
+      "id": "11-2-tables-3",
+      "kind": "tables",
+      "title": "3. Karşılaştırma Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Karşılaştırma Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tasarım Modellerinin Hızlı Karşılaştırması",
+              "bold": true
+            }
+          ],
+          "text": "Tasarım Modellerinin Hızlı Karşılaştırması"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Model",
+                  "bold": true
+                }
+              ],
+              "text": "Model"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ana Odak",
+                  "bold": true
+                }
+              ],
+              "text": "Ana Odak"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Örnek Kavram",
+                  "bold": true
+                }
+              ],
+              "text": "Örnek Kavram"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Konu Merkezli (5)"
+                  }
+                ],
+                "text": "Konu Merkezli (5)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bilgi ve disiplin"
+                  }
+                ],
+                "text": "Bilgi ve disiplin"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Geniş alan, korelasyon, süreç"
+                  }
+                ],
+                "text": "Geniş alan, korelasyon, süreç"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Öğrenen Merkezli (4)"
+                  }
+                ],
+                "text": "Öğrenen Merkezli (4)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Birey ve yaşantı"
+                  }
+                ],
+                "text": "Birey ve yaşantı"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çocuk, yaşantı, romantik, hümanistik"
+                  }
+                ],
+                "text": "Çocuk, yaşantı, romantik, hümanistik"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sorun Merkezli (3)"
+                  }
+                ],
+                "text": "Sorun Merkezli (3)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Toplum ve hayat"
+                  }
+                ],
+                "text": "Toplum ve hayat"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yaşam şartları, çekirdek, yeniden kurmacı"
+                  }
+                ],
+                "text": "Yaşam şartları, çekirdek, yeniden kurmacı"
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "11-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Piramitsel vs. Çekirdek İçerik:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Her ikisi de ilk yıl ortak tabanlı derslerle başlar; Piramitselde uzmanlık alanı baştan sabittir ve kapsam daralır; Çekirdekte ortak temel sonrası öğrenci kendi seçer (yandal/çift anadal)."
+            }
+          ],
+          "text": "Piramitsel vs. Çekirdek İçerik: Her ikisi de ilk yıl ortak tabanlı derslerle başlar; Piramitselde uzmanlık alanı baştan sabittir ve kapsam daralır; Çekirdekte ortak temel sonrası öğrenci kendi seçer (yandal/çift anadal)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Geniş Alan vs. Korelasyon (İlişkili) Tasarım:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Geniş alanda ayrı dersler eritilip tek ders olur (Tarih + Coğrafya → Sosyal Bilgiler); korelasyonda dersler ayrı kalır ancak benzer konular aynı haftada ilişkilendirilir."
+            }
+          ],
+          "text": "Geniş Alan vs. Korelasyon (İlişkili) Tasarım: Geniş alanda ayrı dersler eritilip tek ders olur (Tarih + Coğrafya → Sosyal Bilgiler); korelasyonda dersler ayrı kalır ancak benzer konular aynı haftada ilişkilendirilir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Konu Ağı–Proje vs. Sorgulama Merkezli:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Konu ağı–projede konu sırası ve takvim öğretmendedir, içeriği öğrenci hazırlar; sorgulama merkezli yaklaşımda içerik sınıfta öğrenciyle birlikte anlık oluşturulur."
+            }
+          ],
+          "text": "Konu Ağı–Proje vs. Sorgulama Merkezli: Konu ağı–projede konu sırası ve takvim öğretmendedir, içeriği öğrenci hazırlar; sorgulama merkezli yaklaşımda içerik sınıfta öğrenciyle birlikte anlık oluşturulur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Çocuk Merkezli vs. Yaşantı Merkezli:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Çocuk merkezli tasarımda planlama önceden öğrencinin genel ilgi ve gelişimine göre yapılır; yaşantı merkezli tasarımda içerik önceden sabitlenmez, anlık sınıf yaşantılarıyla şekillenir."
+            }
+          ],
+          "text": "Çocuk Merkezli vs. Yaşantı Merkezli: Çocuk merkezli tasarımda planlama önceden öğrencinin genel ilgi ve gelişimine göre yapılır; yaşantı merkezli tasarımda içerik önceden sabitlenmez, anlık sınıf yaşantılarıyla şekillenir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "CIPP vs. Provus vs. Stake vs. Eisner:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 4 boyutlu karar alma = CIPP; standart–performans farkı = Provus; betimleme–yargılama ve paydaş = Stake; nitel sanat eleştirisi = Eisner."
+            }
+          ],
+          "text": "CIPP vs. Provus vs. Stake vs. Eisner: 4 boyutlu karar alma = CIPP; standart–performans farkı = Provus; betimleme–yargılama ve paydaş = Stake; nitel sanat eleştirisi = Eisner."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Süreklilik vs. Sıralılık:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Süreklilik aynı ana kavramın tekrar ederek sürmesidir; sıralılık ise her tekrarda bilginin ön koşuldan karmaşığa derinleşerek ilerlemesidir."
+            }
+          ],
+          "text": "Süreklilik vs. Sıralılık: Süreklilik aynı ana kavramın tekrar ederek sürmesidir; sıralılık ise her tekrarda bilginin ön koşuldan karmaşığa derinleşerek ilerlemesidir."
+        }
+      ]
+    },
+    {
+      "id": "11-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Kısa Uygulama Örnekleri",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Kısa Uygulama Örnekleri"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örnek 1 (İçerik Düzenleme):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Açıköğretimde 8 bağımsız modülün istenen sırayla bitirilmesi Modüler; Fen ve Türkçenin “Su” temasında buluşması Tematik; 1789’dan günümüze olay akışı Tarihsel Sıra yaklaşımıdır."
+            }
+          ],
+          "text": "Örnek 1 (İçerik Düzenleme): Açıköğretimde 8 bağımsız modülün istenen sırayla bitirilmesi Modüler; Fen ve Türkçenin “Su” temasında buluşması Tematik; 1789’dan günümüze olay akışı Tarihsel Sıra yaklaşımıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örnek 2 (Program Değerlendirme):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir belediye, gençlik kursunda önce yerel ihtiyacı (Bağlam), sonra eğitmen ve bütçeyi (Girdi), devamında ders işleyişini (Süreç), en sonda mezun istihdamını (Ürün) inceliyorsa Stufflebeam’in CIPP modelini kullanmaktadır."
+            }
+          ],
+          "text": "Örnek 2 (Program Değerlendirme): Bir belediye, gençlik kursunda önce yerel ihtiyacı (Bağlam), sonra eğitmen ve bütçeyi (Girdi), devamında ders işleyişini (Süreç), en sonda mezun istihdamını (Ürün) inceliyorsa Stufflebeam’in CIPP modelini kullanmaktadır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örnek 3 (Tasarım Ailesi):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Bir lisenin “İklim Krizi”ni tüm yıl merkez alıp Fen, Ekonomi ve Hukuk bakışıyla gerçek toplum çözümüne yönelmesi Sorun Merkezli / Toplumsal Sorunlar tasarımıdır."
+            }
+          ],
+          "text": "Örnek 3 (Tasarım Ailesi): Bir lisenin “İklim Krizi”ni tüm yıl merkez alıp Fen, Ekonomi ve Hukuk bakışıyla gerçek toplum çözümüne yönelmesi Sorun Merkezli / Toplumsal Sorunlar tasarımıdır."
+        }
+      ]
+    },
+    {
+      "id": "11-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Posner ve Program Temelleri (1.2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ünite 1.2’deki beş kuramsal temel ve Posner’ın 5 programı, burada ele alınan tasarım boyutlarının ve modellerinin zeminini oluşturur."
+            }
+          ],
+          "text": "Posner ve Program Temelleri (1.2): Ünite 1.2’deki beş kuramsal temel ve Posner’ın 5 programı, burada ele alınan tasarım boyutlarının ve modellerinin zeminini oluşturur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Hedefler ve Taksonomiler (11.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " İçerik seçme ölçütleri ve belirtke tablosu doğrudan Ünite 11.1’de tanımlanan bilişsel/duyuşsal/psikomotor hedeflere hizmet eder."
+            }
+          ],
+          "text": "Hedefler ve Taksonomiler (11.1): İçerik seçme ölçütleri ve belirtke tablosu doğrudan Ünite 11.1’de tanımlanan bilişsel/duyuşsal/psikomotor hedeflere hizmet eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Stratejileri ve Tasarım (5.2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Eğitim durumları öğesi, Ünite 5.2’deki strateji, yöntem, teknik ve Gagné/ADDIE tasarım adımlarının program ölçeğindeki karşılığıdır."
+            }
+          ],
+          "text": "Öğretim Stratejileri ve Tasarım (5.2): Eğitim durumları öğesi, Ünite 5.2’deki strateji, yöntem, teknik ve Gagné/ADDIE tasarım adımlarının program ölçeğindeki karşılığıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (10.1):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Program değerlendirme modellerinin veri kalitesi Ünite 10.1’deki geçerlik, güvenirlik ve tanılayıcı/biçimlendirici/düzey belirleyici değerlendirmeye dayanır."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (10.1): Program değerlendirme modellerinin veri kalitesi Ünite 10.1’deki geçerlik, güvenirlik ve tanılayıcı/biçimlendirici/düzey belirleyici değerlendirmeye dayanır."
+        }
+      ]
+    },
+    {
+      "id": "11-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynakça",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynakça"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Eisner, E. W. (1979). The Educational Imagination: On the Design and Evaluation of School Programs. Macmillan."
+            }
+          ],
+          "text": "Eisner, E. W. (1979). The Educational Imagination: On the Design and Evaluation of School Programs. Macmillan."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ornstein, A. C., & Hunkins, F. P. (2018). Curriculum: Foundations, Principles, and Issues (7th ed.). Pearson."
+            }
+          ],
+          "text": "Ornstein, A. C., & Hunkins, F. P. (2018). Curriculum: Foundations, Principles, and Issues (7th ed.). Pearson."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Provus, M. (1971). Discrepancy Evaluation. McCutchan."
+            }
+          ],
+          "text": "Provus, M. (1971). Discrepancy Evaluation. McCutchan."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Stake, R. E. (1967). The countenance of educational evaluation. Teachers College Record, 68(7), 523–540."
+            }
+          ],
+          "text": "Stake, R. E. (1967). The countenance of educational evaluation. Teachers College Record, 68(7), 523–540."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Stufflebeam, D. L. (1971). The relevance of the CIPP evaluation model for educational accountability. Journal of Research and Development in Education, 5(1), 19–25."
+            }
+          ],
+          "text": "Stufflebeam, D. L. (1971). The relevance of the CIPP evaluation model for educational accountability. Journal of Research and Development in Education, 5(1), 19–25."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Taba, H. (1962). Curriculum Development: Theory and Practice. Harcourt, Brace & World."
+            }
+          ],
+          "text": "Taba, H. (1962). Curriculum Development: Theory and Practice. Harcourt, Brace & World."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Tyler, R. W. (1949). Basic Principles of Curriculum and Instruction. University of Chicago Press."
+            }
+          ],
+          "text": "Tyler, R. W. (1949). Basic Principles of Curriculum and Instruction. University of Chicago Press."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "term-11-2-1",
+      "tr": "Kendi Kendine Yeterlilik",
+      "en": "Self-Sufficiency",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İçeriğin öğrencinin bağımsız biçimde öğrenmeyi sürdürebilmesini destekleyecek ölçüde dengeli ve ekonomik seçilmesidir."
+        }
+      ],
+      "definitionText": "İçeriğin öğrencinin bağımsız biçimde öğrenmeyi sürdürebilmesini destekleyecek ölçüde dengeli ve ekonomik seçilmesidir.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "K"
+    },
+    {
+      "id": "term-11-2-2",
+      "tr": "Dayanıklılık",
+      "en": "Durability",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Seçilen içeriğin hızlı değişen koşullar karşısında bilimsel geçerliğini uzun süre koruyabilme niteliğidir."
+        }
+      ],
+      "definitionText": "Seçilen içeriğin hızlı değişen koşullar karşısında bilimsel geçerliğini uzun süre koruyabilme niteliğidir.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "D"
+    },
+    {
+      "id": "term-11-2-3",
+      "tr": "Tarihsel Sıra Yaklaşımı",
+      "en": "Chronological Sequencing",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İçeriğin olayların ve fikirlerin oluş sırasına göre geçmişten günümüze (veya güncelden geçmişe) düzenlenmesidir."
+        }
+      ],
+      "definitionText": "İçeriğin olayların ve fikirlerin oluş sırasına göre geçmişten günümüze (veya güncelden geçmişe) düzenlenmesidir.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "T"
+    },
+    {
+      "id": "term-11-2-4",
+      "tr": "PİDE Değişkenleri",
+      "en": "Instructional Service Quality",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Eğitim durumlarının niteliğini belirleyen dört temel öğedir: Pekiştireç, İpucu, Dönüt-düzeltme ve Etkin katılım."
+        }
+      ],
+      "definitionText": "Eğitim durumlarının niteliğini belirleyen dört temel öğedir: Pekiştireç, İpucu, Dönüt-düzeltme ve Etkin katılım.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "P"
+    },
+    {
+      "id": "term-11-2-5",
+      "tr": "Ünitelendirilmiş Yıllık Plan",
+      "en": "Annual Unit Plan",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir öğretim yılı boyunca işlenecek ünitelerin ay, hafta, saat, kazanım, yöntem, araç ve değerlendirmesini gösteren rehber plandır."
+        }
+      ],
+      "definitionText": "Bir öğretim yılı boyunca işlenecek ünitelerin ay, hafta, saat, kazanım, yöntem, araç ve değerlendirmesini gösteren rehber plandır.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "Ü"
+    },
+    {
+      "id": "term-11-2-6",
+      "tr": "CIPP Modeli (Stufflebeam)",
+      "en": "CIPP Evaluation Model",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Yöneticilerin kararlarını beslemek için Bağlam (Context), Girdi (Input), Süreç (Process) ve Ürün (Product) boyutlarını değerlendiren modeldir."
+        }
+      ],
+      "definitionText": "Yöneticilerin kararlarını beslemek için Bağlam (Context), Girdi (Input), Süreç (Process) ve Ürün (Product) boyutlarını değerlendiren modeldir.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "C"
+    },
+    {
+      "id": "term-11-2-7",
+      "tr": "Farklar Yaklaşımı (Provus)",
+      "en": "Discrepancy Model",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Belirlenen program standartları ile gerçekleşen performans arasındaki farkı saptayıp sürdürme/düzeltme/sonlandırma kararı üreten modeldir."
+        }
+      ],
+      "definitionText": "Belirlenen program standartları ile gerçekleşen performans arasındaki farkı saptayıp sürdürme/düzeltme/sonlandırma kararı üreten modeldir.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "F"
+    },
+    {
+      "id": "term-11-2-8",
+      "tr": "Eğitsel Uzmanlık ve Eleştiri (Eisner)",
+      "en": "Connoisseurship & Criticism",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Sanat eleştirisi mantığıyla nitel gözlem yapan; ince farkları algılama ("
+        },
+        {
+          "type": "text",
+          "text": "uzmanlık",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") ve bunları anlatma ("
+        },
+        {
+          "type": "text",
+          "text": "eleştiri",
+          "italic": true
+        },
+        {
+          "type": "text",
+          "text": ") modeli."
+        }
+      ],
+      "definitionText": "Sanat eleştirisi mantığıyla nitel gözlem yapan; ince farkları algılama (uzmanlık) ve bunları anlatma (eleştiri) modeli.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "E"
+    },
+    {
+      "id": "term-11-2-9",
+      "tr": "Kapsam (Scope)",
+      "en": "Scope",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Programın hangi bilgi, beceri ve değerleri ne genişlikte ve derinlikte içereceğini belirleyen tasarım boyutudur."
+        }
+      ],
+      "definitionText": "Programın hangi bilgi, beceri ve değerleri ne genişlikte ve derinlikte içereceğini belirleyen tasarım boyutudur.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "K"
+    },
+    {
+      "id": "term-11-2-10",
+      "tr": "Süreklilik (Continuity)",
+      "en": "Continuity",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Kritik kavram ve becerilerin program boyunca düzenli aralıklarla tekrarlanarak dikey pekiştirilmesidir."
+        }
+      ],
+      "definitionText": "Kritik kavram ve becerilerin program boyunca düzenli aralıklarla tekrarlanarak dikey pekiştirilmesidir.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "S"
+    },
+    {
+      "id": "term-11-2-11",
+      "tr": "Geniş Alan Tasarımı",
+      "en": "Broad-Fields Design",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ayrı derslerin yapay sınırlarını kaldırıp ilişkili disiplinleri tek başlıkta (örn. Fen Bilimleri, Sosyal Bilgiler) birleştiren konu merkezli tasarımdır."
+        }
+      ],
+      "definitionText": "Ayrı derslerin yapay sınırlarını kaldırıp ilişkili disiplinleri tek başlıkta (örn. Fen Bilimleri, Sosyal Bilgiler) birleştiren konu merkezli tasarımdır.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "G"
+    },
+    {
+      "id": "term-11-2-12",
+      "tr": "Korelasyon (İlişkili) Tasarım",
+      "en": "Correlation Design",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Derslerin bağımsızlığını koruyarak eşzamanlı konular arasında bilinçli yatay bağlantılar kuran konu merkezli tasarımdır."
+        }
+      ],
+      "definitionText": "Derslerin bağımsızlığını koruyarak eşzamanlı konular arasında bilinçli yatay bağlantılar kuran konu merkezli tasarımdır.",
+      "unitId": "11.2",
+      "unitTitle": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+      "domainId": "11",
+      "letter": "K"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Piramitsel vs. Çekirdek İçerik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Piramitsel vs. Çekirdek İçerik:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Her ikisi de ilk yıl ortak tabanlı derslerle başlar; Piramitselde uzmanlık alanı baştan sabittir ve kapsam daralır; Çekirdekte ortak temel sonrası öğrenci kendi seçer (yandal/çift anadal)."
+        }
+      ],
+      "text": "Piramitsel vs. Çekirdek İçerik: Her ikisi de ilk yıl ortak tabanlı derslerle başlar; Piramitselde uzmanlık alanı baştan sabittir ve kapsam daralır; Çekirdekte ortak temel sonrası öğrenci kendi seçer (yandal/çift anadal)."
+    },
+    {
+      "label": "Geniş Alan vs. Korelasyon (İlişkili) Tasarım",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Geniş Alan vs. Korelasyon (İlişkili) Tasarım:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Geniş alanda ayrı dersler eritilip tek ders olur (Tarih + Coğrafya → Sosyal Bilgiler); korelasyonda dersler ayrı kalır ancak benzer konular aynı haftada ilişkilendirilir."
+        }
+      ],
+      "text": "Geniş Alan vs. Korelasyon (İlişkili) Tasarım: Geniş alanda ayrı dersler eritilip tek ders olur (Tarih + Coğrafya → Sosyal Bilgiler); korelasyonda dersler ayrı kalır ancak benzer konular aynı haftada ilişkilendirilir."
+    },
+    {
+      "label": "Konu Ağı–Proje vs. Sorgulama Merkezli",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Konu Ağı–Proje vs. Sorgulama Merkezli:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Konu ağı–projede konu sırası ve takvim öğretmendedir, içeriği öğrenci hazırlar; sorgulama merkezli yaklaşımda içerik sınıfta öğrenciyle birlikte anlık oluşturulur."
+        }
+      ],
+      "text": "Konu Ağı–Proje vs. Sorgulama Merkezli: Konu ağı–projede konu sırası ve takvim öğretmendedir, içeriği öğrenci hazırlar; sorgulama merkezli yaklaşımda içerik sınıfta öğrenciyle birlikte anlık oluşturulur."
+    },
+    {
+      "label": "Çocuk Merkezli vs. Yaşantı Merkezli",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Çocuk Merkezli vs. Yaşantı Merkezli:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Çocuk merkezli tasarımda planlama önceden öğrencinin genel ilgi ve gelişimine göre yapılır; yaşantı merkezli tasarımda içerik önceden sabitlenmez, anlık sınıf yaşantılarıyla şekillenir."
+        }
+      ],
+      "text": "Çocuk Merkezli vs. Yaşantı Merkezli: Çocuk merkezli tasarımda planlama önceden öğrencinin genel ilgi ve gelişimine göre yapılır; yaşantı merkezli tasarımda içerik önceden sabitlenmez, anlık sınıf yaşantılarıyla şekillenir."
+    },
+    {
+      "label": "CIPP vs. Provus vs. Stake vs. Eisner",
+      "runs": [
+        {
+          "type": "text",
+          "text": "CIPP vs. Provus vs. Stake vs. Eisner:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " 4 boyutlu karar alma = CIPP; standart–performans farkı = Provus; betimleme–yargılama ve paydaş = Stake; nitel sanat eleştirisi = Eisner."
+        }
+      ],
+      "text": "CIPP vs. Provus vs. Stake vs. Eisner: 4 boyutlu karar alma = CIPP; standart–performans farkı = Provus; betimleme–yargılama ve paydaş = Stake; nitel sanat eleştirisi = Eisner."
+    },
+    {
+      "label": "Süreklilik vs. Sıralılık",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Süreklilik vs. Sıralılık:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Süreklilik aynı ana kavramın tekrar ederek sürmesidir; sıralılık ise her tekrarda bilginin ön koşuldan karmaşığa derinleşerek ilerlemesidir."
+        }
+      ],
+      "text": "Süreklilik vs. Sıralılık: Süreklilik aynı ana kavramın tekrar ederek sürmesidir; sıralılık ise her tekrarda bilginin ön koşuldan karmaşığa derinleşerek ilerlemesidir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Örnek 1 (İçerik Düzenleme)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Örnek 1 (İçerik Düzenleme):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Açıköğretimde 8 bağımsız modülün istenen sırayla bitirilmesi Modüler; Fen ve Türkçenin “Su” temasında buluşması Tematik; 1789’dan günümüze olay akışı Tarihsel Sıra yaklaşımıdır."
+        }
+      ],
+      "text": "Örnek 1 (İçerik Düzenleme): Açıköğretimde 8 bağımsız modülün istenen sırayla bitirilmesi Modüler; Fen ve Türkçenin “Su” temasında buluşması Tematik; 1789’dan günümüze olay akışı Tarihsel Sıra yaklaşımıdır."
+    },
+    {
+      "label": "Örnek 2 (Program Değerlendirme)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Örnek 2 (Program Değerlendirme):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Bir belediye, gençlik kursunda önce yerel ihtiyacı (Bağlam), sonra eğitmen ve bütçeyi (Girdi), devamında ders işleyişini (Süreç), en sonda mezun istihdamını (Ürün) inceliyorsa Stufflebeam’in CIPP modelini kullanmaktadır."
+        }
+      ],
+      "text": "Örnek 2 (Program Değerlendirme): Bir belediye, gençlik kursunda önce yerel ihtiyacı (Bağlam), sonra eğitmen ve bütçeyi (Girdi), devamında ders işleyişini (Süreç), en sonda mezun istihdamını (Ürün) inceliyorsa Stufflebeam’in CIPP modelini kullanmaktadır."
+    },
+    {
+      "label": "Örnek 3 (Tasarım Ailesi)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Örnek 3 (Tasarım Ailesi):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Bir lisenin “İklim Krizi”ni tüm yıl merkez alıp Fen, Ekonomi ve Hukuk bakışıyla gerçek toplum çözümüne yönelmesi Sorun Merkezli / Toplumsal Sorunlar tasarımıdır."
+        }
+      ],
+      "text": "Örnek 3 (Tasarım Ailesi): Bir lisenin “İklim Krizi”ni tüm yıl merkez alıp Fen, Ekonomi ve Hukuk bakışıyla gerçek toplum çözümüne yönelmesi Sorun Merkezli / Toplumsal Sorunlar tasarımıdır."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Posner ve Program Temelleri (1.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Posner ve Program Temelleri (1.2):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Ünite 1.2’deki beş kuramsal temel ve Posner’ın 5 programı, burada ele alınan tasarım boyutlarının ve modellerinin zeminini oluşturur."
+        }
+      ],
+      "text": "Posner ve Program Temelleri (1.2): Ünite 1.2’deki beş kuramsal temel ve Posner’ın 5 programı, burada ele alınan tasarım boyutlarının ve modellerinin zeminini oluşturur.",
+      "linkedUnitIds": [
+        "1.2"
+      ]
+    },
+    {
+      "label": "Hedefler ve Taksonomiler (11.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Hedefler ve Taksonomiler (11.1):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " İçerik seçme ölçütleri ve belirtke tablosu doğrudan Ünite 11.1’de tanımlanan bilişsel/duyuşsal/psikomotor hedeflere hizmet eder."
+        }
+      ],
+      "text": "Hedefler ve Taksonomiler (11.1): İçerik seçme ölçütleri ve belirtke tablosu doğrudan Ünite 11.1’de tanımlanan bilişsel/duyuşsal/psikomotor hedeflere hizmet eder.",
+      "linkedUnitIds": [
+        "11.1"
+      ]
+    },
+    {
+      "label": "Öğretim Stratejileri ve Tasarım (5.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretim Stratejileri ve Tasarım (5.2):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Eğitim durumları öğesi, Ünite 5.2’deki strateji, yöntem, teknik ve Gagné/ADDIE tasarım adımlarının program ölçeğindeki karşılığıdır."
+        }
+      ],
+      "text": "Öğretim Stratejileri ve Tasarım (5.2): Eğitim durumları öğesi, Ünite 5.2’deki strateji, yöntem, teknik ve Gagné/ADDIE tasarım adımlarının program ölçeğindeki karşılığıdır.",
+      "linkedUnitIds": [
+        "5.2"
+      ]
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (10.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ölçme ve Değerlendirme (10.1):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Program değerlendirme modellerinin veri kalitesi Ünite 10.1’deki geçerlik, güvenirlik ve tanılayıcı/biçimlendirici/düzey belirleyici değerlendirmeye dayanır."
+        }
+      ],
+      "text": "Ölçme ve Değerlendirme (10.1): Program değerlendirme modellerinin veri kalitesi Ünite 10.1’deki geçerlik, güvenirlik ve tanılayıcı/biçimlendirici/düzey belirleyici değerlendirmeye dayanır.",
+      "linkedUnitIds": [
+        "10.1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Eisner, E. W. (1979). The Educational Imagination: On the Design and Evaluation of School Programs. Macmillan."
+        }
+      ],
+      "text": "Eisner, E. W. (1979). The Educational Imagination: On the Design and Evaluation of School Programs. Macmillan."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ornstein, A. C., & Hunkins, F. P. (2018). Curriculum: Foundations, Principles, and Issues (7th ed.). Pearson."
+        }
+      ],
+      "text": "Ornstein, A. C., & Hunkins, F. P. (2018). Curriculum: Foundations, Principles, and Issues (7th ed.). Pearson."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Provus, M. (1971). Discrepancy Evaluation. McCutchan."
+        }
+      ],
+      "text": "Provus, M. (1971). Discrepancy Evaluation. McCutchan."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Stake, R. E. (1967). The countenance of educational evaluation. Teachers College Record, 68(7), 523–540."
+        }
+      ],
+      "text": "Stake, R. E. (1967). The countenance of educational evaluation. Teachers College Record, 68(7), 523–540."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Stufflebeam, D. L. (1971). The relevance of the CIPP evaluation model for educational accountability. Journal of Research and Development in Education, 5(1), 19–25."
+        }
+      ],
+      "text": "Stufflebeam, D. L. (1971). The relevance of the CIPP evaluation model for educational accountability. Journal of Research and Development in Education, 5(1), 19–25."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Taba, H. (1962). Curriculum Development: Theory and Practice. Harcourt, Brace & World."
+        }
+      ],
+      "text": "Taba, H. (1962). Curriculum Development: Theory and Practice. Harcourt, Brace & World."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tyler, R. W. (1949). Basic Principles of Curriculum and Instruction. University of Chicago Press."
+        }
+      ],
+      "text": "Tyler, R. W. (1949). Basic Principles of Curriculum and Instruction. University of Chicago Press."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "Unius Libri v2.0",
+    "title": "İçerik, Eğitim Durumları, Ölçme ve Program Tasarım Yaklaşımları",
+    "wordCount": 1874,
+    "readingMinutes": 10,
+    "headingCount": 14,
+    "tableCount": 6,
+    "mathCount": 0,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-11-2-h-1",
+        "level": 2,
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "id": "lesson-11-2-h-2",
+        "level": 2,
+        "text": "İçerik Özellikleri ve 9 İçerik Düzenleme Yaklaşımı"
+      },
+      {
+        "id": "lesson-11-2-h-3",
+        "level": 2,
+        "text": "Eğitim Durumları Değişkenleri ve Ders Planı Yapısı"
+      },
+      {
+        "id": "lesson-11-2-h-4",
+        "level": 2,
+        "text": "Program Tasarım Boyutları ve 3 Tasarım Ailesinin Alt Modelleri"
+      },
+      {
+        "id": "lesson-11-2-h-5",
+        "level": 2,
+        "text": "Altı Program Değerlendirme Modeli"
+      },
+      {
+        "id": "lesson-11-2-h-x-6",
+        "level": 2,
+        "text": "Program Tasarım Ailelerinin 12 Alt Modeli (Ayrıntılı Rehber)"
+      },
+      {
+        "id": "lesson-11-2-h-x-7",
+        "level": 3,
+        "text": "Konu Merkezli Tasarımların 5 Alt Türü"
+      },
+      {
+        "id": "lesson-11-2-h-x-8",
+        "level": 3,
+        "text": "Öğrenen (4) ve Sorun Merkezli (3) Tasarımların Alt Türleri"
+      },
+      {
+        "id": "lesson-11-2-h-x-9",
+        "level": 2,
+        "text": "12 İçerik Özelliği ve Planlama Dokümanları Tablosu"
+      },
+      {
+        "id": "lesson-11-2-h-x-10",
+        "level": 3,
+        "text": "Ünitelendirilmiş Yıllık Plan vs. Günlük Ders Planı"
+      },
+      {
+        "id": "lesson-11-2-h-x-11",
+        "level": 3,
+        "text": "Program Değerlendirme Modellerinin Karşılaştırmalı Özeti"
+      },
+      {
+        "id": "lesson-11-2-t-12",
+        "level": 2,
+        "text": "Program Tasarlama Süreci: İhtiyaçtan Değerlendirmeye Uygulama İlkeleri"
+      },
+      {
+        "id": "lesson-11-2-z-31",
+        "level": 3,
+        "text": "9 İçerik Düzenleme Yaklaşımında Hızlı Ayırt Etme Tablosu"
+      },
+      {
+        "id": "lesson-11-2-h-6",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitenin Özü ve Kapsamı"
+          }
+        ],
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu ünite, program geliştirme sürecinin uygulamaya dönen üç öğesini —"
+          },
+          {
+            "type": "text",
+            "text": "İçerik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Eğitim Durumları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "Ölçme/Değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "— ile "
+          },
+          {
+            "type": "text",
+            "text": "program tasarım boyutlarını",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "3 tasarım ailesinin tüm alt modellerini",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " inceler. Ayrıca "
+          },
+          {
+            "type": "text",
+            "text": "9 içerik düzenleme yaklaşımı",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "yıllık/günlük ders planı bölümleri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "text",
+            "text": "6 program değerlendirme modeli",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " karşılaştırmalı tablolarla özetlenir."
+          }
+        ],
+        "text": "Bu ünite, program geliştirme sürecinin uygulamaya dönen üç öğesini —İçerik, Eğitim Durumları ve Ölçme/Değerlendirme— ile program tasarım boyutlarını ve 3 tasarım ailesinin tüm alt modellerini inceler. Ayrıca 9 içerik düzenleme yaklaşımı, yıllık/günlük ders planı bölümleri ve 6 program değerlendirme modeli karşılaştırmalı tablolarla özetlenir."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İçerik, hedeflere ulaşmada kullanılan bilimsel araçtır. İçeriğin kalitesi yalnızca doğruluğuna değil, nasıl sıralandığına ve sınıf içi eğitim durumlarında hangi etkileşimlerle işlendiğine bağlıdır."
+          }
+        ],
+        "text": "İçerik, hedeflere ulaşmada kullanılan bilimsel araçtır. İçeriğin kalitesi yalnızca doğruluğuna değil, nasıl sıralandığına ve sınıf içi eğitim durumlarında hangi etkileşimlerle işlendiğine bağlıdır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "İçerik Özellikleri ve 9 İçerik Düzenleme Yaklaşımı"
+          }
+        ],
+        "text": "İçerik Özellikleri ve 9 İçerik Düzenleme Yaklaşımı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Seçilen içeriğin hedeflerle uyumlu ve öğretilebilir olması için "
+          },
+          {
+            "type": "text",
+            "text": "12 temel içerik özelliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " denetlenir:"
+          }
+        ],
+        "text": "Seçilen içeriğin hedeflerle uyumlu ve öğretilebilir olması için 12 temel içerik özelliği denetlenir:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Geçerlik ve Güvenirlik:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bilimsel olarak doğru, güncel ve hedeflere ulaştırmaya uygun olması ("
+              },
+              {
+                "type": "text",
+                "text": "geçerlik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "); tutarlı ve güvenilir kaynaklara dayanması ("
+              },
+              {
+                "type": "text",
+                "text": "güvenirlik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ")."
+              }
+            ],
+            "text": "Geçerlik ve Güvenirlik: Bilimsel olarak doğru, güncel ve hedeflere ulaştırmaya uygun olması (geçerlik); tutarlı ve güvenilir kaynaklara dayanması (güvenirlik).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kendi Kendine Yeterlilik ve Ekonomiklik:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrencinin bağımsız öğrenmesini destekleyecek dengede ve en az zaman–emekle maksimum öğrenme sağlayacak özde seçilmesi."
+              }
+            ],
+            "text": "Kendi Kendine Yeterlilik ve Ekonomiklik: Öğrencinin bağımsız öğrenmesini destekleyecek dengede ve en az zaman–emekle maksimum öğrenme sağlayacak özde seçilmesi.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğrenilebilirlik, Somutluk ve Aşamalılık:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrenci gelişim düzeyine uygun, somuttan soyuta ve ön koşul sırasıyla düzenlenmiş olması."
+              }
+            ],
+            "text": "Öğrenilebilirlik, Somutluk ve Aşamalılık: Öğrenci gelişim düzeyine uygun, somuttan soyuta ve ön koşul sırasıyla düzenlenmiş olması.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Anlamlılık, Kaynaşıklık ve Vurgulama:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrencinin yaşamına ve önceki şemalarına bağlanabilmesi, diğer derslerle bütünleşmesi ve temel ilkelerin öne çıkarılması."
+              }
+            ],
+            "text": "Anlamlılık, Kaynaşıklık ve Vurgulama: Öğrencinin yaşamına ve önceki şemalarına bağlanabilmesi, diğer derslerle bütünleşmesi ve temel ilkelerin öne çıkarılması.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dayanıklılık ve Güncellik:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bilimsel geçerliğini uzun süre koruyabilmesi ("
+              },
+              {
+                "type": "text",
+                "text": "dayanıklılık",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") yanında çağdaş gelişmeleri yansıtması ("
+              },
+              {
+                "type": "text",
+                "text": "güncellik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ")."
+              }
+            ],
+            "text": "Dayanıklılık ve Güncellik: Bilimsel geçerliğini uzun süre koruyabilmesi (dayanıklılık) yanında çağdaş gelişmeleri yansıtması (güncellik).",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Düzenleme Yaklaşımı",
+                "bold": true
+              }
+            ],
+            "text": "Düzenleme Yaklaşımı"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ön Koşul ve Yapı",
+                "bold": true
+              }
+            ],
+            "text": "Ön Koşul ve Yapı"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ayırt Edici Kullanım / Örnek",
+                "bold": true
+              }
+            ],
+            "text": "Ayırt Edici Kullanım / Örnek"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1. Doğrusal",
+                  "bold": true
+                }
+              ],
+              "text": "1. Doğrusal"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sıkı ön koşul; ardışık ilerleme"
+                }
+              ],
+              "text": "Sıkı ön koşul; ardışık ilerleme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Matematikte temel aritmetik → cebir."
+                }
+              ],
+              "text": "Matematikte temel aritmetik → cebir."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2. Sarmal",
+                  "bold": true
+                }
+              ],
+              "text": "2. Sarmal"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Düzenli tekrar + genişleyen kapsam"
+                }
+              ],
+              "text": "Düzenli tekrar + genişleyen kapsam"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dil ve fen bilimlerinde konulara dönerek derinleşme."
+                }
+              ],
+              "text": "Dil ve fen bilimlerinde konulara dönerek derinleşme."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "3. Modüler",
+                  "bold": true
+                }
+              ],
+              "text": "3. Modüler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ön koşul yok; bağımsız birimler"
+                }
+              ],
+              "text": "Ön koşul yok; bağımsız birimler"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Açıköğretim veya sertifika modüllerinin esnek sırası."
+                }
+              ],
+              "text": "Açıköğretim veya sertifika modüllerinin esnek sırası."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4. Piramitsel",
+                  "bold": true
+                }
+              ],
+              "text": "4. Piramitsel"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ortak ilk yıl → sabit tekil uzmanlık"
+                }
+              ],
+              "text": "Ortak ilk yıl → sabit tekil uzmanlık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Klasik mühendislik lisans programları."
+                }
+              ],
+              "text": "Klasik mühendislik lisans programları."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5. Çekirdek",
+                  "bold": true
+                }
+              ],
+              "text": "5. Çekirdek"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ortak ilk yıl → esnek seçmeli uzmanlık"
+                }
+              ],
+              "text": "Ortak ilk yıl → esnek seçmeli uzmanlık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yandal ve çift anadala açık esnek lisans yapısı."
+                }
+              ],
+              "text": "Yandal ve çift anadala açık esnek lisans yapısı."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "6. Konu Ağı–Proje",
+                  "bold": true
+                }
+              ],
+              "text": "6. Konu Ağı–Proje"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sıra/takvim öğretmende, üretim öğrencide"
+                }
+              ],
+              "text": "Sıra/takvim öğretmende, üretim öğrencide"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Üniversite öğrenci seminer ve sunum programları."
+                }
+              ],
+              "text": "Üniversite öğrenci seminer ve sunum programları."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "7. Sorgulama Merkezli",
+                  "bold": true
+                }
+              ],
+              "text": "7. Sorgulama Merkezli"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İçerik önceden sabitlenmez; anlık inşa"
+                }
+              ],
+              "text": "İçerik önceden sabitlenmez; anlık inşa"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yüksek öğretmen donanımı gerektiren araştırma dersleri."
+                }
+              ],
+              "text": "Yüksek öğretmen donanımı gerektiren araştırma dersleri."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "8. Tematik",
+                  "bold": true
+                }
+              ],
+              "text": "8. Tematik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek tema etrafında disiplinler arası ağ"
+                }
+              ],
+              "text": "Tek tema etrafında disiplinler arası ağ"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İlkokulda “Su” temalı çok dersli bütünleşme."
+                }
+              ],
+              "text": "İlkokulda “Su” temalı çok dersli bütünleşme."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "9. Tarihsel Sıra",
+                  "bold": true
+                }
+              ],
+              "text": "9. Tarihsel Sıra"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kronolojik zaman ekseni"
+                }
+              ],
+              "text": "Kronolojik zaman ekseni"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tarih ve edebiyatta geçmişten günümüze olay akışı."
+                }
+              ],
+              "text": "Tarih ve edebiyatta geçmişten günümüze olay akışı."
+            }
+          ]
+        ],
+        "rowCount": 9,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim Durumları Değişkenleri ve Ders Planı Yapısı"
+          }
+        ],
+        "text": "Eğitim Durumları Değişkenleri ve Ders Planı Yapısı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim durumları",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (öğrenme-öğretme süreci), öğrenciyi hedefe ulaştırmak için düzenlenen çevresel ve öğretimsel yaşantıların bütünüdür. Başarısını iki değişken grubu belirler:"
+          }
+        ],
+        "text": "Eğitim durumları (öğrenme-öğretme süreci), öğrenciyi hedefe ulaştırmak için düzenlenen çevresel ve öğretimsel yaşantıların bütünüdür. Başarısını iki değişken grubu belirler:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğrenci Giriş Davranışları:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrencinin "
+              },
+              {
+                "type": "text",
+                "text": "bilişsel giriş davranışları",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " (ön bilgiler, okuma/kavrama düzeyi) ve "
+              },
+              {
+                "type": "text",
+                "text": "duyuşsal giriş özellikleri",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " (ilgi, tutum, akademik özgüven)."
+              }
+            ],
+            "text": "Öğrenci Giriş Davranışları: Öğrencinin bilişsel giriş davranışları (ön bilgiler, okuma/kavrama düzeyi) ve duyuşsal giriş özellikleri (ilgi, tutum, akademik özgüven).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğretim Hizmetinin Niteliği (PİDE):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "P",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "ekiştireç, "
+              },
+              {
+                "type": "text",
+                "text": "İ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "pucu, "
+              },
+              {
+                "type": "text",
+                "text": "D",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "önüt-düzeltme ve "
+              },
+              {
+                "type": "text",
+                "text": "E",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "tkin katılım dörtlüsü ders içi öğrenme başarısındaki varyansın en güçlü açıklayıcılarıdır."
+              }
+            ],
+            "text": "Öğretim Hizmetinin Niteliği (PİDE): Pekiştireç, İpucu, Dönüt-düzeltme ve Etkin katılım dörtlüsü ders içi öğrenme başarısındaki varyansın en güçlü açıklayıcılarıdır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitelendirilmiş Yıllık Plan Bölümleri:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Ay/hafta/saat, ünite/konu, kazanımlar, yöntem-teknikler, araç-gereçler, ölçme-değerlendirme, açıklamalar/belirli günler ve onay. "
+          },
+          {
+            "type": "text",
+            "text": "Günlük Ders Planı Bölümleri:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Bölüm I (Biçimsel):",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " Ders, sınıf, konu, süre, kazanım, materyal. "
+          },
+          {
+            "type": "text",
+            "text": "Bölüm II (Öğrenme-Öğretme Süreci):",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " Giriş (dikkat çekme, güdüleme, hedeften haberdar etme, gözden geçirme), Gelişme (etkinlikler, yöntem/teknik) ve Sonuç (özet, tekrar güdüleme, değerlendirme, ödev)."
+          }
+        ],
+        "text": "Ünitelendirilmiş Yıllık Plan Bölümleri: Ay/hafta/saat, ünite/konu, kazanımlar, yöntem-teknikler, araç-gereçler, ölçme-değerlendirme, açıklamalar/belirli günler ve onay. Günlük Ders Planı Bölümleri: Bölüm I (Biçimsel): Ders, sınıf, konu, süre, kazanım, materyal. Bölüm II (Öğrenme-Öğretme Süreci): Giriş (dikkat çekme, güdüleme, hedeften haberdar etme, gözden geçirme), Gelişme (etkinlikler, yöntem/teknik) ve Sonuç (özet, tekrar güdüleme, değerlendirme, ödev)."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Tasarım Boyutları ve 3 Tasarım Ailesinin Alt Modelleri"
+          }
+        ],
+        "text": "Program Tasarım Boyutları ve 3 Tasarım Ailesinin Alt Modelleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program tasarımında beş temel boyut gözetilir: "
+          },
+          {
+            "type": "text",
+            "text": "Kapsam",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "scope",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ": genişlik ve derinlik), "
+          },
+          {
+            "type": "text",
+            "text": "Sıralılık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "sequence",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ": basitten karmaşığa mantıksal sıra), "
+          },
+          {
+            "type": "text",
+            "text": "Süreklilik",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "continuity",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ": temel kavramların dikey tekrarı), "
+          },
+          {
+            "type": "text",
+            "text": "Kaynaşıklık",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "integration",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ": yatay disiplinler arası bağ) ve "
+          },
+          {
+            "type": "text",
+            "text": "Denge",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "balance",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ": konu, öğrenci ve toplum beklentileri arasındaki orantı)."
+          }
+        ],
+        "text": "Program tasarımında beş temel boyut gözetilir: Kapsam (scope: genişlik ve derinlik), Sıralılık (sequence: basitten karmaşığa mantıksal sıra), Süreklilik (continuity: temel kavramların dikey tekrarı), Kaynaşıklık (integration: yatay disiplinler arası bağ) ve Denge (balance: konu, öğrenci ve toplum beklentileri arasındaki orantı)."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tasarım Ailesi",
+                "bold": true
+              }
+            ],
+            "text": "Tasarım Ailesi"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Alt Modeller",
+                "bold": true
+              }
+            ],
+            "text": "Alt Modeller"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ayırt Edici Özellik",
+                "bold": true
+              }
+            ],
+            "text": "Ayırt Edici Özellik"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Konu Merkezli (5 Tür)",
+                  "bold": true
+                }
+              ],
+              "text": "Konu Merkezli (5 Tür)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1. Konu Tasarımı\n2. Disiplin Tasarımı\n3. Geniş Alan Tasarımı\n4. Korelasyon (İlişkili)\n5. Süreç Tasarımı"
+                }
+              ],
+              "text": "1. Konu Tasarımı\n2. Disiplin Tasarımı\n3. Geniş Alan Tasarımı\n4. Korelasyon (İlişkili)\n5. Süreç Tasarımı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tekil ders ("
+                },
+                {
+                  "type": "text",
+                  "text": "konu",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); bilim dalının yöntemi ("
+                },
+                {
+                  "type": "text",
+                  "text": "disiplin",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); derslerin tek başlıkta birleşimi ("
+                },
+                {
+                  "type": "text",
+                  "text": "geniş alan",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": ": Sosyal Bilgiler); dersleri ayrı tutup bağ kurma ("
+                },
+                {
+                  "type": "text",
+                  "text": "korelasyon",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); tüm konulara ortak öğrenme yöntemi ("
+                },
+                {
+                  "type": "text",
+                  "text": "süreç",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": ")."
+                }
+              ],
+              "text": "Tekil ders (konu); bilim dalının yöntemi (disiplin); derslerin tek başlıkta birleşimi (geniş alan: Sosyal Bilgiler); dersleri ayrı tutup bağ kurma (korelasyon); tüm konulara ortak öğrenme yöntemi (süreç)."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenen Merkezli (4 Tür)",
+                  "bold": true
+                }
+              ],
+              "text": "Öğrenen Merkezli (4 Tür)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1. Çocuk Merkezli\n2. Yaşantı Merkezli\n3. Romantik (Radikal)\n4. Hümanistik Tasarım"
+                }
+              ],
+              "text": "1. Çocuk Merkezli\n2. Yaşantı Merkezli\n3. Romantik (Radikal)\n4. Hümanistik Tasarım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İlgiye göre önceden plan ("
+                },
+                {
+                  "type": "text",
+                  "text": "çocuk",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); anlık sınıf yaşantısıyla inşa ("
+                },
+                {
+                  "type": "text",
+                  "text": "yaşantı",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); doğal gelişime tam özgürlük ve kurum eleştirisi ("
+                },
+                {
+                  "type": "text",
+                  "text": "romantik/radikal",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); öz-gerçekleştirme ve değer bütünlüğü ("
+                },
+                {
+                  "type": "text",
+                  "text": "hümanistik",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": ")."
+                }
+              ],
+              "text": "İlgiye göre önceden plan (çocuk); anlık sınıf yaşantısıyla inşa (yaşantı); doğal gelişime tam özgürlük ve kurum eleştirisi (romantik/radikal); öz-gerçekleştirme ve değer bütünlüğü (hümanistik)."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sorun Merkezli (3 Tür)",
+                  "bold": true
+                }
+              ],
+              "text": "Sorun Merkezli (3 Tür)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1. Yaşam Şartları\n2. Çekirdek (Core)\n3. Toplumsal Sorunlar / Yeniden Kurmacı"
+                }
+              ],
+              "text": "1. Yaşam Şartları\n2. Çekirdek (Core)\n3. Toplumsal Sorunlar / Yeniden Kurmacı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Gerçek hayat güçlüklerine doğrudan uyum ("
+                },
+                {
+                  "type": "text",
+                  "text": "yaşam şartları",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); tüm öğrencilere ortak toplumsal problem dersleri ("
+                },
+                {
+                  "type": "text",
+                  "text": "çekirdek/core",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": "); toplumu dönüştürme ve eleştirel yurttaşlık ("
+                },
+                {
+                  "type": "text",
+                  "text": "yeniden kurmacı",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": ")."
+                }
+              ],
+              "text": "Gerçek hayat güçlüklerine doğrudan uyum (yaşam şartları); tüm öğrencilere ortak toplumsal problem dersleri (çekirdek/core); toplumu dönüştürme ve eleştirel yurttaşlık (yeniden kurmacı)."
+            }
+          ]
+        ],
+        "rowCount": 3,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Altı Program Değerlendirme Modeli"
+          }
+        ],
+        "text": "Altı Program Değerlendirme Modeli"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tyler Hedefe Dayalı (1949/1950):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Ön/son testle önceden yazılmış amaçlara erişi farkını ölçer; beklenmeyen yan ürünleri kaçırabilir."
+              }
+            ],
+            "text": "Tyler Hedefe Dayalı (1949/1950): Ön/son testle önceden yazılmış amaçlara erişi farkını ölçer; beklenmeyen yan ürünleri kaçırabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Stufflebeam CIPP (1966/1971):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Yönetici kararlarını besleyen dört boyut: "
+              },
+              {
+                "type": "text",
+                "text": "Bağlam (Context), Girdi (Input), Süreç (Process), Ürün (Product)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ],
+            "text": "Stufflebeam CIPP (1966/1971): Yönetici kararlarını besleyen dört boyut: Bağlam (Context), Girdi (Input), Süreç (Process), Ürün (Product).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Stake Uygunluk–Olasılık (1967) & İhtiyaca Cevap Verici (1975):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Girdi–süreç–çıktı ekseninde "
+              },
+              {
+                "type": "text",
+                "text": "betimleme ve yargılama",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " matrisi kurar; "
+              },
+              {
+                "type": "text",
+                "text": "Responsive",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " sürüm paydaşların güncel sorunlarına odaklanır."
+              }
+            ],
+            "text": "Stake Uygunluk–Olasılık (1967) & İhtiyaca Cevap Verici (1975): Girdi–süreç–çıktı ekseninde betimleme ve yargılama matrisi kurar; Responsive sürüm paydaşların güncel sorunlarına odaklanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Metfessel–Michael (1967):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Tyler’ı genişleterek çoklu ölçme araçları ve geniş paydaş katılımıyla 8 aşamalı kontrol sunar."
+              }
+            ],
+            "text": "Metfessel–Michael (1967): Tyler’ı genişleterek çoklu ölçme araçları ve geniş paydaş katılımıyla 8 aşamalı kontrol sunar.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Provus Farklar Yaklaşımı (1969):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Belirlenen "
+              },
+              {
+                "type": "text",
+                "text": "standart",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ile gerçekleşen "
+              },
+              {
+                "type": "text",
+                "text": "performans",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " farkını ("
+              },
+              {
+                "type": "text",
+                "text": "discrepancy",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") saptayıp sürdürme/düzeltme/sonlandırma kararı üretir."
+              }
+            ],
+            "text": "Provus Farklar Yaklaşımı (1969): Belirlenen standart ile gerçekleşen performans farkını (discrepancy) saptayıp sürdürme/düzeltme/sonlandırma kararı üretir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eisner Eğitsel Eleştiri ve Uzmanlık (1979):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Nitel sanat eleştirisi geleneğindedir; "
+              },
+              {
+                "type": "text",
+                "text": "uzmanlık",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ince farkları algılama, "
+              },
+              {
+                "type": "text",
+                "text": "eleştiri",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ise bu gözlemleri paylaşma sanatıdır."
+              }
+            ],
+            "text": "Eisner Eğitsel Eleştiri ve Uzmanlık (1979): Nitel sanat eleştirisi geleneğindedir; uzmanlık ince farkları algılama, eleştiri ise bu gözlemleri paylaşma sanatıdır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-x-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Tasarım Ailelerinin 12 Alt Modeli (Ayrıntılı Rehber)"
+          }
+        ],
+        "text": "Program Tasarım Ailelerinin 12 Alt Modeli (Ayrıntılı Rehber)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program geliştirmede üç büyük tasarım ailesi toplam "
+          },
+          {
+            "type": "text",
+            "text": "12 alt modele",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ayrılır. Her modelin merkeze aldığı felsefe, avantajı ve sınırlılığı farklıdır:"
+          }
+        ],
+        "text": "Program geliştirmede üç büyük tasarım ailesi toplam 12 alt modele ayrılır. Her modelin merkeze aldığı felsefe, avantajı ve sınırlılığı farklıdır:"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-2-h-x-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Konu Merkezli Tasarımların 5 Alt Türü"
+          }
+        ],
+        "text": "Konu Merkezli Tasarımların 5 Alt Türü"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Konu Tasarımı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " En eski ve yaygın türdür; içerik ayrı derslere (Matematik, Tarih) bölünür. Sistematiktir ancak dersler arası bağlantıyı zayıflatır."
+              }
+            ],
+            "text": "Konu Tasarımı: En eski ve yaygın türdür; içerik ayrı derslere (Matematik, Tarih) bölünür. Sistematiktir ancak dersler arası bağlantıyı zayıflatır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Disiplin Tasarımı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Akademik disiplinin bilgi yapısına ve "
+              },
+              {
+                "type": "text",
+                "text": "bilim insanı gibi araştırma yöntemine",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " (Bruner çizgisi) odaklanır."
+              }
+            ],
+            "text": "Disiplin Tasarımı: Akademik disiplinin bilgi yapısına ve bilim insanı gibi araştırma yöntemine (Bruner çizgisi) odaklanır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Geniş Alan Tasarımı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Yakın disiplinlerin yapay sınırlarını kaldırıp tek ders çatısında birleştirir ("
+              },
+              {
+                "type": "text",
+                "text": "Tarih + Coğrafya + Vatandaşlık → Sosyal Bilgiler",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ")."
+              }
+            ],
+            "text": "Geniş Alan Tasarımı: Yakın disiplinlerin yapay sınırlarını kaldırıp tek ders çatısında birleştirir (Tarih + Coğrafya + Vatandaşlık → Sosyal Bilgiler).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Korelasyon (İlişkili) Tasarım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Derslerin bağımsızlığı korunur, ancak paralel konular aynı zaman diliminde eşgüdümlenir ("
+              },
+              {
+                "type": "text",
+                "text": "Tarih’te Rönesans işlenirken Edebiyat’ta dönem metinleri",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ")."
+              }
+            ],
+            "text": "Korelasyon (İlişkili) Tasarım: Derslerin bağımsızlığı korunur, ancak paralel konular aynı zaman diliminde eşgüdümlenir (Tarih’te Rönesans işlenirken Edebiyat’ta dönem metinleri).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Süreç Tasarımı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Her konu için ayrı bilgi ezberi yerine tüm disiplinlerde geçerli ortak düşünme ve öğrenme süreçlerini ("
+              },
+              {
+                "type": "text",
+                "text": "eleştirel düşünme, problem çözme",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") merkeze alır."
+              }
+            ],
+            "text": "Süreç Tasarımı: Her konu için ayrı bilgi ezberi yerine tüm disiplinlerde geçerli ortak düşünme ve öğrenme süreçlerini (eleştirel düşünme, problem çözme) merkeze alır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-2-h-x-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Öğrenen (4) ve Sorun Merkezli (3) Tasarımların Alt Türleri"
+          }
+        ],
+        "text": "Öğrenen (4) ve Sorun Merkezli (3) Tasarımların Alt Türleri"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çocuk Merkezli:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Program önceden öğrencinin genel gelişim özellikleri ve ilgilerine göre planlanır; “yaparak–yaşayarak öğrenme” temeldir."
+              }
+            ],
+            "text": "Çocuk Merkezli: Program önceden öğrencinin genel gelişim özellikleri ve ilgilerine göre planlanır; “yaparak–yaşayarak öğrenme” temeldir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yaşantı Merkezli:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İçerik önceden hiç hazırlanmaz; sınıf içindeki anlık öğrenci ihtiyaçlarına ve etkileşimlere göre o anda şekillendirilir."
+              }
+            ],
+            "text": "Yaşantı Merkezli: İçerik önceden hiç hazırlanmaz; sınıf içindeki anlık öğrenci ihtiyaçlarına ve etkileşimlere göre o anda şekillendirilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Romantik (Radikal) Tasarım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Doğal gelişime tam özgürlük savunur ve geleneksel okul kurumunu özgürlüğü kısıtladığı için sert biçimde eleştirir."
+              }
+            ],
+            "text": "Romantik (Radikal) Tasarım: Doğal gelişime tam özgürlük savunur ve geleneksel okul kurumunu özgürlüğü kısıtladığı için sert biçimde eleştirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hümanistik Tasarım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bireyin öz-gerçekleştirme, değer, duygu ve kişilik bütünlüğünü öne çıkarır (Rogers, Maslow etkisi)."
+              }
+            ],
+            "text": "Hümanistik Tasarım: Bireyin öz-gerçekleştirme, değer, duygu ve kişilik bütünlüğünü öne çıkarır (Rogers, Maslow etkisi).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yaşam Şartları Tasarımı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Gerçek hayatta karşılaşılan pratik uyum ve günlük yaşam güçlüklerini merkeze alarak problem çözme kazandırır."
+              }
+            ],
+            "text": "Yaşam Şartları Tasarımı: Gerçek hayatta karşılaşılan pratik uyum ve günlük yaşam güçlüklerini merkeze alarak problem çözme kazandırır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çekirdek (Core) Tasarım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Tüm öğrencilerin ortak toplumsal sorunlar etrafında aldığı zorunlu temel derslerle bireysel gelişim ve yurttaşlık bütünleşir."
+              }
+            ],
+            "text": "Çekirdek (Core) Tasarım: Tüm öğrencilerin ortak toplumsal sorunlar etrafında aldığı zorunlu temel derslerle bireysel gelişim ve yurttaşlık bütünleşir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Toplumsal Sorunlar / Yeniden Kurmacı Tasarım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Programı toplumun eşitsizlik ve krizlerini çözen aktif bir toplumsal reform aracına dönüştürür."
+              }
+            ],
+            "text": "Toplumsal Sorunlar / Yeniden Kurmacı Tasarım: Programı toplumun eşitsizlik ve krizlerini çözen aktif bir toplumsal reform aracına dönüştürür.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-x-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "12 İçerik Özelliği ve Planlama Dokümanları Tablosu"
+          }
+        ],
+        "text": "12 İçerik Özelliği ve Planlama Dokümanları Tablosu"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İçerik Özelliği",
+                "bold": true
+              }
+            ],
+            "text": "İçerik Özelliği"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Soru / Ölçüt",
+                "bold": true
+              }
+            ],
+            "text": "Temel Soru / Ölçüt"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Geçerlik",
+                  "bold": true
+                }
+              ],
+              "text": "Geçerlik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilgi bilimsel açıdan doğru ve hedeflerle uyumlu mu?"
+                }
+              ],
+              "text": "Bilgi bilimsel açıdan doğru ve hedeflerle uyumlu mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Güvenirlik",
+                  "bold": true
+                }
+              ],
+              "text": "Güvenirlik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilgi güvenilir, kanıtlı ve tutarlı kaynaklara dayanıyor mu?"
+                }
+              ],
+              "text": "Bilgi güvenilir, kanıtlı ve tutarlı kaynaklara dayanıyor mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kendi Kendine Yeterlilik",
+                  "bold": true
+                }
+              ],
+              "text": "Kendi Kendine Yeterlilik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrencinin bağımsız öğrenmesini sürdürmesine yetiyor mu?"
+                }
+              ],
+              "text": "Öğrencinin bağımsız öğrenmesini sürdürmesine yetiyor mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenilebilirlik",
+                  "bold": true
+                }
+              ],
+              "text": "Öğrenilebilirlik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrencinin gelişim ve hazırbulunuşluk düzeyine uygun mu?"
+                }
+              ],
+              "text": "Öğrencinin gelişim ve hazırbulunuşluk düzeyine uygun mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Anlamlılık",
+                  "bold": true
+                }
+              ],
+              "text": "Anlamlılık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrencinin yaşamı ve ön bilgileriyle bağ kurabiliyor mu?"
+                }
+              ],
+              "text": "Öğrencinin yaşamı ve ön bilgileriyle bağ kurabiliyor mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dayanıklılık",
+                  "bold": true
+                }
+              ],
+              "text": "Dayanıklılık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değişim karşısında uzun süre bilimsel geçerliğini koruyor mu?"
+                }
+              ],
+              "text": "Değişim karşısında uzun süre bilimsel geçerliğini koruyor mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kaynaşıklık",
+                  "bold": true
+                }
+              ],
+              "text": "Kaynaşıklık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Diğer konular ve derslerle yatay–dikey bütünleşiyor mu?"
+                }
+              ],
+              "text": "Diğer konular ve derslerle yatay–dikey bütünleşiyor mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Aşamalılık",
+                  "bold": true
+                }
+              ],
+              "text": "Aşamalılık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ön koşul zinciri ve basitten karmaşığa sıra gözetildi mi?"
+                }
+              ],
+              "text": "Ön koşul zinciri ve basitten karmaşığa sıra gözetildi mi?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Somutluk",
+                  "bold": true
+                }
+              ],
+              "text": "Somutluk"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Soyut ilkeler yeterince örnek, görsel ve somut bağlamla desteklendi mi?"
+                }
+              ],
+              "text": "Soyut ilkeler yeterince örnek, görsel ve somut bağlamla desteklendi mi?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ekonomiklik",
+                  "bold": true
+                }
+              ],
+              "text": "Ekonomiklik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "En az zaman ve çabayla en yüksek öğrenme sağlanıyor mu?"
+                }
+              ],
+              "text": "En az zaman ve çabayla en yüksek öğrenme sağlanıyor mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Güncellik",
+                  "bold": true
+                }
+              ],
+              "text": "Güncellik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çağdaş bilimsel ve toplumsal gelişmeleri yansıtıyor mu?"
+                }
+              ],
+              "text": "Çağdaş bilimsel ve toplumsal gelişmeleri yansıtıyor mu?"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Vurgulama",
+                  "bold": true
+                }
+              ],
+              "text": "Vurgulama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel ilkeler gereksiz ayrıntılardan ayrıştırılarak öne çıkarıldı mı?"
+                }
+              ],
+              "text": "Temel ilkeler gereksiz ayrıntılardan ayrıştırılarak öne çıkarıldı mı?"
+            }
+          ]
+        ],
+        "rowCount": 12,
+        "colCount": 2
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-2-h-x-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitelendirilmiş Yıllık Plan vs. Günlük Ders Planı"
+          }
+        ],
+        "text": "Ünitelendirilmiş Yıllık Plan vs. Günlük Ders Planı"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bölüm / Ölçüt",
+                "bold": true
+              }
+            ],
+            "text": "Bölüm / Ölçüt"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ünitelendirilmiş Yıllık Plan",
+                "bold": true
+              }
+            ],
+            "text": "Ünitelendirilmiş Yıllık Plan"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Günlük Ders Planı",
+                "bold": true
+              }
+            ],
+            "text": "Günlük Ders Planı"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kapsam ve Süre",
+                  "bold": true
+                }
+              ],
+              "text": "Kapsam ve Süre"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tüm öğretim yılı; ay ve haftalara bölünür."
+                }
+              ],
+              "text": "Tüm öğretim yılı; ay ve haftalara bölünür."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek bir ders veya ardışık 2 ders saati (40–80 dk)."
+                }
+              ],
+              "text": "Tek bir ders veya ardışık 2 ders saati (40–80 dk)."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hazırlayan / Onay",
+                  "bold": true
+                }
+              ],
+              "text": "Hazırlayan / Onay"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Zümre öğretmenler kurulu hazırlar; okul müdürü onaylar."
+                }
+              ],
+              "text": "Zümre öğretmenler kurulu hazırlar; okul müdürü onaylar."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dersi yürüten öğretmen hazırlar."
+                }
+              ],
+              "text": "Dersi yürüten öğretmen hazırlar."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Temel İçerik",
+                  "bold": true
+                }
+              ],
+              "text": "Temel İçerik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ünite, süre, kazanım, yöntem, araç, değerlendirme, belirli günler."
+                }
+              ],
+              "text": "Ünite, süre, kazanım, yöntem, araç, değerlendirme, belirli günler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bölüm I (biçimsel) + Bölüm II (Giriş, Gelişme, Sonuç)."
+                }
+              ],
+              "text": "Bölüm I (biçimsel) + Bölüm II (Giriş, Gelişme, Sonuç)."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Esneklik",
+                  "bold": true
+                }
+              ],
+              "text": "Esneklik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yıl boyu çerçeve rehberdir; gerektiğinde güncellenir."
+                }
+              ],
+              "text": "Yıl boyu çerçeve rehberdir; gerektiğinde güncellenir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıf içi anlık ihtiyaca göre taktiksel esnetilir."
+                }
+              ],
+              "text": "Sınıf içi anlık ihtiyaca göre taktiksel esnetilir."
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-2-h-x-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Değerlendirme Modellerinin Karşılaştırmalı Özeti"
+          }
+        ],
+        "text": "Program Değerlendirme Modellerinin Karşılaştırmalı Özeti"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Model",
+                "bold": true
+              }
+            ],
+            "text": "Model"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kuramcı (Yıl)",
+                "bold": true
+              }
+            ],
+            "text": "Kuramcı (Yıl)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ana Odak",
+                "bold": true
+              }
+            ],
+            "text": "Ana Odak"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kritik Karar / Ürün",
+                "bold": true
+              }
+            ],
+            "text": "Kritik Karar / Ürün"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedefe Dayalı",
+                  "bold": true
+                }
+              ],
+              "text": "Hedefe Dayalı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "R. Tyler (1949/50)"
+                }
+              ],
+              "text": "R. Tyler (1949/50)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Amaç ↔ öğrenci erişisi farkı"
+                }
+              ],
+              "text": "Amaç ↔ öğrenci erişisi farkı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ön–son testle hedefin gerçekleşme oranı."
+                }
+              ],
+              "text": "Ön–son testle hedefin gerçekleşme oranı."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "CIPP",
+                  "bold": true
+                }
+              ],
+              "text": "CIPP"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "D. Stufflebeam (1966/71)"
+                }
+              ],
+              "text": "D. Stufflebeam (1966/71)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bağlam–Girdi–Süreç–Ürün"
+                }
+              ],
+              "text": "Bağlam–Girdi–Süreç–Ürün"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yönetici kararlarını besleyen çok boyutlu rapor."
+                }
+              ],
+              "text": "Yönetici kararlarını besleyen çok boyutlu rapor."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Countenance / Responsive",
+                  "bold": true
+                }
+              ],
+              "text": "Countenance / Responsive"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "R. Stake (1967/75)"
+                }
+              ],
+              "text": "R. Stake (1967/75)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öncüller–işlemler–çıktılar matrisi"
+                }
+              ],
+              "text": "Öncüller–işlemler–çıktılar matrisi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Betimleme–yargılama; paydaş sorunlarına duyarlılık."
+                }
+              ],
+              "text": "Betimleme–yargılama; paydaş sorunlarına duyarlılık."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Metfessel–Michael",
+                  "bold": true
+                }
+              ],
+              "text": "Metfessel–Michael"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Metfessel & Michael (1967)"
+                }
+              ],
+              "text": "Metfessel & Michael (1967)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çoklu ölçme + geniş katılım"
+                }
+              ],
+              "text": "Çoklu ölçme + geniş katılım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "8 aşamalı kapsamlı ölçüt kontrolü."
+                }
+              ],
+              "text": "8 aşamalı kapsamlı ölçüt kontrolü."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Farklar (DEM)",
+                  "bold": true
+                }
+              ],
+              "text": "Farklar (DEM)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "M. Provus (1969)"
+                }
+              ],
+              "text": "M. Provus (1969)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Standart ↔ performans farkı"
+                }
+              ],
+              "text": "Standart ↔ performans farkı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sürdürme, düzeltme veya sonlandırma kararı."
+                }
+              ],
+              "text": "Sürdürme, düzeltme veya sonlandırma kararı."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitsel Eleştiri",
+                  "bold": true
+                }
+              ],
+              "text": "Eğitsel Eleştiri"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "E. Eisner (1979)"
+                }
+              ],
+              "text": "E. Eisner (1979)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Nitel uzmanlık ve eleştiri"
+                }
+              ],
+              "text": "Nitel uzmanlık ve eleştiri"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıf kültürünü betimleyici sanatsal/nitel analiz."
+                }
+              ],
+              "text": "Sınıf kültürünü betimleyici sanatsal/nitel analiz."
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 4
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-t-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Tasarlama Süreci: İhtiyaçtan Değerlendirmeye Uygulama İlkeleri"
+          }
+        ],
+        "text": "Program Tasarlama Süreci: İhtiyaçtan Değerlendirmeye Uygulama İlkeleri"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir programın kâğıt üzerindeki tasarımından sınıf içindeki uygulamasına geçerken tasarım kararları birbirini zincirleme biçimde belirler. Tasarımcının en sık karşılaştığı dört uygulama kararı şunlardır:"
+          }
+        ],
+        "text": "Bir programın kâğıt üzerindeki tasarımından sınıf içindeki uygulamasına geçerken tasarım kararları birbirini zincirleme biçimde belirler. Tasarımcının en sık karşılaştığı dört uygulama kararı şunlardır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tasarım ve İhtiyaç Uyumu:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Yeni bir meslek veya beceri standardı oluşturulurken uzmanların yüz yüze gelip "
+              },
+              {
+                "type": "text",
+                "text": "prima-donna",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " (baskın kişi) etkisine kapılmaması için "
+              },
+              {
+                "type": "text",
+                "text": "Delphi",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", atölyede hızlı mesleki beceri listesi çıkarmak için "
+              },
+              {
+                "type": "text",
+                "text": "Progel (DACUM)",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", bilişsel–duyuşsal–psikomotor tam anatomi için "
+              },
+              {
+                "type": "text",
+                "text": "Meslek–İş Analizi",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " seçilir."
+              }
+            ],
+            "text": "Tasarım ve İhtiyaç Uyumu: Yeni bir meslek veya beceri standardı oluşturulurken uzmanların yüz yüze gelip prima-donna (baskın kişi) etkisine kapılmaması için Delphi, atölyede hızlı mesleki beceri listesi çıkarmak için Progel (DACUM), bilişsel–duyuşsal–psikomotor tam anatomi için Meslek–İş Analizi seçilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Konu ve Tasarım Boyutlarının Dengesi:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Aşırı geniş "
+              },
+              {
+                "type": "text",
+                "text": "kapsam",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " derinliği azaltıp ezbere iter; aşırı dar "
+              },
+              {
+                "type": "text",
+                "text": "kapsam",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ise temel ilişkilerin kopmasına yol açar. "
+              },
+              {
+                "type": "text",
+                "text": "Denge",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " boyutu bilgi, beceri, değer ve sanat alanlarının orantılı temsilini korur."
+              }
+            ],
+            "text": "Konu ve Tasarım Boyutlarının Dengesi: Aşırı geniş kapsam derinliği azaltıp ezbere iter; aşırı dar kapsam ise temel ilişkilerin kopmasına yol açar. Denge boyutu bilgi, beceri, değer ve sanat alanlarının orantılı temsilini korur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Merkezî Plan ile Öğretmen Özerkliği:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Ünitelendirilmiş yıllık plan ulusal birlik ve ortak standart sağlar; ancak öğretmenin günlük ders planında yerel çevre örnekleri, güncel olaylar ve öğrenci ihtiyaçlarına göre taktiksel uyarlama yapması programın "
+              },
+              {
+                "type": "text",
+                "text": "esneklik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "işlevsellik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " niteliğidir."
+              }
+            ],
+            "text": "Merkezî Plan ile Öğretmen Özerkliği: Ünitelendirilmiş yıllık plan ulusal birlik ve ortak standart sağlar; ancak öğretmenin günlük ders planında yerel çevre örnekleri, güncel olaylar ve öğrenci ihtiyaçlarına göre taktiksel uyarlama yapması programın esneklik ve işlevsellik niteliğidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İçerik Düzenlemede Hibrit Kullanım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Gerçek bir öğretim programı nadiren tek bir içerik düzenleme yaklaşımına dayanır; örneğin bir fen programı kavramları "
+              },
+              {
+                "type": "text",
+                "text": "sarmal",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ", ön koşul deney adımlarını "
+              },
+              {
+                "type": "text",
+                "text": "doğrusal",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ", bağımsız proje ünitelerini ise "
+              },
+              {
+                "type": "text",
+                "text": "modüler",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " olarak yapılandırabilir."
+              }
+            ],
+            "text": "İçerik Düzenlemede Hibrit Kullanım: Gerçek bir öğretim programı nadiren tek bir içerik düzenleme yaklaşımına dayanır; örneğin bir fen programı kavramları sarmal, ön koşul deney adımlarını doğrusal, bağımsız proje ünitelerini ise modüler olarak yapılandırabilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Stake Uygunluk–Olasılık (Countenance) Mantığı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bir programı değerlendirirken planlanan ("
+              },
+              {
+                "type": "text",
+                "text": "amaçlanan",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") ile gerçekte oluşan ("
+              },
+              {
+                "type": "text",
+                "text": "gözlenen",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") arasındaki uygunluk "
+              },
+              {
+                "type": "text",
+                "text": "öncüller (girdi)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ", "
+              },
+              {
+                "type": "text",
+                "text": "işlemler (süreç)",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "çıktılar",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " boyunca hem "
+              },
+              {
+                "type": "text",
+                "text": "betimleme",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " hem "
+              },
+              {
+                "type": "text",
+                "text": "yargılama",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " matrisinde incelenir."
+              }
+            ],
+            "text": "Stake Uygunluk–Olasılık (Countenance) Mantığı: Bir programı değerlendirirken planlanan (amaçlanan) ile gerçekte oluşan (gözlenen) arasındaki uygunluk öncüller (girdi), işlemler (süreç) ve çıktılar boyunca hem betimleme hem yargılama matrisinde incelenir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Provus’ta 5 Standart Düzeyi:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Farklar yaklaşımı sırasıyla "
+              },
+              {
+                "type": "text",
+                "text": "tasarım, kuruluş (uygulama öncesi kaynaklar), süreç, ürün",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "maliyet–yarar",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " aşamalarında standart–performans farkını denetler."
+              }
+            ],
+            "text": "Provus’ta 5 Standart Düzeyi: Farklar yaklaşımı sırasıyla tasarım, kuruluş (uygulama öncesi kaynaklar), süreç, ürün ve maliyet–yarar aşamalarında standart–performans farkını denetler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değerlendirmenin Geri Besleme Döngüsü:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Program değerlendirme yalnızca “başarılı / başarısız” etiketi üretmek için değil; hedef, içerik, eğitim durumu ve ölçme araçlarını sürekli güncellemek için yapılır. Hunkins modelindeki "
+              },
+              {
+                "type": "text",
+                "text": "programın sürdürülmesi",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " safhası, programın zamanla “yamalı bohçaya” dönmesini önleyen en net kuramsal güvencedir."
+              }
+            ],
+            "text": "Değerlendirmenin Geri Besleme Döngüsü: Program değerlendirme yalnızca “başarılı / başarısız” etiketi üretmek için değil; hedef, içerik, eğitim durumu ve ölçme araçlarını sürekli güncellemek için yapılır. Hunkins modelindeki programın sürdürülmesi safhası, programın zamanla “yamalı bohçaya” dönmesini önleyen en net kuramsal güvencedir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tarihsel Sıra ile Sarmal Birlikteliği:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Tarih derslerinde olaylar genellikle "
+              },
+              {
+                "type": "text",
+                "text": "tarihsel sıra",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ile kronolojik işlenirken, “demokrasi” veya “egemenlik” gibi büyük kavramlar her çağda yeniden ele alınarak "
+              },
+              {
+                "type": "text",
+                "text": "sarmal",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " biçimde derinleştirilir."
+              }
+            ],
+            "text": "Tarihsel Sıra ile Sarmal Birlikteliği: Tarih derslerinde olaylar genellikle tarihsel sıra ile kronolojik işlenirken, “demokrasi” veya “egemenlik” gibi büyük kavramlar her çağda yeniden ele alınarak sarmal biçimde derinleştirilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yıllık Planın Onay Süreci:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Türkiye’de ünitelendirilmiş yıllık planlar eğitim-öğretim yılı başında zümre öğretmenler kurulu tarafından hazırlanır ve okul müdürünün onayıyla yürürlüğe girer; günlük ders planlarında ise ders içi esneklik öğretmendeyken temel kazanım bütünlüğü korunur."
+              }
+            ],
+            "text": "Yıllık Planın Onay Süreci: Türkiye’de ünitelendirilmiş yıllık planlar eğitim-öğretim yılı başında zümre öğretmenler kurulu tarafından hazırlanır ve okul müdürünün onayıyla yürürlüğe girer; günlük ders planlarında ise ders içi esneklik öğretmendeyken temel kazanım bütünlüğü korunur.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-2-z-31",
+        "runs": [
+          {
+            "type": "text",
+            "text": "9 İçerik Düzenleme Yaklaşımında Hızlı Ayırt Etme Tablosu"
+          }
+        ],
+        "text": "9 İçerik Düzenleme Yaklaşımında Hızlı Ayırt Etme Tablosu"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Karıştırılan İkili",
+                "bold": true
+              }
+            ],
+            "text": "Karıştırılan İkili"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Ayrım Ölçütü",
+                "bold": true
+              }
+            ],
+            "text": "Temel Ayrım Ölçütü"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tipik Örnek",
+                "bold": true
+              }
+            ],
+            "text": "Tipik Örnek"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Doğrusal vs. Sarmal",
+                  "bold": true
+                }
+              ],
+              "text": "Doğrusal vs. Sarmal"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek seferde bitiş vs. dönüp genişletme"
+                }
+              ],
+              "text": "Tek seferde bitiş vs. dönüp genişletme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Aritmetik→cebir vs. dil bilgisi"
+                }
+              ],
+              "text": "Aritmetik→cebir vs. dil bilgisi"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Modüler vs. Doğrusal",
+                  "bold": true
+                }
+              ],
+              "text": "Modüler vs. Doğrusal"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bağımsız sıra vs. katı ön koşul"
+                }
+              ],
+              "text": "Bağımsız sıra vs. katı ön koşul"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sertifika modülleri vs. matematik"
+                }
+              ],
+              "text": "Sertifika modülleri vs. matematik"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Piramitsel vs. Çekirdek",
+                  "bold": true
+                }
+              ],
+              "text": "Piramitsel vs. Çekirdek"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sabit tek uzmanlık vs. seçmeli esneklik"
+                }
+              ],
+              "text": "Sabit tek uzmanlık vs. seçmeli esneklik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Mühendislik vs. yandal/çift anadal"
+                }
+              ],
+              "text": "Mühendislik vs. yandal/çift anadal"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Konu Ağı vs. Sorgulama",
+                  "bold": true
+                }
+              ],
+              "text": "Konu Ağı vs. Sorgulama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Takvim öğretmende vs. içerik anlık"
+                }
+              ],
+              "text": "Takvim öğretmende vs. içerik anlık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Seminer sunumu vs. açık araştırma"
+                }
+              ],
+              "text": "Seminer sunumu vs. açık araştırma"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tematik vs. Tarihsel",
+                  "bold": true
+                }
+              ],
+              "text": "Tematik vs. Tarihsel"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ortak tema ekseni vs. kronoloji ekseni"
+                }
+              ],
+              "text": "Ortak tema ekseni vs. kronoloji ekseni"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Su temalı proje vs. çağlara göre tarih"
+                }
+              ],
+              "text": "Su temalı proje vs. çağlara göre tarih"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Geniş Alan vs. Korelasyon",
+                  "bold": true
+                }
+              ],
+              "text": "Geniş Alan vs. Korelasyon"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek derste birleşme vs. ayrı derslerde bağ"
+                }
+              ],
+              "text": "Tek derste birleşme vs. ayrı derslerde bağ"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sosyal Bilgiler vs. Tarih–Edebiyat"
+                }
+              ],
+              "text": "Sosyal Bilgiler vs. Tarih–Edebiyat"
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 3
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Sonuçsal İlke:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " İyi bir program tasarımında seçilen içerik "
+          },
+          {
+            "type": "text",
+            "text": "öğrenilebilir, geçerli ve dayanıklı",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", eğitim durumları "
+          },
+          {
+            "type": "text",
+            "text": "PİDE ilkeleriyle güçlü",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ", tasarım boyutları ("
+          },
+          {
+            "type": "text",
+            "text": "kapsam, sıralılık, süreklilik, kaynaşıklık, denge",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") tutarlı ve değerlendirme süreci sürekli geri beslemeli olmalıdır. Böylece kâğıt üzerindeki tasarım sınıfta yaşayan etkili bir öğrenme yaşantısına dönüşür. Bu bütünlük korunmadığında resmî program ile uygulamadaki program arasındaki açıklık büyür ve hedef erişisi düşer."
+          }
+        ],
+        "text": "Sonuçsal İlke: İyi bir program tasarımında seçilen içerik öğrenilebilir, geçerli ve dayanıklı, eğitim durumları PİDE ilkeleriyle güçlü, tasarım boyutları (kapsam, sıralılık, süreklilik, kaynaşıklık, denge) tutarlı ve değerlendirme süreci sürekli geri beslemeli olmalıdır. Böylece kâğıt üzerindeki tasarım sınıfta yaşayan etkili bir öğrenme yaşantısına dönüşür. Bu bütünlük korunmadığında resmî program ile uygulamadaki program arasındaki açıklık büyür ve hedef erişisi düşer."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Değerlendirme Odağı Özeti:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Program değerlendirme modellerinden "
+          },
+          {
+            "type": "text",
+            "text": "Tyler",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " hedef erişisine, "
+          },
+          {
+            "type": "text",
+            "text": "Stufflebeam CIPP",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " bağlam–girdi–süreç–ürün karar desteğine, "
+          },
+          {
+            "type": "text",
+            "text": "Stake",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " girdi–süreç–çıktı betimleme/yargılamasına, "
+          },
+          {
+            "type": "text",
+            "text": "Metfessel–Michael",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " çoklu ölçme araçlarına, "
+          },
+          {
+            "type": "text",
+            "text": "Provus",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " standart–performans farkına ve "
+          },
+          {
+            "type": "text",
+            "text": "Eisner",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " nitel uzmanlık–eleştiri analizine dayanır. Uygulayıcı, sorulan değerlendirme kararına göre en uygun modeli seçer."
+          }
+        ],
+        "text": "Değerlendirme Odağı Özeti: Program değerlendirme modellerinden Tyler hedef erişisine, Stufflebeam CIPP bağlam–girdi–süreç–ürün karar desteğine, Stake girdi–süreç–çıktı betimleme/yargılamasına, Metfessel–Michael çoklu ölçme araçlarına, Provus standart–performans farkına ve Eisner nitel uzmanlık–eleştiri analizine dayanır. Uygulayıcı, sorulan değerlendirme kararına göre en uygun modeli seçer."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-2-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Geniş Alan vs. Korelasyon:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Dersler birleşip tek ders olduysa "
+              },
+              {
+                "type": "text",
+                "text": "geniş alan",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "; dersler ayrı kalıp konular yatay eşleştirildiyse "
+              },
+              {
+                "type": "text",
+                "text": "korelasyon",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ],
+            "text": "Geniş Alan vs. Korelasyon: Dersler birleşip tek ders olduysa geniş alan; dersler ayrı kalıp konular yatay eşleştirildiyse korelasyon.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çocuk Merkezli vs. Yaşantı Merkezli:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " İlgiye göre önceden hazırlanıyorsa "
+              },
+              {
+                "type": "text",
+                "text": "çocuk merkezli",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "; sınıfta anlık oluşturuluyorsa "
+              },
+              {
+                "type": "text",
+                "text": "yaşantı merkezli",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ],
+            "text": "Çocuk Merkezli vs. Yaşantı Merkezli: İlgiye göre önceden hazırlanıyorsa çocuk merkezli; sınıfta anlık oluşturuluyorsa yaşantı merkezli.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Süreklilik vs. Sıralılık:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Ana kavramın tekrarı = "
+              },
+              {
+                "type": "text",
+                "text": "süreklilik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "; her tekrarda derinleşip karmaşıklaşması = "
+              },
+              {
+                "type": "text",
+                "text": "sıralılık",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ],
+            "text": "Süreklilik vs. Sıralılık: Ana kavramın tekrarı = süreklilik; her tekrarda derinleşip karmaşıklaşması = sıralılık.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "PİDE Dörtlüsü:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Pekiştireç, İpucu, Dönüt-düzeltme, Etkin katılım — eğitim durumlarının kalitesini belirler."
+              }
+            ],
+            "text": "PİDE Dörtlüsü: Pekiştireç, İpucu, Dönüt-düzeltme, Etkin katılım — eğitim durumlarının kalitesini belirler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "CIPP vs. Provus:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bağlam–girdi–süreç–ürün karar modeli = CIPP; standart–performans farkı = Provus."
+              }
+            ],
+            "text": "CIPP vs. Provus: Bağlam–girdi–süreç–ürün karar modeli = CIPP; standart–performans farkı = Provus.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eisner vs. Tyler:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Nicel hedef erişisi = Tyler; nitel uzmanlık ve sanat eleştirisi = Eisner."
+              }
+            ],
+            "text": "Eisner vs. Tyler: Nicel hedef erişisi = Tyler; nitel uzmanlık ve sanat eleştirisi = Eisner.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

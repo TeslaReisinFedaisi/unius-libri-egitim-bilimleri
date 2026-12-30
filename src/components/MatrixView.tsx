@@ -62,7 +62,7 @@ export const MatrixView: React.FC<MatrixViewProps> = ({ completedUnits, onOpenUn
             }}
           >
             <LayoutGrid className="w-3.5 h-3.5" />
-            <span>22 Ünite Matrisi</span>
+            <span>{matrixData.rows.length} Ünite Matrisi</span>
           </button>
           <button
             type="button"
@@ -74,7 +74,7 @@ export const MatrixView: React.FC<MatrixViewProps> = ({ completedUnits, onOpenUn
             }}
           >
             <GitBranch className="w-3.5 h-3.5" />
-            <span>5 Ana Çapraz Köprü</span>
+            <span>{matrixData.bridges.length} Ana Çapraz Köprü</span>
           </button>
         </div>
       </div>
@@ -101,7 +101,7 @@ export const MatrixView: React.FC<MatrixViewProps> = ({ completedUnits, onOpenUn
               className="h-10 px-3 rounded-xl border text-sm outline-none cursor-pointer"
               style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--border)', color: 'var(--ink)' }}
             >
-              <option value="all">Tüm Alanlar (22 ünite)</option>
+              <option value="all">Tüm Alanlar ({matrixData.rows.length} ünite)</option>
               {manifest.domains.map((d) => (
                 <option key={d.id} value={d.id}>
                   {d.code}. {d.shortTitle}

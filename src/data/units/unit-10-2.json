@@ -1,0 +1,3507 @@
+{
+  "id": "10.2",
+  "slug": "10-2",
+  "domainId": "10",
+  "sourceFile": "Unius Libri v2.0",
+  "fullTitle": "Ünite 10.2: İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 10.2: İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları"
+    }
+  ],
+  "title": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+  "shortTitle": "İstatistik, Madde Analizi ve Ölçme Araçları",
+  "coreQuestion": "\"Değişkenler, test puanları ve test maddeleri istatistiksel olarak nasıl analiz edilir; uygun ölçme aracı nasıl seçilir?\"",
+  "matrixTheorists": "M. Fuat Turgut; Yaşar Baykul; Şener Büyüköztürk; Tanılayıcı Dallanmış Ağaç; Yapılandırılmış Grid; Kelime İlişkilendirme Testi; Rubrik ve Portfolyo",
+  "matrixCriticalConcepts": "Korelasyon ≠ nedensellik; sola vs. sağa çarpık; sivri/basık; z/T bağıl yorum; p_j/r_jx eşikleri; düzeltme formülü [D − Y/(şık−1)]; TDA vs. Grid vs. KİT; kontrol listesi vs. rubrik.",
+  "summaryExcerpt": "Bu ünite ham sınav puanlarını bilimsel veriye dönüştüren istatistiksel ve araçsal yöntemleri kapsar: değişken türleri ve korelasyon, merkezi eğilim ve değişkenlik ölçüleri (ağırlıklı ortalama, çarpıklık ve basıklık dâhil), normal dağılım ile z/T standart…",
+  "wordCount": 864,
+  "readingMinutes": 5,
+  "tableCount": 2,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 5,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "3.3",
+    "7.2",
+    "10.1",
+    "11.2"
+  ],
+  "sections": [
+    {
+      "id": "10-2-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite ham sınav puanlarını bilimsel veriye dönüştüren istatistiksel ve araçsal yöntemleri kapsar: "
+            },
+            {
+              "type": "text",
+              "text": "değişken türleri ve korelasyon",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "merkezi eğilim ve değişkenlik ölçüleri",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " (ağırlıklı ortalama, çarpıklık ve basıklık dâhil), "
+            },
+            {
+              "type": "text",
+              "text": "normal dağılım ile z/T standart puanları",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "madde analizi ve A–E çeldirici tablosu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "text": "geleneksel (sözlü yoklama, yazım ilkeleri ve düzeltme formülü dâhil) ve tamamlayıcı ölçme araçları",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "text": "Bu ünite ham sınav puanlarını bilimsel veriye dönüştüren istatistiksel ve araçsal yöntemleri kapsar: değişken türleri ve korelasyon, merkezi eğilim ve değişkenlik ölçüleri (ağırlıklı ortalama, çarpıklık ve basıklık dâhil), normal dağılım ile z/T standart puanları, madde analizi ve A–E çeldirici tablosu, geleneksel (sözlü yoklama, yazım ilkeleri ve düzeltme formülü dâhil) ve tamamlayıcı ölçme araçları."
+        }
+      ]
+    },
+    {
+      "id": "10-2-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Değişken (Variable): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Gözlemden gözleme farklı değerler alabilen özellik ya da niteliktir (ör. yaş, başarı, cinsiyet)."
+            }
+          ],
+          "text": "Değişken (Variable): Gözlemden gözleme farklı değerler alabilen özellik ya da niteliktir (ör. yaş, başarı, cinsiyet)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sürekli vs. Süreksiz Değişken (Continuous vs. Discrete): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sürekli değişken iki değer arasında sonsuz ara değer alabilir (boy, süre); süreksiz (kesikli) değişken yalnızca belirli tam değerler alır (öğrenci sayısı, cinsiyet)."
+            }
+          ],
+          "text": "Sürekli vs. Süreksiz Değişken (Continuous vs. Discrete): Sürekli değişken iki değer arasında sonsuz ara değer alabilir (boy, süre); süreksiz (kesikli) değişken yalnızca belirli tam değerler alır (öğrenci sayısı, cinsiyet)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Korelasyon Katsayısı (Correlation (r)): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "İki değişken arasındaki doğrusal ilişkinin yönünü ve gücünü −1 ile +1 arasında ifade eden katsayıdır; tek başına nedensellik kanıtlamaz."
+            }
+          ],
+          "text": "Korelasyon Katsayısı (Correlation (r)): İki değişken arasındaki doğrusal ilişkinin yönünü ve gücünü −1 ile +1 arasında ifade eden katsayıdır; tek başına nedensellik kanıtlamaz."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ağırlıklı Ortalama (Weighted Mean): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Farklı kredi veya katsayılara sahip puanların kendi ağırlıklarıyla çarpılıp toplam ağırlığa bölünmesiyle elde edilen ortalamadır."
+            }
+          ],
+          "text": "Ağırlıklı Ortalama (Weighted Mean): Farklı kredi veya katsayılara sahip puanların kendi ağırlıklarıyla çarpılıp toplam ağırlığa bölünmesiyle elde edilen ortalamadır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bağıl Değişkenlik Katsayısı (Coefficient of Variation (V)): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Farklı ortalamalı grupların homojenliğini karşılaştırmak için V = (S / X̄) × 100 formülüyle hesaplanan göreli yayılım ölçüsüdür."
+            }
+          ],
+          "text": "Bağıl Değişkenlik Katsayısı (Coefficient of Variation (V)): Farklı ortalamalı grupların homojenliğini karşılaştırmak için V = (S / X̄) × 100 formülüyle hesaplanan göreli yayılım ölçüsüdür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Çarpıklık ve Basıklık (Skewness & Kurtosis): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Çarpıklık dağılımın simetri yönünü (sağa/sola); basıklık ise ortalama çevresindeki sivrilik veya yayvanlık düzeyini (leptokurtik/mezokurtik/platikurtik) gösterir."
+            }
+          ],
+          "text": "Çarpıklık ve Basıklık (Skewness & Kurtosis): Çarpıklık dağılımın simetri yönünü (sağa/sola); basıklık ise ortalama çevresindeki sivrilik veya yayvanlık düzeyini (leptokurtik/mezokurtik/platikurtik) gösterir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Normal Dağılım (Normal Distribution): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ortalama, medyan ve modun çakıştığı simetrik çan eğrisidir; verilerin yaklaşık %68'i ±1σ, %95'i ±2σ ve %99,7'si ±3σ aralığındadır."
+            }
+          ],
+          "text": "Normal Dağılım (Normal Distribution): Ortalama, medyan ve modun çakıştığı simetrik çan eğrisidir; verilerin yaklaşık %68'i ±1σ, %95'i ±2σ ve %99,7'si ±3σ aralığındadır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "z ve T Standart Puanları (Standard Scores): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ham puanları bağıl değerlendirme için ortak ölçeğe dönüştürür: z ortalaması 0/SS=1; T ortalaması 50/SS=10 (T = 50 + 10z)."
+            }
+          ],
+          "text": "z ve T Standart Puanları (Standard Scores): Ham puanları bağıl değerlendirme için ortak ölçeğe dönüştürür: z ortalaması 0/SS=1; T ortalaması 50/SS=10 (T = 50 + 10z)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Madde Güçlük İndeksi (Item Difficulty (p_j)): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Maddeyi doğru yanıtlayanların oranıdır (0–1 arası; 0,50 civarı ideal orta güçlük ve maksimum varyans 0,25 verir)."
+            }
+          ],
+          "text": "Madde Güçlük İndeksi (Item Difficulty (p_j)): Maddeyi doğru yanıtlayanların oranıdır (0–1 arası; 0,50 civarı ideal orta güçlük ve maksimum varyans 0,25 verir)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Madde Ayırt Edicilik İndeksi (Item Discrimination (r_jx)): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Maddenin bilenle bilmeyeni ayırma gücüdür (−1 ile +1 arası; ≥0,40 mükemmel, ≤0,19 çıkarılmalı)."
+            }
+          ],
+          "text": "Madde Ayırt Edicilik İndeksi (Item Discrimination (r_jx)): Maddenin bilenle bilmeyeni ayırma gücüdür (−1 ile +1 arası; ≥0,40 mükemmel, ≤0,19 çıkarılmalı)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Düzeltme Formülü (Correction for Guessing): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Çoktan seçmeli/doğru-yanlış testlerde şans başarısını azaltmak için uygulanan net = Doğru − Yanlış/(seçenek sayısı − 1) hesabıdır."
+            }
+          ],
+          "text": "Düzeltme Formülü (Correction for Guessing): Çoktan seçmeli/doğru-yanlış testlerde şans başarısını azaltmak için uygulanan net = Doğru − Yanlış/(seçenek sayısı − 1) hesabıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Analitik vs. Bütüncül Rubrik (Analytic vs. Holistic Rubric): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Analitik rubrik her alt boyuta ayrı düzey/puan verir; bütüncül rubrik tüm performansa tek bir genel puan atar."
+            }
+          ],
+          "text": "Analitik vs. Bütüncül Rubrik (Analytic vs. Holistic Rubric): Analitik rubrik her alt boyuta ayrı düzey/puan verir; bütüncül rubrik tüm performansa tek bir genel puan atar."
+        }
+      ]
+    },
+    {
+      "id": "10-2-tables-3",
+      "kind": "tables",
+      "title": "3. Karşılaştırma Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Karşılaştırma Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "A. Merkezi Eğilim ve Değişkenlik Ölçüleri",
+              "bold": true
+            }
+          ],
+          "text": "A. Merkezi Eğilim ve Değişkenlik Ölçüleri"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kategori",
+                  "bold": true
+                }
+              ],
+              "text": "Kategori"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ölçü",
+                  "bold": true
+                }
+              ],
+              "text": "Ölçü"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Formül / Tanım",
+                  "bold": true
+                }
+              ],
+              "text": "Formül / Tanım"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kullanım Kuralı",
+                  "bold": true
+                }
+              ],
+              "text": "Kullanım Kuralı"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Merkezi Eğilim",
+                    "bold": true
+                  }
+                ],
+                "text": "Merkezi Eğilim"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Aritmetik Ortalama"
+                  }
+                ],
+                "text": "Aritmetik Ortalama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Tüm puanlar / N"
+                  }
+                ],
+                "text": "Tüm puanlar / N"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "İşlem gücü yüksek; uç değerlere duyarlı"
+                  }
+                ],
+                "text": "İşlem gücü yüksek; uç değerlere duyarlı"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Merkezi Eğilim",
+                    "bold": true
+                  }
+                ],
+                "text": "Merkezi Eğilim"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ağırlıklı Ortalama"
+                  }
+                ],
+                "text": "Ağırlıklı Ortalama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Σ(w·X) / Σw"
+                  }
+                ],
+                "text": "Σ(w·X) / Σw"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Katsayısı/kredisi farklı ders ve testlerde"
+                  }
+                ],
+                "text": "Katsayısı/kredisi farklı ders ve testlerde"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Merkezi Eğilim",
+                    "bold": true
+                  }
+                ],
+                "text": "Merkezi Eğilim"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Medyan (Ortanca)"
+                  }
+                ],
+                "text": "Medyan (Ortanca)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sıralı dizinin ortası (Y50)"
+                  }
+                ],
+                "text": "Sıralı dizinin ortası (Y50)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Uç değerlerden etkilenmez; çarpıkta ideal"
+                  }
+                ],
+                "text": "Uç değerlerden etkilenmez; çarpıkta ideal"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Merkezi Eğilim",
+                    "bold": true
+                  }
+                ],
+                "text": "Merkezi Eğilim"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Mod (Tepe Değer)"
+                  }
+                ],
+                "text": "Mod (Tepe Değer)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En sık tekrarlanan puan"
+                  }
+                ],
+                "text": "En sık tekrarlanan puan"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "En kaba ölçü; birden fazla olabilir"
+                  }
+                ],
+                "text": "En kaba ölçü; birden fazla olabilir"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yayılım",
+                    "bold": true
+                  }
+                ],
+                "text": "Yayılım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Ranj"
+                  }
+                ],
+                "text": "Ranj"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Xmaks − Xmin"
+                  }
+                ],
+                "text": "Xmaks − Xmin"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yalnızca iki uç puana dayandığından istikrarsız"
+                  }
+                ],
+                "text": "Yalnızca iki uç puana dayandığından istikrarsız"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yayılım",
+                    "bold": true
+                  }
+                ],
+                "text": "Yayılım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çeyrek Sapma (Q)"
+                  }
+                ],
+                "text": "Çeyrek Sapma (Q)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "(Q3 − Q1) / 2"
+                  }
+                ],
+                "text": "(Q3 − Q1) / 2"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Medyan kullanıldığında tercih edilir"
+                  }
+                ],
+                "text": "Medyan kullanıldığında tercih edilir"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yayılım",
+                    "bold": true
+                  }
+                ],
+                "text": "Yayılım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Varyans (S²) & SS (S)"
+                  }
+                ],
+                "text": "Varyans (S²) & SS (S)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Σ(X−X̄)² / N ve karekökü"
+                  }
+                ],
+                "text": "Σ(X−X̄)² / N ve karekökü"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "S küçükse homojen, büyükse heterojen grup"
+                  }
+                ],
+                "text": "S küçükse homojen, büyükse heterojen grup"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yayılım",
+                    "bold": true
+                  }
+                ],
+                "text": "Yayılım"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Bağıl Değişkenlik (V)"
+                  }
+                ],
+                "text": "Bağıl Değişkenlik (V)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "(S / X̄) × 100"
+                  }
+                ],
+                "text": "(S / X̄) × 100"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Farklı ortalamalı grupları kıyaslar"
+                  }
+                ],
+                "text": "Farklı ortalamalı grupları kıyaslar"
+              }
+            ]
+          ],
+          "rowCount": 8,
+          "colCount": 4
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "B. Geleneksel Test Türleri Karşılaştırması (6 Araç)",
+              "bold": true
+            }
+          ],
+          "text": "B. Geleneksel Test Türleri Karşılaştırması (6 Araç)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Araç",
+                  "bold": true
+                }
+              ],
+              "text": "Araç"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Şans Başarısı",
+                  "bold": true
+                }
+              ],
+              "text": "Şans Başarısı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Puanlama Nesnelliği",
+                  "bold": true
+                }
+              ],
+              "text": "Puanlama Nesnelliği"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Üst Düzey Beceri",
+                  "bold": true
+                }
+              ],
+              "text": "Üst Düzey Beceri"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kapsam Temsili",
+                  "bold": true
+                }
+              ],
+              "text": "Kapsam Temsili"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çoktan Seçmeli",
+                    "bold": true
+                  }
+                ],
+                "text": "Çoktan Seçmeli"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Var (5 şık %20, 4 şık %25)"
+                  }
+                ],
+                "text": "Var (5 şık %20, 4 şık %25)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok yüksek"
+                  }
+                ],
+                "text": "Çok yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Orta–Yüksek"
+                  }
+                ],
+                "text": "Orta–Yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok yüksek"
+                  }
+                ],
+                "text": "Çok yüksek"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Doğru–Yanlış",
+                    "bold": true
+                  }
+                ],
+                "text": "Doğru–Yanlış"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok yüksek (%50)"
+                  }
+                ],
+                "text": "Çok yüksek (%50)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok yüksek"
+                  }
+                ],
+                "text": "Çok yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük"
+                  }
+                ],
+                "text": "Düşük"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek"
+                  }
+                ],
+                "text": "Yüksek"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Eşleştirme",
+                    "bold": true
+                  }
+                ],
+                "text": "Eşleştirme"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Orta"
+                  }
+                ],
+                "text": "Orta"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok yüksek"
+                  }
+                ],
+                "text": "Çok yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük–Orta"
+                  }
+                ],
+                "text": "Düşük–Orta"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Orta–Yüksek"
+                  }
+                ],
+                "text": "Orta–Yüksek"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Kısa Cevaplı / Boşluk",
+                    "bold": true
+                  }
+                ],
+                "text": "Kısa Cevaplı / Boşluk"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok düşük"
+                  }
+                ],
+                "text": "Çok düşük"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek"
+                  }
+                ],
+                "text": "Yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük"
+                  }
+                ],
+                "text": "Düşük"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek"
+                  }
+                ],
+                "text": "Yüksek"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yazılı Yoklama (Açık Uçlu)",
+                    "bold": true
+                  }
+                ],
+                "text": "Yazılı Yoklama (Açık Uçlu)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yok"
+                  }
+                ],
+                "text": "Yok"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük (rubrikle artar)"
+                  }
+                ],
+                "text": "Düşük (rubrikle artar)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok yüksek"
+                  }
+                ],
+                "text": "Çok yüksek"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Düşük"
+                  }
+                ],
+                "text": "Düşük"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Sözlü Yoklama",
+                    "bold": true
+                  }
+                ],
+                "text": "Sözlü Yoklama"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yok"
+                  }
+                ],
+                "text": "Yok"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok düşük (yüzeysel öznellik)"
+                  }
+                ],
+                "text": "Çok düşük (yüzeysel öznellik)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Yüksek (savunma/analiz)"
+                  }
+                ],
+                "text": "Yüksek (savunma/analiz)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Çok düşük"
+                  }
+                ],
+                "text": "Çok düşük"
+              }
+            ]
+          ],
+          "rowCount": 6,
+          "colCount": 5
+        }
+      ]
+    },
+    {
+      "id": "10-2-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Korelasyon vs. Nedensellik: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Yüksek pozitif veya negatif korelasyon birlikte değişimi gösterir; neden-sonuç ilişkisi yalnızca kontrol koşullu deneysel desenle sınanır."
+            }
+          ],
+          "text": "Korelasyon vs. Nedensellik: Yüksek pozitif veya negatif korelasyon birlikte değişimi gösterir; neden-sonuç ilişkisi yalnızca kontrol koşullu deneysel desenle sınanır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yüzde vs. Yüzdelik: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Yüzde alan/oran (%10), yüzdelik (Y10) ise o oranı altında bırakan eşik puan noktasıdır; medyan Y50'dir."
+            }
+          ],
+          "text": "Yüzde vs. Yüzdelik: Yüzde alan/oran (%10), yüzdelik (Y10) ise o oranı altında bırakan eşik puan noktasıdır; medyan Y50'dir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Sağa Çarpık vs. Sola Çarpık: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Sağa çarpık (zor test): Mod < Medyan < X̄; sola çarpık (kolay test): X̄ < Medyan < Mod."
+            }
+          ],
+          "text": "Sağa Çarpık vs. Sola Çarpık: Sağa çarpık (zor test): Mod < Medyan < X̄; sola çarpık (kolay test): X̄ < Medyan < Mod."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kontrol Listesi vs. Rubrik: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Kontrol listesi ölçütün var/yok (1/0) durumuna bakar; rubrik 3–5 düzeyli sözlü tanımlarla niteliği ayırt eder."
+            }
+          ],
+          "text": "Kontrol Listesi vs. Rubrik: Kontrol listesi ölçütün var/yok (1/0) durumuna bakar; rubrik 3–5 düzeyli sözlü tanımlarla niteliği ayırt eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "TDA vs. Yapılandırılmış Grid vs. KİT: ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "TDA dallanan D/Y yollarıyla yanılgıyı yakalar; Grid numaralı kutucuklarda ilişkisel ve kısmi bilgiyi ölçer; KİT 30 sn çağrışımla bilişsel ağı gösterir."
+            }
+          ],
+          "text": "TDA vs. Yapılandırılmış Grid vs. KİT: TDA dallanan D/Y yollarıyla yanılgıyı yakalar; Grid numaralı kutucuklarda ilişkisel ve kısmi bilgiyi ölçer; KİT 30 sn çağrışımla bilişsel ağı gösterir."
+        }
+      ]
+    },
+    {
+      "id": "10-2-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Uygulamalı Kısa Örnekler",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Uygulamalı Kısa Örnekler"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 1 (z ve T Hesabı): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ortalaması 55, SS=10 olan Matematik'ten 70 alan öğrenci z = +1,50 (T = 65); ortalaması 85, SS=10 olan Tarih'ten 80 alan öğrenci z = −0,50 (T = 45) elde eder."
+            }
+          ],
+          "text": "Uygulama 1 (z ve T Hesabı): Ortalaması 55, SS=10 olan Matematik'ten 70 alan öğrenci z = +1,50 (T = 65); ortalaması 85, SS=10 olan Tarih'ten 80 alan öğrenci z = −0,50 (T = 45) elde eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 2 (Düzeltme Formülü): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "5 seçenekli 100 soruluk sınavda 72 doğru, 16 yanlış yapan öğrencinin düzeltilmiş neti: 72 − 16/4 = 68 net."
+            }
+          ],
+          "text": "Uygulama 2 (Düzeltme Formülü): 5 seçenekli 100 soruluk sınavda 72 doğru, 16 yanlış yapan öğrencinin düzeltilmiş neti: 72 − 16/4 = 68 net."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uygulama 3 (Çeldirici Arızası): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bir sorunun doğru seçeneğini alt grup üst gruptan fazla işaretliyorsa veya bir çeldiriciyi üst grup doğru cevaptan çok seçiyorsa soru veya cevap anahtarı hatalıdır."
+            }
+          ],
+          "text": "Uygulama 3 (Çeldirici Arızası): Bir sorunun doğru seçeneğini alt grup üst gruptan fazla işaretliyorsa veya bir çeldiriciyi üst grup doğru cevaptan çok seçiyorsa soru veya cevap anahtarı hatalıdır."
+        }
+      ]
+    },
+    {
+      "id": "10-2-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçmede Temel Kavramlar (10.1): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Ölçek düzeyi istatistik seçimini; rubrik ve çoktan seçmeli yazım kuralları ise geçerlik ve güvenirliği belirler."
+            }
+          ],
+          "text": "Ölçmede Temel Kavramlar (10.1): Ölçek düzeyi istatistik seçimini; rubrik ve çoktan seçmeli yazım kuralları ise geçerlik ve güvenirliği belirler."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Araştırma Yöntemleri (7.2): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Bağımlı/bağımsız/kontrol değişkenleri ve korelasyon yorumu bilimsel araştırma desenlerinin temelidir."
+            }
+          ],
+          "text": "Araştırma Yöntemleri (7.2): Bağımlı/bağımsız/kontrol değişkenleri ve korelasyon yorumu bilimsel araştırma desenlerinin temelidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "TYMM Öğrenme Kanıtları (3.3): ",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": "Performans görevleri, analitik/bütüncül rubrikler ve öz/akran değerlendirme doğrudan TYMM ölçme yaklaşımıdır."
+            }
+          ],
+          "text": "TYMM Öğrenme Kanıtları (3.3): Performans görevleri, analitik/bütüncül rubrikler ve öz/akran değerlendirme doğrudan TYMM ölçme yaklaşımıdır."
+        }
+      ]
+    },
+    {
+      "id": "10-2-references-7",
+      "kind": "references",
+      "title": "7. Kaynakça",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynakça"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+            }
+          ],
+          "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+            }
+          ],
+          "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Baykul, Y. (2015). Eğitimde ve Psikolojide Ölçme. Ankara: Pegem Akademi."
+            }
+          ],
+          "text": "Baykul, Y. (2015). Eğitimde ve Psikolojide Ölçme. Ankara: Pegem Akademi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Büyüköztürk, Ş. (2020). Sosyal Bilimler İçin Veri Analizi El Kitabı. Ankara: Pegem Akademi."
+            }
+          ],
+          "text": "Büyüköztürk, Ş. (2020). Sosyal Bilimler İçin Veri Analizi El Kitabı. Ankara: Pegem Akademi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bahar, M., Nartgün, Z., Durmuş, S., & Bıçak, B. (2010). Geleneksel–Tamamlayıcı Ölçme ve Değerlendirme Teknikleri. Ankara: Pegem Akademi."
+            }
+          ],
+          "text": "Bahar, M., Nartgün, Z., Durmuş, S., & Bıçak, B. (2010). Geleneksel–Tamamlayıcı Ölçme ve Değerlendirme Teknikleri. Ankara: Pegem Akademi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Nitko, A. J., & Brookhart, S. M. (2014). Educational Assessment of Students (7th ed.). Pearson."
+            }
+          ],
+          "text": "Nitko, A. J., & Brookhart, S. M. (2014). Educational Assessment of Students (7th ed.). Pearson."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Arter, J. A., & Spandel, V. (1992). Using portfolios of student work in instruction and assessment. Educational Measurement: Issues and Practice, 11(1), 36–44."
+            }
+          ],
+          "text": "Arter, J. A., & Spandel, V. (1992). Using portfolios of student work in instruction and assessment. Educational Measurement: Issues and Practice, 11(1), 36–44."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "gl-10-2-1",
+      "tr": "Değişken",
+      "en": "Variable",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Gözlemden gözleme farklı değerler alabilen özellik ya da niteliktir (ör. yaş, başarı, cinsiyet)."
+        }
+      ],
+      "definitionText": "Gözlemden gözleme farklı değerler alabilen özellik ya da niteliktir (ör. yaş, başarı, cinsiyet).",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "D"
+    },
+    {
+      "id": "gl-10-2-2",
+      "tr": "Sürekli vs. Süreksiz Değişken",
+      "en": "Continuous vs. Discrete",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Sürekli değişken iki değer arasında sonsuz ara değer alabilir (boy, süre); süreksiz (kesikli) değişken yalnızca belirli tam değerler alır (öğrenci sayısı, cinsiyet)."
+        }
+      ],
+      "definitionText": "Sürekli değişken iki değer arasında sonsuz ara değer alabilir (boy, süre); süreksiz (kesikli) değişken yalnızca belirli tam değerler alır (öğrenci sayısı, cinsiyet).",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "S"
+    },
+    {
+      "id": "gl-10-2-3",
+      "tr": "Korelasyon Katsayısı",
+      "en": "Correlation (r)",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "İki değişken arasındaki doğrusal ilişkinin yönünü ve gücünü −1 ile +1 arasında ifade eden katsayıdır; tek başına nedensellik kanıtlamaz."
+        }
+      ],
+      "definitionText": "İki değişken arasındaki doğrusal ilişkinin yönünü ve gücünü −1 ile +1 arasında ifade eden katsayıdır; tek başına nedensellik kanıtlamaz.",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "K"
+    },
+    {
+      "id": "gl-10-2-4",
+      "tr": "Ağırlıklı Ortalama",
+      "en": "Weighted Mean",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Farklı kredi veya katsayılara sahip puanların kendi ağırlıklarıyla çarpılıp toplam ağırlığa bölünmesiyle elde edilen ortalamadır."
+        }
+      ],
+      "definitionText": "Farklı kredi veya katsayılara sahip puanların kendi ağırlıklarıyla çarpılıp toplam ağırlığa bölünmesiyle elde edilen ortalamadır.",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "A"
+    },
+    {
+      "id": "gl-10-2-5",
+      "tr": "Bağıl Değişkenlik Katsayısı",
+      "en": "Coefficient of Variation (V)",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Farklı ortalamalı grupların homojenliğini karşılaştırmak için V = (S / X̄) × 100 formülüyle hesaplanan göreli yayılım ölçüsüdür."
+        }
+      ],
+      "definitionText": "Farklı ortalamalı grupların homojenliğini karşılaştırmak için V = (S / X̄) × 100 formülüyle hesaplanan göreli yayılım ölçüsüdür.",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "B"
+    },
+    {
+      "id": "gl-10-2-6",
+      "tr": "Çarpıklık ve Basıklık",
+      "en": "Skewness & Kurtosis",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çarpıklık dağılımın simetri yönünü (sağa/sola); basıklık ise ortalama çevresindeki sivrilik veya yayvanlık düzeyini (leptokurtik/mezokurtik/platikurtik) gösterir."
+        }
+      ],
+      "definitionText": "Çarpıklık dağılımın simetri yönünü (sağa/sola); basıklık ise ortalama çevresindeki sivrilik veya yayvanlık düzeyini (leptokurtik/mezokurtik/platikurtik) gösterir.",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "Ç"
+    },
+    {
+      "id": "gl-10-2-7",
+      "tr": "Normal Dağılım",
+      "en": "Normal Distribution",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ortalama, medyan ve modun çakıştığı simetrik çan eğrisidir; verilerin yaklaşık %68'i ±1σ, %95'i ±2σ ve %99,7'si ±3σ aralığındadır."
+        }
+      ],
+      "definitionText": "Ortalama, medyan ve modun çakıştığı simetrik çan eğrisidir; verilerin yaklaşık %68'i ±1σ, %95'i ±2σ ve %99,7'si ±3σ aralığındadır.",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "N"
+    },
+    {
+      "id": "gl-10-2-8",
+      "tr": "z ve T Standart Puanları",
+      "en": "Standard Scores",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Ham puanları bağıl değerlendirme için ortak ölçeğe dönüştürür: z ortalaması 0/SS=1; T ortalaması 50/SS=10 (T = 50 + 10z)."
+        }
+      ],
+      "definitionText": "Ham puanları bağıl değerlendirme için ortak ölçeğe dönüştürür: z ortalaması 0/SS=1; T ortalaması 50/SS=10 (T = 50 + 10z).",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "Z"
+    },
+    {
+      "id": "gl-10-2-9",
+      "tr": "Madde Güçlük İndeksi",
+      "en": "Item Difficulty (p_j)",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Maddeyi doğru yanıtlayanların oranıdır (0–1 arası; 0,50 civarı ideal orta güçlük ve maksimum varyans 0,25 verir)."
+        }
+      ],
+      "definitionText": "Maddeyi doğru yanıtlayanların oranıdır (0–1 arası; 0,50 civarı ideal orta güçlük ve maksimum varyans 0,25 verir).",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "M"
+    },
+    {
+      "id": "gl-10-2-10",
+      "tr": "Madde Ayırt Edicilik İndeksi",
+      "en": "Item Discrimination (r_jx)",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Maddenin bilenle bilmeyeni ayırma gücüdür (−1 ile +1 arası; ≥0,40 mükemmel, ≤0,19 çıkarılmalı)."
+        }
+      ],
+      "definitionText": "Maddenin bilenle bilmeyeni ayırma gücüdür (−1 ile +1 arası; ≥0,40 mükemmel, ≤0,19 çıkarılmalı).",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "M"
+    },
+    {
+      "id": "gl-10-2-11",
+      "tr": "Düzeltme Formülü",
+      "en": "Correction for Guessing",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çoktan seçmeli/doğru-yanlış testlerde şans başarısını azaltmak için uygulanan net = Doğru − Yanlış/(seçenek sayısı − 1) hesabıdır."
+        }
+      ],
+      "definitionText": "Çoktan seçmeli/doğru-yanlış testlerde şans başarısını azaltmak için uygulanan net = Doğru − Yanlış/(seçenek sayısı − 1) hesabıdır.",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "D"
+    },
+    {
+      "id": "gl-10-2-12",
+      "tr": "Analitik vs. Bütüncül Rubrik",
+      "en": "Analytic vs. Holistic Rubric",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Analitik rubrik her alt boyuta ayrı düzey/puan verir; bütüncül rubrik tüm performansa tek bir genel puan atar."
+        }
+      ],
+      "definitionText": "Analitik rubrik her alt boyuta ayrı düzey/puan verir; bütüncül rubrik tüm performansa tek bir genel puan atar.",
+      "unitId": "10.2",
+      "unitTitle": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+      "domainId": "10",
+      "letter": "A"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Korelasyon vs. Nedensellik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yüksek pozitif veya negatif korelasyon birlikte değişimi gösterir; neden-sonuç ilişkisi yalnızca kontrol koşullu deneysel desenle sınanır."
+        }
+      ],
+      "text": "Yüksek pozitif veya negatif korelasyon birlikte değişimi gösterir; neden-sonuç ilişkisi yalnızca kontrol koşullu deneysel desenle sınanır."
+    },
+    {
+      "label": "Yüzde vs. Yüzdelik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Yüzde alan/oran (%10), yüzdelik (Y10) ise o oranı altında bırakan eşik puan noktasıdır; medyan Y50'dir."
+        }
+      ],
+      "text": "Yüzde alan/oran (%10), yüzdelik (Y10) ise o oranı altında bırakan eşik puan noktasıdır; medyan Y50'dir."
+    },
+    {
+      "label": "Sağa Çarpık vs. Sola Çarpık",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sağa çarpık (zor test): Mod < Medyan < X̄; sola çarpık (kolay test): X̄ < Medyan < Mod."
+        }
+      ],
+      "text": "Sağa çarpık (zor test): Mod < Medyan < X̄; sola çarpık (kolay test): X̄ < Medyan < Mod."
+    },
+    {
+      "label": "Kontrol Listesi vs. Rubrik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kontrol listesi ölçütün var/yok (1/0) durumuna bakar; rubrik 3–5 düzeyli sözlü tanımlarla niteliği ayırt eder."
+        }
+      ],
+      "text": "Kontrol listesi ölçütün var/yok (1/0) durumuna bakar; rubrik 3–5 düzeyli sözlü tanımlarla niteliği ayırt eder."
+    },
+    {
+      "label": "TDA vs. Yapılandırılmış Grid vs. KİT",
+      "runs": [
+        {
+          "type": "text",
+          "text": "TDA dallanan D/Y yollarıyla yanılgıyı yakalar; Grid numaralı kutucuklarda ilişkisel ve kısmi bilgiyi ölçer; KİT 30 sn çağrışımla bilişsel ağı gösterir."
+        }
+      ],
+      "text": "TDA dallanan D/Y yollarıyla yanılgıyı yakalar; Grid numaralı kutucuklarda ilişkisel ve kısmi bilgiyi ölçer; KİT 30 sn çağrışımla bilişsel ağı gösterir."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Uygulama 1 (z ve T Hesabı)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ortalaması 55, SS=10 olan Matematik'ten 70 alan öğrenci z = +1,50 (T = 65); ortalaması 85, SS=10 olan Tarih'ten 80 alan öğrenci z = −0,50 (T = 45) elde eder."
+        }
+      ],
+      "text": "Ortalaması 55, SS=10 olan Matematik'ten 70 alan öğrenci z = +1,50 (T = 65); ortalaması 85, SS=10 olan Tarih'ten 80 alan öğrenci z = −0,50 (T = 45) elde eder."
+    },
+    {
+      "label": "Uygulama 2 (Düzeltme Formülü)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "5 seçenekli 100 soruluk sınavda 72 doğru, 16 yanlış yapan öğrencinin düzeltilmiş neti: 72 − 16/4 = 68 net."
+        }
+      ],
+      "text": "5 seçenekli 100 soruluk sınavda 72 doğru, 16 yanlış yapan öğrencinin düzeltilmiş neti: 72 − 16/4 = 68 net."
+    },
+    {
+      "label": "Uygulama 3 (Çeldirici Arızası)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bir sorunun doğru seçeneğini alt grup üst gruptan fazla işaretliyorsa veya bir çeldiriciyi üst grup doğru cevaptan çok seçiyorsa soru veya cevap anahtarı hatalıdır."
+        }
+      ],
+      "text": "Bir sorunun doğru seçeneğini alt grup üst gruptan fazla işaretliyorsa veya bir çeldiriciyi üst grup doğru cevaptan çok seçiyorsa soru veya cevap anahtarı hatalıdır."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Ölçmede Temel Kavramlar (10.1)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ölçek düzeyi istatistik seçimini; rubrik ve çoktan seçmeli yazım kuralları ise geçerlik ve güvenirliği belirler."
+        }
+      ],
+      "text": "Ölçek düzeyi istatistik seçimini; rubrik ve çoktan seçmeli yazım kuralları ise geçerlik ve güvenirliği belirler.",
+      "linkedUnitIds": [
+        "10.1"
+      ]
+    },
+    {
+      "label": "Araştırma Yöntemleri (7.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bağımlı/bağımsız/kontrol değişkenleri ve korelasyon yorumu bilimsel araştırma desenlerinin temelidir."
+        }
+      ],
+      "text": "Bağımlı/bağımsız/kontrol değişkenleri ve korelasyon yorumu bilimsel araştırma desenlerinin temelidir.",
+      "linkedUnitIds": [
+        "7.2"
+      ]
+    },
+    {
+      "label": "TYMM Öğrenme Kanıtları (3.3)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Performans görevleri, analitik/bütüncül rubrikler ve öz/akran değerlendirme doğrudan TYMM ölçme yaklaşımıdır."
+        }
+      ],
+      "text": "Performans görevleri, analitik/bütüncül rubrikler ve öz/akran değerlendirme doğrudan TYMM ölçme yaklaşımıdır.",
+      "linkedUnitIds": [
+        "3.3"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+        }
+      ],
+      "text": "Atılgan, H. (Ed.). (2020). Eğitimde Ölçme ve Değerlendirme (13. baskı). Ankara: Anı Yayıncılık."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+        }
+      ],
+      "text": "Turgut, M. F., & Baykul, Y. (2019). Eğitimde Ölçme ve Değerlendirme. Ankara: Pegem Akademi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Baykul, Y. (2015). Eğitimde ve Psikolojide Ölçme. Ankara: Pegem Akademi."
+        }
+      ],
+      "text": "Baykul, Y. (2015). Eğitimde ve Psikolojide Ölçme. Ankara: Pegem Akademi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Büyüköztürk, Ş. (2020). Sosyal Bilimler İçin Veri Analizi El Kitabı. Ankara: Pegem Akademi."
+        }
+      ],
+      "text": "Büyüköztürk, Ş. (2020). Sosyal Bilimler İçin Veri Analizi El Kitabı. Ankara: Pegem Akademi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bahar, M., Nartgün, Z., Durmuş, S., & Bıçak, B. (2010). Geleneksel–Tamamlayıcı Ölçme ve Değerlendirme Teknikleri. Ankara: Pegem Akademi."
+        }
+      ],
+      "text": "Bahar, M., Nartgün, Z., Durmuş, S., & Bıçak, B. (2010). Geleneksel–Tamamlayıcı Ölçme ve Değerlendirme Teknikleri. Ankara: Pegem Akademi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Nitko, A. J., & Brookhart, S. M. (2014). Educational Assessment of Students (7th ed.). Pearson."
+        }
+      ],
+      "text": "Nitko, A. J., & Brookhart, S. M. (2014). Educational Assessment of Students (7th ed.). Pearson."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Arter, J. A., & Spandel, V. (1992). Using portfolios of student work in instruction and assessment. Educational Measurement: Issues and Practice, 11(1), 36–44."
+        }
+      ],
+      "text": "Arter, J. A., & Spandel, V. (1992). Using portfolios of student work in instruction and assessment. Educational Measurement: Issues and Practice, 11(1), 36–44."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "Unius Libri v2.0",
+    "title": "İstatistik, Madde Analizi, Standart Puanlar ve Ölçme Araçları",
+    "wordCount": 1187,
+    "readingMinutes": 6,
+    "headingCount": 10,
+    "tableCount": 2,
+    "mathCount": 47,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "u10-2-oz",
+        "level": 2,
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "id": "u10-2-degisken-kor",
+        "level": 2,
+        "text": "Değişken Türleri ve Korelasyon"
+      },
+      {
+        "id": "u10-2-korelasyon",
+        "level": 3,
+        "text": "Korelasyon Katsayısı, Yönü ve Saçılım Diyagramı"
+      },
+      {
+        "id": "u10-2-istatistik",
+        "level": 2,
+        "text": "Merkezi Eğilim, Yayılım, Çarpıklık ve Basıklık"
+      },
+      {
+        "id": "u10-2-zt",
+        "level": 2,
+        "text": "Normal Dağılım ve Standart Puanlar (z ve T)"
+      },
+      {
+        "id": "u10-2-madde",
+        "level": 2,
+        "text": "Madde Analizi ve A–E Çeldirici Dağılım Tablosu"
+      },
+      {
+        "id": "u10-2-araclar",
+        "level": 2,
+        "text": "Geleneksel Testler, Yazım İlkeleri, Düzeltme Formülü ve Tamamlayıcı Araçlar"
+      },
+      {
+        "id": "u10-2-geleneksel",
+        "level": 3,
+        "text": "Geleneksel Araçlar, Madde Yazımı ve Düzeltme Formülü"
+      },
+      {
+        "id": "u10-2-tamamlayici",
+        "level": 3,
+        "text": "Performans Değerlendirme ve Tamamlayıcı Ölçme Araçları"
+      },
+      {
+        "id": "u10-2-quick",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-2-oz",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitenin Özü ve Kapsamı"
+          }
+        ],
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ölçme araçlarından elde edilen ham puanlar tek başına anlam üretmez; bunların değişken türlerine uygun biçimde özetlenmesi, karşılaştırılması ve madde düzeyinde denetlenmesi gerekir. Bu ünitede değişkenler ve korelasyon, merkezi eğilim/yayılım ölçüleri, normal dağılım ile z/T puanları, A–E çeldirici tablolu madde analizi ve geleneksel/tamamlayıcı ölçme araçları doğrudan ele alınmaktadır."
+          }
+        ],
+        "text": "Ölçme araçlarından elde edilen ham puanlar tek başına anlam üretmez; bunların değişken türlerine uygun biçimde özetlenmesi, karşılaştırılması ve madde düzeyinde denetlenmesi gerekir. Bu ünitede değişkenler ve korelasyon, merkezi eğilim/yayılım ölçüleri, normal dağılım ile z/T puanları, A–E çeldirici tablolu madde analizi ve geleneksel/tamamlayıcı ölçme araçları doğrudan ele alınmaktadır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-2-degisken-kor",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Değişken Türleri ve Korelasyon"
+          }
+        ],
+        "text": "Değişken Türleri ve Korelasyon"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Değişken, gözlemden gözleme farklı değer alabilen her özelliktir. Eğitim araştırmalarında ve ölçmede üç eksende sınıflandırılır:"
+          }
+        ],
+        "text": "Değişken, gözlemden gözleme farklı değer alabilen her özelliktir. Eğitim araştırmalarında ve ölçmede üç eksende sınıflandırılır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Veri Yapısına Göre (Nicel vs. Nitel): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sayıyla ve miktarla ölçülenler nicel (sınav puanı, boy); kategori belirtenler nitel değişkendir (cinsiyet, branş)."
+              }
+            ],
+            "text": "Veri Yapısına Göre (Nicel vs. Nitel): Sayıyla ve miktarla ölçülenler nicel (sınav puanı, boy); kategori belirtenler nitel değişkendir (cinsiyet, branş).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değer Alma Sürekliliğine Göre (Sürekli vs. Süreksiz): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "İki değer arasında sonsuz ara değer alabilenler sürekli (süre, sıcaklık); yalnızca belirli tam değerler alabilenler süreksiz/kesikli değişkendir (öğrenci sayısı, soru sayısı)."
+              }
+            ],
+            "text": "Değer Alma Sürekliliğine Göre (Sürekli vs. Süreksiz): İki değer arasında sonsuz ara değer alabilenler sürekli (süre, sıcaklık); yalnızca belirli tam değerler alabilenler süreksiz/kesikli değişkendir (öğrenci sayısı, soru sayısı).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Araştırmadaki İşlevine Göre: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Etkisi incelenen bağımsız (neden), sonuç olarak ölçülen bağımlı (sonuç), etkisi sabitlenen kontrol, ilişkiyi aktaran aracı ve ilişkinin gücünü değiştiren düzenleyici değişkendir."
+              }
+            ],
+            "text": "Araştırmadaki İşlevine Göre: Etkisi incelenen bağımsız (neden), sonuç olarak ölçülen bağımlı (sonuç), etkisi sabitlenen kontrol, ilişkiyi aktaran aracı ve ilişkinin gücünü değiştiren düzenleyici değişkendir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-2-korelasyon",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Korelasyon Katsayısı, Yönü ve Saçılım Diyagramı"
+          }
+        ],
+        "text": "Korelasyon Katsayısı, Yönü ve Saçılım Diyagramı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Korelasyon katsayısı ("
+          },
+          {
+            "type": "math",
+            "latex": "r"
+          },
+          {
+            "type": "text",
+            "text": "), iki değişken arasındaki doğrusal ilişkinin yönünü ve gücünü "
+          },
+          {
+            "type": "math",
+            "latex": "-1{,}00"
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "math",
+            "latex": "+1{,}00"
+          },
+          {
+            "type": "text",
+            "text": " arasında gösterir. Pozitif korelasyonda (+), değişkenler birlikte artar (saçılım diyagramında sağ yukarı yön); negatif korelasyonda (−), biri artarken diğeri azalır (sağ aşağı yön); sıfır korelasyonda ("
+          },
+          {
+            "type": "math",
+            "latex": "r \\approx 0"
+          },
+          {
+            "type": "text",
+            "text": ") doğrusal ilişki yoktur (dağınık bulut). "
+          },
+          {
+            "type": "text",
+            "text": "Eşit aralıklı/oranlı sürekli verilerde Pearson, sıralama verilerinde Spearman sıra farkları korelasyonu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kullanılır. Korelasyon asla tek başına nedensellik kanıtlamaz."
+          }
+        ],
+        "text": "Korelasyon katsayısı (r), iki değişken arasındaki doğrusal ilişkinin yönünü ve gücünü -1{,}00 ile +1{,}00 arasında gösterir. Pozitif korelasyonda (+), değişkenler birlikte artar (saçılım diyagramında sağ yukarı yön); negatif korelasyonda (−), biri artarken diğeri azalır (sağ aşağı yön); sıfır korelasyonda (r \\approx 0) doğrusal ilişki yoktur (dağınık bulut). Eşit aralıklı/oranlı sürekli verilerde Pearson, sıralama verilerinde Spearman sıra farkları korelasyonu kullanılır. Korelasyon asla tek başına nedensellik kanıtlamaz."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-2-istatistik",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Merkezi Eğilim, Yayılım, Çarpıklık ve Basıklık"
+          }
+        ],
+        "text": "Merkezi Eğilim, Yayılım, Çarpıklık ve Basıklık"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Dağılımı tek bakışta tanımlamak için merkezi eğilim, yayılım (değişkenlik) ve şekil ölçütleri birlikte yorumlanır:"
+          }
+        ],
+        "text": "Dağılımı tek bakışta tanımlamak için merkezi eğilim, yayılım (değişkenlik) ve şekil ölçütleri birlikte yorumlanır:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Aritmetik ve Ağırlıklı Ortalama: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tüm puanların toplamının "
+              },
+              {
+                "type": "math",
+                "latex": "N"
+              },
+              {
+                "type": "text",
+                "text": "'ye bölümü "
+              },
+              {
+                "type": "math",
+                "latex": "\\bar{X}"
+              },
+              {
+                "type": "text",
+                "text": "'tir; aşırı uç değerlere duyarlıdır. Farklı kredi/katsayılı derslerde "
+              },
+              {
+                "type": "text",
+                "text": "ağırlıklı ortalama",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " kullanılır: "
+              },
+              {
+                "type": "math",
+                "latex": "\\bar{X}_w = \\frac{\\sum w_i X_i}{\\sum w_i}"
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ],
+            "text": "Aritmetik ve Ağırlıklı Ortalama: Tüm puanların toplamının N'ye bölümü \\bar{X}'tir; aşırı uç değerlere duyarlıdır. Farklı kredi/katsayılı derslerde ağırlıklı ortalama kullanılır: \\bar{X}_w = \\frac{\\sum w_i X_i}{\\sum w_i}.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Medyan ve Mod: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Medyan (ortanca, "
+              },
+              {
+                "type": "math",
+                "latex": "Y_{50}"
+              },
+              {
+                "type": "text",
+                "text": ") sıralı dizinin tam ortasındaki puandır ve uç değerlerden etkilenmez. Mod (tepe değer) frekansı en yüksek puandır; en kaba ölçüdür."
+              }
+            ],
+            "text": "Medyan ve Mod: Medyan (ortanca, Y_{50}) sıralı dizinin tam ortasındaki puandır ve uç değerlerden etkilenmez. Mod (tepe değer) frekansı en yüksek puandır; en kaba ölçüdür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ranj, Çeyrek Sapma, Varyans, SS ve V: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Ranj ("
+              },
+              {
+                "type": "math",
+                "latex": "X_{\\text{maks}} - X_{\\text{min}}"
+              },
+              {
+                "type": "text",
+                "text": ") iki uca dayanır; çeyrek sapma ("
+              },
+              {
+                "type": "math",
+                "latex": "Q = (Q_3 - Q_1)/2"
+              },
+              {
+                "type": "text",
+                "text": ") ortadaki %50'yi ölçer. Varyans "
+              },
+              {
+                "type": "math",
+                "latex": "S^2 = \\sum(X-\\bar{X})^2 / N"
+              },
+              {
+                "type": "text",
+                "text": " (örneklemde payda "
+              },
+              {
+                "type": "math",
+                "latex": "n-1"
+              },
+              {
+                "type": "text",
+                "text": "), standart sapma "
+              },
+              {
+                "type": "math",
+                "latex": "S = \\sqrt{S^2}"
+              },
+              {
+                "type": "text",
+                "text": "'dir. Farklı ortalamalı grupların homojenliği "
+              },
+              {
+                "type": "text",
+                "text": "bağıl değişkenlik katsayısıyla",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "math",
+                "latex": "V = (S/\\bar{X})\\times 100"
+              },
+              {
+                "type": "text",
+                "text": ") kıyaslanır; küçük "
+              },
+              {
+                "type": "math",
+                "latex": "V"
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "math",
+                "latex": "S"
+              },
+              {
+                "type": "text",
+                "text": " homojen grubu gösterir."
+              }
+            ],
+            "text": "Ranj, Çeyrek Sapma, Varyans, SS ve V: Ranj (X_{\\text{maks}} - X_{\\text{min}}) iki uca dayanır; çeyrek sapma (Q = (Q_3 - Q_1)/2) ortadaki %50'yi ölçer. Varyans S^2 = \\sum(X-\\bar{X})^2 / N (örneklemde payda n-1), standart sapma S = \\sqrt{S^2}'dir. Farklı ortalamalı grupların homojenliği bağıl değişkenlik katsayısıyla (V = (S/\\bar{X})\\times 100) kıyaslanır; küçük V ve S homojen grubu gösterir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çarpıklık ve Basıklık (Kurtosis): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Sağa çarpık (pozitif/zor sınav): Mod < Medyan < "
+              },
+              {
+                "type": "math",
+                "latex": "\\bar{X}"
+              },
+              {
+                "type": "text",
+                "text": ". Sola çarpık (negatif/kolay sınav): "
+              },
+              {
+                "type": "math",
+                "latex": "\\bar{X}"
+              },
+              {
+                "type": "text",
+                "text": " < Medyan < Mod. Basıklıkta sivri (leptokurtik) homojen grubu, normal (mezokurtik) simetrik çanı, basık (platikurtik) heterojen yayılımı anlatır."
+              }
+            ],
+            "text": "Çarpıklık ve Basıklık (Kurtosis): Sağa çarpık (pozitif/zor sınav): Mod < Medyan < \\bar{X}. Sola çarpık (negatif/kolay sınav): \\bar{X} < Medyan < Mod. Basıklıkta sivri (leptokurtik) homojen grubu, normal (mezokurtik) simetrik çanı, basık (platikurtik) heterojen yayılımı anlatır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-2-zt",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Normal Dağılım ve Standart Puanlar (z ve T)"
+          }
+        ],
+        "text": "Normal Dağılım ve Standart Puanlar (z ve T)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Normal dağılım (çan eğrisi), ortalama, medyan ve modun çakıştığı simetrik dağılımdır. Ampirik kurala göre ölçümlerin yaklaşık "
+          },
+          {
+            "type": "text",
+            "text": "%68'i "
+          },
+          {
+            "type": "math",
+            "latex": "\\bar{X} \\pm 1\\sigma"
+          },
+          {
+            "type": "text",
+            "text": ", %95'i "
+          },
+          {
+            "type": "math",
+            "latex": "\\bar{X} \\pm 2\\sigma"
+          },
+          {
+            "type": "text",
+            "text": " ve %99,7'si "
+          },
+          {
+            "type": "math",
+            "latex": "\\bar{X} \\pm 3\\sigma"
+          },
+          {
+            "type": "text",
+            "text": " aralığındadır. Farklı sınavlardaki ham puanları karşılaştırmak için ortak ölçeğe dönüştürme yapılır: "
+          },
+          {
+            "type": "math",
+            "latex": "z = \\frac{X - \\bar{X}}{S}"
+          },
+          {
+            "type": "text",
+            "text": " (ort. "
+          },
+          {
+            "type": "math",
+            "latex": "0"
+          },
+          {
+            "type": "text",
+            "text": ", SS "
+          },
+          {
+            "type": "math",
+            "latex": "1"
+          },
+          {
+            "type": "text",
+            "text": ") ve "
+          },
+          {
+            "type": "math",
+            "latex": "T = 50 + 10z"
+          },
+          {
+            "type": "text",
+            "text": " (ort. "
+          },
+          {
+            "type": "math",
+            "latex": "50"
+          },
+          {
+            "type": "text",
+            "text": ", SS "
+          },
+          {
+            "type": "math",
+            "latex": "10"
+          },
+          {
+            "type": "text",
+            "text": "). Standart puanlar daima "
+          },
+          {
+            "type": "text",
+            "text": "bağıl değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " üretir."
+          }
+        ],
+        "text": "Normal dağılım (çan eğrisi), ortalama, medyan ve modun çakıştığı simetrik dağılımdır. Ampirik kurala göre ölçümlerin yaklaşık %68'i \\bar{X} \\pm 1\\sigma, %95'i \\bar{X} \\pm 2\\sigma ve %99,7'si \\bar{X} \\pm 3\\sigma aralığındadır. Farklı sınavlardaki ham puanları karşılaştırmak için ortak ölçeğe dönüştürme yapılır: z = \\frac{X - \\bar{X}}{S} (ort. 0, SS 1) ve T = 50 + 10z (ort. 50, SS 10). Standart puanlar daima bağıl değerlendirme üretir."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğrenci",
+                "bold": true
+              }
+            ],
+            "text": "Öğrenci"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Mat (X̄=55, S=10)",
+                "bold": true
+              }
+            ],
+            "text": "Mat (X̄=55, S=10)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "z / T (Mat)",
+                "bold": true
+              }
+            ],
+            "text": "z / T (Mat)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tarih (X̄=85, S=10)",
+                "bold": true
+              }
+            ],
+            "text": "Tarih (X̄=85, S=10)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "z / T (Tarih)",
+                "bold": true
+              }
+            ],
+            "text": "z / T (Tarih)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ali"
+                }
+              ],
+              "text": "Ali"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "40"
+                }
+              ],
+              "text": "40"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "−1,50 / 35"
+                }
+              ],
+              "text": "−1,50 / 35"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "70"
+                }
+              ],
+              "text": "70"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "−1,50 / 35"
+                }
+              ],
+              "text": "−1,50 / 35"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Burcu"
+                }
+              ],
+              "text": "Burcu"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "50"
+                }
+              ],
+              "text": "50"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "−0,50 / 45"
+                }
+              ],
+              "text": "−0,50 / 45"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "100"
+                }
+              ],
+              "text": "100"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "+1,50 / 65"
+                }
+              ],
+              "text": "+1,50 / 65"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Can"
+                }
+              ],
+              "text": "Can"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "50"
+                }
+              ],
+              "text": "50"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "−0,50 / 45"
+                }
+              ],
+              "text": "−0,50 / 45"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "80"
+                }
+              ],
+              "text": "80"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "−0,50 / 45"
+                }
+              ],
+              "text": "−0,50 / 45"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ece"
+                }
+              ],
+              "text": "Ece"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "55"
+                }
+              ],
+              "text": "55"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "0,00 / 50"
+                }
+              ],
+              "text": "0,00 / 50"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "85"
+                }
+              ],
+              "text": "85"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "0,00 / 50"
+                }
+              ],
+              "text": "0,00 / 50"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Fatih"
+                }
+              ],
+              "text": "Fatih"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "65"
+                }
+              ],
+              "text": "65"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "+1,00 / 60"
+                }
+              ],
+              "text": "+1,00 / 60"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "95"
+                }
+              ],
+              "text": "95"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "+1,00 / 60"
+                }
+              ],
+              "text": "+1,00 / 60"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Deniz",
+                  "bold": true
+                }
+              ],
+              "text": "Deniz"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "70",
+                  "bold": true
+                }
+              ],
+              "text": "70"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "+1,50 / 65",
+                  "bold": true
+                }
+              ],
+              "text": "+1,50 / 65"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "80",
+                  "bold": true
+                }
+              ],
+              "text": "80"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "−0,50 / 45",
+                  "bold": true
+                }
+              ],
+              "text": "−0,50 / 45"
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 5
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tablo doğrulaması: Matematik toplamı "
+          },
+          {
+            "type": "math",
+            "latex": "330/6 = 55"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "\\sum d^2 = 600"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "S = \\sqrt{600/6} = 10"
+          },
+          {
+            "type": "text",
+            "text": ". Tarih toplamı "
+          },
+          {
+            "type": "math",
+            "latex": "510/6 = 85"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "\\sum d^2 = 600"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "S = 10"
+          },
+          {
+            "type": "text",
+            "text": ". Deniz ham olarak Tarih'ten daha yüksek (80 > 70) görünse de grup içinde Matematik dersinde belirgin biçimde daha başarılıdır ("
+          },
+          {
+            "type": "math",
+            "latex": "T = 65 > 45"
+          },
+          {
+            "type": "text",
+            "text": ")."
+          }
+        ],
+        "text": "Tablo doğrulaması: Matematik toplamı 330/6 = 55, \\sum d^2 = 600, S = \\sqrt{600/6} = 10. Tarih toplamı 510/6 = 85, \\sum d^2 = 600, S = 10. Deniz ham olarak Tarih'ten daha yüksek (80 > 70) görünse de grup içinde Matematik dersinde belirgin biçimde daha başarılıdır (T = 65 > 45)."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-2-madde",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Madde Analizi ve A–E Çeldirici Dağılım Tablosu"
+          }
+        ],
+        "text": "Madde Analizi ve A–E Çeldirici Dağılım Tablosu"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Puanlar sıralandıktan sonra üst %27 ve alt %27 grupları ("
+          },
+          {
+            "type": "math",
+            "latex": "n_{\\text{üst}} = n_{\\text{alt}}"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "math",
+            "latex": "N = n_{\\text{üst}} + n_{\\text{alt}}"
+          },
+          {
+            "type": "text",
+            "text": ") üzerinden iki indeks hesaplanır: "
+          },
+          {
+            "type": "math",
+            "latex": "p_j = \\frac{n_{\\text{dü}} + n_{\\text{da}}}{N}"
+          },
+          {
+            "type": "text",
+            "text": " ve "
+          },
+          {
+            "type": "math",
+            "latex": "r_{jx} = \\frac{n_{\\text{dü}} - n_{\\text{da}}}{n_{\\text{üst}}}"
+          },
+          {
+            "type": "text",
+            "text": ". Eşikler: "
+          },
+          {
+            "type": "math",
+            "latex": "p_j"
+          },
+          {
+            "type": "text",
+            "text": " için 0,00–0,20 çok zor, 0,21–0,40 zor, 0,41–0,60 ideal orta, 0,61–0,80 kolay, 0,81–1,00 çok kolay; "
+          },
+          {
+            "type": "math",
+            "latex": "r_{jx}"
+          },
+          {
+            "type": "text",
+            "text": " için ≥0,40 mükemmel, 0,30–0,39 iyi, 0,20–0,29 düzeltme gerekir, ≤0,19 çıkarılmalı veya yeniden yazılmalıdır. Madde varyansı "
+          },
+          {
+            "type": "math",
+            "latex": "s_j^2 = p_j q_j"
+          },
+          {
+            "type": "text",
+            "text": " olup "
+          },
+          {
+            "type": "math",
+            "latex": "p_j = 0{,}50"
+          },
+          {
+            "type": "text",
+            "text": "'de maksimum (0,25) olur."
+          }
+        ],
+        "text": "Puanlar sıralandıktan sonra üst %27 ve alt %27 grupları (n_{\\text{üst}} = n_{\\text{alt}}, N = n_{\\text{üst}} + n_{\\text{alt}}) üzerinden iki indeks hesaplanır: p_j = \\frac{n_{\\text{dü}} + n_{\\text{da}}}{N} ve r_{jx} = \\frac{n_{\\text{dü}} - n_{\\text{da}}}{n_{\\text{üst}}}. Eşikler: p_j için 0,00–0,20 çok zor, 0,21–0,40 zor, 0,41–0,60 ideal orta, 0,61–0,80 kolay, 0,81–1,00 çok kolay; r_{jx} için ≥0,40 mükemmel, 0,30–0,39 iyi, 0,20–0,29 düzeltme gerekir, ≤0,19 çıkarılmalı veya yeniden yazılmalıdır. Madde varyansı s_j^2 = p_j q_j olup p_j = 0{,}50'de maksimum (0,25) olur."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aşağıdaki somut A–E çeldirici tablosu (üst ve alt grupta 20'şer öğrenci, N = 40, doğru cevap: C*) sağlıklı ve arızalı seçenek davranışını birlikte gösterir:"
+          }
+        ],
+        "text": "Aşağıdaki somut A–E çeldirici tablosu (üst ve alt grupta 20'şer öğrenci, N = 40, doğru cevap: C*) sağlıklı ve arızalı seçenek davranışını birlikte gösterir:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Grup",
+                "bold": true
+              }
+            ],
+            "text": "Grup"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "A",
+                "bold": true
+              }
+            ],
+            "text": "A"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "B",
+                "bold": true
+              }
+            ],
+            "text": "B"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "C* (Doğru)",
+                "bold": true
+              }
+            ],
+            "text": "C* (Doğru)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "D",
+                "bold": true
+              }
+            ],
+            "text": "D"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "E",
+                "bold": true
+              }
+            ],
+            "text": "E"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Boş",
+                "bold": true
+              }
+            ],
+            "text": "Boş"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Toplam",
+                "bold": true
+              }
+            ],
+            "text": "Toplam"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Üst Grup (n=20)",
+                  "bold": true
+                }
+              ],
+              "text": "Üst Grup (n=20)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "15",
+                  "bold": true
+                }
+              ],
+              "text": "15"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "0"
+                }
+              ],
+              "text": "0"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "20"
+                }
+              ],
+              "text": "20"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Alt Grup (n=20)",
+                  "bold": true
+                }
+              ],
+              "text": "Alt Grup (n=20)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4"
+                }
+              ],
+              "text": "4"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4"
+                }
+              ],
+              "text": "4"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5"
+                }
+              ],
+              "text": "5"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4"
+                }
+              ],
+              "text": "4"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "20"
+                }
+              ],
+              "text": "20"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Toplam (N=40)",
+                  "bold": true
+                }
+              ],
+              "text": "Toplam (N=40)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5"
+                }
+              ],
+              "text": "5"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5"
+                }
+              ],
+              "text": "5"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "20"
+                }
+              ],
+              "text": "20"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "6"
+                }
+              ],
+              "text": "6"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "3"
+                }
+              ],
+              "text": "3"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "40"
+                }
+              ],
+              "text": "40"
+            }
+          ]
+        ],
+        "rowCount": 3,
+        "colCount": 8
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hesaplama: "
+          },
+          {
+            "type": "math",
+            "latex": "p_j = (15 + 5)/40 = 0{,}50"
+          },
+          {
+            "type": "text",
+            "text": " (ideal orta güçlük), "
+          },
+          {
+            "type": "math",
+            "latex": "r_{jx} = (15 - 5)/20 = +0{,}50"
+          },
+          {
+            "type": "text",
+            "text": " (mükemmel ayırt edicilik). Tüm çeldiriciler (A, B, D, E) alt grupta üst gruptan daha fazla (veya en azından dengeli) seçilmiştir; eğer bir çeldiriciyi üst grup doğru cevaptan fazla seçseydi çeldirici hatalı/muğlak sayılırdı."
+          }
+        ],
+        "text": "Hesaplama: p_j = (15 + 5)/40 = 0{,}50 (ideal orta güçlük), r_{jx} = (15 - 5)/20 = +0{,}50 (mükemmel ayırt edicilik). Tüm çeldiriciler (A, B, D, E) alt grupta üst gruptan daha fazla (veya en azından dengeli) seçilmiştir; eğer bir çeldiriciyi üst grup doğru cevaptan fazla seçseydi çeldirici hatalı/muğlak sayılırdı."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-2-araclar",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geleneksel Testler, Yazım İlkeleri, Düzeltme Formülü ve Tamamlayıcı Araçlar"
+          }
+        ],
+        "text": "Geleneksel Testler, Yazım İlkeleri, Düzeltme Formülü ve Tamamlayıcı Araçlar"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-2-geleneksel",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Geleneksel Araçlar, Madde Yazımı ve Düzeltme Formülü"
+          }
+        ],
+        "text": "Geleneksel Araçlar, Madde Yazımı ve Düzeltme Formülü"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çoktan Seçmeli Madde Yazım İlkeleri: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kök açık ve olumlu yazılmalı (olumsuz kök altı çizili), tüm şıklar dilbilgisi ve uzunlukça paralel olmalı, \"hepsi/hiçbiri\"nden ve ipucu veren ifadelerden kaçınılmalı, doğru cevap şıklara dengeli dağıtılmalı ve her madde tek bir kazanımı ölçmelidir."
+              }
+            ],
+            "text": "Çoktan Seçmeli Madde Yazım İlkeleri: Kök açık ve olumlu yazılmalı (olumsuz kök altı çizili), tüm şıklar dilbilgisi ve uzunlukça paralel olmalı, \"hepsi/hiçbiri\"nden ve ipucu veren ifadelerden kaçınılmalı, doğru cevap şıklara dengeli dağıtılmalı ve her madde tek bir kazanımı ölçmelidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Düzeltme Formülü (Şans Başarısı): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Tahminle doğru yanıtlamayı caydırmak için uygulanır: "
+              },
+              {
+                "type": "math",
+                "latex": "\\text{Düzeltilmiş Puan} = D - \\frac{Y}{k - 1}"
+              },
+              {
+                "type": "text",
+                "text": " ("
+              },
+              {
+                "type": "math",
+                "latex": "k"
+              },
+              {
+                "type": "text",
+                "text": ": seçenek sayısı). Örneğin 5 şıklı 100 soruluk sınavda 72 doğru ve 16 yanlış yapan öğrencinin neti "
+              },
+              {
+                "type": "math",
+                "latex": "72 - 16/4 = 68"
+              },
+              {
+                "type": "text",
+                "text": "'dir; 2 şıklı (D/Y) testte ise her yanlış 1 doğruyu götürür."
+              }
+            ],
+            "text": "Düzeltme Formülü (Şans Başarısı): Tahminle doğru yanıtlamayı caydırmak için uygulanır: \\text{Düzeltilmiş Puan} = D - \\frac{Y}{k - 1} (k: seçenek sayısı). Örneğin 5 şıklı 100 soruluk sınavda 72 doğru ve 16 yanlış yapan öğrencinin neti 72 - 16/4 = 68'dir; 2 şıklı (D/Y) testte ise her yanlış 1 doğruyu götürür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yazılı ve Sözlü Yoklamalar: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yazılı yoklama üst düzey sentez/eleştiri ölçer ama puanlama nesnelliği düşüktür (analitik rubrikle artırılır). Sözlü yoklama savunma ve ifade becerisi ölçer; ancak zaman alıcıdır, kapsamı dar ve puanlayıcı öznelliği yüksektir."
+              }
+            ],
+            "text": "Yazılı ve Sözlü Yoklamalar: Yazılı yoklama üst düzey sentez/eleştiri ölçer ama puanlama nesnelliği düşüktür (analitik rubrikle artırılır). Sözlü yoklama savunma ve ifade becerisi ölçer; ancak zaman alıcıdır, kapsamı dar ve puanlayıcı öznelliği yüksektir.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "u10-2-tamamlayici",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Performans Değerlendirme ve Tamamlayıcı Ölçme Araçları"
+          }
+        ],
+        "text": "Performans Değerlendirme ve Tamamlayıcı Ölçme Araçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kontrol Listesi vs. Rubrik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kontrol listesi ölçütün var olup olmadığına (1/0, Evet/Hayır) bakar; rubrik (dereceli puanlama anahtarı) 3–5 düzeyli sözlü performans tanımlarıyla niteliği puanlar. Analitik rubrik alt boyut bazlı ayrıntılı dönüt verir, bütüncül (holistik) rubrik tek genel puan üretir. Ödevle birlikte önceden verilmesi öznelliği azaltır."
+              }
+            ],
+            "text": "Kontrol Listesi vs. Rubrik: Kontrol listesi ölçütün var olup olmadığına (1/0, Evet/Hayır) bakar; rubrik (dereceli puanlama anahtarı) 3–5 düzeyli sözlü performans tanımlarıyla niteliği puanlar. Analitik rubrik alt boyut bazlı ayrıntılı dönüt verir, bütüncül (holistik) rubrik tek genel puan üretir. Ödevle birlikte önceden verilmesi öznelliği azaltır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Portfolyo, Öz ve Akran Değerlendirme: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Portfolyo öğrencinin gelişim ve çabasını gösteren amaçlı ürünler bütünüdür (toplama, yansıtma, değerlendirme, savunma). Öz ve akran değerlendirme ölçüt içselleştirmeyi ve öz-düzenlemeyi güçlendirir."
+              }
+            ],
+            "text": "Portfolyo, Öz ve Akran Değerlendirme: Portfolyo öğrencinin gelişim ve çabasını gösteren amaçlı ürünler bütünüdür (toplama, yansıtma, değerlendirme, savunma). Öz ve akran değerlendirme ölçüt içselleştirmeyi ve öz-düzenlemeyi güçlendirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tanılayıcı Dallanmış Ağaç (TDA): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Birbirine bağlı Doğru–Yanlış önermeleriyle öğrencinin hangi adımda kavram yanılgısına düştüğünü teşhis eder."
+              }
+            ],
+            "text": "Tanılayıcı Dallanmış Ağaç (TDA): Birbirine bağlı Doğru–Yanlış önermeleriyle öğrencinin hangi adımda kavram yanılgısına düştüğünü teşhis eder.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yapılandırılmış Grid: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Genellikle 9, 12 veya 16 numaralı kutucuktan sorulara uygun olanların tamamının seçilmesi esasıyla kısmi ve ilişkisel bilgiyi düşük şans başarısıyla ölçer."
+              }
+            ],
+            "text": "Yapılandırılmış Grid: Genellikle 9, 12 veya 16 numaralı kutucuktan sorulara uygun olanların tamamının seçilmesi esasıyla kısmi ve ilişkisel bilgiyi düşük şans başarısıyla ölçer.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kelime İlişkilendirme Testi (KİT): ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Anahtar bir kavrama sınırlı sürede (ör. 30 sn) çağrışım sözcükleri yazdırarak bilişsel yapıyı ve kavram ağlarını ortaya çıkarır."
+              }
+            ],
+            "text": "Kelime İlişkilendirme Testi (KİT): Anahtar bir kavrama sınırlı sürede (ör. 30 sn) çağrışım sözcükleri yazdırarak bilişsel yapıyı ve kavram ağlarını ortaya çıkarır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kavram Haritası: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Kavramlar arası hiyerarşik bağlantıları önerme oklarıyla gösterir; hem öğrenme aracı hem bütüncül değerlendirme aracı olarak kullanılır."
+              }
+            ],
+            "text": "Kavram Haritası: Kavramlar arası hiyerarşik bağlantıları önerme oklarıyla gösterir; hem öğrenme aracı hem bütüncül değerlendirme aracı olarak kullanılır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "u10-2-quick",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Korelasyon ≠ Nedensellik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "r = +0,85 iki değişkenin birlikte arttığını gösterir; neden-sonuç ilişkisi deneysel desen gerektirir."
+              }
+            ],
+            "text": "Korelasyon ≠ Nedensellik: r = +0,85 iki değişkenin birlikte arttığını gösterir; neden-sonuç ilişkisi deneysel desen gerektirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sağa vs. Sola Çarpık: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Zor test (sağa çarpık): Mod < Medyan < X̄. Kolay test (sola çarpık): X̄ < Medyan < Mod."
+              }
+            ],
+            "text": "Sağa vs. Sola Çarpık: Zor test (sağa çarpık): Mod < Medyan < X̄. Kolay test (sola çarpık): X̄ < Medyan < Mod.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yüzde vs. Yüzdelik: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Yüzde alan/oran (%10), yüzdelik (Y10) ise o oranı altında bırakan eşik puan noktasıdır."
+              }
+            ],
+            "text": "Yüzde vs. Yüzdelik: Yüzde alan/oran (%10), yüzdelik (Y10) ise o oranı altında bırakan eşik puan noktasıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "p_j ve r_jx Payda Tuzağı: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "p_j için payda toplam grup (N = n_üst + n_alt), r_jx için payda yalnızca üst/alt grup sayısıdır (n_üst)."
+              }
+            ],
+            "text": "p_j ve r_jx Payda Tuzağı: p_j için payda toplam grup (N = n_üst + n_alt), r_jx için payda yalnızca üst/alt grup sayısıdır (n_üst).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Düzeltme Formülü: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "5 şıkta 4 yanlış 1 doğruyu, 4 şıkta 3 yanlış 1 doğruyu, D/Y (2 şık) testinde 1 yanlış 1 doğruyu götürür."
+              }
+            ],
+            "text": "Düzeltme Formülü: 5 şıkta 4 yanlış 1 doğruyu, 4 şıkta 3 yanlış 1 doğruyu, D/Y (2 şık) testinde 1 yanlış 1 doğruyu götürür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "TDA vs. Grid vs. KİT: ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "Dallanan D/Y = TDA; numaralı kutucuk seçimi = Yapılandırılmış Grid; süreli çağrışım listesi = KİT."
+              }
+            ],
+            "text": "TDA vs. Grid vs. KİT: Dallanan D/Y = TDA; numaralı kutucuk seçimi = Yapılandırılmış Grid; süreli çağrışım listesi = KİT.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

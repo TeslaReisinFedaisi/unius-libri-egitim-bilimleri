@@ -1,0 +1,4488 @@
+{
+  "id": "11.1",
+  "slug": "11-1",
+  "domainId": "11",
+  "sourceFile": "Unius Libri v2.0",
+  "fullTitle": "Ünite 11.1: Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+  "titleRuns": [
+    {
+      "type": "text",
+      "text": "Ünite 11.1: Program Öğeleri, Hedef Özellikleri ve Taksonomiler"
+    }
+  ],
+  "title": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+  "shortTitle": "Program Öğeleri, Hedefler ve Taksonomiler",
+  "coreQuestion": "“Bir programın dört öğesi nasıl etkileşir ve hedefler hangi özelliklerle sınıflandırılır?”",
+  "matrixTheorists": "Benjamin S. Bloom; Lorin Anderson; David R. Krathwohl; Elizabeth Simpson; Anita Harrow; Çetin Semerci; EDTAKS",
+  "matrixCriticalConcepts": "4 program öğesi & etkileşim matrisi; uzak–genel–özel hedefler; dikey–yatay kaynaşıklık, öğrenciye dönüklük, genellik–sınırlılık, kenetlilik, binişiklik, açıklık–seçiklik; Bloom 1956/2001 (4 bilgi boyutu), Krathwohl, Simpson 7 basamak, belirtke tablosu.",
+  "summaryExcerpt": "Bu ünite, eğitim programının dört dinamik öğesini (hedef, içerik, eğitim durumları, değerlendirme) bir etkileşim matrisiyle çözümler; hedef kademelerini (uzak–genel–özel), hedef yazma ve nitelik ölçütlerini, hedef taksonomilerini (Bloom 1956/2001,…",
+  "wordCount": 733,
+  "readingMinutes": 4,
+  "tableCount": 1,
+  "mathCount": 0,
+  "glossaryCount": 12,
+  "distinctionCount": 6,
+  "scenarioCount": 3,
+  "relatedUnitIds": [
+    "1.2",
+    "11.2",
+    "5.1",
+    "10.1",
+    "10.2"
+  ],
+  "sections": [
+    {
+      "id": "11-1-summary-1",
+      "kind": "summary",
+      "title": "1. Ünite Özü",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "1. Ünite Özü"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bu ünite, eğitim programının dört dinamik öğesini (hedef, içerik, eğitim durumları, değerlendirme) bir etkileşim matrisiyle çözümler; hedef kademelerini (uzak–genel–özel), hedef yazma ve nitelik ölçütlerini, hedef taksonomilerini (Bloom 1956/2001, Krathwohl 1964, Simpson 1972, EDTAKS 2019) ve belirtke tablosunun kapsam geçerliğindeki rolünü sistematik biçimde inceler."
+            }
+          ],
+          "text": "Bu ünite, eğitim programının dört dinamik öğesini (hedef, içerik, eğitim durumları, değerlendirme) bir etkileşim matrisiyle çözümler; hedef kademelerini (uzak–genel–özel), hedef yazma ve nitelik ölçütlerini, hedef taksonomilerini (Bloom 1956/2001, Krathwohl 1964, Simpson 1972, EDTAKS 2019) ve belirtke tablosunun kapsam geçerliğindeki rolünü sistematik biçimde inceler."
+        }
+      ]
+    },
+    {
+      "id": "11-1-glossary-2",
+      "kind": "glossary",
+      "title": "2. Temel Kavramlar Sözlüğü (TR / EN)",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "2. Temel Kavramlar Sözlüğü (TR / EN)"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Uzak Hedef",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Ultimate / Distant Goal",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Devletin ve toplumun eğitim felsefesini, anayasal ve evrensel insan idealini yansıtan en soyut, uzun vadeli hedeftir."
+            }
+          ],
+          "text": "Uzak Hedef (Ultimate / Distant Goal): Devletin ve toplumun eğitim felsefesini, anayasal ve evrensel insan idealini yansıtan en soyut, uzun vadeli hedeftir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Genel Hedef",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "General Goal",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Belirli bir eğitim kademesi veya okul türünün yetiştireceği insan profilini tanımlayan orta soyutluktaki hedeflerdir."
+            }
+          ],
+          "text": "Genel Hedef (General Goal): Belirli bir eğitim kademesi veya okul türünün yetiştireceği insan profilini tanımlayan orta soyutluktaki hedeflerdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Özel Hedef (Kazanım)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Specific Objective",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Belirli bir ders, ünite veya ders saatinde öğrencide gözlemlenebilir ve ölçülebilir biçimde oluşturulması beklenen niteliklerdir."
+            }
+          ],
+          "text": "Özel Hedef (Kazanım) (Specific Objective): Belirli bir ders, ünite veya ders saatinde öğrencide gözlemlenebilir ve ölçülebilir biçimde oluşturulması beklenen niteliklerdir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dikey Kaynaşıklık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Vertical Articulation",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Farklı sınıf düzeyleri ve konular arasında ön koşul ve basitten karmaşığa tutarlı bağlantının kurulmasıdır."
+            }
+          ],
+          "text": "Dikey Kaynaşıklık (Vertical Articulation): Farklı sınıf düzeyleri ve konular arasında ön koşul ve basitten karmaşığa tutarlı bağlantının kurulmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Yatay Kaynaşıklık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Horizontal Articulation",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Aynı sınıf düzeyindeki farklı derslerin hedefleri ve içerikleri arasında eşgüdüm ve bütünlük sağlanmasıdır."
+            }
+          ],
+          "text": "Yatay Kaynaşıklık (Horizontal Articulation): Aynı sınıf düzeyindeki farklı derslerin hedefleri ve içerikleri arasında eşgüdüm ve bütünlük sağlanmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kenetlilik (Tutarlılık)",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Consistency / Coherence",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Programdaki hedeflerin birbirleriyle ve üst düzey uzak/genel hedeflerle çelişmemesi, bütünlük oluşturmasıdır."
+            }
+          ],
+          "text": "Kenetlilik (Tutarlılık) (Consistency / Coherence): Programdaki hedeflerin birbirleriyle ve üst düzey uzak/genel hedeflerle çelişmemesi, bütünlük oluşturmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Binişiklik",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Overlap / Redundancy",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Farklı sınıf veya derslerde aynı hedef ya da kazanımın gereksiz yere aynı düzeyde tekrar edilmesidir (kaçınılması gereken hata)."
+            }
+          ],
+          "text": "Binişiklik (Overlap / Redundancy): Farklı sınıf veya derslerde aynı hedef ya da kazanımın gereksiz yere aynı düzeyde tekrar edilmesidir (kaçınılması gereken hata)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Genellik ve Sınırlılık",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Generality & Specificity",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Bir hedefin her bir öğrenme özelliği için tek bir davranışı kapsayacak ölçüde sınırlı, ancak aynı sınıftaki durumlara genellenebilecek ölçüde genel olmasıdır."
+            }
+          ],
+          "text": "Genellik ve Sınırlılık (Generality & Specificity): Bir hedefin her bir öğrenme özelliği için tek bir davranışı kapsayacak ölçüde sınırlı, ancak aynı sınıftaki durumlara genellenebilecek ölçüde genel olmasıdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Biliş Üstü Bilgi",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Metacognitive Knowledge",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Anderson ve Krathwohl’un (2001) eklediği; bireyin kendi öğrenme stratejileri ve bilişsel sınırları hakkındaki bilgisidir."
+            }
+          ],
+          "text": "Biliş Üstü Bilgi (Metacognitive Knowledge): Anderson ve Krathwohl’un (2001) eklediği; bireyin kendi öğrenme stratejileri ve bilişsel sınırları hakkındaki bilgisidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Belirtke Tablosu",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Table of Specifications",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Hedefler ile içerik konularını iki boyutlu matriste eşleştirerek sınavın kapsam geçerliğini güvenceye alan plandır."
+            }
+          ],
+          "text": "Belirtke Tablosu (Table of Specifications): Hedefler ile içerik konularını iki boyutlu matriste eşleştirerek sınavın kapsam geçerliğini güvenceye alan plandır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İç / Dış Ölçütlerle Değerlendirme",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Internal / External Criteria",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Bloom’da bir yapının kendi mantıksal tutarlılığını sınamak iç ölçüt, gerçek dünya ile uyumunu sınamak dış ölçüttür."
+            }
+          ],
+          "text": "İç / Dış Ölçütlerle Değerlendirme (Internal / External Criteria): Bloom’da bir yapının kendi mantıksal tutarlılığını sınamak iç ölçüt, gerçek dünya ile uyumunu sınamak dış ölçüttür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "EDTAKS",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "text",
+              "text": "Critical Thinking Taxonomy",
+              "italic": true
+            },
+            {
+              "type": "text",
+              "text": "): Çetin Semerci’nin (2019) geliştirdiği, Hissetmeden Karar Verme ve Özgünlüğe uzanan 6 toplamlı eleştirel düşünme sınıflamasıdır."
+            }
+          ],
+          "text": "EDTAKS (Critical Thinking Taxonomy): Çetin Semerci’nin (2019) geliştirdiği, Hissetmeden Karar Verme ve Özgünlüğe uzanan 6 toplamlı eleştirel düşünme sınıflamasıdır."
+        }
+      ]
+    },
+    {
+      "id": "11-1-tables-3",
+      "kind": "tables",
+      "title": "3. Karşılaştırma Tabloları",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "3. Karşılaştırma Tabloları"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": false,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Duyuşsal ve Psikomotor Taksonomi Özeti",
+              "bold": true
+            }
+          ],
+          "text": "Duyuşsal ve Psikomotor Taksonomi Özeti"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Alan / Kuramcı",
+                  "bold": true
+                }
+              ],
+              "text": "Alan / Kuramcı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Basamak Sayısı",
+                  "bold": true
+                }
+              ],
+              "text": "Basamak Sayısı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Alttan Üste Sıralama",
+                  "bold": true
+                }
+              ],
+              "text": "Alttan Üste Sıralama"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Duyuşsal (Krathwohl, 1964)"
+                  }
+                ],
+                "text": "Duyuşsal (Krathwohl, 1964)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "5"
+                  }
+                ],
+                "text": "5"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Alma → Tepkide Bulunma → Değer Verme → Örgütleme → Kişilik Hâline Getirme"
+                  }
+                ],
+                "text": "Alma → Tepkide Bulunma → Değer Verme → Örgütleme → Kişilik Hâline Getirme"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Psikomotor (Simpson, 1972)"
+                  }
+                ],
+                "text": "Psikomotor (Simpson, 1972)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "7"
+                  }
+                ],
+                "text": "7"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Algılama → Kurulma → Kılavuzla Yapma → Mekanizma → Karmaşık Açık Tepki → Uyarlama → Yaratma"
+                  }
+                ],
+                "text": "Algılama → Kurulma → Kılavuzla Yapma → Mekanizma → Karmaşık Açık Tepki → Uyarlama → Yaratma"
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "EDTAKS (Semerci, 2019)"
+                  }
+                ],
+                "text": "EDTAKS (Semerci, 2019)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "6 (kümülatif)"
+                  }
+                ],
+                "text": "6 (kümülatif)"
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Hisset → Doğru Bilgiye Ulaş → Yöntem Kullan → Çıkarım/Sınıfla → Öz Düzenleme/Değ. → Karar/Özgünlük"
+                  }
+                ],
+                "text": "Hisset → Doğru Bilgiye Ulaş → Yöntem Kullan → Çıkarım/Sınıfla → Öz Düzenleme/Değ. → Karar/Özgünlük"
+              }
+            ]
+          ],
+          "rowCount": 3,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "id": "11-1-distinctions-4",
+      "kind": "distinctions",
+      "title": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "4. Kritik Ayrımlar ve Sık Karıştırılan Noktalar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Dikey vs. Yatay Kaynaşıklık:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Dikey kaynaşıklık 5. sınıftan 6. sınıfa ön koşul zinciridir; yatay kaynaşıklık aynı sınıfta Matematik ile Fen arasındaki eşzamanlı uyumdur."
+            }
+          ],
+          "text": "Dikey vs. Yatay Kaynaşıklık: Dikey kaynaşıklık 5. sınıftan 6. sınıfa ön koşul zinciridir; yatay kaynaşıklık aynı sınıfta Matematik ile Fen arasındaki eşzamanlı uyumdur."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Orijinal Bloom (1956) vs. Yenilenmiş Bloom (2001):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 1956 tek boyutlu/isim formlu ve zirvede Değerlendirme iken; 2001 iki boyutlu (4 bilgi boyutu eklendi)/fiil formlu ve zirvede Yaratmadır (5. Değerlendirme, 6. Yaratma)."
+            }
+          ],
+          "text": "Orijinal Bloom (1956) vs. Yenilenmiş Bloom (2001): 1956 tek boyutlu/isim formlu ve zirvede Değerlendirme iken; 2001 iki boyutlu (4 bilgi boyutu eklendi)/fiil formlu ve zirvede Yaratmadır (5. Değerlendirme, 6. Yaratma)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğrenciye Dönüklük vs. Öğretmen Odaklı İfade:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " “Tarihî olayları öğretmek” öğretmen davranışını bildirir ve yanlıştır; “Tarihî olayların neden–sonuç ilişkisini açıklar” öğrenciye dönüktür."
+            }
+          ],
+          "text": "Öğrenciye Dönüklük vs. Öğretmen Odaklı İfade: “Tarihî olayları öğretmek” öğretmen davranışını bildirir ve yanlıştır; “Tarihî olayların neden–sonuç ilişkisini açıklar” öğrenciye dönüktür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İç Ölçüt vs. Dış Ölçüt:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kendi içindeki mantıksal tutarlılığı denetlemek iç ölçüt; açıkladığı gerçek dünyayla ve bilimsel ilkelerle uyumu denetlemek dış ölçüttür."
+            }
+          ],
+          "text": "İç Ölçüt vs. Dış Ölçüt: Kendi içindeki mantıksal tutarlılığı denetlemek iç ölçüt; açıkladığı gerçek dünyayla ve bilimsel ilkelerle uyumu denetlemek dış ölçüttür."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Kenetlilik vs. Binişiklik:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Kenetlilik hedeflerin birbirini destekleyip çelişmemesidir (olumlu); binişiklik aynı hedefin gereksiz tekrarıdır (olumsuz)."
+            }
+          ],
+          "text": "Kenetlilik vs. Binişiklik: Kenetlilik hedeflerin birbirini destekleyip çelişmemesidir (olumlu); binişiklik aynı hedefin gereksiz tekrarıdır (olumsuz)."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Duyuşsal Örgütleme vs. Kişilik Hâline Getirme:",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Örgütlemede birey değerlerini birleştirip savunmaya başlar; kişilik hâline getirmede değer artık tüm yaşam ortamlarında kalıcı alışkanlığa dönüşür."
+            }
+          ],
+          "text": "Duyuşsal Örgütleme vs. Kişilik Hâline Getirme: Örgütlemede birey değerlerini birleştirip savunmaya başlar; kişilik hâline getirmede değer artık tüm yaşam ortamlarında kalıcı alışkanlığa dönüşür."
+        }
+      ]
+    },
+    {
+      "id": "11-1-scenarios-5",
+      "kind": "scenarios",
+      "title": "5. Kısa Uygulama Örnekleri",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "5. Kısa Uygulama Örnekleri"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örnek 1 (Hedef Yazım Hatası):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " “Öğrenciler grafikleri iyi kavrar” ifadesi ölçülebilir ve açık–seçik değildir; “Verilen tablodan uygun ölçekle sütun grafiği çizer” öğrenciye dönük ve gözlemlenebilir bir kazanımdır."
+            }
+          ],
+          "text": "Örnek 1 (Hedef Yazım Hatası): “Öğrenciler grafikleri iyi kavrar” ifadesi ölçülebilir ve açık–seçik değildir; “Verilen tablodan uygun ölçekle sütun grafiği çizer” öğrenciye dönük ve gözlemlenebilir bir kazanımdır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örnek 2 (Dikey ve Yatay Kaynaşıklık):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " 5. sınıf Fen’deki oran kavramı için 5. sınıf Matematik’le eşgüdüm kurmak yatay kaynaşıklık; 6. sınıf yoğunluk konusuna hazırlık oluşturmak dikey kaynaşıklıktır."
+            }
+          ],
+          "text": "Örnek 2 (Dikey ve Yatay Kaynaşıklık): 5. sınıf Fen’deki oran kavramı için 5. sınıf Matematik’le eşgüdüm kurmak yatay kaynaşıklık; 6. sınıf yoğunluk konusuna hazırlık oluşturmak dikey kaynaşıklıktır."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Örnek 3 (Belirtke Tablosu):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sınav sorularının %70’inin Hatırlama düzeyinden sorulması, derste Analiz hedefi işlense bile belirtke tablosu dengesinin ve kapsam geçerliğinin bozulduğunu gösterir."
+            }
+          ],
+          "text": "Örnek 3 (Belirtke Tablosu): Sınav sorularının %70’inin Hatırlama düzeyinden sorulması, derste Analiz hedefi işlense bile belirtke tablosu dengesinin ve kapsam geçerliğinin bozulduğunu gösterir."
+        }
+      ]
+    },
+    {
+      "id": "11-1-connections-6",
+      "kind": "connections",
+      "title": "6. Alanlar Arası Bağlantılar",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "6. Alanlar Arası Bağlantılar"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Program Temelleri ve Posner (1.2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Hedefler uzak/genel/özel düzeyinde eğitimin felsefi, toplumsal ve psikolojik süzgeçlerinden süzülerek belirlenir."
+            }
+          ],
+          "text": "Program Temelleri ve Posner (1.2): Hedefler uzak/genel/özel düzeyinde eğitimin felsefi, toplumsal ve psikolojik süzgeçlerinden süzülerek belirlenir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "İçerik, Eğitim Durumları ve Tasarım (11.2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Ünite 11.1’de tanımlanan hedefler, Ünite 11.2’de içerik seçimi, eğitim durumları ve program değerlendirme modellerine doğrudan kaynaklık eder."
+            }
+          ],
+          "text": "İçerik, Eğitim Durumları ve Tasarım (11.2): Ünite 11.1’de tanımlanan hedefler, Ünite 11.2’de içerik seçimi, eğitim durumları ve program değerlendirme modellerine doğrudan kaynaklık eder."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Ölçme ve Değerlendirme (10.1 & 10.2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Belirtke tablosu ve taksonomik basamaklar, soru yazımında kapsam geçerliğinin ve madde düzeyinin güvencesidir."
+            }
+          ],
+          "text": "Ölçme ve Değerlendirme (10.1 & 10.2): Belirtke tablosu ve taksonomik basamaklar, soru yazımında kapsam geçerliğinin ve madde düzeyinin güvencesidir."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Öğretim Stratejileri (5.2):",
+              "bold": true
+            },
+            {
+              "type": "text",
+              "text": " Sunuş ağırlıklı olarak Hatırlama–Anlama, Buluş ve Araştırma–İnceleme ise Uygulama–Analiz–Değerlendirme–Yaratma hedeflerini destekler."
+            }
+          ],
+          "text": "Öğretim Stratejileri (5.2): Sunuş ağırlıklı olarak Hatırlama–Anlama, Buluş ve Araştırma–İnceleme ise Uygulama–Analiz–Değerlendirme–Yaratma hedeflerini destekler."
+        }
+      ]
+    },
+    {
+      "id": "11-1-references-7",
+      "kind": "references",
+      "title": "7. Kaynakça",
+      "titleRuns": [
+        {
+          "type": "text",
+          "text": "7. Kaynakça"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Anderson, L. W., & Krathwohl, D. R. (2001). A Taxonomy for Learning, Teaching, and Assessing. Longman."
+            }
+          ],
+          "text": "Anderson, L. W., & Krathwohl, D. R. (2001). A Taxonomy for Learning, Teaching, and Assessing. Longman."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Bloom, B. S. (Ed.). (1956). Taxonomy of Educational Objectives: Handbook I, Cognitive Domain. McKay."
+            }
+          ],
+          "text": "Bloom, B. S. (Ed.). (1956). Taxonomy of Educational Objectives: Handbook I, Cognitive Domain. McKay."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Demirel, Ö. (2020). Eğitimde Program Geliştirme: Kuramdan Uygulamaya. Pegem Akademi."
+            }
+          ],
+          "text": "Demirel, Ö. (2020). Eğitimde Program Geliştirme: Kuramdan Uygulamaya. Pegem Akademi."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Krathwohl, D. R., Bloom, B. S., & Masia, B. B. (1964). Taxonomy of Educational Objectives: Handbook II, Affective Domain. McKay."
+            }
+          ],
+          "text": "Krathwohl, D. R., Bloom, B. S., & Masia, B. B. (1964). Taxonomy of Educational Objectives: Handbook II, Affective Domain. McKay."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Semerci, Ç. (2022). Eleştirel düşünmenin taksonomisi (EDTAKS; ilk taslak 2019). İçinde E. Yeşilyurt (Ed.), Eğitim Taksonomileri (ss. 225–246). Vizetek Yayıncılık."
+            }
+          ],
+          "text": "Semerci, Ç. (2022). Eleştirel düşünmenin taksonomisi (EDTAKS; ilk taslak 2019). İçinde E. Yeşilyurt (Ed.), Eğitim Taksonomileri (ss. 225–246). Vizetek Yayıncılık."
+        },
+        {
+          "type": "paragraph",
+          "style": "Normal",
+          "isList": true,
+          "runs": [
+            {
+              "type": "text",
+              "text": "Simpson, E. J. (1972). The Classification of Educational Objectives in the Psychomotor Domain. Gryphon House."
+            }
+          ],
+          "text": "Simpson, E. J. (1972). The Classification of Educational Objectives in the Psychomotor Domain. Gryphon House."
+        }
+      ]
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "term-11-1-1",
+      "tr": "Uzak Hedef",
+      "en": "Ultimate / Distant Goal",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Devletin ve toplumun eğitim felsefesini, anayasal ve evrensel insan idealini yansıtan en soyut, uzun vadeli hedeftir."
+        }
+      ],
+      "definitionText": "Devletin ve toplumun eğitim felsefesini, anayasal ve evrensel insan idealini yansıtan en soyut, uzun vadeli hedeftir.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "U"
+    },
+    {
+      "id": "term-11-1-2",
+      "tr": "Genel Hedef",
+      "en": "General Goal",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Belirli bir eğitim kademesi veya okul türünün yetiştireceği insan profilini tanımlayan orta soyutluktaki hedeflerdir."
+        }
+      ],
+      "definitionText": "Belirli bir eğitim kademesi veya okul türünün yetiştireceği insan profilini tanımlayan orta soyutluktaki hedeflerdir.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "G"
+    },
+    {
+      "id": "term-11-1-3",
+      "tr": "Özel Hedef (Kazanım)",
+      "en": "Specific Objective",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Belirli bir ders, ünite veya ders saatinde öğrencide gözlemlenebilir ve ölçülebilir biçimde oluşturulması beklenen niteliklerdir."
+        }
+      ],
+      "definitionText": "Belirli bir ders, ünite veya ders saatinde öğrencide gözlemlenebilir ve ölçülebilir biçimde oluşturulması beklenen niteliklerdir.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "Ö"
+    },
+    {
+      "id": "term-11-1-4",
+      "tr": "Dikey Kaynaşıklık",
+      "en": "Vertical Articulation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Farklı sınıf düzeyleri ve konular arasında ön koşul ve basitten karmaşığa tutarlı bağlantının kurulmasıdır."
+        }
+      ],
+      "definitionText": "Farklı sınıf düzeyleri ve konular arasında ön koşul ve basitten karmaşığa tutarlı bağlantının kurulmasıdır.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "D"
+    },
+    {
+      "id": "term-11-1-5",
+      "tr": "Yatay Kaynaşıklık",
+      "en": "Horizontal Articulation",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Aynı sınıf düzeyindeki farklı derslerin hedefleri ve içerikleri arasında eşgüdüm ve bütünlük sağlanmasıdır."
+        }
+      ],
+      "definitionText": "Aynı sınıf düzeyindeki farklı derslerin hedefleri ve içerikleri arasında eşgüdüm ve bütünlük sağlanmasıdır.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "Y"
+    },
+    {
+      "id": "term-11-1-6",
+      "tr": "Kenetlilik (Tutarlılık)",
+      "en": "Consistency / Coherence",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Programdaki hedeflerin birbirleriyle ve üst düzey uzak/genel hedeflerle çelişmemesi, bütünlük oluşturmasıdır."
+        }
+      ],
+      "definitionText": "Programdaki hedeflerin birbirleriyle ve üst düzey uzak/genel hedeflerle çelişmemesi, bütünlük oluşturmasıdır.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "K"
+    },
+    {
+      "id": "term-11-1-7",
+      "tr": "Binişiklik",
+      "en": "Overlap / Redundancy",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Farklı sınıf veya derslerde aynı hedef ya da kazanımın gereksiz yere aynı düzeyde tekrar edilmesidir (kaçınılması gereken hata)."
+        }
+      ],
+      "definitionText": "Farklı sınıf veya derslerde aynı hedef ya da kazanımın gereksiz yere aynı düzeyde tekrar edilmesidir (kaçınılması gereken hata).",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "B"
+    },
+    {
+      "id": "term-11-1-8",
+      "tr": "Genellik ve Sınırlılık",
+      "en": "Generality & Specificity",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bir hedefin her bir öğrenme özelliği için tek bir davranışı kapsayacak ölçüde sınırlı, ancak aynı sınıftaki durumlara genellenebilecek ölçüde genel olmasıdır."
+        }
+      ],
+      "definitionText": "Bir hedefin her bir öğrenme özelliği için tek bir davranışı kapsayacak ölçüde sınırlı, ancak aynı sınıftaki durumlara genellenebilecek ölçüde genel olmasıdır.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "G"
+    },
+    {
+      "id": "term-11-1-9",
+      "tr": "Biliş Üstü Bilgi",
+      "en": "Metacognitive Knowledge",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Anderson ve Krathwohl’un (2001) eklediği; bireyin kendi öğrenme stratejileri ve bilişsel sınırları hakkındaki bilgisidir."
+        }
+      ],
+      "definitionText": "Anderson ve Krathwohl’un (2001) eklediği; bireyin kendi öğrenme stratejileri ve bilişsel sınırları hakkındaki bilgisidir.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "B"
+    },
+    {
+      "id": "term-11-1-10",
+      "tr": "Belirtke Tablosu",
+      "en": "Table of Specifications",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Hedefler ile içerik konularını iki boyutlu matriste eşleştirerek sınavın kapsam geçerliğini güvenceye alan plandır."
+        }
+      ],
+      "definitionText": "Hedefler ile içerik konularını iki boyutlu matriste eşleştirerek sınavın kapsam geçerliğini güvenceye alan plandır.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "B"
+    },
+    {
+      "id": "term-11-1-11",
+      "tr": "İç / Dış Ölçütlerle Değerlendirme",
+      "en": "Internal / External Criteria",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Bloom’da bir yapının kendi mantıksal tutarlılığını sınamak iç ölçüt, gerçek dünya ile uyumunu sınamak dış ölçüttür."
+        }
+      ],
+      "definitionText": "Bloom’da bir yapının kendi mantıksal tutarlılığını sınamak iç ölçüt, gerçek dünya ile uyumunu sınamak dış ölçüttür.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "İ"
+    },
+    {
+      "id": "term-11-1-12",
+      "tr": "EDTAKS",
+      "en": "Critical Thinking Taxonomy",
+      "definitionRuns": [
+        {
+          "type": "text",
+          "text": "Çetin Semerci’nin (2019) geliştirdiği, Hissetmeden Karar Verme ve Özgünlüğe uzanan 6 toplamlı eleştirel düşünme sınıflamasıdır."
+        }
+      ],
+      "definitionText": "Çetin Semerci’nin (2019) geliştirdiği, Hissetmeden Karar Verme ve Özgünlüğe uzanan 6 toplamlı eleştirel düşünme sınıflamasıdır.",
+      "unitId": "11.1",
+      "unitTitle": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+      "domainId": "11",
+      "letter": "E"
+    }
+  ],
+  "distinctions": [
+    {
+      "label": "Dikey vs. Yatay Kaynaşıklık",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dikey vs. Yatay Kaynaşıklık:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Dikey kaynaşıklık 5. sınıftan 6. sınıfa ön koşul zinciridir; yatay kaynaşıklık aynı sınıfta Matematik ile Fen arasındaki eşzamanlı uyumdur."
+        }
+      ],
+      "text": "Dikey vs. Yatay Kaynaşıklık: Dikey kaynaşıklık 5. sınıftan 6. sınıfa ön koşul zinciridir; yatay kaynaşıklık aynı sınıfta Matematik ile Fen arasındaki eşzamanlı uyumdur."
+    },
+    {
+      "label": "Orijinal Bloom (1956) vs. Yenilenmiş Bloom (2001)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Orijinal Bloom (1956) vs. Yenilenmiş Bloom (2001):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " 1956 tek boyutlu/isim formlu ve zirvede Değerlendirme iken; 2001 iki boyutlu (4 bilgi boyutu eklendi)/fiil formlu ve zirvede Yaratmadır (5. Değerlendirme, 6. Yaratma)."
+        }
+      ],
+      "text": "Orijinal Bloom (1956) vs. Yenilenmiş Bloom (2001): 1956 tek boyutlu/isim formlu ve zirvede Değerlendirme iken; 2001 iki boyutlu (4 bilgi boyutu eklendi)/fiil formlu ve zirvede Yaratmadır (5. Değerlendirme, 6. Yaratma)."
+    },
+    {
+      "label": "Öğrenciye Dönüklük vs. Öğretmen Odaklı İfade",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğrenciye Dönüklük vs. Öğretmen Odaklı İfade:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " “Tarihî olayları öğretmek” öğretmen davranışını bildirir ve yanlıştır; “Tarihî olayların neden–sonuç ilişkisini açıklar” öğrenciye dönüktür."
+        }
+      ],
+      "text": "Öğrenciye Dönüklük vs. Öğretmen Odaklı İfade: “Tarihî olayları öğretmek” öğretmen davranışını bildirir ve yanlıştır; “Tarihî olayların neden–sonuç ilişkisini açıklar” öğrenciye dönüktür."
+    },
+    {
+      "label": "İç Ölçüt vs. Dış Ölçüt",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İç Ölçüt vs. Dış Ölçüt:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Kendi içindeki mantıksal tutarlılığı denetlemek iç ölçüt; açıkladığı gerçek dünyayla ve bilimsel ilkelerle uyumu denetlemek dış ölçüttür."
+        }
+      ],
+      "text": "İç Ölçüt vs. Dış Ölçüt: Kendi içindeki mantıksal tutarlılığı denetlemek iç ölçüt; açıkladığı gerçek dünyayla ve bilimsel ilkelerle uyumu denetlemek dış ölçüttür."
+    },
+    {
+      "label": "Kenetlilik vs. Binişiklik",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Kenetlilik vs. Binişiklik:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Kenetlilik hedeflerin birbirini destekleyip çelişmemesidir (olumlu); binişiklik aynı hedefin gereksiz tekrarıdır (olumsuz)."
+        }
+      ],
+      "text": "Kenetlilik vs. Binişiklik: Kenetlilik hedeflerin birbirini destekleyip çelişmemesidir (olumlu); binişiklik aynı hedefin gereksiz tekrarıdır (olumsuz)."
+    },
+    {
+      "label": "Duyuşsal Örgütleme vs. Kişilik Hâline Getirme",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Duyuşsal Örgütleme vs. Kişilik Hâline Getirme:",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Örgütlemede birey değerlerini birleştirip savunmaya başlar; kişilik hâline getirmede değer artık tüm yaşam ortamlarında kalıcı alışkanlığa dönüşür."
+        }
+      ],
+      "text": "Duyuşsal Örgütleme vs. Kişilik Hâline Getirme: Örgütlemede birey değerlerini birleştirip savunmaya başlar; kişilik hâline getirmede değer artık tüm yaşam ortamlarında kalıcı alışkanlığa dönüşür."
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Örnek 1 (Hedef Yazım Hatası)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Örnek 1 (Hedef Yazım Hatası):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " “Öğrenciler grafikleri iyi kavrar” ifadesi ölçülebilir ve açık–seçik değildir; “Verilen tablodan uygun ölçekle sütun grafiği çizer” öğrenciye dönük ve gözlemlenebilir bir kazanımdır."
+        }
+      ],
+      "text": "Örnek 1 (Hedef Yazım Hatası): “Öğrenciler grafikleri iyi kavrar” ifadesi ölçülebilir ve açık–seçik değildir; “Verilen tablodan uygun ölçekle sütun grafiği çizer” öğrenciye dönük ve gözlemlenebilir bir kazanımdır."
+    },
+    {
+      "label": "Örnek 2 (Dikey ve Yatay Kaynaşıklık)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Örnek 2 (Dikey ve Yatay Kaynaşıklık):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " 5. sınıf Fen’deki oran kavramı için 5. sınıf Matematik’le eşgüdüm kurmak yatay kaynaşıklık; 6. sınıf yoğunluk konusuna hazırlık oluşturmak dikey kaynaşıklıktır."
+        }
+      ],
+      "text": "Örnek 2 (Dikey ve Yatay Kaynaşıklık): 5. sınıf Fen’deki oran kavramı için 5. sınıf Matematik’le eşgüdüm kurmak yatay kaynaşıklık; 6. sınıf yoğunluk konusuna hazırlık oluşturmak dikey kaynaşıklıktır."
+    },
+    {
+      "label": "Örnek 3 (Belirtke Tablosu)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Örnek 3 (Belirtke Tablosu):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Sınav sorularının %70’inin Hatırlama düzeyinden sorulması, derste Analiz hedefi işlense bile belirtke tablosu dengesinin ve kapsam geçerliğinin bozulduğunu gösterir."
+        }
+      ],
+      "text": "Örnek 3 (Belirtke Tablosu): Sınav sorularının %70’inin Hatırlama düzeyinden sorulması, derste Analiz hedefi işlense bile belirtke tablosu dengesinin ve kapsam geçerliğinin bozulduğunu gösterir."
+    }
+  ],
+  "connections": [
+    {
+      "label": "Program Temelleri ve Posner (1.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Program Temelleri ve Posner (1.2):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Hedefler uzak/genel/özel düzeyinde eğitimin felsefi, toplumsal ve psikolojik süzgeçlerinden süzülerek belirlenir."
+        }
+      ],
+      "text": "Program Temelleri ve Posner (1.2): Hedefler uzak/genel/özel düzeyinde eğitimin felsefi, toplumsal ve psikolojik süzgeçlerinden süzülerek belirlenir.",
+      "linkedUnitIds": [
+        "1.2"
+      ]
+    },
+    {
+      "label": "İçerik, Eğitim Durumları ve Tasarım (11.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "İçerik, Eğitim Durumları ve Tasarım (11.2):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Ünite 11.1’de tanımlanan hedefler, Ünite 11.2’de içerik seçimi, eğitim durumları ve program değerlendirme modellerine doğrudan kaynaklık eder."
+        }
+      ],
+      "text": "İçerik, Eğitim Durumları ve Tasarım (11.2): Ünite 11.1’de tanımlanan hedefler, Ünite 11.2’de içerik seçimi, eğitim durumları ve program değerlendirme modellerine doğrudan kaynaklık eder.",
+      "linkedUnitIds": [
+        "11.1",
+        "11.2"
+      ]
+    },
+    {
+      "label": "Ölçme ve Değerlendirme (10.1 & 10.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Ölçme ve Değerlendirme (10.1 & 10.2):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Belirtke tablosu ve taksonomik basamaklar, soru yazımında kapsam geçerliğinin ve madde düzeyinin güvencesidir."
+        }
+      ],
+      "text": "Ölçme ve Değerlendirme (10.1 & 10.2): Belirtke tablosu ve taksonomik basamaklar, soru yazımında kapsam geçerliğinin ve madde düzeyinin güvencesidir.",
+      "linkedUnitIds": [
+        "10.1",
+        "10.2"
+      ]
+    },
+    {
+      "label": "Öğretim Stratejileri (5.2)",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Öğretim Stratejileri (5.2):",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": " Sunuş ağırlıklı olarak Hatırlama–Anlama, Buluş ve Araştırma–İnceleme ise Uygulama–Analiz–Değerlendirme–Yaratma hedeflerini destekler."
+        }
+      ],
+      "text": "Öğretim Stratejileri (5.2): Sunuş ağırlıklı olarak Hatırlama–Anlama, Buluş ve Araştırma–İnceleme ise Uygulama–Analiz–Değerlendirme–Yaratma hedeflerini destekler.",
+      "linkedUnitIds": [
+        "5.2"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Anderson, L. W., & Krathwohl, D. R. (2001). A Taxonomy for Learning, Teaching, and Assessing. Longman."
+        }
+      ],
+      "text": "Anderson, L. W., & Krathwohl, D. R. (2001). A Taxonomy for Learning, Teaching, and Assessing. Longman."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Bloom, B. S. (Ed.). (1956). Taxonomy of Educational Objectives: Handbook I, Cognitive Domain. McKay."
+        }
+      ],
+      "text": "Bloom, B. S. (Ed.). (1956). Taxonomy of Educational Objectives: Handbook I, Cognitive Domain. McKay."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Demirel, Ö. (2020). Eğitimde Program Geliştirme: Kuramdan Uygulamaya. Pegem Akademi."
+        }
+      ],
+      "text": "Demirel, Ö. (2020). Eğitimde Program Geliştirme: Kuramdan Uygulamaya. Pegem Akademi."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Krathwohl, D. R., Bloom, B. S., & Masia, B. B. (1964). Taxonomy of Educational Objectives: Handbook II, Affective Domain. McKay."
+        }
+      ],
+      "text": "Krathwohl, D. R., Bloom, B. S., & Masia, B. B. (1964). Taxonomy of Educational Objectives: Handbook II, Affective Domain. McKay."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Semerci, Ç. (2022). Eleştirel düşünmenin taksonomisi (EDTAKS; ilk taslak 2019). İçinde E. Yeşilyurt (Ed.), Eğitim Taksonomileri (ss. 225–246). Vizetek Yayıncılık."
+        }
+      ],
+      "text": "Semerci, Ç. (2022). Eleştirel düşünmenin taksonomisi (EDTAKS; ilk taslak 2019). İçinde E. Yeşilyurt (Ed.), Eğitim Taksonomileri (ss. 225–246). Vizetek Yayıncılık."
+    },
+    {
+      "type": "paragraph",
+      "style": "Normal",
+      "isList": true,
+      "runs": [
+        {
+          "type": "text",
+          "text": "Simpson, E. J. (1972). The Classification of Educational Objectives in the Psychomotor Domain. Gryphon House."
+        }
+      ],
+      "text": "Simpson, E. J. (1972). The Classification of Educational Objectives in the Psychomotor Domain. Gryphon House."
+    }
+  ],
+  "lesson": {
+    "sourceFile": "Unius Libri v2.0",
+    "title": "Program Öğeleri, Hedef Özellikleri ve Taksonomiler",
+    "wordCount": 1805,
+    "readingMinutes": 10,
+    "headingCount": 14,
+    "tableCount": 6,
+    "mathCount": 2,
+    "imageCount": 0,
+    "toc": [
+      {
+        "id": "lesson-11-1-h-1",
+        "level": 2,
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "id": "lesson-11-1-h-2",
+        "level": 2,
+        "text": "Programın Dört Öğesi ve Etkileşim Matrisi"
+      },
+      {
+        "id": "lesson-11-1-h-3",
+        "level": 2,
+        "text": "Hedef Kademeleri, Özellikleri ve Yazım Şablonu"
+      },
+      {
+        "id": "lesson-11-1-h-4",
+        "level": 2,
+        "text": "Bilişsel, Duyuşsal ve Psikomotor Taksonomiler"
+      },
+      {
+        "id": "lesson-11-1-h-5",
+        "level": 3,
+        "text": "Bilişsel Alan: Orijinal (1956) ve Yenilenmiş Bloom (2001)"
+      },
+      {
+        "id": "lesson-11-1-h-6",
+        "level": 3,
+        "text": "Duyuşsal (Krathwohl, 1964) ve Psikomotor (Simpson, 1972) Alanlar"
+      },
+      {
+        "id": "lesson-11-1-h-7",
+        "level": 2,
+        "text": "Belirtke Tablosu ve Kapsam Geçerliği"
+      },
+      {
+        "id": "lesson-11-1-h-x-8",
+        "level": 2,
+        "text": "Program Öğelerinin Karşılıklı Etkileşim Matrisi"
+      },
+      {
+        "id": "lesson-11-1-h-x-9",
+        "level": 2,
+        "text": "Tek Bir Konuda Üç Alanlı Hedef Yazım Atölyesi"
+      },
+      {
+        "id": "lesson-11-1-h-x-10",
+        "level": 3,
+        "text": "Hedef Yazımında En Sık Yapılan 5 Hata"
+      },
+      {
+        "id": "lesson-11-1-h-x-11",
+        "level": 3,
+        "text": "Örnek Belirtke Tablosu Mimarisi"
+      },
+      {
+        "id": "lesson-11-1-t-12",
+        "level": 2,
+        "text": "Program Geliştirmede Hedeflerin İşlevi ve Sınırlılıkları"
+      },
+      {
+        "id": "lesson-11-1-z-35",
+        "level": 3,
+        "text": "Hedef Kademeleri ve Sık Sorulan Kavramlar Özeti"
+      },
+      {
+        "id": "lesson-11-1-h-8",
+        "level": 2,
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-1",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Ünitenin Özü ve Kapsamı"
+          }
+        ],
+        "text": "Ünitenin Özü ve Kapsamı"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bu ünite, eğitim programının dört öğesi arasındaki dinamik etkileşim ağını, hedef düzeylerini ("
+          },
+          {
+            "type": "text",
+            "text": "uzak–genel–özel",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "), hedef yazma ve nitelik ölçütlerini, üç öğrenme alanındaki temel "
+          },
+          {
+            "type": "text",
+            "text": "taksonomileri",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (Bloom 1956/2001, Krathwohl 1964, Simpson 1972, EDTAKS) ve "
+          },
+          {
+            "type": "text",
+            "text": "belirtke tablosunu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " kapsar."
+          }
+        ],
+        "text": "Bu ünite, eğitim programının dört öğesi arasındaki dinamik etkileşim ağını, hedef düzeylerini (uzak–genel–özel), hedef yazma ve nitelik ölçütlerini, üç öğrenme alanındaki temel taksonomileri (Bloom 1956/2001, Krathwohl 1964, Simpson 1972, EDTAKS) ve belirtke tablosunu kapsar."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir programda en kritik ve belirleyici öğe "
+          },
+          {
+            "type": "text",
+            "text": "hedeflerdir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Hedefler belirsiz veya tutarsız yazıldığında hem öğretim yöntemleri yönsüzleşir hem de ölçme araçlarının kapsam geçerliği çöker."
+          }
+        ],
+        "text": "Bir programda en kritik ve belirleyici öğe hedeflerdir. Hedefler belirsiz veya tutarsız yazıldığında hem öğretim yöntemleri yönsüzleşir hem de ölçme araçlarının kapsam geçerliği çöker."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-2",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Programın Dört Öğesi ve Etkileşim Matrisi"
+          }
+        ],
+        "text": "Programın Dört Öğesi ve Etkileşim Matrisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir eğitim programı dört temel öğeden oluşur ve bu öğeler tek yönlü değil, sürekli karşılıklı etkileşim içinde çalışır. Öğelerden herhangi birinde yapılan değişiklik diğer üçünü doğrudan etkiler."
+          }
+        ],
+        "text": "Bir eğitim programı dört temel öğeden oluşur ve bu öğeler tek yönlü değil, sürekli karşılıklı etkileşim içinde çalışır. Öğelerden herhangi birinde yapılan değişiklik diğer üçünü doğrudan etkiler."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğe",
+                "bold": true
+              }
+            ],
+            "text": "Öğe"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Temel Soru",
+                "bold": true
+              }
+            ],
+            "text": "Temel Soru"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Diğer Öğelerle Kritik İlişkisi",
+                "bold": true
+              }
+            ],
+            "text": "Diğer Öğelerle Kritik İlişkisi"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedef (Amaç)",
+                  "bold": true
+                }
+              ],
+              "text": "Hedef (Amaç)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Niçin öğretiyoruz?"
+                }
+              ],
+              "text": "Niçin öğretiyoruz?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İçeriğin sınırını, yöntemin türünü ve ölçmenin düzeyini belirleyen başlangıç öğesidir."
+                }
+              ],
+              "text": "İçeriğin sınırını, yöntemin türünü ve ölçmenin düzeyini belirleyen başlangıç öğesidir."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İçerik (Kapsam)",
+                  "bold": true
+                }
+              ],
+              "text": "İçerik (Kapsam)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ne öğretiyoruz?"
+                }
+              ],
+              "text": "Ne öğretiyoruz?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedeflere ulaştıran araçtır; tek başına amaç değildir. Eğitim durumlarında işlenir."
+                }
+              ],
+              "text": "Hedeflere ulaştıran araçtır; tek başına amaç değildir. Eğitim durumlarında işlenir."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitim Durumları",
+                  "bold": true
+                }
+              ],
+              "text": "Eğitim Durumları"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Nasıl öğretiyoruz?"
+                }
+              ],
+              "text": "Nasıl öğretiyoruz?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedef ve içeriğin öğrenme yaşantısına (strateji, yöntem, teknik, araç) çevrildiği süreçtir."
+                }
+              ],
+              "text": "Hedef ve içeriğin öğrenme yaşantısına (strateji, yöntem, teknik, araç) çevrildiği süreçtir."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değerlendirme",
+                  "bold": true
+                }
+              ],
+              "text": "Değerlendirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ne kadar ulaşıldı?"
+                }
+              ],
+              "text": "Ne kadar ulaşıldı?"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedeflerin gerçekleşme düzeyini sınar; geri beslemeyle diğer üç öğeyi düzeltir."
+                }
+              ],
+              "text": "Hedeflerin gerçekleşme düzeyini sınar; geri beslemeyle diğer üç öğeyi düzeltir."
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 3
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-3",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hedef Kademeleri, Özellikleri ve Yazım Şablonu"
+          }
+        ],
+        "text": "Hedef Kademeleri, Özellikleri ve Yazım Şablonu"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Eğitim hedefleri soyutluktan somutluğa üç kademede düzenlenir: "
+          },
+          {
+            "type": "text",
+            "text": "Uzak hedefler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (ülkenin ideal insan/yurttaş felsefesi), "
+          },
+          {
+            "type": "text",
+            "text": "Genel hedefler",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (ilkokul, lise gibi kademe/okul türünün amaçları) ve "
+          },
+          {
+            "type": "text",
+            "text": "Özel hedefler / Kazanımlar",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " (bir ders veya ünitede öğrencide gözlenecek ölçülebilir davranışlar)."
+          }
+        ],
+        "text": "Eğitim hedefleri soyutluktan somutluğa üç kademede düzenlenir: Uzak hedefler (ülkenin ideal insan/yurttaş felsefesi), Genel hedefler (ilkokul, lise gibi kademe/okul türünün amaçları) ve Özel hedefler / Kazanımlar (bir ders veya ünitede öğrencide gözlenecek ölçülebilir davranışlar)."
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğrenciye Dönüklük:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Hedef öğretmenin ne yapacağını değil, öğrencinin ne kazanacağını bildirir."
+              }
+            ],
+            "text": "Öğrenciye Dönüklük: Hedef öğretmenin ne yapacağını değil, öğrencinin ne kazanacağını bildirir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Açıklık–Seçiklik:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Tek bir anlama gelir; “iyi bilir, güzel kavrar” gibi yoruma açık fiiller kullanılmaz."
+              }
+            ],
+            "text": "Açıklık–Seçiklik: Tek bir anlama gelir; “iyi bilir, güzel kavrar” gibi yoruma açık fiiller kullanılmaz.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Genellik ve Sınırlılık:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Tek bir öğrenme özelliğini hedefleyecek kadar sınırlı, benzer durumlara uyarlanabilecek kadar geneldir."
+              }
+            ],
+            "text": "Genellik ve Sınırlılık: Tek bir öğrenme özelliğini hedefleyecek kadar sınırlı, benzer durumlara uyarlanabilecek kadar geneldir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kenetlilik (Tutarlılık):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Alt hedefler üst hedeflerle ve birbirleriyle çelişmez; birbirini destekler."
+              }
+            ],
+            "text": "Kenetlilik (Tutarlılık): Alt hedefler üst hedeflerle ve birbirleriyle çelişmez; birbirini destekler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dikey Kaynaşıklık:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Ardışık sınıf ve konular arasında ön koşul ve basitten karmaşığa bütünlük kurulur."
+              }
+            ],
+            "text": "Dikey Kaynaşıklık: Ardışık sınıf ve konular arasında ön koşul ve basitten karmaşığa bütünlük kurulur.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yatay Kaynaşıklık:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Aynı sınıf düzeyindeki farklı derslerin hedefleri birbirini pekiştirecek biçimde eşgüdümlenir."
+              }
+            ],
+            "text": "Yatay Kaynaşıklık: Aynı sınıf düzeyindeki farklı derslerin hedefleri birbirini pekiştirecek biçimde eşgüdümlenir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Binişiklikten Kaçınma:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Aynı hedefin farklı ders veya sınıflarda gereksiz yere aynı düzeyde tekrar edilmemesi gerekir."
+              }
+            ],
+            "text": "Binişiklikten Kaçınma: Aynı hedefin farklı ders veya sınıflarda gereksiz yere aynı düzeyde tekrar edilmemesi gerekir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Ulaşılabilirlik ve Davranışa Dönüklük:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Öğrencinin gelişim düzeyine, zamana ve okul imkânlarına uygundur; gözlemlenebilir fiille yazılır."
+              }
+            ],
+            "text": "Ulaşılabilirlik ve Davranışa Dönüklük: Öğrencinin gelişim düzeyine, zamana ve okul imkânlarına uygundur; gözlemlenebilir fiille yazılır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hedef/Kazanım Yazım Şablonu (ABCD Mantığı):",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "A (Audience/Hedef kitle)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " + "
+          },
+          {
+            "type": "text",
+            "text": "B (Behavior/Gözlemlenebilir fiil)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " + "
+          },
+          {
+            "type": "text",
+            "text": "C (Condition/Koşul)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " + "
+          },
+          {
+            "type": "text",
+            "text": "D (Degree/Ölçüt)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ". Örnek: “5. sınıf öğrencisi ("
+          },
+          {
+            "type": "text",
+            "text": "A",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": "), kendisine verilen 10 maddelik ham tablo üzerinde ("
+          },
+          {
+            "type": "text",
+            "text": "C",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") uygun ölçekle en az %80 doğrulukla ("
+          },
+          {
+            "type": "text",
+            "text": "D",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") sütun grafiği çizer ("
+          },
+          {
+            "type": "text",
+            "text": "B",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ").”"
+          }
+        ],
+        "text": "Hedef/Kazanım Yazım Şablonu (ABCD Mantığı): A (Audience/Hedef kitle) + B (Behavior/Gözlemlenebilir fiil) + C (Condition/Koşul) + D (Degree/Ölçüt). Örnek: “5. sınıf öğrencisi (A), kendisine verilen 10 maddelik ham tablo üzerinde (C) uygun ölçekle en az %80 doğrulukla (D) sütun grafiği çizer (B).”"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-4",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bilişsel, Duyuşsal ve Psikomotor Taksonomiler"
+          }
+        ],
+        "text": "Bilişsel, Duyuşsal ve Psikomotor Taksonomiler"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-1-h-5",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bilişsel Alan: Orijinal (1956) ve Yenilenmiş Bloom (2001)"
+          }
+        ],
+        "text": "Bilişsel Alan: Orijinal (1956) ve Yenilenmiş Bloom (2001)"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Taksonomi",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", öğrenme hedeflerini basitten karmaşığa hiyerarşik biçimde sınıflandıran yapıdır. "
+          },
+          {
+            "type": "text",
+            "text": "Anderson ve Krathwohl (2001)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", 1956 modelinde üç köklü değişiklik yapmıştır: (1) tek boyutluluktan "
+          },
+          {
+            "type": "text",
+            "text": "iki boyutluluğa",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "text",
+            "text": "Bilişsel Süreç Boyutu × Bilgi Boyutu",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": ") geçiş, (2) durağan "
+          },
+          {
+            "type": "text",
+            "text": "isimlerden aktif fiillere",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " geçiş, (3) 5. ve 6. basamakların yer değiştirerek "
+          },
+          {
+            "type": "text",
+            "text": "Yaratmanın",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " zirveye çıkması."
+          }
+        ],
+        "text": "Taksonomi, öğrenme hedeflerini basitten karmaşığa hiyerarşik biçimde sınıflandıran yapıdır. Anderson ve Krathwohl (2001), 1956 modelinde üç köklü değişiklik yapmıştır: (1) tek boyutluluktan iki boyutluluğa (Bilişsel Süreç Boyutu × Bilgi Boyutu) geçiş, (2) durağan isimlerden aktif fiillere geçiş, (3) 5. ve 6. basamakların yer değiştirerek Yaratmanın zirveye çıkması."
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Yenilenmiş Bloom’un 4 Bilgi Boyutu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " "
+          },
+          {
+            "type": "text",
+            "text": "Olgusal bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (temel terim ve ayrıntılar), "
+          },
+          {
+            "type": "text",
+            "text": "Kavramsal bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (sınıflama, ilke, kuramlar), "
+          },
+          {
+            "type": "text",
+            "text": "İşlemsel bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (yöntem, teknik, algoritma uygulama) ve "
+          },
+          {
+            "type": "text",
+            "text": "Biliş üstü bilgi",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (kendi öğrenme strateji ve sınırlarının farkındalığı)."
+          }
+        ],
+        "text": "Yenilenmiş Bloom’un 4 Bilgi Boyutu: Olgusal bilgi (temel terim ve ayrıntılar), Kavramsal bilgi (sınıflama, ilke, kuramlar), İşlemsel bilgi (yöntem, teknik, algoritma uygulama) ve Biliş üstü bilgi (kendi öğrenme strateji ve sınırlarının farkındalığı)."
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Basamak",
+                "bold": true
+              }
+            ],
+            "text": "Basamak"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Orijinal (1956)",
+                "bold": true
+              }
+            ],
+            "text": "Orijinal (1956)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yenilenmiş (2001)",
+                "bold": true
+              }
+            ],
+            "text": "Yenilenmiş (2001)"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örnek Eylem Fiili",
+                "bold": true
+              }
+            ],
+            "text": "Örnek Eylem Fiili"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1",
+                  "bold": true
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilgi"
+                }
+              ],
+              "text": "Bilgi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hatırlama",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " "
+                },
+                {
+                  "type": "text",
+                  "text": "(LOTS)",
+                  "italic": true
+                }
+              ],
+              "text": "Hatırlama (LOTS)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tanımlar, listeler, sıralar, eşleştirir"
+                }
+              ],
+              "text": "Tanımlar, listeler, sıralar, eşleştirir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2",
+                  "bold": true
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kavrama"
+                }
+              ],
+              "text": "Kavrama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Anlama",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " "
+                },
+                {
+                  "type": "text",
+                  "text": "(LOTS)",
+                  "italic": true
+                }
+              ],
+              "text": "Anlama (LOTS)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Açıklar, özetler, yorumlar, örneklendirir"
+                }
+              ],
+              "text": "Açıklar, özetler, yorumlar, örneklendirir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "3",
+                  "bold": true
+                }
+              ],
+              "text": "3"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulama"
+                }
+              ],
+              "text": "Uygulama"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulama",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " "
+                },
+                {
+                  "type": "text",
+                  "text": "(LOTS)",
+                  "italic": true
+                }
+              ],
+              "text": "Uygulama (LOTS)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygular, çözer, çizer, hesaplar"
+                }
+              ],
+              "text": "Uygular, çözer, çizer, hesaplar"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4",
+                  "bold": true
+                }
+              ],
+              "text": "4"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Analiz"
+                }
+              ],
+              "text": "Analiz"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çözümleme",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " "
+                },
+                {
+                  "type": "text",
+                  "text": "(HOTS)",
+                  "italic": true
+                }
+              ],
+              "text": "Çözümleme (HOTS)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Karşılaştırır, ayrıştırır, ilişkilendirir"
+                }
+              ],
+              "text": "Karşılaştırır, ayrıştırır, ilişkilendirir"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5",
+                  "bold": true
+                }
+              ],
+              "text": "5"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sentez"
+                }
+              ],
+              "text": "Sentez"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değerlendirme",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " "
+                },
+                {
+                  "type": "text",
+                  "text": "(HOTS)",
+                  "italic": true
+                }
+              ],
+              "text": "Değerlendirme (HOTS)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ölçütle yargılar, eleştirir, savunur"
+                }
+              ],
+              "text": "Ölçütle yargılar, eleştirir, savunur"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "6",
+                  "bold": true
+                }
+              ],
+              "text": "6"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değerlendirme"
+                }
+              ],
+              "text": "Değerlendirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yaratma",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " "
+                },
+                {
+                  "type": "text",
+                  "text": "(HOTS)",
+                  "italic": true
+                }
+              ],
+              "text": "Yaratma (HOTS)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tasarlar, üretir, kurgular, bütünleştirir"
+                }
+              ],
+              "text": "Tasarlar, üretir, kurgular, bütünleştirir"
+            }
+          ]
+        ],
+        "rowCount": 6,
+        "colCount": 4
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Orijinal Bloom’un değerlendirme ayrımı hâlen geçerlidir: Bir bütünün kendi mantıksal tutarlılığını sınamak "
+          },
+          {
+            "type": "text",
+            "text": "iç ölçütlerle",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", gerçek dünya ve dış kuramlarla uyumunu sınamak "
+          },
+          {
+            "type": "text",
+            "text": "dış ölçütlerle değerlendirmedir",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ". Ayrıca "
+          },
+          {
+            "type": "text",
+            "text": "Çetin Semerci (2019)",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " tarafından geliştirilen "
+          },
+          {
+            "type": "text",
+            "text": "EDTAKS",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "text",
+            "text": "Hisset (a) → Doğru bilgiye ulaş (a+b) → Yöntem kullan (a+b+c) → Çıkarım yap ve sınıfla (a+b+c+d) → Öz düzenleme ve öz değerlendirme (a+b+c+d+e) → Karar ver ve özgünlük (a+b+c+d+e+f)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " biçiminde kümülatif ilerler."
+          }
+        ],
+        "text": "Orijinal Bloom’un değerlendirme ayrımı hâlen geçerlidir: Bir bütünün kendi mantıksal tutarlılığını sınamak iç ölçütlerle, gerçek dünya ve dış kuramlarla uyumunu sınamak dış ölçütlerle değerlendirmedir. Ayrıca Çetin Semerci (2019) tarafından geliştirilen EDTAKS, Hisset (a) → Doğru bilgiye ulaş (a+b) → Yöntem kullan (a+b+c) → Çıkarım yap ve sınıfla (a+b+c+d) → Öz düzenleme ve öz değerlendirme (a+b+c+d+e) → Karar ver ve özgünlük (a+b+c+d+e+f) biçiminde kümülatif ilerler."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-1-h-6",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Duyuşsal (Krathwohl, 1964) ve Psikomotor (Simpson, 1972) Alanlar"
+          }
+        ],
+        "text": "Duyuşsal (Krathwohl, 1964) ve Psikomotor (Simpson, 1972) Alanlar"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Duyuşsal Alan (5 Basamak — Krathwohl, Bloom & Masia, 1964):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (1) "
+              },
+              {
+                "type": "text",
+                "text": "Alma",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (farkında olma, dinleme) → (2) "
+              },
+              {
+                "type": "text",
+                "text": "Tepkide Bulunma",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (gönüllü katılım) → (3) "
+              },
+              {
+                "type": "text",
+                "text": "Değer Verme",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (değer yükleme, tercih etme) → (4) "
+              },
+              {
+                "type": "text",
+                "text": "Örgütleme",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (değerleri bütünleştirip savunma) → (5) "
+              },
+              {
+                "type": "text",
+                "text": "Kişilik Hâline Getirme",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (değerin yaşam biçimine dönüşmesi)."
+              }
+            ],
+            "text": "Duyuşsal Alan (5 Basamak — Krathwohl, Bloom & Masia, 1964): (1) Alma (farkında olma, dinleme) → (2) Tepkide Bulunma (gönüllü katılım) → (3) Değer Verme (değer yükleme, tercih etme) → (4) Örgütleme (değerleri bütünleştirip savunma) → (5) Kişilik Hâline Getirme (değerin yaşam biçimine dönüşmesi).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Psikomotor Alan (7 Basamak — Simpson, 1972):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (1) "
+              },
+              {
+                "type": "text",
+                "text": "Algılama / Uyarılma",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " → (2) "
+              },
+              {
+                "type": "text",
+                "text": "Kurulma",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (zihinsel–bedensel hazırlık) → (3) "
+              },
+              {
+                "type": "text",
+                "text": "Kılavuzla Yapma",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (taklit/yönergeyle) → (4) "
+              },
+              {
+                "type": "text",
+                "text": "Mekanizma / Beceri Hâline Getirme",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (yardımsız ve güvenli) → (5) "
+              },
+              {
+                "type": "text",
+                "text": "Karmaşık Açık Tepki",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (hızlı, hatasız, az enerjiyle) → (6) "
+              },
+              {
+                "type": "text",
+                "text": "Duruma Uydurma (Uyarlama)",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (beceriyi yeni koşula değiştirme) → (7) "
+              },
+              {
+                "type": "text",
+                "text": "Yaratma (Özgünleştirme)",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (tamamen yeni hareket/teknik üretme). "
+              },
+              {
+                "type": "text",
+                "text": "(Bazı Türkçe uyarlamalarda 5. basamak birleştirilerek 6 basamak verilir.)",
+                "italic": true
+              }
+            ],
+            "text": "Psikomotor Alan (7 Basamak — Simpson, 1972): (1) Algılama / Uyarılma → (2) Kurulma (zihinsel–bedensel hazırlık) → (3) Kılavuzla Yapma (taklit/yönergeyle) → (4) Mekanizma / Beceri Hâline Getirme (yardımsız ve güvenli) → (5) Karmaşık Açık Tepki (hızlı, hatasız, az enerjiyle) → (6) Duruma Uydurma (Uyarlama) (beceriyi yeni koşula değiştirme) → (7) Yaratma (Özgünleştirme) (tamamen yeni hareket/teknik üretme). (Bazı Türkçe uyarlamalarda 5. basamak birleştirilerek 6 basamak verilir.)",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-7",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Belirtke Tablosu ve Kapsam Geçerliği"
+          }
+        ],
+        "text": "Belirtke Tablosu ve Kapsam Geçerliği"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Belirtke tablosu",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": ", satırlarda ünite/konuları, sütunlarda ise taksonomik basamakları (Hatırlama–Yaratma) gösteren iki boyutlu bir planlama matrisidir. Her hücreye yazılacak soru sayısı o konunun ders saati ağırlığına ve kazanım düzeyine göre belirlenir; böylece sınavın "
+          },
+          {
+            "type": "text",
+            "text": "kapsam geçerliği",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " güvence altına alınır."
+          }
+        ],
+        "text": "Belirtke tablosu, satırlarda ünite/konuları, sütunlarda ise taksonomik basamakları (Hatırlama–Yaratma) gösteren iki boyutlu bir planlama matrisidir. Her hücreye yazılacak soru sayısı o konunun ders saati ağırlığına ve kazanım düzeyine göre belirlenir; böylece sınavın kapsam geçerliği güvence altına alınır."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-x-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Öğelerinin Karşılıklı Etkileşim Matrisi"
+          }
+        ],
+        "text": "Program Öğelerinin Karşılıklı Etkileşim Matrisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Bir programın dört öğesi izole parçalar değildir. Özellikle "
+          },
+          {
+            "type": "text",
+            "text": "hedef",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " ile "
+          },
+          {
+            "type": "text",
+            "text": "değerlendirme",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " arasındaki kopukluk, tüm öğretim sisteminin geçerliğini zedeler. Aşağıdaki matris her bir öğenin diğerleriyle kurduğu somut tasarım ilişkisini gösterir:"
+          }
+        ],
+        "text": "Bir programın dört öğesi izole parçalar değildir. Özellikle hedef ile değerlendirme arasındaki kopukluk, tüm öğretim sisteminin geçerliğini zedeler. Aşağıdaki matris her bir öğenin diğerleriyle kurduğu somut tasarım ilişkisini gösterir:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kaynak ↓ / Etkilenen →",
+                "bold": true
+              }
+            ],
+            "text": "Kaynak ↓ / Etkilenen →"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hedef",
+                "bold": true
+              }
+            ],
+            "text": "Hedef"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İçerik",
+                "bold": true
+              }
+            ],
+            "text": "İçerik"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Eğitim Durumları",
+                "bold": true
+              }
+            ],
+            "text": "Eğitim Durumları"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Değerlendirme",
+                "bold": true
+              }
+            ],
+            "text": "Değerlendirme"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedef",
+                  "bold": true
+                }
+              ],
+              "text": "Hedef"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "—"
+                }
+              ],
+              "text": "—"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hangi konuların seçileceğini ve derinliğini belirler."
+                }
+              ],
+              "text": "Hangi konuların seçileceğini ve derinliğini belirler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Strateji, yöntem, teknik ve araç seçimini yönlendirir."
+                }
+              ],
+              "text": "Strateji, yöntem, teknik ve araç seçimini yönlendirir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ölçme aracının düzeyi ve soru tipini belirler."
+                }
+              ],
+              "text": "Ölçme aracının düzeyi ve soru tipini belirler."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İçerik",
+                  "bold": true
+                }
+              ],
+              "text": "İçerik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Alan gelişmeleri hedeflerin güncellenmesini tetikler."
+                }
+              ],
+              "text": "Alan gelişmeleri hedeflerin güncellenmesini tetikler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "—"
+                }
+              ],
+              "text": "—"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Somut/soyut yapısı etkinlik sırasını şekillendirir."
+                }
+              ],
+              "text": "Somut/soyut yapısı etkinlik sırasını şekillendirir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Belirtke tablosunun satır başlıklarını oluşturur."
+                }
+              ],
+              "text": "Belirtke tablosunun satır başlıklarını oluşturur."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eğitim Durumları",
+                  "bold": true
+                }
+              ],
+              "text": "Eğitim Durumları"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıf içi imkânlar hedefin ulaşılabilirliğini sınar."
+                }
+              ],
+              "text": "Sınıf içi imkânlar hedefin ulaşılabilirliğini sınar."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulama güçlüğü içeriğin sadeleşmesini ister."
+                }
+              ],
+              "text": "Uygulama güçlüğü içeriğin sadeleşmesini ister."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "—"
+                }
+              ],
+              "text": "—"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Süreç değerlendirme (portfolyo, gözlem) fırsatları sunar."
+                }
+              ],
+              "text": "Süreç değerlendirme (portfolyo, gözlem) fırsatları sunar."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değerlendirme",
+                  "bold": true
+                }
+              ],
+              "text": "Değerlendirme"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedeflere erişilemezse hedefler revize edilir."
+                }
+              ],
+              "text": "Hedeflere erişilemezse hedefler revize edilir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Eksik öğrenmeler içeriğin yeniden sırasını gerektirir."
+                }
+              ],
+              "text": "Eksik öğrenmeler içeriğin yeniden sırasını gerektirir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Düşük etki yöntem değişikliğine geri bildirim verir."
+                }
+              ],
+              "text": "Düşük etki yöntem değişikliğine geri bildirim verir."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "—"
+                }
+              ],
+              "text": "—"
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 5
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-x-9",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Tek Bir Konuda Üç Alanlı Hedef Yazım Atölyesi"
+          }
+        ],
+        "text": "Tek Bir Konuda Üç Alanlı Hedef Yazım Atölyesi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aynı bir ders konusunu —"
+          },
+          {
+            "type": "text",
+            "text": "“Veri Okuryazarlığı ve Grafik Hazırlama”",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": "— üç öğrenme alanında birden somut kazanımlara dönüştürmek, taksonomi basamaklarının sınırlarını ve geçişliliğini netleştirir:"
+          }
+        ],
+        "text": "Aynı bir ders konusunu —“Veri Okuryazarlığı ve Grafik Hazırlama”— üç öğrenme alanında birden somut kazanımlara dönüştürmek, taksonomi basamaklarının sınırlarını ve geçişliliğini netleştirir:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Alan",
+                "bold": true
+              }
+            ],
+            "text": "Alan"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Alt Basamak Örneği",
+                "bold": true
+              }
+            ],
+            "text": "Alt Basamak Örneği"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Orta Basamak Örneği",
+                "bold": true
+              }
+            ],
+            "text": "Orta Basamak Örneği"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Üst Basamak Örneği",
+                "bold": true
+              }
+            ],
+            "text": "Üst Basamak Örneği"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Bilişsel (2001)",
+                  "bold": true
+                }
+              ],
+              "text": "Bilişsel (2001)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hatırlama:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Grafik türlerinin adlarını listeler."
+                }
+              ],
+              "text": "Hatırlama: Grafik türlerinin adlarını listeler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uygulama:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Ham veriden uygun ölçekli sütun grafiği çizer."
+                }
+              ],
+              "text": "Uygulama: Ham veriden uygun ölçekli sütun grafiği çizer."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değerlendirme / Yaratma:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " İki grafiği ölçütlerle eleştirir; özgün görselleştirme tasarlar."
+                }
+              ],
+              "text": "Değerlendirme / Yaratma: İki grafiği ölçütlerle eleştirir; özgün görselleştirme tasarlar."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Duyuşsal (1964)",
+                  "bold": true
+                }
+              ],
+              "text": "Duyuşsal (1964)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Alma:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Sunulan grafiğin kaynağını dikkatle dinler."
+                }
+              ],
+              "text": "Alma: Sunulan grafiğin kaynağını dikkatle dinler."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Değer Verme:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Veri doğruluğunu araştırmaya zaman ayırır."
+                }
+              ],
+              "text": "Değer Verme: Veri doğruluğunu araştırmaya zaman ayırır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kişilik Hâline Getirme:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Kanıtsız iddialara karşı doğrulanmış veriyi yaşam ilkesi yapar."
+                }
+              ],
+              "text": "Kişilik Hâline Getirme: Kanıtsız iddialara karşı doğrulanmış veriyi yaşam ilkesi yapar."
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Psikomotor (1972)",
+                  "bold": true
+                }
+              ],
+              "text": "Psikomotor (1972)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Algılama/Kurulma:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Grafik yazılım arayüzünü inceleyip çizime hazırlanır."
+                }
+              ],
+              "text": "Algılama/Kurulma: Grafik yazılım arayüzünü inceleyip çizime hazırlanır."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Mekanizma:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Yardımsız, güvenle hatasız grafik oluşturur."
+                }
+              ],
+              "text": "Mekanizma: Yardımsız, güvenle hatasız grafik oluşturur."
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uyarlama/Yaratma:",
+                  "italic": true
+                },
+                {
+                  "type": "text",
+                  "text": " Bozuk veriyi yeni koşula uyarlar; özgün etkileşimli grafik üretir."
+                }
+              ],
+              "text": "Uyarlama/Yaratma: Bozuk veriyi yeni koşula uyarlar; özgün etkileşimli grafik üretir."
+            }
+          ]
+        ],
+        "rowCount": 3,
+        "colCount": 4
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-1-h-x-10",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hedef Yazımında En Sık Yapılan 5 Hata"
+          }
+        ],
+        "text": "Hedef Yazımında En Sık Yapılan 5 Hata"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Öğretmen Merkezli Yazım:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " “Öğrencilere demokratik tutum kazandırmak” öğretmen eylemidir; doğru biçim: “Farklı görüşleri söz kesmeden dinler.”"
+              }
+            ],
+            "text": "Öğretmen Merkezli Yazım: “Öğrencilere demokratik tutum kazandırmak” öğretmen eylemidir; doğru biçim: “Farklı görüşleri söz kesmeden dinler.”",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İçerik Konusunu Hedef Sanmak:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " “Osmanlı Kuruluş Dönemi” bir konu başlığıdır, hedef/kazanım değildir."
+              }
+            ],
+            "text": "İçerik Konusunu Hedef Sanmak: “Osmanlı Kuruluş Dönemi” bir konu başlığıdır, hedef/kazanım değildir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bileşik (Çift Eylemli) Hedef:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " “Kavramı tanımlar ve yeni probleme uygular” tek maddede iki farklı düzey taşır; ölçülmesi güçleşir, iki ayrı kazanıma bölünmelidir."
+              }
+            ],
+            "text": "Bileşik (Çift Eylemli) Hedef: “Kavramı tanımlar ve yeni probleme uygular” tek maddede iki farklı düzey taşır; ölçülmesi güçleşir, iki ayrı kazanıma bölünmelidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Yoruma Açık/Ölçülemez Fiil:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " “Anlar, bilir, hisseder, iyi öğrenir” gözlemlenemez; yerine “listeler, açıklar, hesaplar, karşılaştırır, tasarlar” gibi eylem fiilleri kullanılmalıdır."
+              }
+            ],
+            "text": "Yoruma Açık/Ölçülemez Fiil: “Anlar, bilir, hisseder, iyi öğrenir” gözlemlenemez; yerine “listeler, açıklar, hesaplar, karşılaştırır, tasarlar” gibi eylem fiilleri kullanılmalıdır.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kademe ve Alan Karışıklığı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bir ilköğretim ders planında doğrudan soyut ülke hedefi ("
+              },
+              {
+                "type": "text",
+                "text": "uzak hedef",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") yazılması düzey hatasıdır; ders planı "
+              },
+              {
+                "type": "text",
+                "text": "özel hedef / kazanım",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " düzeyinde olmalıdır."
+              }
+            ],
+            "text": "Kademe ve Alan Karışıklığı: Bir ilköğretim ders planında doğrudan soyut ülke hedefi (uzak hedef) yazılması düzey hatasıdır; ders planı özel hedef / kazanım düzeyinde olmalıdır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-1-h-x-11",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Örnek Belirtke Tablosu Mimarisi"
+          }
+        ],
+        "text": "Örnek Belirtke Tablosu Mimarisi"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Aşağıdaki örnek tabloda bir sınavın 20 sorusu konulara ve bilişsel basamaklara dengeli biçimde dağıtılmıştır. Böylece kapsam geçerliği ve bilişsel düzey uyumu sayısal olarak denetlenir:"
+          }
+        ],
+        "text": "Aşağıdaki örnek tabloda bir sınavın 20 sorusu konulara ve bilişsel basamaklara dengeli biçimde dağıtılmıştır. Böylece kapsam geçerliği ve bilişsel düzey uyumu sayısal olarak denetlenir:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Konu / Ünite",
+                "bold": true
+              }
+            ],
+            "text": "Konu / Ünite"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hatırlama",
+                "bold": true
+              }
+            ],
+            "text": "Hatırlama"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Anlama",
+                "bold": true
+              }
+            ],
+            "text": "Anlama"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uygulama",
+                "bold": true
+              }
+            ],
+            "text": "Uygulama"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Çözümleme+",
+                "bold": true
+              }
+            ],
+            "text": "Çözümleme+"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Toplam Soru",
+                "bold": true
+              }
+            ],
+            "text": "Toplam Soru"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1. Konu (%25)",
+                  "bold": true
+                }
+              ],
+              "text": "1. Konu (%25)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5",
+                  "bold": true
+                }
+              ],
+              "text": "5"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2. Konu (%40)",
+                  "bold": true
+                }
+              ],
+              "text": "2. Konu (%40)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "8",
+                  "bold": true
+                }
+              ],
+              "text": "8"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "3. Konu (%35)",
+                  "bold": true
+                }
+              ],
+              "text": "3. Konu (%35)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ],
+              "text": "1"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ],
+              "text": "2"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "7",
+                  "bold": true
+                }
+              ],
+              "text": "7"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Toplam (%100)",
+                  "bold": true
+                }
+              ],
+              "text": "Toplam (%100)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "4",
+                  "bold": true
+                }
+              ],
+              "text": "4"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "6",
+                  "bold": true
+                }
+              ],
+              "text": "6"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5",
+                  "bold": true
+                }
+              ],
+              "text": "5"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5",
+                  "bold": true
+                }
+              ],
+              "text": "5"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "20",
+                  "bold": true
+                }
+              ],
+              "text": "20"
+            }
+          ]
+        ],
+        "rowCount": 4,
+        "colCount": 6
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "EDTAKS (Semerci, 2019) Notu:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Eleştirel düşünme taksonomisi "
+          },
+          {
+            "type": "text",
+            "text": "toplamlı (kümülatif)",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " bir yapıdır: 3. basamaktaki "
+          },
+          {
+            "type": "text",
+            "text": "yöntem kullanma",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " ("
+          },
+          {
+            "type": "math",
+            "latex": "a+b+c"
+          },
+          {
+            "type": "text",
+            "text": "), ilk iki basamağı da içerir ve bu basamakta beyin fırtınası/altı şapka gibi teknikler ile açıklık, doğruluk, alaka, yeterlilik, derinlik, genişlik ve kesinlik standartları işe koşulur."
+          }
+        ],
+        "text": "EDTAKS (Semerci, 2019) Notu: Eleştirel düşünme taksonomisi toplamlı (kümülatif) bir yapıdır: 3. basamaktaki yöntem kullanma (a+b+c), ilk iki basamağı da içerir ve bu basamakta beyin fırtınası/altı şapka gibi teknikler ile açıklık, doğruluk, alaka, yeterlilik, derinlik, genişlik ve kesinlik standartları işe koşulur."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-t-12",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Program Geliştirmede Hedeflerin İşlevi ve Sınırlılıkları"
+          }
+        ],
+        "text": "Program Geliştirmede Hedeflerin İşlevi ve Sınırlılıkları"
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hedeflerin açık ve ölçülebilir yazılması öğretim ve ölçme arasında yüksek hizalama sağlar; ancak tüm eğitimin yalnızca dar davranışsal hedeflere indirgenmesi bazı kuramsal eleştirileri de beraberinde getirir. Dengeli bir program tasarımı her iki perspektifi de gözetir:"
+          }
+        ],
+        "text": "Hedeflerin açık ve ölçülebilir yazılması öğretim ve ölçme arasında yüksek hizalama sağlar; ancak tüm eğitimin yalnızca dar davranışsal hedeflere indirgenmesi bazı kuramsal eleştirileri de beraberinde getirir. Dengeli bir program tasarımı her iki perspektifi de gözetir:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Hedeflerin 4 Temel İşlevi:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " (1) Öğretimin yönünü belirleme, (2) içerik ve öğrenme yaşantısı seçimine rehberlik etme, (3) ölçme ve değerlendirme ölçütü sunma, (4) paydaşlar (öğretmen, öğrenci, veli, yönetici) arasında ortak dil oluşturma."
+              }
+            ],
+            "text": "Hedeflerin 4 Temel İşlevi: (1) Öğretimin yönünü belirleme, (2) içerik ve öğrenme yaşantısı seçimine rehberlik etme, (3) ölçme ve değerlendirme ölçütü sunma, (4) paydaşlar (öğretmen, öğrenci, veli, yönetici) arasında ortak dil oluşturma.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Davranışçı Hedeflere Yöneltilen Eleştiri (Eisner):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Sanat, değer, estetik yargı ve yaratıcılık gibi süreçlerde tüm çıktılar önceden davranışsal olarak kestirilemez. Eisner bu nedenle önceden davranış tanımlamak yerine süreci öne çıkaran "
+              },
+              {
+                "type": "text",
+                "text": "açıklayıcı (expressive) hedefler",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " önerir."
+              }
+            ],
+            "text": "Davranışçı Hedeflere Yöneltilen Eleştiri (Eisner): Sanat, değer, estetik yargı ve yaratıcılık gibi süreçlerde tüm çıktılar önceden davranışsal olarak kestirilemez. Eisner bu nedenle önceden davranış tanımlamak yerine süreci öne çıkaran açıklayıcı (expressive) hedefler önerir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Duyuşsal Hedeflerin Ölçülme Güçlüğü:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Duyuşsal alandaki kazanımlar (tutum, değer, saygı) kısa sürede oluşmaz ve öğrenciler sosyal beğenirlik nedeniyle ölçeklere gerçek tutumları yerine “beklenen” yanıtları verebilir. Bu nedenle uzun süreli gözlem, rubrik ve yansıtma günlükleriyle desteklenmelidir."
+              }
+            ],
+            "text": "Duyuşsal Hedeflerin Ölçülme Güçlüğü: Duyuşsal alandaki kazanımlar (tutum, değer, saygı) kısa sürede oluşmaz ve öğrenciler sosyal beğenirlik nedeniyle ölçeklere gerçek tutumları yerine “beklenen” yanıtları verebilir. Bu nedenle uzun süreli gözlem, rubrik ve yansıtma günlükleriyle desteklenmelidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Psikomotor ve Bilişsel Etkileşim:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Motor bir becerinin "
+              },
+              {
+                "type": "text",
+                "text": "Kılavuzla Yapma",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " ve "
+              },
+              {
+                "type": "text",
+                "text": "Duruma Uydurma",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " basamakları çoğu zaman bilişsel dikkat ve problem çözme gerektirir; hedefler arasındaki alanlar arası geçişlilik planlamada gözetilmelidir."
+              }
+            ],
+            "text": "Psikomotor ve Bilişsel Etkileşim: Motor bir becerinin Kılavuzla Yapma ve Duruma Uydurma basamakları çoğu zaman bilişsel dikkat ve problem çözme gerektirir; hedefler arasındaki alanlar arası geçişlilik planlamada gözetilmelidir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "İçerik Geçerliği ile Kapsam Geçerliği Bağı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Belirtke tablosundaki her hücrede uygun sayıda ve uygun taksonomik düzeyde soru bulunduğunda testin kapsam geçerliği yükselir. Bir konunun sınavda hiç temsil edilmemesi doğrudan "
+              },
+              {
+                "type": "text",
+                "text": "kapsam geçerliğini",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " düşürür."
+              }
+            ],
+            "text": "İçerik Geçerliği ile Kapsam Geçerliği Bağı: Belirtke tablosundaki her hücrede uygun sayıda ve uygun taksonomik düzeyde soru bulunduğunda testin kapsam geçerliği yükselir. Bir konunun sınavda hiç temsil edilmemesi doğrudan kapsam geçerliğini düşürür.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dikey–Yatay Kaynaşıklık Denetimi:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Zümre toplantılarında aynı sınıf düzeyindeki farklı branş öğretmenleri "
+              },
+              {
+                "type": "text",
+                "text": "yatay kaynaşıklığı",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ", aynı branştaki farklı sınıf düzeyleri ise "
+              },
+              {
+                "type": "text",
+                "text": "dikey kaynaşıklığı",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " kontrol eder; bu toplantılar "
+              },
+              {
+                "type": "text",
+                "text": "binişikliği",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " de önler."
+              }
+            ],
+            "text": "Dikey–Yatay Kaynaşıklık Denetimi: Zümre toplantılarında aynı sınıf düzeyindeki farklı branş öğretmenleri yatay kaynaşıklığı, aynı branştaki farklı sınıf düzeyleri ise dikey kaynaşıklığı kontrol eder; bu toplantılar binişikliği de önler.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örnek Kazanım Dönüşümü (Yanlış → Doğru):",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " “Tarih bilincini sever” ("
+              },
+              {
+                "type": "text",
+                "text": "ölçülemez/duyuşsal belirsiz",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ") yerine “Yerel bir tarihî yapının korunma gerekçelerini üç kanıtla savunur” ("
+              },
+              {
+                "type": "text",
+                "text": "gözlemlenebilir, öğrenciye dönük, açık–seçik",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": ")."
+              }
+            ],
+            "text": "Örnek Kazanım Dönüşümü (Yanlış → Doğru): “Tarih bilincini sever” (ölçülemez/duyuşsal belirsiz) yerine “Yerel bir tarihî yapının korunma gerekçelerini üç kanıtla savunur” (gözlemlenebilir, öğrenciye dönük, açık–seçik).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Genellik ve Sınırlılık Dengesi:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " “Kesirlerle işlem yapar” aşırı geneldir; “Paydaları eşit "
+              },
+              {
+                "type": "math",
+                "latex": "1/2 + 1/4"
+              },
+              {
+                "type": "text",
+                "text": " işlemini çözer” aşırı dardır. İdeal hedef “Paydaları farklı iki basit kesrin toplamını hesaplar” gibi dengeli ifade edilir."
+              }
+            ],
+            "text": "Genellik ve Sınırlılık Dengesi: “Kesirlerle işlem yapar” aşırı geneldir; “Paydaları eşit 1/2 + 1/4 işlemini çözer” aşırı dardır. İdeal hedef “Paydaları farklı iki basit kesrin toplamını hesaplar” gibi dengeli ifade edilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Taksonomik Hiyerarşi Kuralı:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Bir öğrenci üst basamaktaki (ör. Analiz) bir soruyu tutarlı ve doğru biçimde çözebiliyorsa, alt basamaklardaki (Hatırlama, Anlama, Uygulama) ön koşul becerilere de sahip olduğu kabul edilir."
+              }
+            ],
+            "text": "Taksonomik Hiyerarşi Kuralı: Bir öğrenci üst basamaktaki (ör. Analiz) bir soruyu tutarlı ve doğru biçimde çözebiliyorsa, alt basamaklardaki (Hatırlama, Anlama, Uygulama) ön koşul becerilere de sahip olduğu kabul edilir.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Güncel Programlarda Kazanım Dili:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Türkiye Yüzyılı Maarif Modeli’nde hedefler yalnızca tekil davranış değil; "
+              },
+              {
+                "type": "text",
+                "text": "alan becerisi + süreç bileşenleri + eğilim + değer",
+                "italic": true
+              },
+              {
+                "type": "text",
+                "text": " bütünlüğü içinde öğrenme çıktısı olarak tanımlanmaktadır."
+              }
+            ],
+            "text": "Güncel Programlarda Kazanım Dili: Türkiye Yüzyılı Maarif Modeli’nde hedefler yalnızca tekil davranış değil; alan becerisi + süreç bileşenleri + eğilim + değer bütünlüğü içinde öğrenme çıktısı olarak tanımlanmaktadır.",
+            "level": 0
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "id": "lesson-11-1-z-35",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hedef Kademeleri ve Sık Sorulan Kavramlar Özeti"
+          }
+        ],
+        "text": "Hedef Kademeleri ve Sık Sorulan Kavramlar Özeti"
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Özellik / Kademe",
+                "bold": true
+              }
+            ],
+            "text": "Özellik / Kademe"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Tanım ve Ölçüt",
+                "bold": true
+              }
+            ],
+            "text": "Tanım ve Ölçüt"
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Örnek / Ayırt Edici İpucu",
+                "bold": true
+              }
+            ],
+            "text": "Örnek / Ayırt Edici İpucu"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Uzak Hedef",
+                  "bold": true
+                }
+              ],
+              "text": "Uzak Hedef"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ülke/devlet ideali; en soyut düzey"
+                }
+              ],
+              "text": "Ülke/devlet ideali; en soyut düzey"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Çağdaş ve demokratik yurttaş yetiştirme"
+                }
+              ],
+              "text": "Çağdaş ve demokratik yurttaş yetiştirme"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Genel Hedef",
+                  "bold": true
+                }
+              ],
+              "text": "Genel Hedef"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kademe/okul türünün amaçları"
+                }
+              ],
+              "text": "Kademe/okul türünün amaçları"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "İlkokulda temel okuryazarlık kazandırma"
+                }
+              ],
+              "text": "İlkokulda temel okuryazarlık kazandırma"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Özel Hedef (Kazanım)",
+                  "bold": true
+                }
+              ],
+              "text": "Özel Hedef (Kazanım)"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ders/ünite düzeyinde ölçülebilir davranış"
+                }
+              ],
+              "text": "Ders/ünite düzeyinde ölçülebilir davranış"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tablodan sütun grafiği çizer"
+                }
+              ],
+              "text": "Tablodan sütun grafiği çizer"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Dikey Kaynaşıklık",
+                  "bold": true
+                }
+              ],
+              "text": "Dikey Kaynaşıklık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Sınıflar arası ön koşul sırası"
+                }
+              ],
+              "text": "Sınıflar arası ön koşul sırası"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5. sınıf kesirler → 6. sınıf oran"
+                }
+              ],
+              "text": "5. sınıf kesirler → 6. sınıf oran"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yatay Kaynaşıklık",
+                  "bold": true
+                }
+              ],
+              "text": "Yatay Kaynaşıklık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Aynı sınıftaki dersler arası eşgüdüm"
+                }
+              ],
+              "text": "Aynı sınıftaki dersler arası eşgüdüm"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "5. sınıf Matematik ↔ 5. sınıf Fen"
+                }
+              ],
+              "text": "5. sınıf Matematik ↔ 5. sınıf Fen"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kenetlilik",
+                  "bold": true
+                }
+              ],
+              "text": "Kenetlilik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Hedeflerin birbiriyle çelişmemesi"
+                }
+              ],
+              "text": "Hedeflerin birbiriyle çelişmemesi"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Olumlu tutarlılık özelliği"
+                }
+              ],
+              "text": "Olumlu tutarlılık özelliği"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Binişiklik",
+                  "bold": true
+                }
+              ],
+              "text": "Binişiklik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Aynı hedefin gereksiz tekrarı"
+                }
+              ],
+              "text": "Aynı hedefin gereksiz tekrarı"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Kaçınılması gereken hata"
+                }
+              ],
+              "text": "Kaçınılması gereken hata"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Öğrenciye Dönüklük",
+                  "bold": true
+                }
+              ],
+              "text": "Öğrenciye Dönüklük"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Davranışı öğrenci eylemi olarak yazma"
+                }
+              ],
+              "text": "Davranışı öğrenci eylemi olarak yazma"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "“Öğretir” değil “açıklar”"
+                }
+              ],
+              "text": "“Öğretir” değil “açıklar”"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Genellik–Sınırlılık",
+                  "bold": true
+                }
+              ],
+              "text": "Genellik–Sınırlılık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Ne aşırı geniş ne tek soruluk darlık"
+                }
+              ],
+              "text": "Ne aşırı geniş ne tek soruluk darlık"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Tek davranış sınıfına odaklanma"
+                }
+              ],
+              "text": "Tek davranış sınıfına odaklanma"
+            }
+          ],
+          [
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Açıklık–Seçiklik",
+                  "bold": true
+                }
+              ],
+              "text": "Açıklık–Seçiklik"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "Yoruma kapalı tek anlamlı ifade"
+                }
+              ],
+              "text": "Yoruma kapalı tek anlamlı ifade"
+            },
+            {
+              "runs": [
+                {
+                  "type": "text",
+                  "text": "“İyi bilir” değil “listeler”"
+                }
+              ],
+              "text": "“İyi bilir” değil “listeler”"
+            }
+          ]
+        ],
+        "rowCount": 10,
+        "colCount": 3
+      },
+      {
+        "type": "paragraph",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Kapsamlı Kontrol Kuralı:",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "text": " Bir sınav hazırlanırken önce "
+          },
+          {
+            "type": "text",
+            "text": "belirtke tablosu",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " oluşturulur, soruların hücrelere uygun "
+          },
+          {
+            "type": "text",
+            "text": "taksonomik düzeyde",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " (Hatırlama–Yaratma) dağıtıldığı doğrulanır ve her hedefin öğrencide gözlemlenebilir tek bir davranışı ölçüp ölçmediği gözden geçirilir. Bu disiplin hem "
+          },
+          {
+            "type": "text",
+            "text": "kapsam geçerliğini",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " hem de hedef–öğretim–ölçme bütünlüğünü korur. Ayrıca "
+          },
+          {
+            "type": "text",
+            "text": "duyuşsal ve psikomotor",
+            "italic": true
+          },
+          {
+            "type": "text",
+            "text": " kazanımların yalnızca çoktan seçmeli testlerle değil, gözlem ve performans araçlarıyla da değerlendirilmesi gerekir."
+          }
+        ],
+        "text": "Kapsamlı Kontrol Kuralı: Bir sınav hazırlanırken önce belirtke tablosu oluşturulur, soruların hücrelere uygun taksonomik düzeyde (Hatırlama–Yaratma) dağıtıldığı doğrulanır ve her hedefin öğrencide gözlemlenebilir tek bir davranışı ölçüp ölçmediği gözden geçirilir. Bu disiplin hem kapsam geçerliğini hem de hedef–öğretim–ölçme bütünlüğünü korur. Ayrıca duyuşsal ve psikomotor kazanımların yalnızca çoktan seçmeli testlerle değil, gözlem ve performans araçlarıyla da değerlendirilmesi gerekir."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "lesson-11-1-h-8",
+        "runs": [
+          {
+            "type": "text",
+            "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+          }
+        ],
+        "text": "Hızlı Tekrar: Karıştırılan Noktalar ve Sınav İpuçları"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Uzak / Genel / Özel:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Devletin insan ideali = Uzak; okul kademesinin amacı = Genel; ders/ünite kazanımı = Özel."
+              }
+            ],
+            "text": "Uzak / Genel / Özel: Devletin insan ideali = Uzak; okul kademesinin amacı = Genel; ders/ünite kazanımı = Özel.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Dikey vs. Yatay Kaynaşıklık:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Sınıflar arası ön koşul = dikey; aynı sınıftaki dersler arası eşgüdüm = yatay."
+              }
+            ],
+            "text": "Dikey vs. Yatay Kaynaşıklık: Sınıflar arası ön koşul = dikey; aynı sınıftaki dersler arası eşgüdüm = yatay.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Kenetlilik vs. Binişiklik:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Çelişkisiz uyum = kenetlilik; gereksiz aynı düzey tekrar = binişiklik."
+              }
+            ],
+            "text": "Kenetlilik vs. Binişiklik: Çelişkisiz uyum = kenetlilik; gereksiz aynı düzey tekrar = binişiklik.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "2001 Bloom 3 Büyük Değişim:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " 4 bilgi boyutu (biliş üstü eklendi), isim → fiil dönüşümü, 5. Değerlendirme / 6. Yaratma değişimi."
+              }
+            ],
+            "text": "2001 Bloom 3 Büyük Değişim: 4 bilgi boyutu (biliş üstü eklendi), isim → fiil dönüşümü, 5. Değerlendirme / 6. Yaratma değişimi.",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Simpson 6 vs. 7:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Usta beceriyi yeni duruma değiştirmek = Duruma Uydurma (6); sıfırdan özgün teknik üretmek = Yaratma (7)."
+              }
+            ],
+            "text": "Simpson 6 vs. 7: Usta beceriyi yeni duruma değiştirmek = Duruma Uydurma (6); sıfırdan özgün teknik üretmek = Yaratma (7).",
+            "level": 0
+          },
+          {
+            "runs": [
+              {
+                "type": "text",
+                "text": "Belirtke Tablosu:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Sınavdaki soru dağılımını ders içi hedef düzeyine bağlayarak kapsam geçerliğini sağlayan iki boyutlu matristir."
+              }
+            ],
+            "text": "Belirtke Tablosu: Sınavdaki soru dağılımını ders içi hedef düzeyine bağlayarak kapsam geçerliğini sağlayan iki boyutlu matristir.",
+            "level": 0
+          }
+        ]
+      }
+    ]
+  }
+}

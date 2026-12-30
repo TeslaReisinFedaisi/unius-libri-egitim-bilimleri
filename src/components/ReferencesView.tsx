@@ -40,7 +40,7 @@ export const ReferencesView: React.FC<ReferencesViewProps> = ({ onOpenUnit }) =>
             “Unius Libri sizi tek bir kaynağa hapsetmek için değil, çok sayıda birincil kaynağa göndermek için var.”
           </p>
           <p className="text-xs mt-1.5 leading-relaxed" style={{ color: 'var(--ink-secondary)' }}>
-            Aşağıda 22 ünitenin tamamının 7. bölüm (“Kaynak Dayanağı ve Kapsam Notu”) içerikleri alanlara göre derlenmiştir.
+            Aşağıda {manifest.totals.units} ünitenin tamamının kaynakça ve kapsam notları alanlara göre derlenmiştir.
           </p>
         </div>
       </div>
